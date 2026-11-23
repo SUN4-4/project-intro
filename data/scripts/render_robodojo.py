@@ -49,7 +49,7 @@ def main() -> int:
     sys.path.insert(0, str(REPO_ROOT))
     import cv2
 
-    from roborsi.embodied.agent_loop import get_backend
+    from roborsi.environments.agent_loop import get_backend
 
     backend = get_backend("robodojo")
     ok, reason = backend.available()

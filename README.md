@@ -3,8 +3,7 @@
 > 本目录已归并到 RoboRSI 仓库的 `website/`，由 `website-agent` 负责维护。
 > 预览、测试与归属说明见 [`../docs/WEBSITE.md`](../docs/WEBSITE.md)。
 
-RoboRSI 的项目介绍页：项目定位、核心能力、最新评测进展，以及 5 个 benchmark
-的 333 个 BM 任务。
+RoboRSI 的项目介绍页：5 个 benchmark 的 333 个 BM 任务目录与最新执行状态。
 
 ## 发布
 
@@ -51,11 +50,8 @@ node --test tests/*.test.mjs
 
 - 项目标题、页面描述和站点名称：`index.html` 顶部及页头
 - 首页主标题和介绍：搜索 `hero__lead`
-- 项目缘起：搜索 `id="idea"`
-- 项目方向：搜索 `id="direction"`
-- 当前进展：搜索 `id="progress"`
-- 项目档案：搜索 `id="about"`
-- 联系方式：搜索 `id="contact"`
+- BM 任务板块：搜索 `id="benchmarks"`
+- 结尾说明：搜索 `id="contact"`
 
 视觉变量集中放在 `assets/styles.css` 顶部。修改 `--accent`、`--lime`、`--blue` 和字体栈，就可以整体调整页面风格。
 

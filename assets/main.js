@@ -102,11 +102,6 @@ if (reduceMotion.matches || !("IntersectionObserver" in window)) {
         if (!entry.isIntersecting) return;
 
         entry.target.classList.add("is-visible");
-
-        if (entry.target.matches(".progress__intro")) {
-          entry.target.querySelector(".progress-meter")?.classList.add("is-visible");
-        }
-
         observer.unobserve(entry.target);
       });
     },

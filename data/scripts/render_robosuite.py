@@ -6,7 +6,7 @@ Runs inside the benchmark's own conda env:
         website/data/scripts/render_robosuite.py --out website/data/robosuite
 
 Each environment is created with the same kwargs the RoboRSI smoke check uses
-(``roborsi/agents/benchmarks/control.py``), reset once and the ``agentview``
+(``roborsi/environments/benchmarks/control.py``), reset once and the ``agentview``
 camera is captured before any robot motion. No policy is run and no
 ground-truth state is read.
 """

@@ -56,11 +56,20 @@ test("navigation and progressive reveal behavior are initialized", () => {
   assert.match(js, /updateActiveNavigation/);
 });
 
-test("site introduces RoboRSI and reports the latest campaign", () => {
+test("site introduces RoboRSI and reports the BM campaign", () => {
   assert.match(html, /RoboRSI/);
-  assert.match(html, /19 个成功/);
-  assert.match(html, /135 个有效判定/);
+  assert.match(html, /333 个 BM 任务/);
+  assert.match(html, /56\/130/);
   assert.doesNotMatch(html, /arxiv|2610\.12424|论文/i);
+});
+
+test("site is scoped to the BM task catalog", () => {
+  for (const id of ["idea", "direction", "progress", "about"]) {
+    assert.doesNotMatch(html, new RegExp(`id="${id}"`));
+  }
+  const nav = html.match(/<nav class="site-nav"[\s\S]*?<\/nav>/)?.[0] ?? "";
+  assert.equal([...nav.matchAll(/<a /g)].length, 1);
+  assert.match(nav, /href="#benchmarks"/);
 });
 
 test("benchmark section is the 333-task BM catalog", () => {

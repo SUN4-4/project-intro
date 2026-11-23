@@ -13,7 +13,12 @@ is also written to data/bm/tasks.json for non-browser tooling.
 
 from __future__ import annotations
 
+import hashlib
 import json
+import os
+import re
+from collections import Counter
+from datetime import datetime, timezone
 from pathlib import Path
 
 WEB_ROOT = Path(__file__).resolve().parents[2]
@@ -81,14 +86,15 @@ def _robosuite_family_tasks(tasks: list[dict]) -> list[dict]:
 def _previous_video_state() -> dict[str, dict]:
     """Keep video slots attached to their BM id across catalog rebuilds."""
     path = WEB_ROOT / "data" / "bm" / "tasks.json"
+    artifact_root = os.environ.get("ROBORSI_SITE_ARTIFACT_DIR")
+    if artifact_root:
+        artifact_state = Path(artifact_root).expanduser() / "data" / "bm" / "tasks.json"
+        if artifact_state.is_file():
+            path = artifact_state
     if not path.exists():
         return {}
     payload = json.loads(path.read_text(encoding="utf-8"))
-    return {
-        task["bm_id"]: task
-        for task in payload.get("tasks") or []
-        if task.get("bm_id")
-    }
+    return {task["bm_id"]: task for task in payload.get("tasks") or [] if task.get("bm_id")}
 
 
 def _previous_results_summary() -> dict | None:
@@ -101,6 +107,69 @@ def _previous_results_summary() -> dict | None:
         return None
     summary = payload.get("results_summary")
     return summary if isinstance(summary, dict) else None
+
+
+def _catalog_results_summary(
+    tasks: list[dict],
+    previous: dict | None = None,
+) -> dict:
+    """Summarize the latest known result attached to every catalog task."""
+    statuses = Counter(
+        str(task.get("exec_status") or task.get("agent_status") or "pending") for task in tasks
+    )
+    success = statuses["success"] + statuses.get("passed", 0)
+    failure = statuses["failure"]
+    valid = success + failure
+    clean = sum(
+        1
+        for task in tasks
+        if task.get("exec_status") == "success" and task.get("agent_clean_success") is True
+    )
+    confirmed = sum(
+        1
+        for task in tasks
+        if task.get("exec_status") == "success" and task.get("agent_confirmed_success") is True
+    )
+    prior = dict(previous or {})
+    prior.update(
+        {
+            "generated_at": datetime.now(timezone.utc).isoformat(),
+            "scope": "333 BM tasks · latest known closed-loop result per task",
+            "total": len(tasks),
+            "success": success,
+            "failure": failure,
+            "infra": statuses["infra"],
+            "blocked": statuses["blocked"],
+            "pending": statuses["pending"] + statuses.get("not_run", 0),
+            "running": statuses["running"],
+            "clean_success": clean,
+            "soft_success": max(0, success - clean),
+            "confirmed_success": confirmed,
+            "valid_verdicts": valid,
+            "success_rate": success / valid if valid else None,
+            "clean_success_rate": clean / valid if valid else None,
+        }
+    )
+    return prior
+
+
+def _versioned_asset_references() -> None:
+    """Bust CDN/browser caches whenever generated browser assets change."""
+    index_path = WEB_ROOT / "index.html"
+    if not index_path.is_file():
+        return
+    html = index_path.read_text(encoding="utf-8")
+    for asset in ("tasks.js", "main.js"):
+        path = WEB_ROOT / "assets" / asset
+        if not path.is_file():
+            continue
+        version = hashlib.sha256(path.read_bytes()).hexdigest()[:12]
+        html = re.sub(
+            rf"assets/{re.escape(asset)}(?:\?v=[^\"']*)?",
+            f"assets/{asset}?v={version}",
+            html,
+        )
+    index_path.write_text(html, encoding="utf-8")
 
 
 _EXEC_FIELDS = (
@@ -127,6 +196,11 @@ _EXEC_FIELDS = (
     "agent_finished_at",
     "agent_duration_s",
     "agent_failure_reason",
+    "agent_failure_primary",
+    "agent_failure_contributing",
+    "agent_failed_phase",
+    "agent_runtime_summary",
+    "agent_runtime_events_path",
     "agent_analysis",
     "agent_success_video_url",
     "agent_last_failure_video_url",
@@ -174,6 +248,33 @@ def _prepare_task(
         if field in prior:
             prepared[field] = prior[field]
 
+    success = str(prepared.get("exec_status") or prepared.get("agent_status") or "") == "success"
+    artifact_root = os.environ.get("ROBORSI_SITE_ARTIFACT_DIR")
+    if artifact_root:
+        video_dir = Path(artifact_root).expanduser() / "data/videos/agent"
+        success_path = video_dir / f"{bm_id}-success.mp4"
+        failure_path = video_dir / f"{bm_id}-last-failure.mp4"
+        if success_path.is_file():
+            prepared["success_video_url"] = f"data/videos/agent/{success_path.name}"
+            prepared["agent_success_video_url"] = prepared["success_video_url"]
+            prepared["video_status"] = "published"
+            label = str(prepared.get("success_video_label") or "")
+            if not label or "等待" in label or "失败" in label:
+                prepared["success_video_label"] = (
+                    "Agent 成功视频（仿真谓词确认，干净抓取）"
+                    if prepared.get("agent_clean_success") is True
+                    else "Agent 成功视频（soft success）"
+                )
+            prepared["agent_success_videos"] = [prepared["success_video_url"]]
+            prepared["failure_video_url"] = None
+            prepared["agent_last_failure_video_url"] = None
+            prepared["agent_replay_failure_video_url"] = None
+            prepared["failure_video_status"] = "not_applicable"
+        if not success and failure_path.is_file():
+            prepared["failure_video_url"] = f"data/videos/agent/{failure_path.name}"
+            prepared["agent_last_failure_video_url"] = prepared["failure_video_url"]
+            prepared["failure_video_status"] = "published"
+
     if "video_url" in prepared:
         prepared["demo_video_url"] = prepared.pop("video_url")
     return prepared
@@ -193,9 +294,7 @@ def main() -> int:
         prepared_tasks = []
         for task in tasks:
             seq += 1
-            prepared_tasks.append(
-                _prepare_task(task, benchmark, label, seq, previous)
-            )
+            prepared_tasks.append(_prepare_task(task, benchmark, label, seq, previous))
 
         group = {
             "benchmark": benchmark,
@@ -216,9 +315,10 @@ def main() -> int:
         "groups": groups,
         "tasks": flat_tasks,
     }
-    previous_summary = _previous_results_summary()
-    if previous_summary:
-        catalog["results_summary"] = previous_summary
+    catalog["results_summary"] = _catalog_results_summary(
+        flat_tasks,
+        _previous_results_summary(),
+    )
 
     catalog_path = WEB_ROOT / "data" / "bm" / "tasks.json"
     catalog_path.parent.mkdir(parents=True, exist_ok=True)
@@ -236,6 +336,7 @@ def main() -> int:
         "window.BM_TASKS = window.BM_CATALOG.tasks;\n",
         encoding="utf-8",
     )
+    _versioned_asset_references()
 
     print(
         f"wrote {output} and {catalog_path} with {len(groups)} groups and "
