@@ -2,7 +2,7 @@
   "schema": "roborsi.bm_catalog.v1",
   "name": "BM",
   "description": "RoboRSI 需要让具身大脑完成的任务目标集合。每个任务一个 BM 编号，成功视频、执行记录和技能后续都挂在该编号下。",
-  "total": 333,
+  "total": 433,
   "groups": [
     {
       "benchmark": "libero",
@@ -45716,6 +45716,1915 @@
           "agent_last_failure_video_url": null
         }
       ]
+    },
+    {
+      "benchmark": "scenegen",
+      "label": "SceneGen",
+      "dataDir": "data/scenegen",
+      "bm_start": "BM-334",
+      "bm_end": "BM-433",
+      "tasks": [
+        {
+          "id": "scenegen/kitchen_put/0",
+          "benchmark": "scenegen",
+          "suite": "kitchen_put",
+          "suite_label": "厨房放置",
+          "index": 0,
+          "name": "kitchen_put_0",
+          "display_name": "厨房放置 1",
+          "instruction": "pick the blue bowl from the table and place it on the blue tray",
+          "image": "images/kitchen_put_0.jpg",
+          "dimension": "kitchen",
+          "variants": [],
+          "source_ids": [
+            "scenegen/kitchen_put/0"
+          ],
+          "bm_id": "BM-334",
+          "bm_seq": 334,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/kitchen_put/1",
+          "benchmark": "scenegen",
+          "suite": "kitchen_put",
+          "suite_label": "厨房放置",
+          "index": 1,
+          "name": "kitchen_put_1",
+          "display_name": "厨房放置 2",
+          "instruction": "pick the purple bowl from the table and place it on the blue tray",
+          "image": "images/kitchen_put_1.jpg",
+          "dimension": "kitchen",
+          "variants": [],
+          "source_ids": [
+            "scenegen/kitchen_put/1"
+          ],
+          "bm_id": "BM-335",
+          "bm_seq": 335,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/kitchen_put/2",
+          "benchmark": "scenegen",
+          "suite": "kitchen_put",
+          "suite_label": "厨房放置",
+          "index": 2,
+          "name": "kitchen_put_2",
+          "display_name": "厨房放置 3",
+          "instruction": "pick the gray mug from the table and place it on the gray tray",
+          "image": "images/kitchen_put_2.jpg",
+          "dimension": "kitchen",
+          "variants": [],
+          "source_ids": [
+            "scenegen/kitchen_put/2"
+          ],
+          "bm_id": "BM-336",
+          "bm_seq": 336,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/kitchen_put/3",
+          "benchmark": "scenegen",
+          "suite": "kitchen_put",
+          "suite_label": "厨房放置",
+          "index": 3,
+          "name": "kitchen_put_3",
+          "display_name": "厨房放置 4",
+          "instruction": "pick the white bowl from the table and place it on the gray tray",
+          "image": "images/kitchen_put_3.jpg",
+          "dimension": "kitchen",
+          "variants": [],
+          "source_ids": [
+            "scenegen/kitchen_put/3"
+          ],
+          "bm_id": "BM-337",
+          "bm_seq": 337,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/kitchen_put/4",
+          "benchmark": "scenegen",
+          "suite": "kitchen_put",
+          "suite_label": "厨房放置",
+          "index": 4,
+          "name": "kitchen_put_4",
+          "display_name": "厨房放置 5",
+          "instruction": "pick the brown mug from the table and place it on the blue tray",
+          "image": "images/kitchen_put_4.jpg",
+          "dimension": "kitchen",
+          "variants": [],
+          "source_ids": [
+            "scenegen/kitchen_put/4"
+          ],
+          "bm_id": "BM-338",
+          "bm_seq": 338,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/kitchen_put/5",
+          "benchmark": "scenegen",
+          "suite": "kitchen_put",
+          "suite_label": "厨房放置",
+          "index": 5,
+          "name": "kitchen_put_5",
+          "display_name": "厨房放置 6",
+          "instruction": "pick the orange bowl from the table and place it on the white tray",
+          "image": "images/kitchen_put_5.jpg",
+          "dimension": "kitchen",
+          "variants": [],
+          "source_ids": [
+            "scenegen/kitchen_put/5"
+          ],
+          "bm_id": "BM-339",
+          "bm_seq": 339,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/kitchen_put/6",
+          "benchmark": "scenegen",
+          "suite": "kitchen_put",
+          "suite_label": "厨房放置",
+          "index": 6,
+          "name": "kitchen_put_6",
+          "display_name": "厨房放置 7",
+          "instruction": "pick the orange pitcher from the table and place it on the blue tray",
+          "image": "images/kitchen_put_6.jpg",
+          "dimension": "kitchen",
+          "variants": [],
+          "source_ids": [
+            "scenegen/kitchen_put/6"
+          ],
+          "bm_id": "BM-340",
+          "bm_seq": 340,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/kitchen_put/7",
+          "benchmark": "scenegen",
+          "suite": "kitchen_put",
+          "suite_label": "厨房放置",
+          "index": 7,
+          "name": "kitchen_put_7",
+          "display_name": "厨房放置 8",
+          "instruction": "pick the red mug from the table and place it on the white tray",
+          "image": "images/kitchen_put_7.jpg",
+          "dimension": "kitchen",
+          "variants": [],
+          "source_ids": [
+            "scenegen/kitchen_put/7"
+          ],
+          "bm_id": "BM-341",
+          "bm_seq": 341,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/kitchen_put/8",
+          "benchmark": "scenegen",
+          "suite": "kitchen_put",
+          "suite_label": "厨房放置",
+          "index": 8,
+          "name": "kitchen_put_8",
+          "display_name": "厨房放置 9",
+          "instruction": "pick the green mug from the table and place it on the blue tray",
+          "image": "images/kitchen_put_8.jpg",
+          "dimension": "kitchen",
+          "variants": [],
+          "source_ids": [
+            "scenegen/kitchen_put/8"
+          ],
+          "bm_id": "BM-342",
+          "bm_seq": 342,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/kitchen_put/9",
+          "benchmark": "scenegen",
+          "suite": "kitchen_put",
+          "suite_label": "厨房放置",
+          "index": 9,
+          "name": "kitchen_put_9",
+          "display_name": "厨房放置 10",
+          "instruction": "pick the gray mug from the table and place it on the white tray",
+          "image": "images/kitchen_put_9.jpg",
+          "dimension": "kitchen",
+          "variants": [],
+          "source_ids": [
+            "scenegen/kitchen_put/9"
+          ],
+          "bm_id": "BM-343",
+          "bm_seq": 343,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/kitchen_put/10",
+          "benchmark": "scenegen",
+          "suite": "kitchen_put",
+          "suite_label": "厨房放置",
+          "index": 10,
+          "name": "kitchen_put_10",
+          "display_name": "厨房放置 11",
+          "instruction": "pick the orange pitcher from the table and place it on the blue tray",
+          "image": "images/kitchen_put_10.jpg",
+          "dimension": "kitchen",
+          "variants": [],
+          "source_ids": [
+            "scenegen/kitchen_put/10"
+          ],
+          "bm_id": "BM-344",
+          "bm_seq": 344,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/kitchen_put/11",
+          "benchmark": "scenegen",
+          "suite": "kitchen_put",
+          "suite_label": "厨房放置",
+          "index": 11,
+          "name": "kitchen_put_11",
+          "display_name": "厨房放置 12",
+          "instruction": "pick the purple bowl from the table and place it on the gray tray",
+          "image": "images/kitchen_put_11.jpg",
+          "dimension": "kitchen",
+          "variants": [],
+          "source_ids": [
+            "scenegen/kitchen_put/11"
+          ],
+          "bm_id": "BM-345",
+          "bm_seq": 345,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/kitchen_put/12",
+          "benchmark": "scenegen",
+          "suite": "kitchen_put",
+          "suite_label": "厨房放置",
+          "index": 12,
+          "name": "kitchen_put_12",
+          "display_name": "厨房放置 13",
+          "instruction": "pick the blue pitcher from the table and place it on the gray tray",
+          "image": "images/kitchen_put_12.jpg",
+          "dimension": "kitchen",
+          "variants": [],
+          "source_ids": [
+            "scenegen/kitchen_put/12"
+          ],
+          "bm_id": "BM-346",
+          "bm_seq": 346,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/kitchen_put/13",
+          "benchmark": "scenegen",
+          "suite": "kitchen_put",
+          "suite_label": "厨房放置",
+          "index": 13,
+          "name": "kitchen_put_13",
+          "display_name": "厨房放置 14",
+          "instruction": "pick the purple bowl from the table and place it on the gray tray",
+          "image": "images/kitchen_put_13.jpg",
+          "dimension": "kitchen",
+          "variants": [],
+          "source_ids": [
+            "scenegen/kitchen_put/13"
+          ],
+          "bm_id": "BM-347",
+          "bm_seq": 347,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/kitchen_put/14",
+          "benchmark": "scenegen",
+          "suite": "kitchen_put",
+          "suite_label": "厨房放置",
+          "index": 14,
+          "name": "kitchen_put_14",
+          "display_name": "厨房放置 15",
+          "instruction": "pick the red bowl from the table and place it on the blue tray",
+          "image": "images/kitchen_put_14.jpg",
+          "dimension": "kitchen",
+          "variants": [],
+          "source_ids": [
+            "scenegen/kitchen_put/14"
+          ],
+          "bm_id": "BM-348",
+          "bm_seq": 348,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/kitchen_put/15",
+          "benchmark": "scenegen",
+          "suite": "kitchen_put",
+          "suite_label": "厨房放置",
+          "index": 15,
+          "name": "kitchen_put_15",
+          "display_name": "厨房放置 16",
+          "instruction": "pick the white bowl from the table and place it on the blue tray",
+          "image": "images/kitchen_put_15.jpg",
+          "dimension": "kitchen",
+          "variants": [],
+          "source_ids": [
+            "scenegen/kitchen_put/15"
+          ],
+          "bm_id": "BM-349",
+          "bm_seq": 349,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/kitchen_put/16",
+          "benchmark": "scenegen",
+          "suite": "kitchen_put",
+          "suite_label": "厨房放置",
+          "index": 16,
+          "name": "kitchen_put_16",
+          "display_name": "厨房放置 17",
+          "instruction": "pick the yellow pitcher from the table and place it on the gray tray",
+          "image": "images/kitchen_put_16.jpg",
+          "dimension": "kitchen",
+          "variants": [],
+          "source_ids": [
+            "scenegen/kitchen_put/16"
+          ],
+          "bm_id": "BM-350",
+          "bm_seq": 350,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/kitchen_put/17",
+          "benchmark": "scenegen",
+          "suite": "kitchen_put",
+          "suite_label": "厨房放置",
+          "index": 17,
+          "name": "kitchen_put_17",
+          "display_name": "厨房放置 18",
+          "instruction": "pick the green pitcher from the table and place it on the blue tray",
+          "image": "images/kitchen_put_17.jpg",
+          "dimension": "kitchen",
+          "variants": [],
+          "source_ids": [
+            "scenegen/kitchen_put/17"
+          ],
+          "bm_id": "BM-351",
+          "bm_seq": 351,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/kitchen_put/18",
+          "benchmark": "scenegen",
+          "suite": "kitchen_put",
+          "suite_label": "厨房放置",
+          "index": 18,
+          "name": "kitchen_put_18",
+          "display_name": "厨房放置 19",
+          "instruction": "pick the brown pitcher from the table and place it on the blue tray",
+          "image": "images/kitchen_put_18.jpg",
+          "dimension": "kitchen",
+          "variants": [],
+          "source_ids": [
+            "scenegen/kitchen_put/18"
+          ],
+          "bm_id": "BM-352",
+          "bm_seq": 352,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/kitchen_put/19",
+          "benchmark": "scenegen",
+          "suite": "kitchen_put",
+          "suite_label": "厨房放置",
+          "index": 19,
+          "name": "kitchen_put_19",
+          "display_name": "厨房放置 20",
+          "instruction": "pick the brown bowl from the table and place it on the blue tray",
+          "image": "images/kitchen_put_19.jpg",
+          "dimension": "kitchen",
+          "variants": [],
+          "source_ids": [
+            "scenegen/kitchen_put/19"
+          ],
+          "bm_id": "BM-353",
+          "bm_seq": 353,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/kitchen_stack/0",
+          "benchmark": "scenegen",
+          "suite": "kitchen_stack",
+          "suite_label": "厨房堆叠",
+          "index": 0,
+          "name": "kitchen_stack_0",
+          "display_name": "厨房堆叠 1",
+          "instruction": "stack the purple block on top of the blue box without knocking them over",
+          "image": "images/kitchen_stack_0.jpg",
+          "dimension": "kitchen",
+          "variants": [],
+          "source_ids": [
+            "scenegen/kitchen_stack/0"
+          ],
+          "bm_id": "BM-354",
+          "bm_seq": 354,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/kitchen_stack/1",
+          "benchmark": "scenegen",
+          "suite": "kitchen_stack",
+          "suite_label": "厨房堆叠",
+          "index": 1,
+          "name": "kitchen_stack_1",
+          "display_name": "厨房堆叠 2",
+          "instruction": "stack the red block on top of the orange box without knocking them over",
+          "image": "images/kitchen_stack_1.jpg",
+          "dimension": "kitchen",
+          "variants": [],
+          "source_ids": [
+            "scenegen/kitchen_stack/1"
+          ],
+          "bm_id": "BM-355",
+          "bm_seq": 355,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/kitchen_stack/2",
+          "benchmark": "scenegen",
+          "suite": "kitchen_stack",
+          "suite_label": "厨房堆叠",
+          "index": 2,
+          "name": "kitchen_stack_2",
+          "display_name": "厨房堆叠 3",
+          "instruction": "stack the gray block on top of the white box without knocking them over",
+          "image": "images/kitchen_stack_2.jpg",
+          "dimension": "kitchen",
+          "variants": [],
+          "source_ids": [
+            "scenegen/kitchen_stack/2"
+          ],
+          "bm_id": "BM-356",
+          "bm_seq": 356,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/kitchen_stack/3",
+          "benchmark": "scenegen",
+          "suite": "kitchen_stack",
+          "suite_label": "厨房堆叠",
+          "index": 3,
+          "name": "kitchen_stack_3",
+          "display_name": "厨房堆叠 4",
+          "instruction": "stack the gray box on top of the blue can without knocking them over",
+          "image": "images/kitchen_stack_3.jpg",
+          "dimension": "kitchen",
+          "variants": [],
+          "source_ids": [
+            "scenegen/kitchen_stack/3"
+          ],
+          "bm_id": "BM-357",
+          "bm_seq": 357,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/kitchen_stack/4",
+          "benchmark": "scenegen",
+          "suite": "kitchen_stack",
+          "suite_label": "厨房堆叠",
+          "index": 4,
+          "name": "kitchen_stack_4",
+          "display_name": "厨房堆叠 5",
+          "instruction": "stack the blue can on top of the purple box without knocking them over",
+          "image": "images/kitchen_stack_4.jpg",
+          "dimension": "kitchen",
+          "variants": [],
+          "source_ids": [
+            "scenegen/kitchen_stack/4"
+          ],
+          "bm_id": "BM-358",
+          "bm_seq": 358,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/kitchen_stack/5",
+          "benchmark": "scenegen",
+          "suite": "kitchen_stack",
+          "suite_label": "厨房堆叠",
+          "index": 5,
+          "name": "kitchen_stack_5",
+          "display_name": "厨房堆叠 6",
+          "instruction": "stack the green box on top of the white can without knocking them over",
+          "image": "images/kitchen_stack_5.jpg",
+          "dimension": "kitchen",
+          "variants": [],
+          "source_ids": [
+            "scenegen/kitchen_stack/5"
+          ],
+          "bm_id": "BM-359",
+          "bm_seq": 359,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/kitchen_stack/6",
+          "benchmark": "scenegen",
+          "suite": "kitchen_stack",
+          "suite_label": "厨房堆叠",
+          "index": 6,
+          "name": "kitchen_stack_6",
+          "display_name": "厨房堆叠 7",
+          "instruction": "stack the yellow box on top of the yellow can without knocking them over",
+          "image": "images/kitchen_stack_6.jpg",
+          "dimension": "kitchen",
+          "variants": [],
+          "source_ids": [
+            "scenegen/kitchen_stack/6"
+          ],
+          "bm_id": "BM-360",
+          "bm_seq": 360,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/kitchen_stack/7",
+          "benchmark": "scenegen",
+          "suite": "kitchen_stack",
+          "suite_label": "厨房堆叠",
+          "index": 7,
+          "name": "kitchen_stack_7",
+          "display_name": "厨房堆叠 8",
+          "instruction": "stack the white block on top of the white can without knocking them over",
+          "image": "images/kitchen_stack_7.jpg",
+          "dimension": "kitchen",
+          "variants": [],
+          "source_ids": [
+            "scenegen/kitchen_stack/7"
+          ],
+          "bm_id": "BM-361",
+          "bm_seq": 361,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/kitchen_stack/8",
+          "benchmark": "scenegen",
+          "suite": "kitchen_stack",
+          "suite_label": "厨房堆叠",
+          "index": 8,
+          "name": "kitchen_stack_8",
+          "display_name": "厨房堆叠 9",
+          "instruction": "stack the yellow can on top of the brown box without knocking them over",
+          "image": "images/kitchen_stack_8.jpg",
+          "dimension": "kitchen",
+          "variants": [],
+          "source_ids": [
+            "scenegen/kitchen_stack/8"
+          ],
+          "bm_id": "BM-362",
+          "bm_seq": 362,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/kitchen_stack/9",
+          "benchmark": "scenegen",
+          "suite": "kitchen_stack",
+          "suite_label": "厨房堆叠",
+          "index": 9,
+          "name": "kitchen_stack_9",
+          "display_name": "厨房堆叠 10",
+          "instruction": "stack the brown box on top of the red block without knocking them over",
+          "image": "images/kitchen_stack_9.jpg",
+          "dimension": "kitchen",
+          "variants": [],
+          "source_ids": [
+            "scenegen/kitchen_stack/9"
+          ],
+          "bm_id": "BM-363",
+          "bm_seq": 363,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/kitchen_stack/10",
+          "benchmark": "scenegen",
+          "suite": "kitchen_stack",
+          "suite_label": "厨房堆叠",
+          "index": 10,
+          "name": "kitchen_stack_10",
+          "display_name": "厨房堆叠 11",
+          "instruction": "stack the blue can on top of the green box without knocking them over",
+          "image": "images/kitchen_stack_10.jpg",
+          "dimension": "kitchen",
+          "variants": [],
+          "source_ids": [
+            "scenegen/kitchen_stack/10"
+          ],
+          "bm_id": "BM-364",
+          "bm_seq": 364,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/kitchen_stack/11",
+          "benchmark": "scenegen",
+          "suite": "kitchen_stack",
+          "suite_label": "厨房堆叠",
+          "index": 11,
+          "name": "kitchen_stack_11",
+          "display_name": "厨房堆叠 12",
+          "instruction": "stack the gray block on top of the brown can without knocking them over",
+          "image": "images/kitchen_stack_11.jpg",
+          "dimension": "kitchen",
+          "variants": [],
+          "source_ids": [
+            "scenegen/kitchen_stack/11"
+          ],
+          "bm_id": "BM-365",
+          "bm_seq": 365,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/kitchen_stack/12",
+          "benchmark": "scenegen",
+          "suite": "kitchen_stack",
+          "suite_label": "厨房堆叠",
+          "index": 12,
+          "name": "kitchen_stack_12",
+          "display_name": "厨房堆叠 13",
+          "instruction": "stack the brown box on top of the orange can without knocking them over",
+          "image": "images/kitchen_stack_12.jpg",
+          "dimension": "kitchen",
+          "variants": [],
+          "source_ids": [
+            "scenegen/kitchen_stack/12"
+          ],
+          "bm_id": "BM-366",
+          "bm_seq": 366,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/kitchen_stack/13",
+          "benchmark": "scenegen",
+          "suite": "kitchen_stack",
+          "suite_label": "厨房堆叠",
+          "index": 13,
+          "name": "kitchen_stack_13",
+          "display_name": "厨房堆叠 14",
+          "instruction": "stack the green can on top of the green box without knocking them over",
+          "image": "images/kitchen_stack_13.jpg",
+          "dimension": "kitchen",
+          "variants": [],
+          "source_ids": [
+            "scenegen/kitchen_stack/13"
+          ],
+          "bm_id": "BM-367",
+          "bm_seq": 367,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/kitchen_stack/14",
+          "benchmark": "scenegen",
+          "suite": "kitchen_stack",
+          "suite_label": "厨房堆叠",
+          "index": 14,
+          "name": "kitchen_stack_14",
+          "display_name": "厨房堆叠 15",
+          "instruction": "stack the orange block on top of the blue box without knocking them over",
+          "image": "images/kitchen_stack_14.jpg",
+          "dimension": "kitchen",
+          "variants": [],
+          "source_ids": [
+            "scenegen/kitchen_stack/14"
+          ],
+          "bm_id": "BM-368",
+          "bm_seq": 368,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/kitchen_stack/15",
+          "benchmark": "scenegen",
+          "suite": "kitchen_stack",
+          "suite_label": "厨房堆叠",
+          "index": 15,
+          "name": "kitchen_stack_15",
+          "display_name": "厨房堆叠 16",
+          "instruction": "stack the orange box on top of the yellow block without knocking them over",
+          "image": "images/kitchen_stack_15.jpg",
+          "dimension": "kitchen",
+          "variants": [],
+          "source_ids": [
+            "scenegen/kitchen_stack/15"
+          ],
+          "bm_id": "BM-369",
+          "bm_seq": 369,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/kitchen_stack/16",
+          "benchmark": "scenegen",
+          "suite": "kitchen_stack",
+          "suite_label": "厨房堆叠",
+          "index": 16,
+          "name": "kitchen_stack_16",
+          "display_name": "厨房堆叠 17",
+          "instruction": "stack the red block on top of the green box without knocking them over",
+          "image": "images/kitchen_stack_16.jpg",
+          "dimension": "kitchen",
+          "variants": [],
+          "source_ids": [
+            "scenegen/kitchen_stack/16"
+          ],
+          "bm_id": "BM-370",
+          "bm_seq": 370,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/kitchen_stack/17",
+          "benchmark": "scenegen",
+          "suite": "kitchen_stack",
+          "suite_label": "厨房堆叠",
+          "index": 17,
+          "name": "kitchen_stack_17",
+          "display_name": "厨房堆叠 18",
+          "instruction": "stack the green can on top of the red box without knocking them over",
+          "image": "images/kitchen_stack_17.jpg",
+          "dimension": "kitchen",
+          "variants": [],
+          "source_ids": [
+            "scenegen/kitchen_stack/17"
+          ],
+          "bm_id": "BM-371",
+          "bm_seq": 371,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/kitchen_stack/18",
+          "benchmark": "scenegen",
+          "suite": "kitchen_stack",
+          "suite_label": "厨房堆叠",
+          "index": 18,
+          "name": "kitchen_stack_18",
+          "display_name": "厨房堆叠 19",
+          "instruction": "stack the brown can on top of the white box without knocking them over",
+          "image": "images/kitchen_stack_18.jpg",
+          "dimension": "kitchen",
+          "variants": [],
+          "source_ids": [
+            "scenegen/kitchen_stack/18"
+          ],
+          "bm_id": "BM-372",
+          "bm_seq": 372,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/kitchen_stack/19",
+          "benchmark": "scenegen",
+          "suite": "kitchen_stack",
+          "suite_label": "厨房堆叠",
+          "index": 19,
+          "name": "kitchen_stack_19",
+          "display_name": "厨房堆叠 20",
+          "instruction": "stack the gray box on top of the white can without knocking them over",
+          "image": "images/kitchen_stack_19.jpg",
+          "dimension": "kitchen",
+          "variants": [],
+          "source_ids": [
+            "scenegen/kitchen_stack/19"
+          ],
+          "bm_id": "BM-373",
+          "bm_seq": 373,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/pantry_sort/0",
+          "benchmark": "scenegen",
+          "suite": "pantry_sort",
+          "suite_label": "食品储藏分类",
+          "index": 0,
+          "name": "pantry_sort_0",
+          "display_name": "食品储藏分类 1",
+          "instruction": "sort the pantry: put the orange cans into the left green bin and the yellow bottles into the right gray bin",
+          "image": "images/pantry_sort_0.jpg",
+          "dimension": "pantry",
+          "variants": [],
+          "source_ids": [
+            "scenegen/pantry_sort/0"
+          ],
+          "bm_id": "BM-374",
+          "bm_seq": 374,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/pantry_sort/1",
+          "benchmark": "scenegen",
+          "suite": "pantry_sort",
+          "suite_label": "食品储藏分类",
+          "index": 1,
+          "name": "pantry_sort_1",
+          "display_name": "食品储藏分类 2",
+          "instruction": "sort the pantry: put the blue cans into the left gray bin and the yellow bottles into the right blue bin",
+          "image": "images/pantry_sort_1.jpg",
+          "dimension": "pantry",
+          "variants": [],
+          "source_ids": [
+            "scenegen/pantry_sort/1"
+          ],
+          "bm_id": "BM-375",
+          "bm_seq": 375,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/pantry_sort/2",
+          "benchmark": "scenegen",
+          "suite": "pantry_sort",
+          "suite_label": "食品储藏分类",
+          "index": 2,
+          "name": "pantry_sort_2",
+          "display_name": "食品储藏分类 3",
+          "instruction": "sort the pantry: put the red cans into the left green bin and the gray bottles into the right gray bin",
+          "image": "images/pantry_sort_2.jpg",
+          "dimension": "pantry",
+          "variants": [],
+          "source_ids": [
+            "scenegen/pantry_sort/2"
+          ],
+          "bm_id": "BM-376",
+          "bm_seq": 376,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/pantry_sort/3",
+          "benchmark": "scenegen",
+          "suite": "pantry_sort",
+          "suite_label": "食品储藏分类",
+          "index": 3,
+          "name": "pantry_sort_3",
+          "display_name": "食品储藏分类 4",
+          "instruction": "sort the pantry: put the green cans into the left gray bin and the yellow bottles into the right blue bin",
+          "image": "images/pantry_sort_3.jpg",
+          "dimension": "pantry",
+          "variants": [],
+          "source_ids": [
+            "scenegen/pantry_sort/3"
+          ],
+          "bm_id": "BM-377",
+          "bm_seq": 377,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/pantry_sort/4",
+          "benchmark": "scenegen",
+          "suite": "pantry_sort",
+          "suite_label": "食品储藏分类",
+          "index": 4,
+          "name": "pantry_sort_4",
+          "display_name": "食品储藏分类 5",
+          "instruction": "sort the pantry: put the brown cans into the left green bin and the green bottles into the right gray bin",
+          "image": "images/pantry_sort_4.jpg",
+          "dimension": "pantry",
+          "variants": [],
+          "source_ids": [
+            "scenegen/pantry_sort/4"
+          ],
+          "bm_id": "BM-378",
+          "bm_seq": 378,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/pantry_sort/5",
+          "benchmark": "scenegen",
+          "suite": "pantry_sort",
+          "suite_label": "食品储藏分类",
+          "index": 5,
+          "name": "pantry_sort_5",
+          "display_name": "食品储藏分类 6",
+          "instruction": "sort the pantry: put the yellow cans into the left green bin and the gray bottles into the right gray bin",
+          "image": "images/pantry_sort_5.jpg",
+          "dimension": "pantry",
+          "variants": [],
+          "source_ids": [
+            "scenegen/pantry_sort/5"
+          ],
+          "bm_id": "BM-379",
+          "bm_seq": 379,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/pantry_sort/6",
+          "benchmark": "scenegen",
+          "suite": "pantry_sort",
+          "suite_label": "食品储藏分类",
+          "index": 6,
+          "name": "pantry_sort_6",
+          "display_name": "食品储藏分类 7",
+          "instruction": "sort the pantry: put the yellow cans into the left gray bin and the green bottles into the right blue bin",
+          "image": "images/pantry_sort_6.jpg",
+          "dimension": "pantry",
+          "variants": [],
+          "source_ids": [
+            "scenegen/pantry_sort/6"
+          ],
+          "bm_id": "BM-380",
+          "bm_seq": 380,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/pantry_sort/7",
+          "benchmark": "scenegen",
+          "suite": "pantry_sort",
+          "suite_label": "食品储藏分类",
+          "index": 7,
+          "name": "pantry_sort_7",
+          "display_name": "食品储藏分类 8",
+          "instruction": "sort the pantry: put the purple cans into the left green bin and the orange bottles into the right gray bin",
+          "image": "images/pantry_sort_7.jpg",
+          "dimension": "pantry",
+          "variants": [],
+          "source_ids": [
+            "scenegen/pantry_sort/7"
+          ],
+          "bm_id": "BM-381",
+          "bm_seq": 381,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/pantry_sort/8",
+          "benchmark": "scenegen",
+          "suite": "pantry_sort",
+          "suite_label": "食品储藏分类",
+          "index": 8,
+          "name": "pantry_sort_8",
+          "display_name": "食品储藏分类 9",
+          "instruction": "sort the pantry: put the white cans into the left green bin and the yellow bottles into the right gray bin",
+          "image": "images/pantry_sort_8.jpg",
+          "dimension": "pantry",
+          "variants": [],
+          "source_ids": [
+            "scenegen/pantry_sort/8"
+          ],
+          "bm_id": "BM-382",
+          "bm_seq": 382,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/pantry_sort/9",
+          "benchmark": "scenegen",
+          "suite": "pantry_sort",
+          "suite_label": "食品储藏分类",
+          "index": 9,
+          "name": "pantry_sort_9",
+          "display_name": "食品储藏分类 10",
+          "instruction": "sort the pantry: put the orange cans into the left gray bin and the yellow bottles into the right blue bin",
+          "image": "images/pantry_sort_9.jpg",
+          "dimension": "pantry",
+          "variants": [],
+          "source_ids": [
+            "scenegen/pantry_sort/9"
+          ],
+          "bm_id": "BM-383",
+          "bm_seq": 383,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/pantry_sort/10",
+          "benchmark": "scenegen",
+          "suite": "pantry_sort",
+          "suite_label": "食品储藏分类",
+          "index": 10,
+          "name": "pantry_sort_10",
+          "display_name": "食品储藏分类 11",
+          "instruction": "sort the pantry: put the green cans into the left green bin and the purple bottles into the right blue bin",
+          "image": "images/pantry_sort_10.jpg",
+          "dimension": "pantry",
+          "variants": [],
+          "source_ids": [
+            "scenegen/pantry_sort/10"
+          ],
+          "bm_id": "BM-384",
+          "bm_seq": 384,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/pantry_sort/11",
+          "benchmark": "scenegen",
+          "suite": "pantry_sort",
+          "suite_label": "食品储藏分类",
+          "index": 11,
+          "name": "pantry_sort_11",
+          "display_name": "食品储藏分类 12",
+          "instruction": "sort the pantry: put the yellow cans into the left blue bin and the gray bottles into the right gray bin",
+          "image": "images/pantry_sort_11.jpg",
+          "dimension": "pantry",
+          "variants": [],
+          "source_ids": [
+            "scenegen/pantry_sort/11"
+          ],
+          "bm_id": "BM-385",
+          "bm_seq": 385,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/pantry_sort/12",
+          "benchmark": "scenegen",
+          "suite": "pantry_sort",
+          "suite_label": "食品储藏分类",
+          "index": 12,
+          "name": "pantry_sort_12",
+          "display_name": "食品储藏分类 13",
+          "instruction": "sort the pantry: put the blue cans into the left gray bin and the orange bottles into the right green bin",
+          "image": "images/pantry_sort_12.jpg",
+          "dimension": "pantry",
+          "variants": [],
+          "source_ids": [
+            "scenegen/pantry_sort/12"
+          ],
+          "bm_id": "BM-386",
+          "bm_seq": 386,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/pantry_sort/13",
+          "benchmark": "scenegen",
+          "suite": "pantry_sort",
+          "suite_label": "食品储藏分类",
+          "index": 13,
+          "name": "pantry_sort_13",
+          "display_name": "食品储藏分类 14",
+          "instruction": "sort the pantry: put the blue cans into the left blue bin and the purple bottles into the right green bin",
+          "image": "images/pantry_sort_13.jpg",
+          "dimension": "pantry",
+          "variants": [],
+          "source_ids": [
+            "scenegen/pantry_sort/13"
+          ],
+          "bm_id": "BM-387",
+          "bm_seq": 387,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/pantry_sort/14",
+          "benchmark": "scenegen",
+          "suite": "pantry_sort",
+          "suite_label": "食品储藏分类",
+          "index": 14,
+          "name": "pantry_sort_14",
+          "display_name": "食品储藏分类 15",
+          "instruction": "sort the pantry: put the gray cans into the left green bin and the red bottles into the right gray bin",
+          "image": "images/pantry_sort_14.jpg",
+          "dimension": "pantry",
+          "variants": [],
+          "source_ids": [
+            "scenegen/pantry_sort/14"
+          ],
+          "bm_id": "BM-388",
+          "bm_seq": 388,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/pantry_sort/15",
+          "benchmark": "scenegen",
+          "suite": "pantry_sort",
+          "suite_label": "食品储藏分类",
+          "index": 15,
+          "name": "pantry_sort_15",
+          "display_name": "食品储藏分类 16",
+          "instruction": "sort the pantry: put the blue cans into the left green bin and the white bottles into the right blue bin",
+          "image": "images/pantry_sort_15.jpg",
+          "dimension": "pantry",
+          "variants": [],
+          "source_ids": [
+            "scenegen/pantry_sort/15"
+          ],
+          "bm_id": "BM-389",
+          "bm_seq": 389,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/pantry_sort/16",
+          "benchmark": "scenegen",
+          "suite": "pantry_sort",
+          "suite_label": "食品储藏分类",
+          "index": 16,
+          "name": "pantry_sort_16",
+          "display_name": "食品储藏分类 17",
+          "instruction": "sort the pantry: put the green cans into the left gray bin and the gray bottles into the right green bin",
+          "image": "images/pantry_sort_16.jpg",
+          "dimension": "pantry",
+          "variants": [],
+          "source_ids": [
+            "scenegen/pantry_sort/16"
+          ],
+          "bm_id": "BM-390",
+          "bm_seq": 390,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/pantry_sort/17",
+          "benchmark": "scenegen",
+          "suite": "pantry_sort",
+          "suite_label": "食品储藏分类",
+          "index": 17,
+          "name": "pantry_sort_17",
+          "display_name": "食品储藏分类 18",
+          "instruction": "sort the pantry: put the blue cans into the left gray bin and the brown bottles into the right green bin",
+          "image": "images/pantry_sort_17.jpg",
+          "dimension": "pantry",
+          "variants": [],
+          "source_ids": [
+            "scenegen/pantry_sort/17"
+          ],
+          "bm_id": "BM-391",
+          "bm_seq": 391,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/pantry_sort/18",
+          "benchmark": "scenegen",
+          "suite": "pantry_sort",
+          "suite_label": "食品储藏分类",
+          "index": 18,
+          "name": "pantry_sort_18",
+          "display_name": "食品储藏分类 19",
+          "instruction": "sort the pantry: put the yellow cans into the left green bin and the gray bottles into the right gray bin",
+          "image": "images/pantry_sort_18.jpg",
+          "dimension": "pantry",
+          "variants": [],
+          "source_ids": [
+            "scenegen/pantry_sort/18"
+          ],
+          "bm_id": "BM-392",
+          "bm_seq": 392,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/pantry_sort/19",
+          "benchmark": "scenegen",
+          "suite": "pantry_sort",
+          "suite_label": "食品储藏分类",
+          "index": 19,
+          "name": "pantry_sort_19",
+          "display_name": "食品储藏分类 20",
+          "instruction": "sort the pantry: put the red cans into the left blue bin and the yellow bottles into the right gray bin",
+          "image": "images/pantry_sort_19.jpg",
+          "dimension": "pantry",
+          "variants": [],
+          "source_ids": [
+            "scenegen/pantry_sort/19"
+          ],
+          "bm_id": "BM-393",
+          "bm_seq": 393,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/dining_set/0",
+          "benchmark": "scenegen",
+          "suite": "dining_set",
+          "suite_label": "餐厅布置",
+          "index": 0,
+          "name": "dining_set_0",
+          "display_name": "餐厅布置 1",
+          "instruction": "set the dining table: place the purple bowl on the left gray plate and the green mug on the right blue plate",
+          "image": "images/dining_set_0.jpg",
+          "dimension": "dining",
+          "variants": [],
+          "source_ids": [
+            "scenegen/dining_set/0"
+          ],
+          "bm_id": "BM-394",
+          "bm_seq": 394,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/dining_set/1",
+          "benchmark": "scenegen",
+          "suite": "dining_set",
+          "suite_label": "餐厅布置",
+          "index": 1,
+          "name": "dining_set_1",
+          "display_name": "餐厅布置 2",
+          "instruction": "set the dining table: place the orange bowl on the left gray plate and the white mug on the right white plate",
+          "image": "images/dining_set_1.jpg",
+          "dimension": "dining",
+          "variants": [],
+          "source_ids": [
+            "scenegen/dining_set/1"
+          ],
+          "bm_id": "BM-395",
+          "bm_seq": 395,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/dining_set/2",
+          "benchmark": "scenegen",
+          "suite": "dining_set",
+          "suite_label": "餐厅布置",
+          "index": 2,
+          "name": "dining_set_2",
+          "display_name": "餐厅布置 3",
+          "instruction": "set the dining table: place the white bowl on the left gray plate and the brown mug on the right blue plate",
+          "image": "images/dining_set_2.jpg",
+          "dimension": "dining",
+          "variants": [],
+          "source_ids": [
+            "scenegen/dining_set/2"
+          ],
+          "bm_id": "BM-396",
+          "bm_seq": 396,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/dining_set/3",
+          "benchmark": "scenegen",
+          "suite": "dining_set",
+          "suite_label": "餐厅布置",
+          "index": 3,
+          "name": "dining_set_3",
+          "display_name": "餐厅布置 4",
+          "instruction": "set the dining table: place the brown bowl on the left gray plate and the yellow mug on the right blue plate",
+          "image": "images/dining_set_3.jpg",
+          "dimension": "dining",
+          "variants": [],
+          "source_ids": [
+            "scenegen/dining_set/3"
+          ],
+          "bm_id": "BM-397",
+          "bm_seq": 397,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/dining_set/4",
+          "benchmark": "scenegen",
+          "suite": "dining_set",
+          "suite_label": "餐厅布置",
+          "index": 4,
+          "name": "dining_set_4",
+          "display_name": "餐厅布置 5",
+          "instruction": "set the dining table: place the yellow bowl on the left white plate and the blue mug on the right gray plate",
+          "image": "images/dining_set_4.jpg",
+          "dimension": "dining",
+          "variants": [],
+          "source_ids": [
+            "scenegen/dining_set/4"
+          ],
+          "bm_id": "BM-398",
+          "bm_seq": 398,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/dining_set/5",
+          "benchmark": "scenegen",
+          "suite": "dining_set",
+          "suite_label": "餐厅布置",
+          "index": 5,
+          "name": "dining_set_5",
+          "display_name": "餐厅布置 6",
+          "instruction": "set the dining table: place the orange bowl on the left gray plate and the brown mug on the right white plate",
+          "image": "images/dining_set_5.jpg",
+          "dimension": "dining",
+          "variants": [],
+          "source_ids": [
+            "scenegen/dining_set/5"
+          ],
+          "bm_id": "BM-399",
+          "bm_seq": 399,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/dining_set/6",
+          "benchmark": "scenegen",
+          "suite": "dining_set",
+          "suite_label": "餐厅布置",
+          "index": 6,
+          "name": "dining_set_6",
+          "display_name": "餐厅布置 7",
+          "instruction": "set the dining table: place the orange bowl on the left blue plate and the yellow mug on the right gray plate",
+          "image": "images/dining_set_6.jpg",
+          "dimension": "dining",
+          "variants": [],
+          "source_ids": [
+            "scenegen/dining_set/6"
+          ],
+          "bm_id": "BM-400",
+          "bm_seq": 400,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/dining_set/7",
+          "benchmark": "scenegen",
+          "suite": "dining_set",
+          "suite_label": "餐厅布置",
+          "index": 7,
+          "name": "dining_set_7",
+          "display_name": "餐厅布置 8",
+          "instruction": "set the dining table: place the white bowl on the left blue plate and the purple mug on the right gray plate",
+          "image": "images/dining_set_7.jpg",
+          "dimension": "dining",
+          "variants": [],
+          "source_ids": [
+            "scenegen/dining_set/7"
+          ],
+          "bm_id": "BM-401",
+          "bm_seq": 401,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/dining_set/8",
+          "benchmark": "scenegen",
+          "suite": "dining_set",
+          "suite_label": "餐厅布置",
+          "index": 8,
+          "name": "dining_set_8",
+          "display_name": "餐厅布置 9",
+          "instruction": "set the dining table: place the orange bowl on the left gray plate and the purple mug on the right white plate",
+          "image": "images/dining_set_8.jpg",
+          "dimension": "dining",
+          "variants": [],
+          "source_ids": [
+            "scenegen/dining_set/8"
+          ],
+          "bm_id": "BM-402",
+          "bm_seq": 402,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/dining_set/9",
+          "benchmark": "scenegen",
+          "suite": "dining_set",
+          "suite_label": "餐厅布置",
+          "index": 9,
+          "name": "dining_set_9",
+          "display_name": "餐厅布置 10",
+          "instruction": "set the dining table: place the red bowl on the left white plate and the green mug on the right gray plate",
+          "image": "images/dining_set_9.jpg",
+          "dimension": "dining",
+          "variants": [],
+          "source_ids": [
+            "scenegen/dining_set/9"
+          ],
+          "bm_id": "BM-403",
+          "bm_seq": 403,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/dining_set/10",
+          "benchmark": "scenegen",
+          "suite": "dining_set",
+          "suite_label": "餐厅布置",
+          "index": 10,
+          "name": "dining_set_10",
+          "display_name": "餐厅布置 11",
+          "instruction": "set the dining table: place the yellow bowl on the left gray plate and the white mug on the right blue plate",
+          "image": "images/dining_set_10.jpg",
+          "dimension": "dining",
+          "variants": [],
+          "source_ids": [
+            "scenegen/dining_set/10"
+          ],
+          "bm_id": "BM-404",
+          "bm_seq": 404,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/dining_set/11",
+          "benchmark": "scenegen",
+          "suite": "dining_set",
+          "suite_label": "餐厅布置",
+          "index": 11,
+          "name": "dining_set_11",
+          "display_name": "餐厅布置 12",
+          "instruction": "set the dining table: place the orange bowl on the left gray plate and the white mug on the right blue plate",
+          "image": "images/dining_set_11.jpg",
+          "dimension": "dining",
+          "variants": [],
+          "source_ids": [
+            "scenegen/dining_set/11"
+          ],
+          "bm_id": "BM-405",
+          "bm_seq": 405,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/dining_set/12",
+          "benchmark": "scenegen",
+          "suite": "dining_set",
+          "suite_label": "餐厅布置",
+          "index": 12,
+          "name": "dining_set_12",
+          "display_name": "餐厅布置 13",
+          "instruction": "set the dining table: place the red bowl on the left white plate and the purple mug on the right blue plate",
+          "image": "images/dining_set_12.jpg",
+          "dimension": "dining",
+          "variants": [],
+          "source_ids": [
+            "scenegen/dining_set/12"
+          ],
+          "bm_id": "BM-406",
+          "bm_seq": 406,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/dining_set/13",
+          "benchmark": "scenegen",
+          "suite": "dining_set",
+          "suite_label": "餐厅布置",
+          "index": 13,
+          "name": "dining_set_13",
+          "display_name": "餐厅布置 14",
+          "instruction": "set the dining table: place the white bowl on the left white plate and the brown mug on the right gray plate",
+          "image": "images/dining_set_13.jpg",
+          "dimension": "dining",
+          "variants": [],
+          "source_ids": [
+            "scenegen/dining_set/13"
+          ],
+          "bm_id": "BM-407",
+          "bm_seq": 407,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/dining_set/14",
+          "benchmark": "scenegen",
+          "suite": "dining_set",
+          "suite_label": "餐厅布置",
+          "index": 14,
+          "name": "dining_set_14",
+          "display_name": "餐厅布置 15",
+          "instruction": "set the dining table: place the brown bowl on the left gray plate and the white mug on the right white plate",
+          "image": "images/dining_set_14.jpg",
+          "dimension": "dining",
+          "variants": [],
+          "source_ids": [
+            "scenegen/dining_set/14"
+          ],
+          "bm_id": "BM-408",
+          "bm_seq": 408,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/dining_set/15",
+          "benchmark": "scenegen",
+          "suite": "dining_set",
+          "suite_label": "餐厅布置",
+          "index": 15,
+          "name": "dining_set_15",
+          "display_name": "餐厅布置 16",
+          "instruction": "set the dining table: place the blue bowl on the left white plate and the red mug on the right blue plate",
+          "image": "images/dining_set_15.jpg",
+          "dimension": "dining",
+          "variants": [],
+          "source_ids": [
+            "scenegen/dining_set/15"
+          ],
+          "bm_id": "BM-409",
+          "bm_seq": 409,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/dining_set/16",
+          "benchmark": "scenegen",
+          "suite": "dining_set",
+          "suite_label": "餐厅布置",
+          "index": 16,
+          "name": "dining_set_16",
+          "display_name": "餐厅布置 17",
+          "instruction": "set the dining table: place the purple bowl on the left blue plate and the orange mug on the right gray plate",
+          "image": "images/dining_set_16.jpg",
+          "dimension": "dining",
+          "variants": [],
+          "source_ids": [
+            "scenegen/dining_set/16"
+          ],
+          "bm_id": "BM-410",
+          "bm_seq": 410,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/dining_set/17",
+          "benchmark": "scenegen",
+          "suite": "dining_set",
+          "suite_label": "餐厅布置",
+          "index": 17,
+          "name": "dining_set_17",
+          "display_name": "餐厅布置 18",
+          "instruction": "set the dining table: place the brown bowl on the left gray plate and the yellow mug on the right white plate",
+          "image": "images/dining_set_17.jpg",
+          "dimension": "dining",
+          "variants": [],
+          "source_ids": [
+            "scenegen/dining_set/17"
+          ],
+          "bm_id": "BM-411",
+          "bm_seq": 411,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/dining_set/18",
+          "benchmark": "scenegen",
+          "suite": "dining_set",
+          "suite_label": "餐厅布置",
+          "index": 18,
+          "name": "dining_set_18",
+          "display_name": "餐厅布置 19",
+          "instruction": "set the dining table: place the green bowl on the left gray plate and the red mug on the right white plate",
+          "image": "images/dining_set_18.jpg",
+          "dimension": "dining",
+          "variants": [],
+          "source_ids": [
+            "scenegen/dining_set/18"
+          ],
+          "bm_id": "BM-412",
+          "bm_seq": 412,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/dining_set/19",
+          "benchmark": "scenegen",
+          "suite": "dining_set",
+          "suite_label": "餐厅布置",
+          "index": 19,
+          "name": "dining_set_19",
+          "display_name": "餐厅布置 20",
+          "instruction": "set the dining table: place the red bowl on the left white plate and the red mug on the right blue plate",
+          "image": "images/dining_set_19.jpg",
+          "dimension": "dining",
+          "variants": [],
+          "source_ids": [
+            "scenegen/dining_set/19"
+          ],
+          "bm_id": "BM-413",
+          "bm_seq": 413,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/livingroom_tidy/0",
+          "benchmark": "scenegen",
+          "suite": "livingroom_tidy",
+          "suite_label": "客厅整理",
+          "index": 0,
+          "name": "livingroom_tidy_0",
+          "display_name": "客厅整理 1",
+          "instruction": "tidy the living room: collect the marker and the block into the left green bin, and the can and bottle into the right gray bin",
+          "image": "images/livingroom_tidy_0.jpg",
+          "dimension": "living",
+          "variants": [],
+          "source_ids": [
+            "scenegen/livingroom_tidy/0"
+          ],
+          "bm_id": "BM-414",
+          "bm_seq": 414,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/livingroom_tidy/1",
+          "benchmark": "scenegen",
+          "suite": "livingroom_tidy",
+          "suite_label": "客厅整理",
+          "index": 1,
+          "name": "livingroom_tidy_1",
+          "display_name": "客厅整理 2",
+          "instruction": "tidy the living room: collect the block and the marker into the left green bin, and the bottle and can into the right gray bin",
+          "image": "images/livingroom_tidy_1.jpg",
+          "dimension": "living",
+          "variants": [],
+          "source_ids": [
+            "scenegen/livingroom_tidy/1"
+          ],
+          "bm_id": "BM-415",
+          "bm_seq": 415,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/livingroom_tidy/2",
+          "benchmark": "scenegen",
+          "suite": "livingroom_tidy",
+          "suite_label": "客厅整理",
+          "index": 2,
+          "name": "livingroom_tidy_2",
+          "display_name": "客厅整理 3",
+          "instruction": "tidy the living room: collect the block and the marker into the left green bin, and the bottle and can into the right blue bin",
+          "image": "images/livingroom_tidy_2.jpg",
+          "dimension": "living",
+          "variants": [],
+          "source_ids": [
+            "scenegen/livingroom_tidy/2"
+          ],
+          "bm_id": "BM-416",
+          "bm_seq": 416,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/livingroom_tidy/3",
+          "benchmark": "scenegen",
+          "suite": "livingroom_tidy",
+          "suite_label": "客厅整理",
+          "index": 3,
+          "name": "livingroom_tidy_3",
+          "display_name": "客厅整理 4",
+          "instruction": "tidy the living room: collect the marker and the block into the left gray bin, and the bottle and can into the right blue bin",
+          "image": "images/livingroom_tidy_3.jpg",
+          "dimension": "living",
+          "variants": [],
+          "source_ids": [
+            "scenegen/livingroom_tidy/3"
+          ],
+          "bm_id": "BM-417",
+          "bm_seq": 417,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/livingroom_tidy/4",
+          "benchmark": "scenegen",
+          "suite": "livingroom_tidy",
+          "suite_label": "客厅整理",
+          "index": 4,
+          "name": "livingroom_tidy_4",
+          "display_name": "客厅整理 5",
+          "instruction": "tidy the living room: collect the block and the fruit into the left gray bin, and the can and bottle into the right blue bin",
+          "image": "images/livingroom_tidy_4.jpg",
+          "dimension": "living",
+          "variants": [],
+          "source_ids": [
+            "scenegen/livingroom_tidy/4"
+          ],
+          "bm_id": "BM-418",
+          "bm_seq": 418,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/livingroom_tidy/5",
+          "benchmark": "scenegen",
+          "suite": "livingroom_tidy",
+          "suite_label": "客厅整理",
+          "index": 5,
+          "name": "livingroom_tidy_5",
+          "display_name": "客厅整理 6",
+          "instruction": "tidy the living room: collect the marker and the fruit into the left green bin, and the can and bottle into the right blue bin",
+          "image": "images/livingroom_tidy_5.jpg",
+          "dimension": "living",
+          "variants": [],
+          "source_ids": [
+            "scenegen/livingroom_tidy/5"
+          ],
+          "bm_id": "BM-419",
+          "bm_seq": 419,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/livingroom_tidy/6",
+          "benchmark": "scenegen",
+          "suite": "livingroom_tidy",
+          "suite_label": "客厅整理",
+          "index": 6,
+          "name": "livingroom_tidy_6",
+          "display_name": "客厅整理 7",
+          "instruction": "tidy the living room: collect the block and the fruit into the left green bin, and the bottle and can into the right blue bin",
+          "image": "images/livingroom_tidy_6.jpg",
+          "dimension": "living",
+          "variants": [],
+          "source_ids": [
+            "scenegen/livingroom_tidy/6"
+          ],
+          "bm_id": "BM-420",
+          "bm_seq": 420,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/livingroom_tidy/7",
+          "benchmark": "scenegen",
+          "suite": "livingroom_tidy",
+          "suite_label": "客厅整理",
+          "index": 7,
+          "name": "livingroom_tidy_7",
+          "display_name": "客厅整理 8",
+          "instruction": "tidy the living room: collect the fruit and the block into the left gray bin, and the bottle and can into the right blue bin",
+          "image": "images/livingroom_tidy_7.jpg",
+          "dimension": "living",
+          "variants": [],
+          "source_ids": [
+            "scenegen/livingroom_tidy/7"
+          ],
+          "bm_id": "BM-421",
+          "bm_seq": 421,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/livingroom_tidy/8",
+          "benchmark": "scenegen",
+          "suite": "livingroom_tidy",
+          "suite_label": "客厅整理",
+          "index": 8,
+          "name": "livingroom_tidy_8",
+          "display_name": "客厅整理 9",
+          "instruction": "tidy the living room: collect the block and the fruit into the left blue bin, and the bottle and can into the right green bin",
+          "image": "images/livingroom_tidy_8.jpg",
+          "dimension": "living",
+          "variants": [],
+          "source_ids": [
+            "scenegen/livingroom_tidy/8"
+          ],
+          "bm_id": "BM-422",
+          "bm_seq": 422,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/livingroom_tidy/9",
+          "benchmark": "scenegen",
+          "suite": "livingroom_tidy",
+          "suite_label": "客厅整理",
+          "index": 9,
+          "name": "livingroom_tidy_9",
+          "display_name": "客厅整理 10",
+          "instruction": "tidy the living room: collect the block and the marker into the left blue bin, and the can and bottle into the right green bin",
+          "image": "images/livingroom_tidy_9.jpg",
+          "dimension": "living",
+          "variants": [],
+          "source_ids": [
+            "scenegen/livingroom_tidy/9"
+          ],
+          "bm_id": "BM-423",
+          "bm_seq": 423,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/livingroom_tidy/10",
+          "benchmark": "scenegen",
+          "suite": "livingroom_tidy",
+          "suite_label": "客厅整理",
+          "index": 10,
+          "name": "livingroom_tidy_10",
+          "display_name": "客厅整理 11",
+          "instruction": "tidy the living room: collect the marker and the block into the left gray bin, and the can and bottle into the right green bin",
+          "image": "images/livingroom_tidy_10.jpg",
+          "dimension": "living",
+          "variants": [],
+          "source_ids": [
+            "scenegen/livingroom_tidy/10"
+          ],
+          "bm_id": "BM-424",
+          "bm_seq": 424,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/livingroom_tidy/11",
+          "benchmark": "scenegen",
+          "suite": "livingroom_tidy",
+          "suite_label": "客厅整理",
+          "index": 11,
+          "name": "livingroom_tidy_11",
+          "display_name": "客厅整理 12",
+          "instruction": "tidy the living room: collect the fruit and the marker into the left gray bin, and the can and bottle into the right green bin",
+          "image": "images/livingroom_tidy_11.jpg",
+          "dimension": "living",
+          "variants": [],
+          "source_ids": [
+            "scenegen/livingroom_tidy/11"
+          ],
+          "bm_id": "BM-425",
+          "bm_seq": 425,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/livingroom_tidy/12",
+          "benchmark": "scenegen",
+          "suite": "livingroom_tidy",
+          "suite_label": "客厅整理",
+          "index": 12,
+          "name": "livingroom_tidy_12",
+          "display_name": "客厅整理 13",
+          "instruction": "tidy the living room: collect the block and the marker into the left blue bin, and the can and bottle into the right gray bin",
+          "image": "images/livingroom_tidy_12.jpg",
+          "dimension": "living",
+          "variants": [],
+          "source_ids": [
+            "scenegen/livingroom_tidy/12"
+          ],
+          "bm_id": "BM-426",
+          "bm_seq": 426,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/livingroom_tidy/13",
+          "benchmark": "scenegen",
+          "suite": "livingroom_tidy",
+          "suite_label": "客厅整理",
+          "index": 13,
+          "name": "livingroom_tidy_13",
+          "display_name": "客厅整理 14",
+          "instruction": "tidy the living room: collect the marker and the block into the left green bin, and the can and bottle into the right blue bin",
+          "image": "images/livingroom_tidy_13.jpg",
+          "dimension": "living",
+          "variants": [],
+          "source_ids": [
+            "scenegen/livingroom_tidy/13"
+          ],
+          "bm_id": "BM-427",
+          "bm_seq": 427,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/livingroom_tidy/14",
+          "benchmark": "scenegen",
+          "suite": "livingroom_tidy",
+          "suite_label": "客厅整理",
+          "index": 14,
+          "name": "livingroom_tidy_14",
+          "display_name": "客厅整理 15",
+          "instruction": "tidy the living room: collect the marker and the block into the left green bin, and the can and bottle into the right gray bin",
+          "image": "images/livingroom_tidy_14.jpg",
+          "dimension": "living",
+          "variants": [],
+          "source_ids": [
+            "scenegen/livingroom_tidy/14"
+          ],
+          "bm_id": "BM-428",
+          "bm_seq": 428,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/livingroom_tidy/15",
+          "benchmark": "scenegen",
+          "suite": "livingroom_tidy",
+          "suite_label": "客厅整理",
+          "index": 15,
+          "name": "livingroom_tidy_15",
+          "display_name": "客厅整理 16",
+          "instruction": "tidy the living room: collect the marker and the block into the left gray bin, and the can and bottle into the right green bin",
+          "image": "images/livingroom_tidy_15.jpg",
+          "dimension": "living",
+          "variants": [],
+          "source_ids": [
+            "scenegen/livingroom_tidy/15"
+          ],
+          "bm_id": "BM-429",
+          "bm_seq": 429,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/livingroom_tidy/16",
+          "benchmark": "scenegen",
+          "suite": "livingroom_tidy",
+          "suite_label": "客厅整理",
+          "index": 16,
+          "name": "livingroom_tidy_16",
+          "display_name": "客厅整理 17",
+          "instruction": "tidy the living room: collect the block and the marker into the left blue bin, and the bottle and can into the right gray bin",
+          "image": "images/livingroom_tidy_16.jpg",
+          "dimension": "living",
+          "variants": [],
+          "source_ids": [
+            "scenegen/livingroom_tidy/16"
+          ],
+          "bm_id": "BM-430",
+          "bm_seq": 430,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/livingroom_tidy/17",
+          "benchmark": "scenegen",
+          "suite": "livingroom_tidy",
+          "suite_label": "客厅整理",
+          "index": 17,
+          "name": "livingroom_tidy_17",
+          "display_name": "客厅整理 18",
+          "instruction": "tidy the living room: collect the block and the marker into the left gray bin, and the bottle and can into the right green bin",
+          "image": "images/livingroom_tidy_17.jpg",
+          "dimension": "living",
+          "variants": [],
+          "source_ids": [
+            "scenegen/livingroom_tidy/17"
+          ],
+          "bm_id": "BM-431",
+          "bm_seq": 431,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/livingroom_tidy/18",
+          "benchmark": "scenegen",
+          "suite": "livingroom_tidy",
+          "suite_label": "客厅整理",
+          "index": 18,
+          "name": "livingroom_tidy_18",
+          "display_name": "客厅整理 19",
+          "instruction": "tidy the living room: collect the marker and the block into the left blue bin, and the can and bottle into the right green bin",
+          "image": "images/livingroom_tidy_18.jpg",
+          "dimension": "living",
+          "variants": [],
+          "source_ids": [
+            "scenegen/livingroom_tidy/18"
+          ],
+          "bm_id": "BM-432",
+          "bm_seq": 432,
+          "benchmark_label": "SceneGen"
+        },
+        {
+          "id": "scenegen/livingroom_tidy/19",
+          "benchmark": "scenegen",
+          "suite": "livingroom_tidy",
+          "suite_label": "客厅整理",
+          "index": 19,
+          "name": "livingroom_tidy_19",
+          "display_name": "客厅整理 20",
+          "instruction": "tidy the living room: collect the marker and the fruit into the left gray bin, and the bottle and can into the right blue bin",
+          "image": "images/livingroom_tidy_19.jpg",
+          "dimension": "living",
+          "variants": [],
+          "source_ids": [
+            "scenegen/livingroom_tidy/19"
+          ],
+          "bm_id": "BM-433",
+          "bm_seq": 433,
+          "benchmark_label": "SceneGen"
+        }
+      ]
     }
   ],
   "tasks": [
@@ -91386,18 +93295,1918 @@
       "agent_analysis": {},
       "agent_success_video_url": null,
       "agent_last_failure_video_url": null
+    },
+    {
+      "id": "scenegen/kitchen_put/0",
+      "benchmark": "scenegen",
+      "suite": "kitchen_put",
+      "suite_label": "厨房放置",
+      "index": 0,
+      "name": "kitchen_put_0",
+      "display_name": "厨房放置 1",
+      "instruction": "pick the blue bowl from the table and place it on the blue tray",
+      "image": "images/kitchen_put_0.jpg",
+      "dimension": "kitchen",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_put/0"
+      ],
+      "bm_id": "BM-334",
+      "bm_seq": 334,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/kitchen_put/1",
+      "benchmark": "scenegen",
+      "suite": "kitchen_put",
+      "suite_label": "厨房放置",
+      "index": 1,
+      "name": "kitchen_put_1",
+      "display_name": "厨房放置 2",
+      "instruction": "pick the purple bowl from the table and place it on the blue tray",
+      "image": "images/kitchen_put_1.jpg",
+      "dimension": "kitchen",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_put/1"
+      ],
+      "bm_id": "BM-335",
+      "bm_seq": 335,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/kitchen_put/2",
+      "benchmark": "scenegen",
+      "suite": "kitchen_put",
+      "suite_label": "厨房放置",
+      "index": 2,
+      "name": "kitchen_put_2",
+      "display_name": "厨房放置 3",
+      "instruction": "pick the gray mug from the table and place it on the gray tray",
+      "image": "images/kitchen_put_2.jpg",
+      "dimension": "kitchen",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_put/2"
+      ],
+      "bm_id": "BM-336",
+      "bm_seq": 336,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/kitchen_put/3",
+      "benchmark": "scenegen",
+      "suite": "kitchen_put",
+      "suite_label": "厨房放置",
+      "index": 3,
+      "name": "kitchen_put_3",
+      "display_name": "厨房放置 4",
+      "instruction": "pick the white bowl from the table and place it on the gray tray",
+      "image": "images/kitchen_put_3.jpg",
+      "dimension": "kitchen",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_put/3"
+      ],
+      "bm_id": "BM-337",
+      "bm_seq": 337,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/kitchen_put/4",
+      "benchmark": "scenegen",
+      "suite": "kitchen_put",
+      "suite_label": "厨房放置",
+      "index": 4,
+      "name": "kitchen_put_4",
+      "display_name": "厨房放置 5",
+      "instruction": "pick the brown mug from the table and place it on the blue tray",
+      "image": "images/kitchen_put_4.jpg",
+      "dimension": "kitchen",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_put/4"
+      ],
+      "bm_id": "BM-338",
+      "bm_seq": 338,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/kitchen_put/5",
+      "benchmark": "scenegen",
+      "suite": "kitchen_put",
+      "suite_label": "厨房放置",
+      "index": 5,
+      "name": "kitchen_put_5",
+      "display_name": "厨房放置 6",
+      "instruction": "pick the orange bowl from the table and place it on the white tray",
+      "image": "images/kitchen_put_5.jpg",
+      "dimension": "kitchen",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_put/5"
+      ],
+      "bm_id": "BM-339",
+      "bm_seq": 339,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/kitchen_put/6",
+      "benchmark": "scenegen",
+      "suite": "kitchen_put",
+      "suite_label": "厨房放置",
+      "index": 6,
+      "name": "kitchen_put_6",
+      "display_name": "厨房放置 7",
+      "instruction": "pick the orange pitcher from the table and place it on the blue tray",
+      "image": "images/kitchen_put_6.jpg",
+      "dimension": "kitchen",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_put/6"
+      ],
+      "bm_id": "BM-340",
+      "bm_seq": 340,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/kitchen_put/7",
+      "benchmark": "scenegen",
+      "suite": "kitchen_put",
+      "suite_label": "厨房放置",
+      "index": 7,
+      "name": "kitchen_put_7",
+      "display_name": "厨房放置 8",
+      "instruction": "pick the red mug from the table and place it on the white tray",
+      "image": "images/kitchen_put_7.jpg",
+      "dimension": "kitchen",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_put/7"
+      ],
+      "bm_id": "BM-341",
+      "bm_seq": 341,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/kitchen_put/8",
+      "benchmark": "scenegen",
+      "suite": "kitchen_put",
+      "suite_label": "厨房放置",
+      "index": 8,
+      "name": "kitchen_put_8",
+      "display_name": "厨房放置 9",
+      "instruction": "pick the green mug from the table and place it on the blue tray",
+      "image": "images/kitchen_put_8.jpg",
+      "dimension": "kitchen",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_put/8"
+      ],
+      "bm_id": "BM-342",
+      "bm_seq": 342,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/kitchen_put/9",
+      "benchmark": "scenegen",
+      "suite": "kitchen_put",
+      "suite_label": "厨房放置",
+      "index": 9,
+      "name": "kitchen_put_9",
+      "display_name": "厨房放置 10",
+      "instruction": "pick the gray mug from the table and place it on the white tray",
+      "image": "images/kitchen_put_9.jpg",
+      "dimension": "kitchen",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_put/9"
+      ],
+      "bm_id": "BM-343",
+      "bm_seq": 343,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/kitchen_put/10",
+      "benchmark": "scenegen",
+      "suite": "kitchen_put",
+      "suite_label": "厨房放置",
+      "index": 10,
+      "name": "kitchen_put_10",
+      "display_name": "厨房放置 11",
+      "instruction": "pick the orange pitcher from the table and place it on the blue tray",
+      "image": "images/kitchen_put_10.jpg",
+      "dimension": "kitchen",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_put/10"
+      ],
+      "bm_id": "BM-344",
+      "bm_seq": 344,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/kitchen_put/11",
+      "benchmark": "scenegen",
+      "suite": "kitchen_put",
+      "suite_label": "厨房放置",
+      "index": 11,
+      "name": "kitchen_put_11",
+      "display_name": "厨房放置 12",
+      "instruction": "pick the purple bowl from the table and place it on the gray tray",
+      "image": "images/kitchen_put_11.jpg",
+      "dimension": "kitchen",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_put/11"
+      ],
+      "bm_id": "BM-345",
+      "bm_seq": 345,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/kitchen_put/12",
+      "benchmark": "scenegen",
+      "suite": "kitchen_put",
+      "suite_label": "厨房放置",
+      "index": 12,
+      "name": "kitchen_put_12",
+      "display_name": "厨房放置 13",
+      "instruction": "pick the blue pitcher from the table and place it on the gray tray",
+      "image": "images/kitchen_put_12.jpg",
+      "dimension": "kitchen",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_put/12"
+      ],
+      "bm_id": "BM-346",
+      "bm_seq": 346,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/kitchen_put/13",
+      "benchmark": "scenegen",
+      "suite": "kitchen_put",
+      "suite_label": "厨房放置",
+      "index": 13,
+      "name": "kitchen_put_13",
+      "display_name": "厨房放置 14",
+      "instruction": "pick the purple bowl from the table and place it on the gray tray",
+      "image": "images/kitchen_put_13.jpg",
+      "dimension": "kitchen",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_put/13"
+      ],
+      "bm_id": "BM-347",
+      "bm_seq": 347,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/kitchen_put/14",
+      "benchmark": "scenegen",
+      "suite": "kitchen_put",
+      "suite_label": "厨房放置",
+      "index": 14,
+      "name": "kitchen_put_14",
+      "display_name": "厨房放置 15",
+      "instruction": "pick the red bowl from the table and place it on the blue tray",
+      "image": "images/kitchen_put_14.jpg",
+      "dimension": "kitchen",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_put/14"
+      ],
+      "bm_id": "BM-348",
+      "bm_seq": 348,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/kitchen_put/15",
+      "benchmark": "scenegen",
+      "suite": "kitchen_put",
+      "suite_label": "厨房放置",
+      "index": 15,
+      "name": "kitchen_put_15",
+      "display_name": "厨房放置 16",
+      "instruction": "pick the white bowl from the table and place it on the blue tray",
+      "image": "images/kitchen_put_15.jpg",
+      "dimension": "kitchen",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_put/15"
+      ],
+      "bm_id": "BM-349",
+      "bm_seq": 349,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/kitchen_put/16",
+      "benchmark": "scenegen",
+      "suite": "kitchen_put",
+      "suite_label": "厨房放置",
+      "index": 16,
+      "name": "kitchen_put_16",
+      "display_name": "厨房放置 17",
+      "instruction": "pick the yellow pitcher from the table and place it on the gray tray",
+      "image": "images/kitchen_put_16.jpg",
+      "dimension": "kitchen",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_put/16"
+      ],
+      "bm_id": "BM-350",
+      "bm_seq": 350,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/kitchen_put/17",
+      "benchmark": "scenegen",
+      "suite": "kitchen_put",
+      "suite_label": "厨房放置",
+      "index": 17,
+      "name": "kitchen_put_17",
+      "display_name": "厨房放置 18",
+      "instruction": "pick the green pitcher from the table and place it on the blue tray",
+      "image": "images/kitchen_put_17.jpg",
+      "dimension": "kitchen",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_put/17"
+      ],
+      "bm_id": "BM-351",
+      "bm_seq": 351,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/kitchen_put/18",
+      "benchmark": "scenegen",
+      "suite": "kitchen_put",
+      "suite_label": "厨房放置",
+      "index": 18,
+      "name": "kitchen_put_18",
+      "display_name": "厨房放置 19",
+      "instruction": "pick the brown pitcher from the table and place it on the blue tray",
+      "image": "images/kitchen_put_18.jpg",
+      "dimension": "kitchen",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_put/18"
+      ],
+      "bm_id": "BM-352",
+      "bm_seq": 352,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/kitchen_put/19",
+      "benchmark": "scenegen",
+      "suite": "kitchen_put",
+      "suite_label": "厨房放置",
+      "index": 19,
+      "name": "kitchen_put_19",
+      "display_name": "厨房放置 20",
+      "instruction": "pick the brown bowl from the table and place it on the blue tray",
+      "image": "images/kitchen_put_19.jpg",
+      "dimension": "kitchen",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_put/19"
+      ],
+      "bm_id": "BM-353",
+      "bm_seq": 353,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/kitchen_stack/0",
+      "benchmark": "scenegen",
+      "suite": "kitchen_stack",
+      "suite_label": "厨房堆叠",
+      "index": 0,
+      "name": "kitchen_stack_0",
+      "display_name": "厨房堆叠 1",
+      "instruction": "stack the purple block on top of the blue box without knocking them over",
+      "image": "images/kitchen_stack_0.jpg",
+      "dimension": "kitchen",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_stack/0"
+      ],
+      "bm_id": "BM-354",
+      "bm_seq": 354,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/kitchen_stack/1",
+      "benchmark": "scenegen",
+      "suite": "kitchen_stack",
+      "suite_label": "厨房堆叠",
+      "index": 1,
+      "name": "kitchen_stack_1",
+      "display_name": "厨房堆叠 2",
+      "instruction": "stack the red block on top of the orange box without knocking them over",
+      "image": "images/kitchen_stack_1.jpg",
+      "dimension": "kitchen",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_stack/1"
+      ],
+      "bm_id": "BM-355",
+      "bm_seq": 355,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/kitchen_stack/2",
+      "benchmark": "scenegen",
+      "suite": "kitchen_stack",
+      "suite_label": "厨房堆叠",
+      "index": 2,
+      "name": "kitchen_stack_2",
+      "display_name": "厨房堆叠 3",
+      "instruction": "stack the gray block on top of the white box without knocking them over",
+      "image": "images/kitchen_stack_2.jpg",
+      "dimension": "kitchen",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_stack/2"
+      ],
+      "bm_id": "BM-356",
+      "bm_seq": 356,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/kitchen_stack/3",
+      "benchmark": "scenegen",
+      "suite": "kitchen_stack",
+      "suite_label": "厨房堆叠",
+      "index": 3,
+      "name": "kitchen_stack_3",
+      "display_name": "厨房堆叠 4",
+      "instruction": "stack the gray box on top of the blue can without knocking them over",
+      "image": "images/kitchen_stack_3.jpg",
+      "dimension": "kitchen",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_stack/3"
+      ],
+      "bm_id": "BM-357",
+      "bm_seq": 357,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/kitchen_stack/4",
+      "benchmark": "scenegen",
+      "suite": "kitchen_stack",
+      "suite_label": "厨房堆叠",
+      "index": 4,
+      "name": "kitchen_stack_4",
+      "display_name": "厨房堆叠 5",
+      "instruction": "stack the blue can on top of the purple box without knocking them over",
+      "image": "images/kitchen_stack_4.jpg",
+      "dimension": "kitchen",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_stack/4"
+      ],
+      "bm_id": "BM-358",
+      "bm_seq": 358,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/kitchen_stack/5",
+      "benchmark": "scenegen",
+      "suite": "kitchen_stack",
+      "suite_label": "厨房堆叠",
+      "index": 5,
+      "name": "kitchen_stack_5",
+      "display_name": "厨房堆叠 6",
+      "instruction": "stack the green box on top of the white can without knocking them over",
+      "image": "images/kitchen_stack_5.jpg",
+      "dimension": "kitchen",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_stack/5"
+      ],
+      "bm_id": "BM-359",
+      "bm_seq": 359,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/kitchen_stack/6",
+      "benchmark": "scenegen",
+      "suite": "kitchen_stack",
+      "suite_label": "厨房堆叠",
+      "index": 6,
+      "name": "kitchen_stack_6",
+      "display_name": "厨房堆叠 7",
+      "instruction": "stack the yellow box on top of the yellow can without knocking them over",
+      "image": "images/kitchen_stack_6.jpg",
+      "dimension": "kitchen",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_stack/6"
+      ],
+      "bm_id": "BM-360",
+      "bm_seq": 360,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/kitchen_stack/7",
+      "benchmark": "scenegen",
+      "suite": "kitchen_stack",
+      "suite_label": "厨房堆叠",
+      "index": 7,
+      "name": "kitchen_stack_7",
+      "display_name": "厨房堆叠 8",
+      "instruction": "stack the white block on top of the white can without knocking them over",
+      "image": "images/kitchen_stack_7.jpg",
+      "dimension": "kitchen",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_stack/7"
+      ],
+      "bm_id": "BM-361",
+      "bm_seq": 361,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/kitchen_stack/8",
+      "benchmark": "scenegen",
+      "suite": "kitchen_stack",
+      "suite_label": "厨房堆叠",
+      "index": 8,
+      "name": "kitchen_stack_8",
+      "display_name": "厨房堆叠 9",
+      "instruction": "stack the yellow can on top of the brown box without knocking them over",
+      "image": "images/kitchen_stack_8.jpg",
+      "dimension": "kitchen",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_stack/8"
+      ],
+      "bm_id": "BM-362",
+      "bm_seq": 362,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/kitchen_stack/9",
+      "benchmark": "scenegen",
+      "suite": "kitchen_stack",
+      "suite_label": "厨房堆叠",
+      "index": 9,
+      "name": "kitchen_stack_9",
+      "display_name": "厨房堆叠 10",
+      "instruction": "stack the brown box on top of the red block without knocking them over",
+      "image": "images/kitchen_stack_9.jpg",
+      "dimension": "kitchen",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_stack/9"
+      ],
+      "bm_id": "BM-363",
+      "bm_seq": 363,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/kitchen_stack/10",
+      "benchmark": "scenegen",
+      "suite": "kitchen_stack",
+      "suite_label": "厨房堆叠",
+      "index": 10,
+      "name": "kitchen_stack_10",
+      "display_name": "厨房堆叠 11",
+      "instruction": "stack the blue can on top of the green box without knocking them over",
+      "image": "images/kitchen_stack_10.jpg",
+      "dimension": "kitchen",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_stack/10"
+      ],
+      "bm_id": "BM-364",
+      "bm_seq": 364,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/kitchen_stack/11",
+      "benchmark": "scenegen",
+      "suite": "kitchen_stack",
+      "suite_label": "厨房堆叠",
+      "index": 11,
+      "name": "kitchen_stack_11",
+      "display_name": "厨房堆叠 12",
+      "instruction": "stack the gray block on top of the brown can without knocking them over",
+      "image": "images/kitchen_stack_11.jpg",
+      "dimension": "kitchen",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_stack/11"
+      ],
+      "bm_id": "BM-365",
+      "bm_seq": 365,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/kitchen_stack/12",
+      "benchmark": "scenegen",
+      "suite": "kitchen_stack",
+      "suite_label": "厨房堆叠",
+      "index": 12,
+      "name": "kitchen_stack_12",
+      "display_name": "厨房堆叠 13",
+      "instruction": "stack the brown box on top of the orange can without knocking them over",
+      "image": "images/kitchen_stack_12.jpg",
+      "dimension": "kitchen",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_stack/12"
+      ],
+      "bm_id": "BM-366",
+      "bm_seq": 366,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/kitchen_stack/13",
+      "benchmark": "scenegen",
+      "suite": "kitchen_stack",
+      "suite_label": "厨房堆叠",
+      "index": 13,
+      "name": "kitchen_stack_13",
+      "display_name": "厨房堆叠 14",
+      "instruction": "stack the green can on top of the green box without knocking them over",
+      "image": "images/kitchen_stack_13.jpg",
+      "dimension": "kitchen",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_stack/13"
+      ],
+      "bm_id": "BM-367",
+      "bm_seq": 367,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/kitchen_stack/14",
+      "benchmark": "scenegen",
+      "suite": "kitchen_stack",
+      "suite_label": "厨房堆叠",
+      "index": 14,
+      "name": "kitchen_stack_14",
+      "display_name": "厨房堆叠 15",
+      "instruction": "stack the orange block on top of the blue box without knocking them over",
+      "image": "images/kitchen_stack_14.jpg",
+      "dimension": "kitchen",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_stack/14"
+      ],
+      "bm_id": "BM-368",
+      "bm_seq": 368,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/kitchen_stack/15",
+      "benchmark": "scenegen",
+      "suite": "kitchen_stack",
+      "suite_label": "厨房堆叠",
+      "index": 15,
+      "name": "kitchen_stack_15",
+      "display_name": "厨房堆叠 16",
+      "instruction": "stack the orange box on top of the yellow block without knocking them over",
+      "image": "images/kitchen_stack_15.jpg",
+      "dimension": "kitchen",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_stack/15"
+      ],
+      "bm_id": "BM-369",
+      "bm_seq": 369,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/kitchen_stack/16",
+      "benchmark": "scenegen",
+      "suite": "kitchen_stack",
+      "suite_label": "厨房堆叠",
+      "index": 16,
+      "name": "kitchen_stack_16",
+      "display_name": "厨房堆叠 17",
+      "instruction": "stack the red block on top of the green box without knocking them over",
+      "image": "images/kitchen_stack_16.jpg",
+      "dimension": "kitchen",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_stack/16"
+      ],
+      "bm_id": "BM-370",
+      "bm_seq": 370,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/kitchen_stack/17",
+      "benchmark": "scenegen",
+      "suite": "kitchen_stack",
+      "suite_label": "厨房堆叠",
+      "index": 17,
+      "name": "kitchen_stack_17",
+      "display_name": "厨房堆叠 18",
+      "instruction": "stack the green can on top of the red box without knocking them over",
+      "image": "images/kitchen_stack_17.jpg",
+      "dimension": "kitchen",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_stack/17"
+      ],
+      "bm_id": "BM-371",
+      "bm_seq": 371,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/kitchen_stack/18",
+      "benchmark": "scenegen",
+      "suite": "kitchen_stack",
+      "suite_label": "厨房堆叠",
+      "index": 18,
+      "name": "kitchen_stack_18",
+      "display_name": "厨房堆叠 19",
+      "instruction": "stack the brown can on top of the white box without knocking them over",
+      "image": "images/kitchen_stack_18.jpg",
+      "dimension": "kitchen",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_stack/18"
+      ],
+      "bm_id": "BM-372",
+      "bm_seq": 372,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/kitchen_stack/19",
+      "benchmark": "scenegen",
+      "suite": "kitchen_stack",
+      "suite_label": "厨房堆叠",
+      "index": 19,
+      "name": "kitchen_stack_19",
+      "display_name": "厨房堆叠 20",
+      "instruction": "stack the gray box on top of the white can without knocking them over",
+      "image": "images/kitchen_stack_19.jpg",
+      "dimension": "kitchen",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_stack/19"
+      ],
+      "bm_id": "BM-373",
+      "bm_seq": 373,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/pantry_sort/0",
+      "benchmark": "scenegen",
+      "suite": "pantry_sort",
+      "suite_label": "食品储藏分类",
+      "index": 0,
+      "name": "pantry_sort_0",
+      "display_name": "食品储藏分类 1",
+      "instruction": "sort the pantry: put the orange cans into the left green bin and the yellow bottles into the right gray bin",
+      "image": "images/pantry_sort_0.jpg",
+      "dimension": "pantry",
+      "variants": [],
+      "source_ids": [
+        "scenegen/pantry_sort/0"
+      ],
+      "bm_id": "BM-374",
+      "bm_seq": 374,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/pantry_sort/1",
+      "benchmark": "scenegen",
+      "suite": "pantry_sort",
+      "suite_label": "食品储藏分类",
+      "index": 1,
+      "name": "pantry_sort_1",
+      "display_name": "食品储藏分类 2",
+      "instruction": "sort the pantry: put the blue cans into the left gray bin and the yellow bottles into the right blue bin",
+      "image": "images/pantry_sort_1.jpg",
+      "dimension": "pantry",
+      "variants": [],
+      "source_ids": [
+        "scenegen/pantry_sort/1"
+      ],
+      "bm_id": "BM-375",
+      "bm_seq": 375,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/pantry_sort/2",
+      "benchmark": "scenegen",
+      "suite": "pantry_sort",
+      "suite_label": "食品储藏分类",
+      "index": 2,
+      "name": "pantry_sort_2",
+      "display_name": "食品储藏分类 3",
+      "instruction": "sort the pantry: put the red cans into the left green bin and the gray bottles into the right gray bin",
+      "image": "images/pantry_sort_2.jpg",
+      "dimension": "pantry",
+      "variants": [],
+      "source_ids": [
+        "scenegen/pantry_sort/2"
+      ],
+      "bm_id": "BM-376",
+      "bm_seq": 376,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/pantry_sort/3",
+      "benchmark": "scenegen",
+      "suite": "pantry_sort",
+      "suite_label": "食品储藏分类",
+      "index": 3,
+      "name": "pantry_sort_3",
+      "display_name": "食品储藏分类 4",
+      "instruction": "sort the pantry: put the green cans into the left gray bin and the yellow bottles into the right blue bin",
+      "image": "images/pantry_sort_3.jpg",
+      "dimension": "pantry",
+      "variants": [],
+      "source_ids": [
+        "scenegen/pantry_sort/3"
+      ],
+      "bm_id": "BM-377",
+      "bm_seq": 377,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/pantry_sort/4",
+      "benchmark": "scenegen",
+      "suite": "pantry_sort",
+      "suite_label": "食品储藏分类",
+      "index": 4,
+      "name": "pantry_sort_4",
+      "display_name": "食品储藏分类 5",
+      "instruction": "sort the pantry: put the brown cans into the left green bin and the green bottles into the right gray bin",
+      "image": "images/pantry_sort_4.jpg",
+      "dimension": "pantry",
+      "variants": [],
+      "source_ids": [
+        "scenegen/pantry_sort/4"
+      ],
+      "bm_id": "BM-378",
+      "bm_seq": 378,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/pantry_sort/5",
+      "benchmark": "scenegen",
+      "suite": "pantry_sort",
+      "suite_label": "食品储藏分类",
+      "index": 5,
+      "name": "pantry_sort_5",
+      "display_name": "食品储藏分类 6",
+      "instruction": "sort the pantry: put the yellow cans into the left green bin and the gray bottles into the right gray bin",
+      "image": "images/pantry_sort_5.jpg",
+      "dimension": "pantry",
+      "variants": [],
+      "source_ids": [
+        "scenegen/pantry_sort/5"
+      ],
+      "bm_id": "BM-379",
+      "bm_seq": 379,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/pantry_sort/6",
+      "benchmark": "scenegen",
+      "suite": "pantry_sort",
+      "suite_label": "食品储藏分类",
+      "index": 6,
+      "name": "pantry_sort_6",
+      "display_name": "食品储藏分类 7",
+      "instruction": "sort the pantry: put the yellow cans into the left gray bin and the green bottles into the right blue bin",
+      "image": "images/pantry_sort_6.jpg",
+      "dimension": "pantry",
+      "variants": [],
+      "source_ids": [
+        "scenegen/pantry_sort/6"
+      ],
+      "bm_id": "BM-380",
+      "bm_seq": 380,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/pantry_sort/7",
+      "benchmark": "scenegen",
+      "suite": "pantry_sort",
+      "suite_label": "食品储藏分类",
+      "index": 7,
+      "name": "pantry_sort_7",
+      "display_name": "食品储藏分类 8",
+      "instruction": "sort the pantry: put the purple cans into the left green bin and the orange bottles into the right gray bin",
+      "image": "images/pantry_sort_7.jpg",
+      "dimension": "pantry",
+      "variants": [],
+      "source_ids": [
+        "scenegen/pantry_sort/7"
+      ],
+      "bm_id": "BM-381",
+      "bm_seq": 381,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/pantry_sort/8",
+      "benchmark": "scenegen",
+      "suite": "pantry_sort",
+      "suite_label": "食品储藏分类",
+      "index": 8,
+      "name": "pantry_sort_8",
+      "display_name": "食品储藏分类 9",
+      "instruction": "sort the pantry: put the white cans into the left green bin and the yellow bottles into the right gray bin",
+      "image": "images/pantry_sort_8.jpg",
+      "dimension": "pantry",
+      "variants": [],
+      "source_ids": [
+        "scenegen/pantry_sort/8"
+      ],
+      "bm_id": "BM-382",
+      "bm_seq": 382,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/pantry_sort/9",
+      "benchmark": "scenegen",
+      "suite": "pantry_sort",
+      "suite_label": "食品储藏分类",
+      "index": 9,
+      "name": "pantry_sort_9",
+      "display_name": "食品储藏分类 10",
+      "instruction": "sort the pantry: put the orange cans into the left gray bin and the yellow bottles into the right blue bin",
+      "image": "images/pantry_sort_9.jpg",
+      "dimension": "pantry",
+      "variants": [],
+      "source_ids": [
+        "scenegen/pantry_sort/9"
+      ],
+      "bm_id": "BM-383",
+      "bm_seq": 383,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/pantry_sort/10",
+      "benchmark": "scenegen",
+      "suite": "pantry_sort",
+      "suite_label": "食品储藏分类",
+      "index": 10,
+      "name": "pantry_sort_10",
+      "display_name": "食品储藏分类 11",
+      "instruction": "sort the pantry: put the green cans into the left green bin and the purple bottles into the right blue bin",
+      "image": "images/pantry_sort_10.jpg",
+      "dimension": "pantry",
+      "variants": [],
+      "source_ids": [
+        "scenegen/pantry_sort/10"
+      ],
+      "bm_id": "BM-384",
+      "bm_seq": 384,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/pantry_sort/11",
+      "benchmark": "scenegen",
+      "suite": "pantry_sort",
+      "suite_label": "食品储藏分类",
+      "index": 11,
+      "name": "pantry_sort_11",
+      "display_name": "食品储藏分类 12",
+      "instruction": "sort the pantry: put the yellow cans into the left blue bin and the gray bottles into the right gray bin",
+      "image": "images/pantry_sort_11.jpg",
+      "dimension": "pantry",
+      "variants": [],
+      "source_ids": [
+        "scenegen/pantry_sort/11"
+      ],
+      "bm_id": "BM-385",
+      "bm_seq": 385,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/pantry_sort/12",
+      "benchmark": "scenegen",
+      "suite": "pantry_sort",
+      "suite_label": "食品储藏分类",
+      "index": 12,
+      "name": "pantry_sort_12",
+      "display_name": "食品储藏分类 13",
+      "instruction": "sort the pantry: put the blue cans into the left gray bin and the orange bottles into the right green bin",
+      "image": "images/pantry_sort_12.jpg",
+      "dimension": "pantry",
+      "variants": [],
+      "source_ids": [
+        "scenegen/pantry_sort/12"
+      ],
+      "bm_id": "BM-386",
+      "bm_seq": 386,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/pantry_sort/13",
+      "benchmark": "scenegen",
+      "suite": "pantry_sort",
+      "suite_label": "食品储藏分类",
+      "index": 13,
+      "name": "pantry_sort_13",
+      "display_name": "食品储藏分类 14",
+      "instruction": "sort the pantry: put the blue cans into the left blue bin and the purple bottles into the right green bin",
+      "image": "images/pantry_sort_13.jpg",
+      "dimension": "pantry",
+      "variants": [],
+      "source_ids": [
+        "scenegen/pantry_sort/13"
+      ],
+      "bm_id": "BM-387",
+      "bm_seq": 387,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/pantry_sort/14",
+      "benchmark": "scenegen",
+      "suite": "pantry_sort",
+      "suite_label": "食品储藏分类",
+      "index": 14,
+      "name": "pantry_sort_14",
+      "display_name": "食品储藏分类 15",
+      "instruction": "sort the pantry: put the gray cans into the left green bin and the red bottles into the right gray bin",
+      "image": "images/pantry_sort_14.jpg",
+      "dimension": "pantry",
+      "variants": [],
+      "source_ids": [
+        "scenegen/pantry_sort/14"
+      ],
+      "bm_id": "BM-388",
+      "bm_seq": 388,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/pantry_sort/15",
+      "benchmark": "scenegen",
+      "suite": "pantry_sort",
+      "suite_label": "食品储藏分类",
+      "index": 15,
+      "name": "pantry_sort_15",
+      "display_name": "食品储藏分类 16",
+      "instruction": "sort the pantry: put the blue cans into the left green bin and the white bottles into the right blue bin",
+      "image": "images/pantry_sort_15.jpg",
+      "dimension": "pantry",
+      "variants": [],
+      "source_ids": [
+        "scenegen/pantry_sort/15"
+      ],
+      "bm_id": "BM-389",
+      "bm_seq": 389,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/pantry_sort/16",
+      "benchmark": "scenegen",
+      "suite": "pantry_sort",
+      "suite_label": "食品储藏分类",
+      "index": 16,
+      "name": "pantry_sort_16",
+      "display_name": "食品储藏分类 17",
+      "instruction": "sort the pantry: put the green cans into the left gray bin and the gray bottles into the right green bin",
+      "image": "images/pantry_sort_16.jpg",
+      "dimension": "pantry",
+      "variants": [],
+      "source_ids": [
+        "scenegen/pantry_sort/16"
+      ],
+      "bm_id": "BM-390",
+      "bm_seq": 390,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/pantry_sort/17",
+      "benchmark": "scenegen",
+      "suite": "pantry_sort",
+      "suite_label": "食品储藏分类",
+      "index": 17,
+      "name": "pantry_sort_17",
+      "display_name": "食品储藏分类 18",
+      "instruction": "sort the pantry: put the blue cans into the left gray bin and the brown bottles into the right green bin",
+      "image": "images/pantry_sort_17.jpg",
+      "dimension": "pantry",
+      "variants": [],
+      "source_ids": [
+        "scenegen/pantry_sort/17"
+      ],
+      "bm_id": "BM-391",
+      "bm_seq": 391,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/pantry_sort/18",
+      "benchmark": "scenegen",
+      "suite": "pantry_sort",
+      "suite_label": "食品储藏分类",
+      "index": 18,
+      "name": "pantry_sort_18",
+      "display_name": "食品储藏分类 19",
+      "instruction": "sort the pantry: put the yellow cans into the left green bin and the gray bottles into the right gray bin",
+      "image": "images/pantry_sort_18.jpg",
+      "dimension": "pantry",
+      "variants": [],
+      "source_ids": [
+        "scenegen/pantry_sort/18"
+      ],
+      "bm_id": "BM-392",
+      "bm_seq": 392,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/pantry_sort/19",
+      "benchmark": "scenegen",
+      "suite": "pantry_sort",
+      "suite_label": "食品储藏分类",
+      "index": 19,
+      "name": "pantry_sort_19",
+      "display_name": "食品储藏分类 20",
+      "instruction": "sort the pantry: put the red cans into the left blue bin and the yellow bottles into the right gray bin",
+      "image": "images/pantry_sort_19.jpg",
+      "dimension": "pantry",
+      "variants": [],
+      "source_ids": [
+        "scenegen/pantry_sort/19"
+      ],
+      "bm_id": "BM-393",
+      "bm_seq": 393,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/dining_set/0",
+      "benchmark": "scenegen",
+      "suite": "dining_set",
+      "suite_label": "餐厅布置",
+      "index": 0,
+      "name": "dining_set_0",
+      "display_name": "餐厅布置 1",
+      "instruction": "set the dining table: place the purple bowl on the left gray plate and the green mug on the right blue plate",
+      "image": "images/dining_set_0.jpg",
+      "dimension": "dining",
+      "variants": [],
+      "source_ids": [
+        "scenegen/dining_set/0"
+      ],
+      "bm_id": "BM-394",
+      "bm_seq": 394,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/dining_set/1",
+      "benchmark": "scenegen",
+      "suite": "dining_set",
+      "suite_label": "餐厅布置",
+      "index": 1,
+      "name": "dining_set_1",
+      "display_name": "餐厅布置 2",
+      "instruction": "set the dining table: place the orange bowl on the left gray plate and the white mug on the right white plate",
+      "image": "images/dining_set_1.jpg",
+      "dimension": "dining",
+      "variants": [],
+      "source_ids": [
+        "scenegen/dining_set/1"
+      ],
+      "bm_id": "BM-395",
+      "bm_seq": 395,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/dining_set/2",
+      "benchmark": "scenegen",
+      "suite": "dining_set",
+      "suite_label": "餐厅布置",
+      "index": 2,
+      "name": "dining_set_2",
+      "display_name": "餐厅布置 3",
+      "instruction": "set the dining table: place the white bowl on the left gray plate and the brown mug on the right blue plate",
+      "image": "images/dining_set_2.jpg",
+      "dimension": "dining",
+      "variants": [],
+      "source_ids": [
+        "scenegen/dining_set/2"
+      ],
+      "bm_id": "BM-396",
+      "bm_seq": 396,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/dining_set/3",
+      "benchmark": "scenegen",
+      "suite": "dining_set",
+      "suite_label": "餐厅布置",
+      "index": 3,
+      "name": "dining_set_3",
+      "display_name": "餐厅布置 4",
+      "instruction": "set the dining table: place the brown bowl on the left gray plate and the yellow mug on the right blue plate",
+      "image": "images/dining_set_3.jpg",
+      "dimension": "dining",
+      "variants": [],
+      "source_ids": [
+        "scenegen/dining_set/3"
+      ],
+      "bm_id": "BM-397",
+      "bm_seq": 397,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/dining_set/4",
+      "benchmark": "scenegen",
+      "suite": "dining_set",
+      "suite_label": "餐厅布置",
+      "index": 4,
+      "name": "dining_set_4",
+      "display_name": "餐厅布置 5",
+      "instruction": "set the dining table: place the yellow bowl on the left white plate and the blue mug on the right gray plate",
+      "image": "images/dining_set_4.jpg",
+      "dimension": "dining",
+      "variants": [],
+      "source_ids": [
+        "scenegen/dining_set/4"
+      ],
+      "bm_id": "BM-398",
+      "bm_seq": 398,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/dining_set/5",
+      "benchmark": "scenegen",
+      "suite": "dining_set",
+      "suite_label": "餐厅布置",
+      "index": 5,
+      "name": "dining_set_5",
+      "display_name": "餐厅布置 6",
+      "instruction": "set the dining table: place the orange bowl on the left gray plate and the brown mug on the right white plate",
+      "image": "images/dining_set_5.jpg",
+      "dimension": "dining",
+      "variants": [],
+      "source_ids": [
+        "scenegen/dining_set/5"
+      ],
+      "bm_id": "BM-399",
+      "bm_seq": 399,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/dining_set/6",
+      "benchmark": "scenegen",
+      "suite": "dining_set",
+      "suite_label": "餐厅布置",
+      "index": 6,
+      "name": "dining_set_6",
+      "display_name": "餐厅布置 7",
+      "instruction": "set the dining table: place the orange bowl on the left blue plate and the yellow mug on the right gray plate",
+      "image": "images/dining_set_6.jpg",
+      "dimension": "dining",
+      "variants": [],
+      "source_ids": [
+        "scenegen/dining_set/6"
+      ],
+      "bm_id": "BM-400",
+      "bm_seq": 400,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/dining_set/7",
+      "benchmark": "scenegen",
+      "suite": "dining_set",
+      "suite_label": "餐厅布置",
+      "index": 7,
+      "name": "dining_set_7",
+      "display_name": "餐厅布置 8",
+      "instruction": "set the dining table: place the white bowl on the left blue plate and the purple mug on the right gray plate",
+      "image": "images/dining_set_7.jpg",
+      "dimension": "dining",
+      "variants": [],
+      "source_ids": [
+        "scenegen/dining_set/7"
+      ],
+      "bm_id": "BM-401",
+      "bm_seq": 401,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/dining_set/8",
+      "benchmark": "scenegen",
+      "suite": "dining_set",
+      "suite_label": "餐厅布置",
+      "index": 8,
+      "name": "dining_set_8",
+      "display_name": "餐厅布置 9",
+      "instruction": "set the dining table: place the orange bowl on the left gray plate and the purple mug on the right white plate",
+      "image": "images/dining_set_8.jpg",
+      "dimension": "dining",
+      "variants": [],
+      "source_ids": [
+        "scenegen/dining_set/8"
+      ],
+      "bm_id": "BM-402",
+      "bm_seq": 402,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/dining_set/9",
+      "benchmark": "scenegen",
+      "suite": "dining_set",
+      "suite_label": "餐厅布置",
+      "index": 9,
+      "name": "dining_set_9",
+      "display_name": "餐厅布置 10",
+      "instruction": "set the dining table: place the red bowl on the left white plate and the green mug on the right gray plate",
+      "image": "images/dining_set_9.jpg",
+      "dimension": "dining",
+      "variants": [],
+      "source_ids": [
+        "scenegen/dining_set/9"
+      ],
+      "bm_id": "BM-403",
+      "bm_seq": 403,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/dining_set/10",
+      "benchmark": "scenegen",
+      "suite": "dining_set",
+      "suite_label": "餐厅布置",
+      "index": 10,
+      "name": "dining_set_10",
+      "display_name": "餐厅布置 11",
+      "instruction": "set the dining table: place the yellow bowl on the left gray plate and the white mug on the right blue plate",
+      "image": "images/dining_set_10.jpg",
+      "dimension": "dining",
+      "variants": [],
+      "source_ids": [
+        "scenegen/dining_set/10"
+      ],
+      "bm_id": "BM-404",
+      "bm_seq": 404,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/dining_set/11",
+      "benchmark": "scenegen",
+      "suite": "dining_set",
+      "suite_label": "餐厅布置",
+      "index": 11,
+      "name": "dining_set_11",
+      "display_name": "餐厅布置 12",
+      "instruction": "set the dining table: place the orange bowl on the left gray plate and the white mug on the right blue plate",
+      "image": "images/dining_set_11.jpg",
+      "dimension": "dining",
+      "variants": [],
+      "source_ids": [
+        "scenegen/dining_set/11"
+      ],
+      "bm_id": "BM-405",
+      "bm_seq": 405,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/dining_set/12",
+      "benchmark": "scenegen",
+      "suite": "dining_set",
+      "suite_label": "餐厅布置",
+      "index": 12,
+      "name": "dining_set_12",
+      "display_name": "餐厅布置 13",
+      "instruction": "set the dining table: place the red bowl on the left white plate and the purple mug on the right blue plate",
+      "image": "images/dining_set_12.jpg",
+      "dimension": "dining",
+      "variants": [],
+      "source_ids": [
+        "scenegen/dining_set/12"
+      ],
+      "bm_id": "BM-406",
+      "bm_seq": 406,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/dining_set/13",
+      "benchmark": "scenegen",
+      "suite": "dining_set",
+      "suite_label": "餐厅布置",
+      "index": 13,
+      "name": "dining_set_13",
+      "display_name": "餐厅布置 14",
+      "instruction": "set the dining table: place the white bowl on the left white plate and the brown mug on the right gray plate",
+      "image": "images/dining_set_13.jpg",
+      "dimension": "dining",
+      "variants": [],
+      "source_ids": [
+        "scenegen/dining_set/13"
+      ],
+      "bm_id": "BM-407",
+      "bm_seq": 407,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/dining_set/14",
+      "benchmark": "scenegen",
+      "suite": "dining_set",
+      "suite_label": "餐厅布置",
+      "index": 14,
+      "name": "dining_set_14",
+      "display_name": "餐厅布置 15",
+      "instruction": "set the dining table: place the brown bowl on the left gray plate and the white mug on the right white plate",
+      "image": "images/dining_set_14.jpg",
+      "dimension": "dining",
+      "variants": [],
+      "source_ids": [
+        "scenegen/dining_set/14"
+      ],
+      "bm_id": "BM-408",
+      "bm_seq": 408,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/dining_set/15",
+      "benchmark": "scenegen",
+      "suite": "dining_set",
+      "suite_label": "餐厅布置",
+      "index": 15,
+      "name": "dining_set_15",
+      "display_name": "餐厅布置 16",
+      "instruction": "set the dining table: place the blue bowl on the left white plate and the red mug on the right blue plate",
+      "image": "images/dining_set_15.jpg",
+      "dimension": "dining",
+      "variants": [],
+      "source_ids": [
+        "scenegen/dining_set/15"
+      ],
+      "bm_id": "BM-409",
+      "bm_seq": 409,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/dining_set/16",
+      "benchmark": "scenegen",
+      "suite": "dining_set",
+      "suite_label": "餐厅布置",
+      "index": 16,
+      "name": "dining_set_16",
+      "display_name": "餐厅布置 17",
+      "instruction": "set the dining table: place the purple bowl on the left blue plate and the orange mug on the right gray plate",
+      "image": "images/dining_set_16.jpg",
+      "dimension": "dining",
+      "variants": [],
+      "source_ids": [
+        "scenegen/dining_set/16"
+      ],
+      "bm_id": "BM-410",
+      "bm_seq": 410,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/dining_set/17",
+      "benchmark": "scenegen",
+      "suite": "dining_set",
+      "suite_label": "餐厅布置",
+      "index": 17,
+      "name": "dining_set_17",
+      "display_name": "餐厅布置 18",
+      "instruction": "set the dining table: place the brown bowl on the left gray plate and the yellow mug on the right white plate",
+      "image": "images/dining_set_17.jpg",
+      "dimension": "dining",
+      "variants": [],
+      "source_ids": [
+        "scenegen/dining_set/17"
+      ],
+      "bm_id": "BM-411",
+      "bm_seq": 411,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/dining_set/18",
+      "benchmark": "scenegen",
+      "suite": "dining_set",
+      "suite_label": "餐厅布置",
+      "index": 18,
+      "name": "dining_set_18",
+      "display_name": "餐厅布置 19",
+      "instruction": "set the dining table: place the green bowl on the left gray plate and the red mug on the right white plate",
+      "image": "images/dining_set_18.jpg",
+      "dimension": "dining",
+      "variants": [],
+      "source_ids": [
+        "scenegen/dining_set/18"
+      ],
+      "bm_id": "BM-412",
+      "bm_seq": 412,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/dining_set/19",
+      "benchmark": "scenegen",
+      "suite": "dining_set",
+      "suite_label": "餐厅布置",
+      "index": 19,
+      "name": "dining_set_19",
+      "display_name": "餐厅布置 20",
+      "instruction": "set the dining table: place the red bowl on the left white plate and the red mug on the right blue plate",
+      "image": "images/dining_set_19.jpg",
+      "dimension": "dining",
+      "variants": [],
+      "source_ids": [
+        "scenegen/dining_set/19"
+      ],
+      "bm_id": "BM-413",
+      "bm_seq": 413,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/livingroom_tidy/0",
+      "benchmark": "scenegen",
+      "suite": "livingroom_tidy",
+      "suite_label": "客厅整理",
+      "index": 0,
+      "name": "livingroom_tidy_0",
+      "display_name": "客厅整理 1",
+      "instruction": "tidy the living room: collect the marker and the block into the left green bin, and the can and bottle into the right gray bin",
+      "image": "images/livingroom_tidy_0.jpg",
+      "dimension": "living",
+      "variants": [],
+      "source_ids": [
+        "scenegen/livingroom_tidy/0"
+      ],
+      "bm_id": "BM-414",
+      "bm_seq": 414,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/livingroom_tidy/1",
+      "benchmark": "scenegen",
+      "suite": "livingroom_tidy",
+      "suite_label": "客厅整理",
+      "index": 1,
+      "name": "livingroom_tidy_1",
+      "display_name": "客厅整理 2",
+      "instruction": "tidy the living room: collect the block and the marker into the left green bin, and the bottle and can into the right gray bin",
+      "image": "images/livingroom_tidy_1.jpg",
+      "dimension": "living",
+      "variants": [],
+      "source_ids": [
+        "scenegen/livingroom_tidy/1"
+      ],
+      "bm_id": "BM-415",
+      "bm_seq": 415,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/livingroom_tidy/2",
+      "benchmark": "scenegen",
+      "suite": "livingroom_tidy",
+      "suite_label": "客厅整理",
+      "index": 2,
+      "name": "livingroom_tidy_2",
+      "display_name": "客厅整理 3",
+      "instruction": "tidy the living room: collect the block and the marker into the left green bin, and the bottle and can into the right blue bin",
+      "image": "images/livingroom_tidy_2.jpg",
+      "dimension": "living",
+      "variants": [],
+      "source_ids": [
+        "scenegen/livingroom_tidy/2"
+      ],
+      "bm_id": "BM-416",
+      "bm_seq": 416,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/livingroom_tidy/3",
+      "benchmark": "scenegen",
+      "suite": "livingroom_tidy",
+      "suite_label": "客厅整理",
+      "index": 3,
+      "name": "livingroom_tidy_3",
+      "display_name": "客厅整理 4",
+      "instruction": "tidy the living room: collect the marker and the block into the left gray bin, and the bottle and can into the right blue bin",
+      "image": "images/livingroom_tidy_3.jpg",
+      "dimension": "living",
+      "variants": [],
+      "source_ids": [
+        "scenegen/livingroom_tidy/3"
+      ],
+      "bm_id": "BM-417",
+      "bm_seq": 417,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/livingroom_tidy/4",
+      "benchmark": "scenegen",
+      "suite": "livingroom_tidy",
+      "suite_label": "客厅整理",
+      "index": 4,
+      "name": "livingroom_tidy_4",
+      "display_name": "客厅整理 5",
+      "instruction": "tidy the living room: collect the block and the fruit into the left gray bin, and the can and bottle into the right blue bin",
+      "image": "images/livingroom_tidy_4.jpg",
+      "dimension": "living",
+      "variants": [],
+      "source_ids": [
+        "scenegen/livingroom_tidy/4"
+      ],
+      "bm_id": "BM-418",
+      "bm_seq": 418,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/livingroom_tidy/5",
+      "benchmark": "scenegen",
+      "suite": "livingroom_tidy",
+      "suite_label": "客厅整理",
+      "index": 5,
+      "name": "livingroom_tidy_5",
+      "display_name": "客厅整理 6",
+      "instruction": "tidy the living room: collect the marker and the fruit into the left green bin, and the can and bottle into the right blue bin",
+      "image": "images/livingroom_tidy_5.jpg",
+      "dimension": "living",
+      "variants": [],
+      "source_ids": [
+        "scenegen/livingroom_tidy/5"
+      ],
+      "bm_id": "BM-419",
+      "bm_seq": 419,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/livingroom_tidy/6",
+      "benchmark": "scenegen",
+      "suite": "livingroom_tidy",
+      "suite_label": "客厅整理",
+      "index": 6,
+      "name": "livingroom_tidy_6",
+      "display_name": "客厅整理 7",
+      "instruction": "tidy the living room: collect the block and the fruit into the left green bin, and the bottle and can into the right blue bin",
+      "image": "images/livingroom_tidy_6.jpg",
+      "dimension": "living",
+      "variants": [],
+      "source_ids": [
+        "scenegen/livingroom_tidy/6"
+      ],
+      "bm_id": "BM-420",
+      "bm_seq": 420,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/livingroom_tidy/7",
+      "benchmark": "scenegen",
+      "suite": "livingroom_tidy",
+      "suite_label": "客厅整理",
+      "index": 7,
+      "name": "livingroom_tidy_7",
+      "display_name": "客厅整理 8",
+      "instruction": "tidy the living room: collect the fruit and the block into the left gray bin, and the bottle and can into the right blue bin",
+      "image": "images/livingroom_tidy_7.jpg",
+      "dimension": "living",
+      "variants": [],
+      "source_ids": [
+        "scenegen/livingroom_tidy/7"
+      ],
+      "bm_id": "BM-421",
+      "bm_seq": 421,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/livingroom_tidy/8",
+      "benchmark": "scenegen",
+      "suite": "livingroom_tidy",
+      "suite_label": "客厅整理",
+      "index": 8,
+      "name": "livingroom_tidy_8",
+      "display_name": "客厅整理 9",
+      "instruction": "tidy the living room: collect the block and the fruit into the left blue bin, and the bottle and can into the right green bin",
+      "image": "images/livingroom_tidy_8.jpg",
+      "dimension": "living",
+      "variants": [],
+      "source_ids": [
+        "scenegen/livingroom_tidy/8"
+      ],
+      "bm_id": "BM-422",
+      "bm_seq": 422,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/livingroom_tidy/9",
+      "benchmark": "scenegen",
+      "suite": "livingroom_tidy",
+      "suite_label": "客厅整理",
+      "index": 9,
+      "name": "livingroom_tidy_9",
+      "display_name": "客厅整理 10",
+      "instruction": "tidy the living room: collect the block and the marker into the left blue bin, and the can and bottle into the right green bin",
+      "image": "images/livingroom_tidy_9.jpg",
+      "dimension": "living",
+      "variants": [],
+      "source_ids": [
+        "scenegen/livingroom_tidy/9"
+      ],
+      "bm_id": "BM-423",
+      "bm_seq": 423,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/livingroom_tidy/10",
+      "benchmark": "scenegen",
+      "suite": "livingroom_tidy",
+      "suite_label": "客厅整理",
+      "index": 10,
+      "name": "livingroom_tidy_10",
+      "display_name": "客厅整理 11",
+      "instruction": "tidy the living room: collect the marker and the block into the left gray bin, and the can and bottle into the right green bin",
+      "image": "images/livingroom_tidy_10.jpg",
+      "dimension": "living",
+      "variants": [],
+      "source_ids": [
+        "scenegen/livingroom_tidy/10"
+      ],
+      "bm_id": "BM-424",
+      "bm_seq": 424,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/livingroom_tidy/11",
+      "benchmark": "scenegen",
+      "suite": "livingroom_tidy",
+      "suite_label": "客厅整理",
+      "index": 11,
+      "name": "livingroom_tidy_11",
+      "display_name": "客厅整理 12",
+      "instruction": "tidy the living room: collect the fruit and the marker into the left gray bin, and the can and bottle into the right green bin",
+      "image": "images/livingroom_tidy_11.jpg",
+      "dimension": "living",
+      "variants": [],
+      "source_ids": [
+        "scenegen/livingroom_tidy/11"
+      ],
+      "bm_id": "BM-425",
+      "bm_seq": 425,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/livingroom_tidy/12",
+      "benchmark": "scenegen",
+      "suite": "livingroom_tidy",
+      "suite_label": "客厅整理",
+      "index": 12,
+      "name": "livingroom_tidy_12",
+      "display_name": "客厅整理 13",
+      "instruction": "tidy the living room: collect the block and the marker into the left blue bin, and the can and bottle into the right gray bin",
+      "image": "images/livingroom_tidy_12.jpg",
+      "dimension": "living",
+      "variants": [],
+      "source_ids": [
+        "scenegen/livingroom_tidy/12"
+      ],
+      "bm_id": "BM-426",
+      "bm_seq": 426,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/livingroom_tidy/13",
+      "benchmark": "scenegen",
+      "suite": "livingroom_tidy",
+      "suite_label": "客厅整理",
+      "index": 13,
+      "name": "livingroom_tidy_13",
+      "display_name": "客厅整理 14",
+      "instruction": "tidy the living room: collect the marker and the block into the left green bin, and the can and bottle into the right blue bin",
+      "image": "images/livingroom_tidy_13.jpg",
+      "dimension": "living",
+      "variants": [],
+      "source_ids": [
+        "scenegen/livingroom_tidy/13"
+      ],
+      "bm_id": "BM-427",
+      "bm_seq": 427,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/livingroom_tidy/14",
+      "benchmark": "scenegen",
+      "suite": "livingroom_tidy",
+      "suite_label": "客厅整理",
+      "index": 14,
+      "name": "livingroom_tidy_14",
+      "display_name": "客厅整理 15",
+      "instruction": "tidy the living room: collect the marker and the block into the left green bin, and the can and bottle into the right gray bin",
+      "image": "images/livingroom_tidy_14.jpg",
+      "dimension": "living",
+      "variants": [],
+      "source_ids": [
+        "scenegen/livingroom_tidy/14"
+      ],
+      "bm_id": "BM-428",
+      "bm_seq": 428,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/livingroom_tidy/15",
+      "benchmark": "scenegen",
+      "suite": "livingroom_tidy",
+      "suite_label": "客厅整理",
+      "index": 15,
+      "name": "livingroom_tidy_15",
+      "display_name": "客厅整理 16",
+      "instruction": "tidy the living room: collect the marker and the block into the left gray bin, and the can and bottle into the right green bin",
+      "image": "images/livingroom_tidy_15.jpg",
+      "dimension": "living",
+      "variants": [],
+      "source_ids": [
+        "scenegen/livingroom_tidy/15"
+      ],
+      "bm_id": "BM-429",
+      "bm_seq": 429,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/livingroom_tidy/16",
+      "benchmark": "scenegen",
+      "suite": "livingroom_tidy",
+      "suite_label": "客厅整理",
+      "index": 16,
+      "name": "livingroom_tidy_16",
+      "display_name": "客厅整理 17",
+      "instruction": "tidy the living room: collect the block and the marker into the left blue bin, and the bottle and can into the right gray bin",
+      "image": "images/livingroom_tidy_16.jpg",
+      "dimension": "living",
+      "variants": [],
+      "source_ids": [
+        "scenegen/livingroom_tidy/16"
+      ],
+      "bm_id": "BM-430",
+      "bm_seq": 430,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/livingroom_tidy/17",
+      "benchmark": "scenegen",
+      "suite": "livingroom_tidy",
+      "suite_label": "客厅整理",
+      "index": 17,
+      "name": "livingroom_tidy_17",
+      "display_name": "客厅整理 18",
+      "instruction": "tidy the living room: collect the block and the marker into the left gray bin, and the bottle and can into the right green bin",
+      "image": "images/livingroom_tidy_17.jpg",
+      "dimension": "living",
+      "variants": [],
+      "source_ids": [
+        "scenegen/livingroom_tidy/17"
+      ],
+      "bm_id": "BM-431",
+      "bm_seq": 431,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/livingroom_tidy/18",
+      "benchmark": "scenegen",
+      "suite": "livingroom_tidy",
+      "suite_label": "客厅整理",
+      "index": 18,
+      "name": "livingroom_tidy_18",
+      "display_name": "客厅整理 19",
+      "instruction": "tidy the living room: collect the marker and the block into the left blue bin, and the can and bottle into the right green bin",
+      "image": "images/livingroom_tidy_18.jpg",
+      "dimension": "living",
+      "variants": [],
+      "source_ids": [
+        "scenegen/livingroom_tidy/18"
+      ],
+      "bm_id": "BM-432",
+      "bm_seq": 432,
+      "benchmark_label": "SceneGen"
+    },
+    {
+      "id": "scenegen/livingroom_tidy/19",
+      "benchmark": "scenegen",
+      "suite": "livingroom_tidy",
+      "suite_label": "客厅整理",
+      "index": 19,
+      "name": "livingroom_tidy_19",
+      "display_name": "客厅整理 20",
+      "instruction": "tidy the living room: collect the marker and the fruit into the left gray bin, and the bottle and can into the right blue bin",
+      "image": "images/livingroom_tidy_19.jpg",
+      "dimension": "living",
+      "variants": [],
+      "source_ids": [
+        "scenegen/livingroom_tidy/19"
+      ],
+      "bm_id": "BM-433",
+      "bm_seq": 433,
+      "benchmark_label": "SceneGen"
     }
   ],
   "results_summary": {
-    "generated_at": "2026-11-28T08:49:08.497905+00:00",
+    "generated_at": "2026-11-28T09:00:25.258879+00:00",
     "campaign_id": "bm-unified-20261116",
     "scope": "333 BM tasks · latest known closed-loop result per task",
-    "total": 333,
+    "total": 433,
     "success": 65,
     "failure": 115,
     "infra": 0,
     "blocked": 100,
-    "pending": 53,
+    "pending": 153,
     "running": 0,
     "clean_success": 55,
     "soft_success": 10,

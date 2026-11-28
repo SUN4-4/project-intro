@@ -32,6 +32,7 @@ GROUPS = (
     ("behavior", "BEHAVIOR-1K"),
     ("robosuite", "robosuite"),
     ("robodojo", "RoboDojo"),
+    ("scenegen", "SceneGen"),
 )
 
 # robosuite registers 19 environments, but eight are object/layout variants of

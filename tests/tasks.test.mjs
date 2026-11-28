@@ -16,6 +16,7 @@ const expectedCounts = {
   behavior: 100,
   robosuite: 11,
   robodojo: 42,
+  scenegen: 100,
 };
 
 const expectedRanges = [
@@ -24,6 +25,7 @@ const expectedRanges = [
   ["behavior", 100, "BM-181", "BM-280"],
   ["robosuite", 11, "BM-281", "BM-291"],
   ["robodojo", 42, "BM-292", "BM-333"],
+  ["scenegen", 100, "BM-334", "BM-433"],
 ];
 
 function localPath(relativePath) {
@@ -32,7 +34,7 @@ function localPath(relativePath) {
 
 test("BM catalog covers every deployed benchmark", () => {
   assert.equal(catalog.name, "BM");
-  assert.equal(catalog.total, 333);
+  assert.equal(catalog.total, 433);
   assert.ok(Array.isArray(groups));
   assert.deepEqual(
     Object.fromEntries(groups.map((group) => [group.benchmark, group.tasks.length])),
@@ -47,13 +49,13 @@ test("BM catalog covers every deployed benchmark", () => {
     ]),
     expectedRanges,
   );
-  assert.equal(allTasks.length, 333);
+  assert.equal(allTasks.length, 433);
 });
 
 test("every task has one sequential BM id", () => {
   const ids = allTasks.map((task) => task.bm_id);
   const expected = Array.from(
-    { length: 333 },
+    { length: 433 },
     (_, index) => `BM-${String(index + 1).padStart(3, "0")}`,
   );
   assert.deepEqual(ids, expected);
