@@ -2217,6 +2217,12 @@ ol {
   border-color: rgba(107, 17, 17, 0.15);
 }
 
+.task-card__video-kind--scene-demo {
+  color: #10345e;
+  background: rgba(187, 216, 250, 0.92);
+  border-color: rgba(16, 52, 94, 0.15);
+}
+
 .task-card__thinking {
   margin-top: 0.55rem;
   padding: 0.5rem 0.65rem;

@@ -14,8 +14,8 @@
     <script>
       document.documentElement.classList.add("js");
     </script>
-    <script src="assets/tasks.js?v=227c4d49ab5a" defer></script>
-    <script src="assets/main.js?v=62a9ffe64b54" defer></script>
+    <script src="assets/tasks.js?v=aabe86c5d5ad" defer></script>
+    <script src="assets/main.js?v=dedd9e750c55" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">跳到主要内容</a>
@@ -91,7 +91,7 @@
 
           <div class="hero__actions" data-reveal>
             <a class="button button--primary" href="#benchmarks">
-              浏览 333 个 BM 任务
+              浏览 433 个 BM 任务
               <svg viewBox="0 0 18 18" aria-hidden="true" focusable="false">
                 <path d="M4 9h10M10 5l4 4-4 4" />
               </svg>
@@ -164,11 +164,11 @@
         <div class="benchmarks__header" data-reveal>
           <div>
             <p class="kicker">BM 任务目标集</p>
-            <h2 id="benchmarks-title">五个 benchmark，333 个 BM 任务。</h2>
+            <h2 id="benchmarks-title">六个 benchmark，433 个 BM 任务。</h2>
           </div>
           <p>
-            按 BM 统一编号，覆盖 LIBERO、RoboTwin、BEHAVIOR-1K、robosuite 与
-            RoboDojo。每张卡片包含渲染图、BM 编号、任务名称、instruction 与最新执行状态。
+            按 BM 统一编号，覆盖 LIBERO、RoboTwin、BEHAVIOR-1K、robosuite、RoboDojo
+            与自生成任务（SceneGen）。每张卡片包含渲染图、BM 编号、任务名称、instruction、目标条件与最新执行状态。
           </p>
         </div>
 
@@ -177,15 +177,16 @@
           <div>
             <strong>Embodied Brain Task Goal Set</strong>
             <p>
-              BM 是 RoboRSI 需要让具身大脑完成的任务目标集合。333 个任务从 BM-001
-              连续编号到 BM-333；成功视频、执行记录和技能都挂到对应 BM 编号下。
+              BM 是 RoboRSI 需要让具身大脑完成的任务目标集合。433 个任务从 BM-001
+              连续编号到 BM-433；成功视频、执行记录和技能都挂到对应 BM 编号下。
             </p>
           </div>
         </aside>
 
         <p class="task-note" data-reveal>
           LIBERO 130 + RoboTwin 50 + BEHAVIOR-1K 100 + robosuite 11（19 个注册环境按 11 个任务族合并）
-          + RoboDojo 42（54 个可运行配置按 42 个标准任务合并）= 333。
+          + RoboDojo 42（54 个可运行配置按 42 个标准任务合并）
+          + 自生成 100（场景生成 agent 的 5 个家庭套件，每任务含目标谓词与场景演示视频）= 433。
           截至 2026-11-24：统一结果中 LIBERO 为 56/130 成功（已合并 2026-11-13 → 16
           的失败重试），RoboTwin 为 9/50 成功（2026-11-23 首轮 + 11-24 失败重跑，
           成功为 Agent 声明、按软成功标记），53 个 robosuite / RoboDojo 任务尚未完成
@@ -195,13 +196,13 @@
 
         <aside class="run-summary" data-run-summary data-reveal aria-label="任务执行结果">
           <strong>本轮真实执行结果</strong>
-          <p>正在从 333 个 BM 任务汇总成功、失败、infra、阻塞与迭代轮次。</p>
+          <p>正在从 433 个 BM 任务汇总成功、失败、infra、阻塞与迭代轮次。</p>
         </aside>
 
         <div class="task-toolbar" data-reveal>
           <div class="task-filters" role="group" aria-label="按 benchmark 筛选">
             <button class="task-filter is-active" type="button" data-benchmark-filter="all" aria-pressed="true">
-              全部 <span data-filter-count="all">333</span>
+              全部 <span data-filter-count="all">433</span>
             </button>
             <button class="task-filter" type="button" data-benchmark-filter="libero" aria-pressed="false">
               LIBERO <span data-filter-count="libero">130</span>
@@ -218,6 +219,9 @@
             <button class="task-filter" type="button" data-benchmark-filter="robodojo" aria-pressed="false">
               RoboDojo <span data-filter-count="robodojo">42</span>
             </button>
+            <button class="task-filter" type="button" data-benchmark-filter="scenegen" aria-pressed="false">
+              自生成 <span data-filter-count="scenegen">100</span>
+            </button>
           </div>
 
           <div class="task-search">
@@ -233,7 +237,7 @@
         </div>
 
         <p class="task-status" role="status" aria-live="polite" data-task-status>
-          显示 333 / 333 个 BM 任务
+          显示 433 / 433 个 BM 任务
         </p>
 
         <div class="task-groups" data-task-groups></div>

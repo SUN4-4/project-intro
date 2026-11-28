@@ -1,9 +1,9 @@
 {
   "benchmark": "scenegen",
-  "label": "SceneGen",
+  "label": "自生成 · SceneGen",
   "generated_by": "website/data/scripts/export_scenegen.py",
   "canonical_tasks": 100,
-  "description": "家庭场景生成任务：场景生成 agent 基于 MuJoCo Menagerie 与 YCB-V 资产库在 MuJoCo 中生成的 100 个可执行家庭任务（厨房放置/堆叠、食品储藏分类、餐厅布置、客厅整理）。",
+  "description": "自生成家庭场景任务：场景生成 agent 基于 MuJoCo Menagerie 与 YCB-V 资产库在 MuJoCo 中生成的 100 个可执行家庭任务（厨房放置/堆叠、食品储藏分类、餐厅布置、客厅整理），每任务含指令、目标谓词、渲染图与场景演示视频。",
   "tasks": [
     {
       "id": "scenegen/kitchen_put/0",
@@ -15,7 +15,12 @@
       "display_name": "厨房放置 1",
       "instruction": "pick the blue bowl from the table and place it on the green tray",
       "image": "images/kitchen_put_0.jpg",
+      "image_kind": "generated_render",
       "dimension": "kitchen",
+      "goal_raw": "(place bowl_1 tray_1)",
+      "goal_summary": "放到「碗」→「托盘」（bowl_1 / tray_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-334-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_put/0"
@@ -31,7 +36,12 @@
       "display_name": "厨房放置 2",
       "instruction": "pick the purple bowl from the table and place it on the green tray",
       "image": "images/kitchen_put_1.jpg",
+      "image_kind": "generated_render",
       "dimension": "kitchen",
+      "goal_raw": "(place bowl_1 tray_1)",
+      "goal_summary": "放到「碗」→「托盘」（bowl_1 / tray_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-335-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_put/1"
@@ -47,7 +57,12 @@
       "display_name": "厨房放置 3",
       "instruction": "pick the gray mug from the table and place it on the gray tray",
       "image": "images/kitchen_put_2.jpg",
+      "image_kind": "generated_render",
       "dimension": "kitchen",
+      "goal_raw": "(place mug_1 tray_1)",
+      "goal_summary": "放到「马克杯」→「托盘」（mug_1 / tray_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-336-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_put/2"
@@ -63,7 +78,12 @@
       "display_name": "厨房放置 4",
       "instruction": "pick the white bowl from the table and place it on the gray tray",
       "image": "images/kitchen_put_3.jpg",
+      "image_kind": "generated_render",
       "dimension": "kitchen",
+      "goal_raw": "(place bowl_1 tray_1)",
+      "goal_summary": "放到「碗」→「托盘」（bowl_1 / tray_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-337-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_put/3"
@@ -79,7 +99,12 @@
       "display_name": "厨房放置 5",
       "instruction": "pick the brown mug from the table and place it on the green tray",
       "image": "images/kitchen_put_4.jpg",
+      "image_kind": "generated_render",
       "dimension": "kitchen",
+      "goal_raw": "(place mug_1 tray_1)",
+      "goal_summary": "放到「马克杯」→「托盘」（mug_1 / tray_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-338-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_put/4"
@@ -95,7 +120,12 @@
       "display_name": "厨房放置 6",
       "instruction": "pick the orange bowl from the table and place it on the blue tray",
       "image": "images/kitchen_put_5.jpg",
+      "image_kind": "generated_render",
       "dimension": "kitchen",
+      "goal_raw": "(place bowl_1 tray_1)",
+      "goal_summary": "放到「碗」→「托盘」（bowl_1 / tray_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-339-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_put/5"
@@ -111,7 +141,12 @@
       "display_name": "厨房放置 7",
       "instruction": "pick the orange pitcher from the table and place it on the green tray",
       "image": "images/kitchen_put_6.jpg",
+      "image_kind": "generated_render",
       "dimension": "kitchen",
+      "goal_raw": "(place pitcher_1 tray_1)",
+      "goal_summary": "放到「水壶」→「托盘」（pitcher_1 / tray_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-340-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_put/6"
@@ -127,7 +162,12 @@
       "display_name": "厨房放置 8",
       "instruction": "pick the red mug from the table and place it on the blue tray",
       "image": "images/kitchen_put_7.jpg",
+      "image_kind": "generated_render",
       "dimension": "kitchen",
+      "goal_raw": "(place mug_1 tray_1)",
+      "goal_summary": "放到「马克杯」→「托盘」（mug_1 / tray_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-341-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_put/7"
@@ -143,7 +183,12 @@
       "display_name": "厨房放置 9",
       "instruction": "pick the green mug from the table and place it on the green tray",
       "image": "images/kitchen_put_8.jpg",
+      "image_kind": "generated_render",
       "dimension": "kitchen",
+      "goal_raw": "(place mug_1 tray_1)",
+      "goal_summary": "放到「马克杯」→「托盘」（mug_1 / tray_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-342-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_put/8"
@@ -159,7 +204,12 @@
       "display_name": "厨房放置 10",
       "instruction": "pick the gray mug from the table and place it on the blue tray",
       "image": "images/kitchen_put_9.jpg",
+      "image_kind": "generated_render",
       "dimension": "kitchen",
+      "goal_raw": "(place mug_1 tray_1)",
+      "goal_summary": "放到「马克杯」→「托盘」（mug_1 / tray_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-343-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_put/9"
@@ -175,7 +225,12 @@
       "display_name": "厨房放置 11",
       "instruction": "pick the orange pitcher from the table and place it on the green tray",
       "image": "images/kitchen_put_10.jpg",
+      "image_kind": "generated_render",
       "dimension": "kitchen",
+      "goal_raw": "(place pitcher_1 tray_1)",
+      "goal_summary": "放到「水壶」→「托盘」（pitcher_1 / tray_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-344-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_put/10"
@@ -191,7 +246,12 @@
       "display_name": "厨房放置 12",
       "instruction": "pick the purple bowl from the table and place it on the gray tray",
       "image": "images/kitchen_put_11.jpg",
+      "image_kind": "generated_render",
       "dimension": "kitchen",
+      "goal_raw": "(place bowl_1 tray_1)",
+      "goal_summary": "放到「碗」→「托盘」（bowl_1 / tray_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-345-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_put/11"
@@ -207,7 +267,12 @@
       "display_name": "厨房放置 13",
       "instruction": "pick the blue pitcher from the table and place it on the gray tray",
       "image": "images/kitchen_put_12.jpg",
+      "image_kind": "generated_render",
       "dimension": "kitchen",
+      "goal_raw": "(place pitcher_1 tray_1)",
+      "goal_summary": "放到「水壶」→「托盘」（pitcher_1 / tray_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-346-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_put/12"
@@ -223,7 +288,12 @@
       "display_name": "厨房放置 14",
       "instruction": "pick the purple bowl from the table and place it on the gray tray",
       "image": "images/kitchen_put_13.jpg",
+      "image_kind": "generated_render",
       "dimension": "kitchen",
+      "goal_raw": "(place bowl_1 tray_1)",
+      "goal_summary": "放到「碗」→「托盘」（bowl_1 / tray_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-347-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_put/13"
@@ -239,7 +309,12 @@
       "display_name": "厨房放置 15",
       "instruction": "pick the red bowl from the table and place it on the green tray",
       "image": "images/kitchen_put_14.jpg",
+      "image_kind": "generated_render",
       "dimension": "kitchen",
+      "goal_raw": "(place bowl_1 tray_1)",
+      "goal_summary": "放到「碗」→「托盘」（bowl_1 / tray_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-348-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_put/14"
@@ -255,7 +330,12 @@
       "display_name": "厨房放置 16",
       "instruction": "pick the white bowl from the table and place it on the green tray",
       "image": "images/kitchen_put_15.jpg",
+      "image_kind": "generated_render",
       "dimension": "kitchen",
+      "goal_raw": "(place bowl_1 tray_1)",
+      "goal_summary": "放到「碗」→「托盘」（bowl_1 / tray_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-349-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_put/15"
@@ -271,7 +351,12 @@
       "display_name": "厨房放置 17",
       "instruction": "pick the yellow pitcher from the table and place it on the gray tray",
       "image": "images/kitchen_put_16.jpg",
+      "image_kind": "generated_render",
       "dimension": "kitchen",
+      "goal_raw": "(place pitcher_1 tray_1)",
+      "goal_summary": "放到「水壶」→「托盘」（pitcher_1 / tray_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-350-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_put/16"
@@ -287,7 +372,12 @@
       "display_name": "厨房放置 18",
       "instruction": "pick the green pitcher from the table and place it on the green tray",
       "image": "images/kitchen_put_17.jpg",
+      "image_kind": "generated_render",
       "dimension": "kitchen",
+      "goal_raw": "(place pitcher_1 tray_1)",
+      "goal_summary": "放到「水壶」→「托盘」（pitcher_1 / tray_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-351-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_put/17"
@@ -303,7 +393,12 @@
       "display_name": "厨房放置 19",
       "instruction": "pick the brown pitcher from the table and place it on the green tray",
       "image": "images/kitchen_put_18.jpg",
+      "image_kind": "generated_render",
       "dimension": "kitchen",
+      "goal_raw": "(place pitcher_1 tray_1)",
+      "goal_summary": "放到「水壶」→「托盘」（pitcher_1 / tray_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-352-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_put/18"
@@ -319,7 +414,12 @@
       "display_name": "厨房放置 20",
       "instruction": "pick the brown bowl from the table and place it on the green tray",
       "image": "images/kitchen_put_19.jpg",
+      "image_kind": "generated_render",
       "dimension": "kitchen",
+      "goal_raw": "(place bowl_1 tray_1)",
+      "goal_summary": "放到「碗」→「托盘」（bowl_1 / tray_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-353-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_put/19"
@@ -335,7 +435,12 @@
       "display_name": "厨房堆叠 1",
       "instruction": "stack the purple block on top of the blue box without knocking them over",
       "image": "images/kitchen_stack_0.jpg",
+      "image_kind": "generated_render",
       "dimension": "kitchen",
+      "goal_raw": "(place block_1 box_1)",
+      "goal_summary": "放到「积木」→「盒子」（block_1 / box_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-354-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_stack/0"
@@ -351,7 +456,12 @@
       "display_name": "厨房堆叠 2",
       "instruction": "stack the red block on top of the orange box without knocking them over",
       "image": "images/kitchen_stack_1.jpg",
+      "image_kind": "generated_render",
       "dimension": "kitchen",
+      "goal_raw": "(place block_1 box_1)",
+      "goal_summary": "放到「积木」→「盒子」（block_1 / box_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-355-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_stack/1"
@@ -367,7 +477,12 @@
       "display_name": "厨房堆叠 3",
       "instruction": "stack the gray block on top of the white box without knocking them over",
       "image": "images/kitchen_stack_2.jpg",
+      "image_kind": "generated_render",
       "dimension": "kitchen",
+      "goal_raw": "(place block_1 box_1)",
+      "goal_summary": "放到「积木」→「盒子」（block_1 / box_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-356-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_stack/2"
@@ -383,7 +498,12 @@
       "display_name": "厨房堆叠 4",
       "instruction": "stack the gray box on top of the blue can without knocking them over",
       "image": "images/kitchen_stack_3.jpg",
+      "image_kind": "generated_render",
       "dimension": "kitchen",
+      "goal_raw": "(place box_1 can_1)",
+      "goal_summary": "放到「盒子」→「罐头」（box_1 / can_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-357-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_stack/3"
@@ -399,7 +519,12 @@
       "display_name": "厨房堆叠 5",
       "instruction": "stack the blue can on top of the purple box without knocking them over",
       "image": "images/kitchen_stack_4.jpg",
+      "image_kind": "generated_render",
       "dimension": "kitchen",
+      "goal_raw": "(place can_1 box_1)",
+      "goal_summary": "放到「罐头」→「盒子」（can_1 / box_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-358-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_stack/4"
@@ -415,7 +540,12 @@
       "display_name": "厨房堆叠 6",
       "instruction": "stack the green box on top of the white can without knocking them over",
       "image": "images/kitchen_stack_5.jpg",
+      "image_kind": "generated_render",
       "dimension": "kitchen",
+      "goal_raw": "(place box_1 can_1)",
+      "goal_summary": "放到「盒子」→「罐头」（box_1 / can_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-359-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_stack/5"
@@ -431,7 +561,12 @@
       "display_name": "厨房堆叠 7",
       "instruction": "stack the yellow box on top of the yellow can without knocking them over",
       "image": "images/kitchen_stack_6.jpg",
+      "image_kind": "generated_render",
       "dimension": "kitchen",
+      "goal_raw": "(place box_1 can_1)",
+      "goal_summary": "放到「盒子」→「罐头」（box_1 / can_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-360-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_stack/6"
@@ -447,7 +582,12 @@
       "display_name": "厨房堆叠 8",
       "instruction": "stack the white block on top of the white can without knocking them over",
       "image": "images/kitchen_stack_7.jpg",
+      "image_kind": "generated_render",
       "dimension": "kitchen",
+      "goal_raw": "(place block_1 can_1)",
+      "goal_summary": "放到「积木」→「罐头」（block_1 / can_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-361-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_stack/7"
@@ -463,7 +603,12 @@
       "display_name": "厨房堆叠 9",
       "instruction": "stack the yellow can on top of the brown box without knocking them over",
       "image": "images/kitchen_stack_8.jpg",
+      "image_kind": "generated_render",
       "dimension": "kitchen",
+      "goal_raw": "(place can_1 box_1)",
+      "goal_summary": "放到「罐头」→「盒子」（can_1 / box_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-362-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_stack/8"
@@ -479,7 +624,12 @@
       "display_name": "厨房堆叠 10",
       "instruction": "stack the brown box on top of the red block without knocking them over",
       "image": "images/kitchen_stack_9.jpg",
+      "image_kind": "generated_render",
       "dimension": "kitchen",
+      "goal_raw": "(place box_1 block_1)",
+      "goal_summary": "放到「盒子」→「积木」（box_1 / block_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-363-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_stack/9"
@@ -495,7 +645,12 @@
       "display_name": "厨房堆叠 11",
       "instruction": "stack the blue can on top of the green box without knocking them over",
       "image": "images/kitchen_stack_10.jpg",
+      "image_kind": "generated_render",
       "dimension": "kitchen",
+      "goal_raw": "(place can_1 box_1)",
+      "goal_summary": "放到「罐头」→「盒子」（can_1 / box_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-364-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_stack/10"
@@ -511,7 +666,12 @@
       "display_name": "厨房堆叠 12",
       "instruction": "stack the gray block on top of the brown can without knocking them over",
       "image": "images/kitchen_stack_11.jpg",
+      "image_kind": "generated_render",
       "dimension": "kitchen",
+      "goal_raw": "(place block_1 can_1)",
+      "goal_summary": "放到「积木」→「罐头」（block_1 / can_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-365-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_stack/11"
@@ -527,7 +687,12 @@
       "display_name": "厨房堆叠 13",
       "instruction": "stack the brown box on top of the orange can without knocking them over",
       "image": "images/kitchen_stack_12.jpg",
+      "image_kind": "generated_render",
       "dimension": "kitchen",
+      "goal_raw": "(place box_1 can_1)",
+      "goal_summary": "放到「盒子」→「罐头」（box_1 / can_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-366-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_stack/12"
@@ -543,7 +708,12 @@
       "display_name": "厨房堆叠 14",
       "instruction": "stack the green can on top of the green box without knocking them over",
       "image": "images/kitchen_stack_13.jpg",
+      "image_kind": "generated_render",
       "dimension": "kitchen",
+      "goal_raw": "(place can_1 box_1)",
+      "goal_summary": "放到「罐头」→「盒子」（can_1 / box_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-367-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_stack/13"
@@ -559,7 +729,12 @@
       "display_name": "厨房堆叠 15",
       "instruction": "stack the orange block on top of the blue box without knocking them over",
       "image": "images/kitchen_stack_14.jpg",
+      "image_kind": "generated_render",
       "dimension": "kitchen",
+      "goal_raw": "(place block_1 box_1)",
+      "goal_summary": "放到「积木」→「盒子」（block_1 / box_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-368-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_stack/14"
@@ -575,7 +750,12 @@
       "display_name": "厨房堆叠 16",
       "instruction": "stack the orange box on top of the yellow block without knocking them over",
       "image": "images/kitchen_stack_15.jpg",
+      "image_kind": "generated_render",
       "dimension": "kitchen",
+      "goal_raw": "(place box_1 block_1)",
+      "goal_summary": "放到「盒子」→「积木」（box_1 / block_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-369-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_stack/15"
@@ -591,7 +771,12 @@
       "display_name": "厨房堆叠 17",
       "instruction": "stack the red block on top of the green box without knocking them over",
       "image": "images/kitchen_stack_16.jpg",
+      "image_kind": "generated_render",
       "dimension": "kitchen",
+      "goal_raw": "(place block_1 box_1)",
+      "goal_summary": "放到「积木」→「盒子」（block_1 / box_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-370-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_stack/16"
@@ -607,7 +792,12 @@
       "display_name": "厨房堆叠 18",
       "instruction": "stack the green can on top of the red box without knocking them over",
       "image": "images/kitchen_stack_17.jpg",
+      "image_kind": "generated_render",
       "dimension": "kitchen",
+      "goal_raw": "(place can_1 box_1)",
+      "goal_summary": "放到「罐头」→「盒子」（can_1 / box_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-371-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_stack/17"
@@ -623,7 +813,12 @@
       "display_name": "厨房堆叠 19",
       "instruction": "stack the brown can on top of the white box without knocking them over",
       "image": "images/kitchen_stack_18.jpg",
+      "image_kind": "generated_render",
       "dimension": "kitchen",
+      "goal_raw": "(place can_1 box_1)",
+      "goal_summary": "放到「罐头」→「盒子」（can_1 / box_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-372-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_stack/18"
@@ -639,7 +834,12 @@
       "display_name": "厨房堆叠 20",
       "instruction": "stack the gray box on top of the white can without knocking them over",
       "image": "images/kitchen_stack_19.jpg",
+      "image_kind": "generated_render",
       "dimension": "kitchen",
+      "goal_raw": "(place box_1 can_1)",
+      "goal_summary": "放到「盒子」→「罐头」（box_1 / can_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-373-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_stack/19"
@@ -655,7 +855,12 @@
       "display_name": "食品储藏分类 1",
       "instruction": "sort the pantry: put the orange cans into the left green bin and the yellow bottles into the right gray bin",
       "image": "images/pantry_sort_0.jpg",
+      "image_kind": "generated_render",
       "dimension": "pantry",
+      "goal_raw": "(in can_1 bin_1) (in bottle_1 bin_2)",
+      "goal_summary": "放进「罐头」→「收纳箱」（can_1 / bin_1）；放进「瓶子」→「收纳箱」（bottle_1 / bin_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-374-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/pantry_sort/0"
@@ -671,7 +876,12 @@
       "display_name": "食品储藏分类 2",
       "instruction": "sort the pantry: put the blue cans into the left gray bin and the yellow bottles into the right blue bin",
       "image": "images/pantry_sort_1.jpg",
+      "image_kind": "generated_render",
       "dimension": "pantry",
+      "goal_raw": "(in can_1 bin_1) (in bottle_1 bin_2)",
+      "goal_summary": "放进「罐头」→「收纳箱」（can_1 / bin_1）；放进「瓶子」→「收纳箱」（bottle_1 / bin_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-375-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/pantry_sort/1"
@@ -687,7 +897,12 @@
       "display_name": "食品储藏分类 3",
       "instruction": "sort the pantry: put the red cans into the left green bin and the gray bottles into the right gray bin",
       "image": "images/pantry_sort_2.jpg",
+      "image_kind": "generated_render",
       "dimension": "pantry",
+      "goal_raw": "(in can_1 bin_1) (in bottle_1 bin_2)",
+      "goal_summary": "放进「罐头」→「收纳箱」（can_1 / bin_1）；放进「瓶子」→「收纳箱」（bottle_1 / bin_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-376-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/pantry_sort/2"
@@ -703,7 +918,12 @@
       "display_name": "食品储藏分类 4",
       "instruction": "sort the pantry: put the green cans into the left gray bin and the yellow bottles into the right blue bin",
       "image": "images/pantry_sort_3.jpg",
+      "image_kind": "generated_render",
       "dimension": "pantry",
+      "goal_raw": "(in can_1 bin_1) (in bottle_1 bin_2)",
+      "goal_summary": "放进「罐头」→「收纳箱」（can_1 / bin_1）；放进「瓶子」→「收纳箱」（bottle_1 / bin_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-377-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/pantry_sort/3"
@@ -719,7 +939,12 @@
       "display_name": "食品储藏分类 5",
       "instruction": "sort the pantry: put the brown cans into the left green bin and the green bottles into the right gray bin",
       "image": "images/pantry_sort_4.jpg",
+      "image_kind": "generated_render",
       "dimension": "pantry",
+      "goal_raw": "(in can_1 bin_1) (in bottle_1 bin_2)",
+      "goal_summary": "放进「罐头」→「收纳箱」（can_1 / bin_1）；放进「瓶子」→「收纳箱」（bottle_1 / bin_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-378-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/pantry_sort/4"
@@ -735,7 +960,12 @@
       "display_name": "食品储藏分类 6",
       "instruction": "sort the pantry: put the yellow cans into the left green bin and the gray bottles into the right gray bin",
       "image": "images/pantry_sort_5.jpg",
+      "image_kind": "generated_render",
       "dimension": "pantry",
+      "goal_raw": "(in can_1 bin_1) (in bottle_1 bin_2)",
+      "goal_summary": "放进「罐头」→「收纳箱」（can_1 / bin_1）；放进「瓶子」→「收纳箱」（bottle_1 / bin_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-379-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/pantry_sort/5"
@@ -751,7 +981,12 @@
       "display_name": "食品储藏分类 7",
       "instruction": "sort the pantry: put the yellow cans into the left gray bin and the green bottles into the right blue bin",
       "image": "images/pantry_sort_6.jpg",
+      "image_kind": "generated_render",
       "dimension": "pantry",
+      "goal_raw": "(in can_1 bin_1) (in bottle_1 bin_2)",
+      "goal_summary": "放进「罐头」→「收纳箱」（can_1 / bin_1）；放进「瓶子」→「收纳箱」（bottle_1 / bin_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-380-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/pantry_sort/6"
@@ -767,7 +1002,12 @@
       "display_name": "食品储藏分类 8",
       "instruction": "sort the pantry: put the purple cans into the left green bin and the orange bottles into the right gray bin",
       "image": "images/pantry_sort_7.jpg",
+      "image_kind": "generated_render",
       "dimension": "pantry",
+      "goal_raw": "(in can_1 bin_1) (in bottle_1 bin_2)",
+      "goal_summary": "放进「罐头」→「收纳箱」（can_1 / bin_1）；放进「瓶子」→「收纳箱」（bottle_1 / bin_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-381-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/pantry_sort/7"
@@ -783,7 +1023,12 @@
       "display_name": "食品储藏分类 9",
       "instruction": "sort the pantry: put the white cans into the left green bin and the yellow bottles into the right gray bin",
       "image": "images/pantry_sort_8.jpg",
+      "image_kind": "generated_render",
       "dimension": "pantry",
+      "goal_raw": "(in can_1 bin_1) (in bottle_1 bin_2)",
+      "goal_summary": "放进「罐头」→「收纳箱」（can_1 / bin_1）；放进「瓶子」→「收纳箱」（bottle_1 / bin_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-382-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/pantry_sort/8"
@@ -799,7 +1044,12 @@
       "display_name": "食品储藏分类 10",
       "instruction": "sort the pantry: put the orange cans into the left gray bin and the yellow bottles into the right blue bin",
       "image": "images/pantry_sort_9.jpg",
+      "image_kind": "generated_render",
       "dimension": "pantry",
+      "goal_raw": "(in can_1 bin_1) (in bottle_1 bin_2)",
+      "goal_summary": "放进「罐头」→「收纳箱」（can_1 / bin_1）；放进「瓶子」→「收纳箱」（bottle_1 / bin_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-383-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/pantry_sort/9"
@@ -815,7 +1065,12 @@
       "display_name": "食品储藏分类 11",
       "instruction": "sort the pantry: put the green cans into the left green bin and the purple bottles into the right blue bin",
       "image": "images/pantry_sort_10.jpg",
+      "image_kind": "generated_render",
       "dimension": "pantry",
+      "goal_raw": "(in can_1 bin_1) (in bottle_1 bin_2)",
+      "goal_summary": "放进「罐头」→「收纳箱」（can_1 / bin_1）；放进「瓶子」→「收纳箱」（bottle_1 / bin_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-384-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/pantry_sort/10"
@@ -831,7 +1086,12 @@
       "display_name": "食品储藏分类 12",
       "instruction": "sort the pantry: put the yellow cans into the left blue bin and the gray bottles into the right gray bin",
       "image": "images/pantry_sort_11.jpg",
+      "image_kind": "generated_render",
       "dimension": "pantry",
+      "goal_raw": "(in can_1 bin_1) (in bottle_1 bin_2)",
+      "goal_summary": "放进「罐头」→「收纳箱」（can_1 / bin_1）；放进「瓶子」→「收纳箱」（bottle_1 / bin_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-385-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/pantry_sort/11"
@@ -847,7 +1107,12 @@
       "display_name": "食品储藏分类 13",
       "instruction": "sort the pantry: put the blue cans into the left gray bin and the orange bottles into the right green bin",
       "image": "images/pantry_sort_12.jpg",
+      "image_kind": "generated_render",
       "dimension": "pantry",
+      "goal_raw": "(in can_1 bin_1) (in bottle_1 bin_2)",
+      "goal_summary": "放进「罐头」→「收纳箱」（can_1 / bin_1）；放进「瓶子」→「收纳箱」（bottle_1 / bin_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-386-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/pantry_sort/12"
@@ -863,7 +1128,12 @@
       "display_name": "食品储藏分类 14",
       "instruction": "sort the pantry: put the blue cans into the left blue bin and the purple bottles into the right green bin",
       "image": "images/pantry_sort_13.jpg",
+      "image_kind": "generated_render",
       "dimension": "pantry",
+      "goal_raw": "(in can_1 bin_1) (in bottle_1 bin_2)",
+      "goal_summary": "放进「罐头」→「收纳箱」（can_1 / bin_1）；放进「瓶子」→「收纳箱」（bottle_1 / bin_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-387-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/pantry_sort/13"
@@ -879,7 +1149,12 @@
       "display_name": "食品储藏分类 15",
       "instruction": "sort the pantry: put the gray cans into the left green bin and the red bottles into the right gray bin",
       "image": "images/pantry_sort_14.jpg",
+      "image_kind": "generated_render",
       "dimension": "pantry",
+      "goal_raw": "(in can_1 bin_1) (in bottle_1 bin_2)",
+      "goal_summary": "放进「罐头」→「收纳箱」（can_1 / bin_1）；放进「瓶子」→「收纳箱」（bottle_1 / bin_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-388-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/pantry_sort/14"
@@ -895,7 +1170,12 @@
       "display_name": "食品储藏分类 16",
       "instruction": "sort the pantry: put the blue cans into the left green bin and the white bottles into the right blue bin",
       "image": "images/pantry_sort_15.jpg",
+      "image_kind": "generated_render",
       "dimension": "pantry",
+      "goal_raw": "(in can_1 bin_1) (in bottle_1 bin_2)",
+      "goal_summary": "放进「罐头」→「收纳箱」（can_1 / bin_1）；放进「瓶子」→「收纳箱」（bottle_1 / bin_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-389-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/pantry_sort/15"
@@ -911,7 +1191,12 @@
       "display_name": "食品储藏分类 17",
       "instruction": "sort the pantry: put the green cans into the left gray bin and the gray bottles into the right green bin",
       "image": "images/pantry_sort_16.jpg",
+      "image_kind": "generated_render",
       "dimension": "pantry",
+      "goal_raw": "(in can_1 bin_1) (in bottle_1 bin_2)",
+      "goal_summary": "放进「罐头」→「收纳箱」（can_1 / bin_1）；放进「瓶子」→「收纳箱」（bottle_1 / bin_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-390-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/pantry_sort/16"
@@ -927,7 +1212,12 @@
       "display_name": "食品储藏分类 18",
       "instruction": "sort the pantry: put the blue cans into the left gray bin and the brown bottles into the right green bin",
       "image": "images/pantry_sort_17.jpg",
+      "image_kind": "generated_render",
       "dimension": "pantry",
+      "goal_raw": "(in can_1 bin_1) (in bottle_1 bin_2)",
+      "goal_summary": "放进「罐头」→「收纳箱」（can_1 / bin_1）；放进「瓶子」→「收纳箱」（bottle_1 / bin_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-391-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/pantry_sort/17"
@@ -943,7 +1233,12 @@
       "display_name": "食品储藏分类 19",
       "instruction": "sort the pantry: put the yellow cans into the left green bin and the gray bottles into the right gray bin",
       "image": "images/pantry_sort_18.jpg",
+      "image_kind": "generated_render",
       "dimension": "pantry",
+      "goal_raw": "(in can_1 bin_1) (in bottle_1 bin_2)",
+      "goal_summary": "放进「罐头」→「收纳箱」（can_1 / bin_1）；放进「瓶子」→「收纳箱」（bottle_1 / bin_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-392-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/pantry_sort/18"
@@ -959,7 +1254,12 @@
       "display_name": "食品储藏分类 20",
       "instruction": "sort the pantry: put the red cans into the left blue bin and the yellow bottles into the right gray bin",
       "image": "images/pantry_sort_19.jpg",
+      "image_kind": "generated_render",
       "dimension": "pantry",
+      "goal_raw": "(in can_1 bin_1) (in bottle_1 bin_2)",
+      "goal_summary": "放进「罐头」→「收纳箱」（can_1 / bin_1）；放进「瓶子」→「收纳箱」（bottle_1 / bin_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-393-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/pantry_sort/19"
@@ -975,7 +1275,12 @@
       "display_name": "餐厅布置 1",
       "instruction": "set the dining table: place the purple bowl on the left gray plate and the green mug on the right green plate",
       "image": "images/dining_set_0.jpg",
+      "image_kind": "generated_render",
       "dimension": "dining",
+      "goal_raw": "(place bowl_1 tray_1) (place mug_1 tray_2)",
+      "goal_summary": "放到「碗」→「托盘」（bowl_1 / tray_1）；放到「马克杯」→「托盘」（mug_1 / tray_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-394-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/dining_set/0"
@@ -991,7 +1296,12 @@
       "display_name": "餐厅布置 2",
       "instruction": "set the dining table: place the orange bowl on the left gray plate and the white mug on the right blue plate",
       "image": "images/dining_set_1.jpg",
+      "image_kind": "generated_render",
       "dimension": "dining",
+      "goal_raw": "(place bowl_1 tray_1) (place mug_1 tray_2)",
+      "goal_summary": "放到「碗」→「托盘」（bowl_1 / tray_1）；放到「马克杯」→「托盘」（mug_1 / tray_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-395-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/dining_set/1"
@@ -1007,7 +1317,12 @@
       "display_name": "餐厅布置 3",
       "instruction": "set the dining table: place the white bowl on the left gray plate and the brown mug on the right green plate",
       "image": "images/dining_set_2.jpg",
+      "image_kind": "generated_render",
       "dimension": "dining",
+      "goal_raw": "(place bowl_1 tray_1) (place mug_1 tray_2)",
+      "goal_summary": "放到「碗」→「托盘」（bowl_1 / tray_1）；放到「马克杯」→「托盘」（mug_1 / tray_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-396-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/dining_set/2"
@@ -1023,7 +1338,12 @@
       "display_name": "餐厅布置 4",
       "instruction": "set the dining table: place the brown bowl on the left gray plate and the yellow mug on the right green plate",
       "image": "images/dining_set_3.jpg",
+      "image_kind": "generated_render",
       "dimension": "dining",
+      "goal_raw": "(place bowl_1 tray_1) (place mug_1 tray_2)",
+      "goal_summary": "放到「碗」→「托盘」（bowl_1 / tray_1）；放到「马克杯」→「托盘」（mug_1 / tray_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-397-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/dining_set/3"
@@ -1039,7 +1359,12 @@
       "display_name": "餐厅布置 5",
       "instruction": "set the dining table: place the yellow bowl on the left blue plate and the blue mug on the right gray plate",
       "image": "images/dining_set_4.jpg",
+      "image_kind": "generated_render",
       "dimension": "dining",
+      "goal_raw": "(place bowl_1 tray_1) (place mug_1 tray_2)",
+      "goal_summary": "放到「碗」→「托盘」（bowl_1 / tray_1）；放到「马克杯」→「托盘」（mug_1 / tray_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-398-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/dining_set/4"
@@ -1055,7 +1380,12 @@
       "display_name": "餐厅布置 6",
       "instruction": "set the dining table: place the orange bowl on the left gray plate and the brown mug on the right blue plate",
       "image": "images/dining_set_5.jpg",
+      "image_kind": "generated_render",
       "dimension": "dining",
+      "goal_raw": "(place bowl_1 tray_1) (place mug_1 tray_2)",
+      "goal_summary": "放到「碗」→「托盘」（bowl_1 / tray_1）；放到「马克杯」→「托盘」（mug_1 / tray_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-399-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/dining_set/5"
@@ -1071,7 +1401,12 @@
       "display_name": "餐厅布置 7",
       "instruction": "set the dining table: place the orange bowl on the left green plate and the yellow mug on the right gray plate",
       "image": "images/dining_set_6.jpg",
+      "image_kind": "generated_render",
       "dimension": "dining",
+      "goal_raw": "(place bowl_1 tray_1) (place mug_1 tray_2)",
+      "goal_summary": "放到「碗」→「托盘」（bowl_1 / tray_1）；放到「马克杯」→「托盘」（mug_1 / tray_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-400-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/dining_set/6"
@@ -1087,7 +1422,12 @@
       "display_name": "餐厅布置 8",
       "instruction": "set the dining table: place the white bowl on the left green plate and the purple mug on the right gray plate",
       "image": "images/dining_set_7.jpg",
+      "image_kind": "generated_render",
       "dimension": "dining",
+      "goal_raw": "(place bowl_1 tray_1) (place mug_1 tray_2)",
+      "goal_summary": "放到「碗」→「托盘」（bowl_1 / tray_1）；放到「马克杯」→「托盘」（mug_1 / tray_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-401-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/dining_set/7"
@@ -1103,7 +1443,12 @@
       "display_name": "餐厅布置 9",
       "instruction": "set the dining table: place the orange bowl on the left gray plate and the purple mug on the right blue plate",
       "image": "images/dining_set_8.jpg",
+      "image_kind": "generated_render",
       "dimension": "dining",
+      "goal_raw": "(place bowl_1 tray_1) (place mug_1 tray_2)",
+      "goal_summary": "放到「碗」→「托盘」（bowl_1 / tray_1）；放到「马克杯」→「托盘」（mug_1 / tray_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-402-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/dining_set/8"
@@ -1119,7 +1464,12 @@
       "display_name": "餐厅布置 10",
       "instruction": "set the dining table: place the red bowl on the left blue plate and the green mug on the right gray plate",
       "image": "images/dining_set_9.jpg",
+      "image_kind": "generated_render",
       "dimension": "dining",
+      "goal_raw": "(place bowl_1 tray_1) (place mug_1 tray_2)",
+      "goal_summary": "放到「碗」→「托盘」（bowl_1 / tray_1）；放到「马克杯」→「托盘」（mug_1 / tray_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-403-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/dining_set/9"
@@ -1135,7 +1485,12 @@
       "display_name": "餐厅布置 11",
       "instruction": "set the dining table: place the yellow bowl on the left gray plate and the white mug on the right green plate",
       "image": "images/dining_set_10.jpg",
+      "image_kind": "generated_render",
       "dimension": "dining",
+      "goal_raw": "(place bowl_1 tray_1) (place mug_1 tray_2)",
+      "goal_summary": "放到「碗」→「托盘」（bowl_1 / tray_1）；放到「马克杯」→「托盘」（mug_1 / tray_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-404-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/dining_set/10"
@@ -1151,7 +1506,12 @@
       "display_name": "餐厅布置 12",
       "instruction": "set the dining table: place the orange bowl on the left gray plate and the white mug on the right green plate",
       "image": "images/dining_set_11.jpg",
+      "image_kind": "generated_render",
       "dimension": "dining",
+      "goal_raw": "(place bowl_1 tray_1) (place mug_1 tray_2)",
+      "goal_summary": "放到「碗」→「托盘」（bowl_1 / tray_1）；放到「马克杯」→「托盘」（mug_1 / tray_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-405-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/dining_set/11"
@@ -1167,7 +1527,12 @@
       "display_name": "餐厅布置 13",
       "instruction": "set the dining table: place the red bowl on the left blue plate and the purple mug on the right green plate",
       "image": "images/dining_set_12.jpg",
+      "image_kind": "generated_render",
       "dimension": "dining",
+      "goal_raw": "(place bowl_1 tray_1) (place mug_1 tray_2)",
+      "goal_summary": "放到「碗」→「托盘」（bowl_1 / tray_1）；放到「马克杯」→「托盘」（mug_1 / tray_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-406-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/dining_set/12"
@@ -1183,7 +1548,12 @@
       "display_name": "餐厅布置 14",
       "instruction": "set the dining table: place the white bowl on the left blue plate and the brown mug on the right gray plate",
       "image": "images/dining_set_13.jpg",
+      "image_kind": "generated_render",
       "dimension": "dining",
+      "goal_raw": "(place bowl_1 tray_1) (place mug_1 tray_2)",
+      "goal_summary": "放到「碗」→「托盘」（bowl_1 / tray_1）；放到「马克杯」→「托盘」（mug_1 / tray_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-407-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/dining_set/13"
@@ -1199,7 +1569,12 @@
       "display_name": "餐厅布置 15",
       "instruction": "set the dining table: place the brown bowl on the left gray plate and the white mug on the right blue plate",
       "image": "images/dining_set_14.jpg",
+      "image_kind": "generated_render",
       "dimension": "dining",
+      "goal_raw": "(place bowl_1 tray_1) (place mug_1 tray_2)",
+      "goal_summary": "放到「碗」→「托盘」（bowl_1 / tray_1）；放到「马克杯」→「托盘」（mug_1 / tray_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-408-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/dining_set/14"
@@ -1215,7 +1590,12 @@
       "display_name": "餐厅布置 16",
       "instruction": "set the dining table: place the blue bowl on the left blue plate and the red mug on the right green plate",
       "image": "images/dining_set_15.jpg",
+      "image_kind": "generated_render",
       "dimension": "dining",
+      "goal_raw": "(place bowl_1 tray_1) (place mug_1 tray_2)",
+      "goal_summary": "放到「碗」→「托盘」（bowl_1 / tray_1）；放到「马克杯」→「托盘」（mug_1 / tray_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-409-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/dining_set/15"
@@ -1231,7 +1611,12 @@
       "display_name": "餐厅布置 17",
       "instruction": "set the dining table: place the purple bowl on the left green plate and the orange mug on the right gray plate",
       "image": "images/dining_set_16.jpg",
+      "image_kind": "generated_render",
       "dimension": "dining",
+      "goal_raw": "(place bowl_1 tray_1) (place mug_1 tray_2)",
+      "goal_summary": "放到「碗」→「托盘」（bowl_1 / tray_1）；放到「马克杯」→「托盘」（mug_1 / tray_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-410-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/dining_set/16"
@@ -1247,7 +1632,12 @@
       "display_name": "餐厅布置 18",
       "instruction": "set the dining table: place the brown bowl on the left gray plate and the yellow mug on the right blue plate",
       "image": "images/dining_set_17.jpg",
+      "image_kind": "generated_render",
       "dimension": "dining",
+      "goal_raw": "(place bowl_1 tray_1) (place mug_1 tray_2)",
+      "goal_summary": "放到「碗」→「托盘」（bowl_1 / tray_1）；放到「马克杯」→「托盘」（mug_1 / tray_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-411-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/dining_set/17"
@@ -1263,7 +1653,12 @@
       "display_name": "餐厅布置 19",
       "instruction": "set the dining table: place the green bowl on the left gray plate and the red mug on the right blue plate",
       "image": "images/dining_set_18.jpg",
+      "image_kind": "generated_render",
       "dimension": "dining",
+      "goal_raw": "(place bowl_1 tray_1) (place mug_1 tray_2)",
+      "goal_summary": "放到「碗」→「托盘」（bowl_1 / tray_1）；放到「马克杯」→「托盘」（mug_1 / tray_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-412-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/dining_set/18"
@@ -1279,7 +1674,12 @@
       "display_name": "餐厅布置 20",
       "instruction": "set the dining table: place the red bowl on the left blue plate and the red mug on the right green plate",
       "image": "images/dining_set_19.jpg",
+      "image_kind": "generated_render",
       "dimension": "dining",
+      "goal_raw": "(place bowl_1 tray_1) (place mug_1 tray_2)",
+      "goal_summary": "放到「碗」→「托盘」（bowl_1 / tray_1）；放到「马克杯」→「托盘」（mug_1 / tray_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-413-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/dining_set/19"
@@ -1295,7 +1695,12 @@
       "display_name": "客厅整理 1",
       "instruction": "tidy the living room: collect the marker and the block into the left green bin, and the can and bottle into the right gray bin",
       "image": "images/livingroom_tidy_0.jpg",
+      "image_kind": "generated_render",
       "dimension": "living",
+      "goal_raw": "(in marker_1 bin_1) (in can_1 bin_2)",
+      "goal_summary": "放进「马克笔」→「收纳箱」（marker_1 / bin_1）；放进「罐头」→「收纳箱」（can_1 / bin_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-414-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/livingroom_tidy/0"
@@ -1311,7 +1716,12 @@
       "display_name": "客厅整理 2",
       "instruction": "tidy the living room: collect the block and the marker into the left green bin, and the bottle and can into the right gray bin",
       "image": "images/livingroom_tidy_1.jpg",
+      "image_kind": "generated_render",
       "dimension": "living",
+      "goal_raw": "(in block_1 bin_1) (in bottle_1 bin_2)",
+      "goal_summary": "放进「积木」→「收纳箱」（block_1 / bin_1）；放进「瓶子」→「收纳箱」（bottle_1 / bin_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-415-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/livingroom_tidy/1"
@@ -1327,7 +1737,12 @@
       "display_name": "客厅整理 3",
       "instruction": "tidy the living room: collect the block and the marker into the left green bin, and the bottle and can into the right blue bin",
       "image": "images/livingroom_tidy_2.jpg",
+      "image_kind": "generated_render",
       "dimension": "living",
+      "goal_raw": "(in block_1 bin_1) (in bottle_1 bin_2)",
+      "goal_summary": "放进「积木」→「收纳箱」（block_1 / bin_1）；放进「瓶子」→「收纳箱」（bottle_1 / bin_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-416-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/livingroom_tidy/2"
@@ -1343,7 +1758,12 @@
       "display_name": "客厅整理 4",
       "instruction": "tidy the living room: collect the marker and the block into the left gray bin, and the bottle and can into the right blue bin",
       "image": "images/livingroom_tidy_3.jpg",
+      "image_kind": "generated_render",
       "dimension": "living",
+      "goal_raw": "(in marker_1 bin_1) (in bottle_1 bin_2)",
+      "goal_summary": "放进「马克笔」→「收纳箱」（marker_1 / bin_1）；放进「瓶子」→「收纳箱」（bottle_1 / bin_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-417-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/livingroom_tidy/3"
@@ -1359,7 +1779,12 @@
       "display_name": "客厅整理 5",
       "instruction": "tidy the living room: collect the block and the fruit into the left gray bin, and the can and bottle into the right blue bin",
       "image": "images/livingroom_tidy_4.jpg",
+      "image_kind": "generated_render",
       "dimension": "living",
+      "goal_raw": "(in block_1 bin_1) (in can_1 bin_2)",
+      "goal_summary": "放进「积木」→「收纳箱」（block_1 / bin_1）；放进「罐头」→「收纳箱」（can_1 / bin_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-418-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/livingroom_tidy/4"
@@ -1375,7 +1800,12 @@
       "display_name": "客厅整理 6",
       "instruction": "tidy the living room: collect the marker and the fruit into the left green bin, and the can and bottle into the right blue bin",
       "image": "images/livingroom_tidy_5.jpg",
+      "image_kind": "generated_render",
       "dimension": "living",
+      "goal_raw": "(in marker_1 bin_1) (in can_1 bin_2)",
+      "goal_summary": "放进「马克笔」→「收纳箱」（marker_1 / bin_1）；放进「罐头」→「收纳箱」（can_1 / bin_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-419-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/livingroom_tidy/5"
@@ -1391,7 +1821,12 @@
       "display_name": "客厅整理 7",
       "instruction": "tidy the living room: collect the block and the fruit into the left green bin, and the bottle and can into the right blue bin",
       "image": "images/livingroom_tidy_6.jpg",
+      "image_kind": "generated_render",
       "dimension": "living",
+      "goal_raw": "(in block_1 bin_1) (in bottle_1 bin_2)",
+      "goal_summary": "放进「积木」→「收纳箱」（block_1 / bin_1）；放进「瓶子」→「收纳箱」（bottle_1 / bin_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-420-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/livingroom_tidy/6"
@@ -1407,7 +1842,12 @@
       "display_name": "客厅整理 8",
       "instruction": "tidy the living room: collect the fruit and the block into the left gray bin, and the bottle and can into the right blue bin",
       "image": "images/livingroom_tidy_7.jpg",
+      "image_kind": "generated_render",
       "dimension": "living",
+      "goal_raw": "(in fruit_1 bin_1) (in bottle_1 bin_2)",
+      "goal_summary": "放进「香蕉」→「收纳箱」（fruit_1 / bin_1）；放进「瓶子」→「收纳箱」（bottle_1 / bin_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-421-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/livingroom_tidy/7"
@@ -1423,7 +1863,12 @@
       "display_name": "客厅整理 9",
       "instruction": "tidy the living room: collect the block and the fruit into the left blue bin, and the bottle and can into the right green bin",
       "image": "images/livingroom_tidy_8.jpg",
+      "image_kind": "generated_render",
       "dimension": "living",
+      "goal_raw": "(in block_1 bin_1) (in bottle_1 bin_2)",
+      "goal_summary": "放进「积木」→「收纳箱」（block_1 / bin_1）；放进「瓶子」→「收纳箱」（bottle_1 / bin_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-422-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/livingroom_tidy/8"
@@ -1439,7 +1884,12 @@
       "display_name": "客厅整理 10",
       "instruction": "tidy the living room: collect the block and the marker into the left blue bin, and the can and bottle into the right green bin",
       "image": "images/livingroom_tidy_9.jpg",
+      "image_kind": "generated_render",
       "dimension": "living",
+      "goal_raw": "(in block_1 bin_1) (in can_1 bin_2)",
+      "goal_summary": "放进「积木」→「收纳箱」（block_1 / bin_1）；放进「罐头」→「收纳箱」（can_1 / bin_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-423-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/livingroom_tidy/9"
@@ -1455,7 +1905,12 @@
       "display_name": "客厅整理 11",
       "instruction": "tidy the living room: collect the marker and the block into the left gray bin, and the can and bottle into the right green bin",
       "image": "images/livingroom_tidy_10.jpg",
+      "image_kind": "generated_render",
       "dimension": "living",
+      "goal_raw": "(in marker_1 bin_1) (in can_1 bin_2)",
+      "goal_summary": "放进「马克笔」→「收纳箱」（marker_1 / bin_1）；放进「罐头」→「收纳箱」（can_1 / bin_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-424-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/livingroom_tidy/10"
@@ -1471,7 +1926,12 @@
       "display_name": "客厅整理 12",
       "instruction": "tidy the living room: collect the fruit and the marker into the left gray bin, and the can and bottle into the right green bin",
       "image": "images/livingroom_tidy_11.jpg",
+      "image_kind": "generated_render",
       "dimension": "living",
+      "goal_raw": "(in fruit_1 bin_1) (in can_1 bin_2)",
+      "goal_summary": "放进「香蕉」→「收纳箱」（fruit_1 / bin_1）；放进「罐头」→「收纳箱」（can_1 / bin_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-425-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/livingroom_tidy/11"
@@ -1487,7 +1947,12 @@
       "display_name": "客厅整理 13",
       "instruction": "tidy the living room: collect the block and the marker into the left blue bin, and the can and bottle into the right gray bin",
       "image": "images/livingroom_tidy_12.jpg",
+      "image_kind": "generated_render",
       "dimension": "living",
+      "goal_raw": "(in block_1 bin_1) (in can_1 bin_2)",
+      "goal_summary": "放进「积木」→「收纳箱」（block_1 / bin_1）；放进「罐头」→「收纳箱」（can_1 / bin_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-426-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/livingroom_tidy/12"
@@ -1503,7 +1968,12 @@
       "display_name": "客厅整理 14",
       "instruction": "tidy the living room: collect the marker and the block into the left green bin, and the can and bottle into the right blue bin",
       "image": "images/livingroom_tidy_13.jpg",
+      "image_kind": "generated_render",
       "dimension": "living",
+      "goal_raw": "(in marker_1 bin_1) (in can_1 bin_2)",
+      "goal_summary": "放进「马克笔」→「收纳箱」（marker_1 / bin_1）；放进「罐头」→「收纳箱」（can_1 / bin_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-427-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/livingroom_tidy/13"
@@ -1519,7 +1989,12 @@
       "display_name": "客厅整理 15",
       "instruction": "tidy the living room: collect the marker and the block into the left green bin, and the can and bottle into the right gray bin",
       "image": "images/livingroom_tidy_14.jpg",
+      "image_kind": "generated_render",
       "dimension": "living",
+      "goal_raw": "(in marker_1 bin_1) (in can_1 bin_2)",
+      "goal_summary": "放进「马克笔」→「收纳箱」（marker_1 / bin_1）；放进「罐头」→「收纳箱」（can_1 / bin_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-428-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/livingroom_tidy/14"
@@ -1535,7 +2010,12 @@
       "display_name": "客厅整理 16",
       "instruction": "tidy the living room: collect the marker and the block into the left gray bin, and the can and bottle into the right green bin",
       "image": "images/livingroom_tidy_15.jpg",
+      "image_kind": "generated_render",
       "dimension": "living",
+      "goal_raw": "(in marker_1 bin_1) (in can_1 bin_2)",
+      "goal_summary": "放进「马克笔」→「收纳箱」（marker_1 / bin_1）；放进「罐头」→「收纳箱」（can_1 / bin_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-429-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/livingroom_tidy/15"
@@ -1551,7 +2031,12 @@
       "display_name": "客厅整理 17",
       "instruction": "tidy the living room: collect the block and the marker into the left blue bin, and the bottle and can into the right gray bin",
       "image": "images/livingroom_tidy_16.jpg",
+      "image_kind": "generated_render",
       "dimension": "living",
+      "goal_raw": "(in block_1 bin_1) (in bottle_1 bin_2)",
+      "goal_summary": "放进「积木」→「收纳箱」（block_1 / bin_1）；放进「瓶子」→「收纳箱」（bottle_1 / bin_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-430-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/livingroom_tidy/16"
@@ -1567,7 +2052,12 @@
       "display_name": "客厅整理 18",
       "instruction": "tidy the living room: collect the block and the marker into the left gray bin, and the bottle and can into the right green bin",
       "image": "images/livingroom_tidy_17.jpg",
+      "image_kind": "generated_render",
       "dimension": "living",
+      "goal_raw": "(in block_1 bin_1) (in bottle_1 bin_2)",
+      "goal_summary": "放进「积木」→「收纳箱」（block_1 / bin_1）；放进「瓶子」→「收纳箱」（bottle_1 / bin_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-431-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/livingroom_tidy/17"
@@ -1583,7 +2073,12 @@
       "display_name": "客厅整理 19",
       "instruction": "tidy the living room: collect the marker and the block into the left blue bin, and the can and bottle into the right green bin",
       "image": "images/livingroom_tidy_18.jpg",
+      "image_kind": "generated_render",
       "dimension": "living",
+      "goal_raw": "(in marker_1 bin_1) (in can_1 bin_2)",
+      "goal_summary": "放进「马克笔」→「收纳箱」（marker_1 / bin_1）；放进「罐头」→「收纳箱」（can_1 / bin_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-432-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/livingroom_tidy/18"
@@ -1599,7 +2094,12 @@
       "display_name": "客厅整理 20",
       "instruction": "tidy the living room: collect the marker and the fruit into the left gray bin, and the bottle and can into the right blue bin",
       "image": "images/livingroom_tidy_19.jpg",
+      "image_kind": "generated_render",
       "dimension": "living",
+      "goal_raw": "(in marker_1 bin_1) (in bottle_1 bin_2)",
+      "goal_summary": "放进「马克笔」→「收纳箱」（marker_1 / bin_1）；放进「瓶子」→「收纳箱」（bottle_1 / bin_2）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-433-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
       "variants": [],
       "source_ids": [
         "scenegen/livingroom_tidy/19"

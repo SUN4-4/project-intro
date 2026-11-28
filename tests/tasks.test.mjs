@@ -133,6 +133,30 @@ test("BEHAVIOR tasks use official demo thumbnails and readable labels", () => {
   }
 });
 
+test("scenegen tasks carry generated-render assets, goals and demo videos", () => {
+  const scenegen = allTasks.filter((task) => task.benchmark === "scenegen");
+  assert.equal(scenegen.length, 100);
+  for (const task of scenegen) {
+    assert.equal(task.image_kind, "generated_render", `${task.id}: image kind`);
+    assert.ok(task.suite_label, `${task.id}: suite label missing`);
+    assert.ok(task.display_name, `${task.id}: display name missing`);
+    assert.ok(task.instruction?.trim(), `${task.id}: instruction missing`);
+    assert.ok(task.goal_raw, `${task.id}: goal_raw missing`);
+    assert.ok(task.goal_summary, `${task.id}: goal_summary missing`);
+    assert.ok(
+      task.scene_demo_video_url,
+      `${task.id}: scene demo video missing`,
+    );
+    const group = groups.find((item) => item.benchmark === "scenegen");
+    const videoPath = localPath(task.scene_demo_video_url);
+    assert.ok(
+      existsSync(videoPath),
+      `${task.id}: missing video ${task.scene_demo_video_url}`,
+    );
+    assert.equal(group.label, "自生成 · SceneGen");
+  }
+});
+
 test("generated JSON catalog matches the browser catalog", () => {
   const json = JSON.parse(readFileSync(localPath("data/bm/tasks.json"), "utf8"));
   assert.equal(json.schema, "roborsi.bm_catalog.v1");

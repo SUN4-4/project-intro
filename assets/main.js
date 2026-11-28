@@ -128,11 +128,13 @@ const benchmarkData = Array.isArray(window.BM_CATALOG?.groups)
 const IMAGE_KIND_LABELS = {
   scene_layout: "场景平面图",
   demo_thumbnail: "官方演示截图",
+  generated_render: "生成场景渲染图",
 };
 
 const IMAGE_KIND_ALT = {
   scene_layout: "场景平面图",
   demo_thumbnail: "官方演示截图",
+  generated_render: "生成场景渲染图",
 };
 
 const taskCards = [];
@@ -191,30 +193,39 @@ function createTaskCard(task, dataDir) {
     task.success_video_url || task.agent_success_video_url || null;
   const failureVideo =
     task.failure_video_url || task.agent_last_failure_video_url || null;
+  const sceneDemoVideo = task.scene_demo_video_url || null;
 
-  if (successVideo || failureVideo) {
-    const appendPlayer = (src, kind) => {
+  if (successVideo || failureVideo || sceneDemoVideo) {
+    const appendPlayer = (src, kind, label) => {
       const player = document.createElement("video");
       player.className = "task-card__video-player";
       player.controls = true;
       player.preload = "metadata";
       player.src = src;
 
-      const label = document.createElement("span");
-      label.className = `task-card__video-kind task-card__video-kind--${kind}`;
-      label.textContent =
-        kind === "failure"
-          ? "最后一次失败回放"
-          : task.success_video_label || "Agent 成功执行视频";
+      const caption = document.createElement("span");
+      caption.className = `task-card__video-kind task-card__video-kind--${kind}`;
+      caption.textContent = label;
 
-      videoSlot.append(player, label);
+      videoSlot.append(player, caption);
     };
 
     if (successVideo) {
-      appendPlayer(successVideo, "success");
+      appendPlayer(
+        successVideo,
+        "success",
+        task.success_video_label || "Agent 成功执行视频",
+      );
     }
     if (failureVideo && failureVideo !== successVideo) {
-      appendPlayer(failureVideo, "failure");
+      appendPlayer(failureVideo, "failure", "最后一次失败回放");
+    }
+    if (sceneDemoVideo && sceneDemoVideo !== successVideo) {
+      appendPlayer(
+        sceneDemoVideo,
+        "scene-demo",
+        task.demo_video_label || "场景演示视频",
+      );
     }
   } else {
     const play = document.createElement("span");
@@ -364,7 +375,9 @@ function createTaskCard(task, dataDir) {
     goal.className = "task-card__goal";
 
     const goalSummary = document.createElement("summary");
-    goalSummary.textContent = "查看目标条件";
+    goalSummary.textContent = task.goal_summary
+      ? `查看目标条件 · ${task.goal_summary}`
+      : "查看目标条件";
 
     const goalRaw = document.createElement("code");
     goalRaw.className = "task-card__goal-raw";
@@ -440,8 +453,9 @@ function renderRunSummary() {
   const note = document.createElement("p");
   note.className = "run-summary__note";
   note.textContent =
-    "范围：5 个 benchmark、333 个 BM 任务。LIBERO 成功由仿真器谓词判定；RoboTwin 无仿真谓词，" +
-    "成功为 Agent 声明（按软成功标记）。infra 表示没有拿到有效判定（配额、网络或环境问题），不计为任务失败。" +
+    "范围：6 个 benchmark、433 个 BM 任务。LIBERO 成功由仿真器谓词判定；RoboTwin 无仿真谓词，" +
+    "成功为 Agent 声明（按软成功标记）。自生成（SceneGen）任务由场景生成 agent 产出，" +
+    "卡片附带生成场景渲染图、目标谓词与场景演示视频。infra 表示没有拿到有效判定（配额、网络或环境问题），不计为任务失败。" +
     "BEHAVIOR-1K 的 100 个任务因 OmniGibson / Isaac Sim 启动失败未执行，标为阻塞。";
   runSummaryRoot.append(note);
 }
