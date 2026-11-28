@@ -1,9 +1,13 @@
-# RoboRSI Project Intro
+# RoboRSI 展示页（Project Intro）
 
+> 项目里两个网页的固定称呼：**展示页**（本目录，公网 GitHub Pages）与
+> **复盘页**（本地 `analysis-site/`，故障详情分析，不上公网）。
 > 本目录已归并到 RoboRSI 仓库的 `website/`，由 `website-agent` 负责维护。
 > 预览、测试与归属说明见 [`../docs/WEBSITE.md`](../docs/WEBSITE.md)。
 
 RoboRSI 的项目介绍页：5 个 benchmark 的 333 个 BM 任务目录与最新执行状态。
+统一结果中 LIBERO 为 56/130（43.1%），其余 103 个任务待完成当前闭环评测，
+100 个 BEHAVIOR-1K 任务因后端启动失败被阻塞。
 
 ## 发布
 
@@ -27,7 +31,8 @@ RoboRSI 的项目介绍页：5 个 benchmark 的 333 个 BM 任务目录与最�
 `LIBERO → RoboTwin → BEHAVIOR-1K → robosuite → RoboDojo` 顺序连续分配，写入
 `data/bm/tasks.json`，并同步生成 `assets/tasks.js`。
 
-源码目录只保存任务定义。执行状态、尝试次数、失败原因、视频和轨迹位于：
+源码目录只保存任务定义；`build_tasks_js.py` 的源构建不会写入执行状态。执行状态、
+尝试次数、失败原因、视频和轨迹位于：
 
 ```text
 $ROBORSI_ARTIFACT_DIR/website/data/

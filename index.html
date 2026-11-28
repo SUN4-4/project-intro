@@ -14,8 +14,8 @@
     <script>
       document.documentElement.classList.add("js");
     </script>
-    <script src="assets/tasks.js?v=aff26b1a2e7f" defer></script>
-    <script src="assets/main.js?v=95484a201ef3" defer></script>
+    <script src="assets/tasks.js?v=814eda31aed1" defer></script>
+    <script src="assets/main.js?v=48f277e3a699" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">跳到主要内容</a>
@@ -186,9 +186,11 @@
         <p class="task-note" data-reveal>
           LIBERO 130 + RoboTwin 50 + BEHAVIOR-1K 100 + robosuite 11（19 个注册环境按 11 个任务族合并）
           + RoboDojo 42（54 个可运行配置按 42 个标准任务合并）= 333。
-          截至 2026-11-16：LIBERO 重跑新增 16 个成功（累计 56/130），100 个
-          BEHAVIOR-1K 任务因 OmniGibson / Isaac Sim 启动失败仍未执行，其余 103 个
-          任务待重跑。每张卡片保留尝试次数、轮次、耗时和失败原因。
+          截至 2026-11-24：统一结果中 LIBERO 为 56/130 成功（已合并 2026-11-13 → 16
+          的失败重试），RoboTwin 为 9/50 成功（2026-11-23 首轮 + 11-24 失败重跑，
+          成功为 Agent 声明、按软成功标记），53 个 robosuite / RoboDojo 任务尚未完成
+          当前闭环评测，100 个 BEHAVIOR-1K 任务因 OmniGibson / Isaac Sim 启动失败仍被阻塞。
+          每张卡片保留尝试次数、轮次、耗时与成功 / 失败执行视频。
         </p>
 
         <aside class="run-summary" data-run-summary data-reveal aria-label="任务执行结果">

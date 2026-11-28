@@ -335,108 +335,6 @@ function createTaskCard(task, dataDir) {
       exec.append(line);
     }
     body.append(exec);
-
-    const reasonText = task.agent_failure_reason || task.exec_failure_reason;
-    if (reasonText) {
-      const reason = document.createElement("p");
-      reason.className = "task-card__exec-reason";
-      reason.textContent = reasonText;
-      body.append(reason);
-    }
-    if (task.agent_success_note) {
-      const note = document.createElement("p");
-      note.className = "task-card__exec-reason";
-      note.textContent = `注意：${task.agent_success_note}`;
-      body.append(note);
-    }
-    const failureCounts = task.agent_failure_counts || {};
-    const failureEntries = Object.entries(failureCounts)
-      .filter(([, count]) => typeof count === "number" && count > 0)
-      .sort((a, b) => b[1] - a[1])
-      .slice(0, 5);
-    if (failureEntries.length) {
-      const failures = document.createElement("p");
-      failures.className = "task-card__exec-reason";
-      failures.textContent = `历史失败判定：${failureEntries
-        .map(([key, count]) => `${key.replace(/^(label|code|primary|contrib):/, "")}×${count}`)
-        .join(" · ")}`;
-      body.append(failures);
-    }
-    const timeBreakdown = task.agent_time_breakdown || {};
-    if (Object.keys(timeBreakdown).length) {
-      const parts = [];
-      if (typeof timeBreakdown.llm_overhead_s === "number") {
-        parts.push(`LLM/回合 ${Math.round(timeBreakdown.llm_overhead_s)}s`);
-      }
-      if (typeof timeBreakdown.perception_s === "number") {
-        parts.push(`感知 ${Math.round(timeBreakdown.perception_s)}s`);
-      }
-      if (typeof timeBreakdown.action_s === "number") {
-        parts.push(`动作 ${Math.round(timeBreakdown.action_s)}s`);
-      }
-      if (typeof timeBreakdown.recovery_s === "number") {
-        parts.push(`恢复 ${Math.round(timeBreakdown.recovery_s)}s`);
-      }
-      if (parts.length) {
-        const ledger = document.createElement("p");
-        ledger.className = "task-card__exec-reason";
-        ledger.textContent = `时间账本：${parts.join(" · ")}`;
-        body.append(ledger);
-      }
-    }
-    const toolCounts = task.agent_tool_counts || {};
-    const toolEntries = Object.entries(toolCounts)
-      .filter(([, count]) => typeof count === "number" && count > 0)
-      .sort((a, b) => b[1] - a[1])
-      .slice(0, 4);
-    if (toolEntries.length) {
-      const tools = document.createElement("p");
-      tools.className = "task-card__exec-reason";
-      tools.textContent = `工具分布：${toolEntries
-        .map(([name, count]) => `${name}×${count}`)
-        .join(" · ")}`;
-      body.append(tools);
-    }
-
-    const thinking = task.agent_thinking || {};
-    const reflections = task.agent_reflections || [];
-    if (Object.keys(thinking).length || reflections.length) {
-      const details = document.createElement("details");
-      details.className = "task-card__thinking";
-      const heading = document.createElement("summary");
-      heading.textContent = "Agent 思考记录（问题 / 改动 / 失败原因）";
-      details.append(heading);
-      const appendLine = (label, value) => {
-        if (!value) return;
-        const line = document.createElement("p");
-        line.textContent = `${label}：${value}`;
-        details.append(line);
-      };
-      appendLine("概述", thinking.summary);
-      appendLine("为什么失败", thinking.why_failed);
-      if (Array.isArray(thinking.changes) && thinking.changes.length) {
-        appendLine("做了哪些改动", thinking.changes.join("；"));
-      }
-      appendLine("时间去向", thinking.time_used);
-      if (Array.isArray(thinking.timeline) && thinking.timeline.length) {
-        const timeline = document.createElement("ul");
-        for (const step of thinking.timeline.slice(-10)) {
-          const item = document.createElement("li");
-          item.textContent = step;
-          timeline.append(item);
-        }
-        details.append(timeline);
-      }
-      for (const reflection of reflections.slice(-4)) {
-        appendLine(
-          "反思",
-          [reflection.problem, reflection.change, reflection.next_plan]
-            .filter(Boolean)
-            .join(" → ")
-        );
-      }
-      body.append(details);
-    }
   }
 
   const meta = [
@@ -554,7 +452,8 @@ function renderRunSummary() {
   const note = document.createElement("p");
   note.className = "run-summary__note";
   note.textContent =
-    "范围：5 个 benchmark、333 个 BM 任务。成功由仿真器谓词判定；infra 表示没有拿到有效判定（配额、网络或环境问题），不计为任务失败。" +
+    "范围：5 个 benchmark、333 个 BM 任务。LIBERO 成功由仿真器谓词判定；RoboTwin 无仿真谓词，" +
+    "成功为 Agent 声明（按软成功标记）。infra 表示没有拿到有效判定（配额、网络或环境问题），不计为任务失败。" +
     "BEHAVIOR-1K 的 100 个任务因 OmniGibson / Isaac Sim 启动失败未执行，标为阻塞。";
   runSummaryRoot.append(note);
 }

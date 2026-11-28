@@ -21,7 +21,7 @@ test("page includes required semantic structure and metadata", () => {
 test("all local pages and assets referenced by the page exist", () => {
   const localReferences = [
     ...html.matchAll(/(?:href|src)="((?!https?:|#|mailto:|tel:)[^"]+)"/g),
-  ].map((match) => match[1]);
+  ].map((match) => match[1].split(/[?#]/, 1)[0]);
 
   localReferences.forEach((reference) => {
     assert.ok(
