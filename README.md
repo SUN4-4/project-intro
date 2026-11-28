@@ -6,8 +6,14 @@
 > 预览、测试与归属说明见 [`../docs/WEBSITE.md`](../docs/WEBSITE.md)。
 
 RoboRSI 的项目介绍页：5 个 benchmark 的 333 个 BM 任务目录与最新执行状态。
-统一结果中 LIBERO 为 56/130（43.1%），其余 103 个任务待完成当前闭环评测，
+统一结果中 LIBERO 为 56/130（43.1%）成功，RoboTwin 为 9/50 成功
+（2026-11-23 首轮 + 11-24 失败重跑，成功为 Agent 声明、按软成功标记），
+53 个 robosuite / RoboDojo 任务待完成当前闭环评测，
 100 个 BEHAVIOR-1K 任务因后端启动失败被阻塞。
+
+RoboTwin 结果通过 `scripts/merge_robotwin_results.py` 合并进发布用的
+artifact 覆盖层（exec 状态、成功/失败视频、results.json），再随
+`scripts/publish-website` 一起发布。
 
 ## 发布
 

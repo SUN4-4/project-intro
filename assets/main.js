@@ -183,14 +183,6 @@ function createTaskCard(task, dataDir) {
   image.height = 240;
   media.append(image);
 
-  if (task.blender_status === "built" || task.blender_status === "captured") {
-    const blender = document.createElement("span");
-    blender.className = "task-card__blender";
-    blender.textContent =
-      task.blender_status === "built" ? "Blender 已重建" : "Blender 已采集";
-    media.append(blender);
-  }
-
   const videoSlot = document.createElement("div");
   videoSlot.className = "task-card__video-slot";
   videoSlot.dataset.videoSlot = task.bm_id;
@@ -404,9 +396,6 @@ function renderRunSummary() {
   const blocked = all.filter((task) => task.exec_status === "blocked").length;
   const infra = all.filter((task) => task.exec_status === "infra").length;
   const notRun = all.filter((task) => task.exec_status === "not_run").length;
-  const blenderBuilt = all.filter(
-    (task) => task.blender_status === "built",
-  ).length;
   const rounds = executed
     .map((task) => task.exec_rounds)
     .filter((value) => typeof value === "number");
@@ -428,7 +417,6 @@ function renderRunSummary() {
     ["成功率（有效判定）", executed.length ? `${Math.round((success / executed.length) * 100)}%` : "—"],
     ["平均迭代轮数", avgRounds],
     ["累计执行时长", `${totalHours} h`],
-    ["Blender 已重建", `${blenderBuilt} / ${all.length}`],
   ];
 
   runSummaryRoot.replaceChildren();

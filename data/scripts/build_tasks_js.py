@@ -176,7 +176,6 @@ def _versioned_asset_references() -> None:
 
 
 _EXEC_FIELDS = (
-    "blender_status",
     "failure_video_url",
     "failure_video_status",
     "video_kind",
