@@ -206,7 +206,7 @@ function createTaskCard(task, dataDir) {
     alt: `${task.name} ${IMAGE_KIND_ALT[task.image_kind] || "任务图像"}`,
     original_image_kind: task.image_kind,
   };
-  if (overview.original_image_kind) {
+  if (overview.fallback && overview.original_image_kind) {
     const badge = document.createElement("span");
     badge.className = "task-card__badge";
     badge.textContent = IMAGE_KIND_LABELS[overview.original_image_kind] || overview.original_image_kind;
@@ -325,6 +325,18 @@ function createTaskCard(task, dataDir) {
   body.append(actions);
 
   card.append(media, body);
+  card.tabIndex = 0;
+  card.setAttribute("role", "button");
+  card.setAttribute("aria-label", `查看 ${task.bm_id} ${task.display_name || task.name} 的任务详情`);
+  card.addEventListener("click", (event) => {
+    if (event.target.closest("button, a")) return;
+    openTaskDialog(task, card);
+  });
+  card.addEventListener("keydown", (event) => {
+    if (event.key !== "Enter" && event.key !== " ") return;
+    event.preventDefault();
+    openTaskDialog(task, card);
+  });
 
   return card;
 }
@@ -602,6 +614,14 @@ function renderCatalogCounts() {
   });
   document.querySelectorAll("[data-catalog-groups]").forEach((node) => {
     node.textContent = String(benchmarkData.length);
+  });
+  const overviewCount = allCatalogTasks.filter((task) => task.overview?.fallback === false).length;
+  const fallbackCount = Math.max(0, allCatalogTasks.length - overviewCount);
+  document.querySelectorAll("[data-overview-count]").forEach((node) => {
+    node.textContent = String(overviewCount);
+  });
+  document.querySelectorAll("[data-fallback-count]").forEach((node) => {
+    node.textContent = String(fallbackCount);
   });
   const counts = Object.fromEntries(
     benchmarkData.map((group) => [group.benchmark, group.tasks.length]),

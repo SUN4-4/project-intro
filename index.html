@@ -5,40 +5,26 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="RoboRSI 是面向机器人自进化的多 Agent 框架：Manager、Planner、Engineer、Reviewer 协作，把任务执行沉淀为可复用技能。"
+      content="RoboRSI 机器人任务观测站：浏览跨六类 benchmark 的任务定义、第三视角场景、执行状态与轨迹证据。"
     />
-    <meta name="theme-color" content="#f2efe7" />
-    <title>RoboRSI — 机器人自进化框架</title>
+    <meta name="theme-color" content="#0b0e0d" />
+    <title>RoboRSI Task Observatory</title>
     <link rel="icon" href="assets/brand-mark.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="assets/styles.css" />
-    <script>
-      document.documentElement.classList.add("js");
-    </script>
-    <script src="assets/tasks.js?v=1646f0bd45b0" defer></script>
-    <script src="assets/main.js?v=c8825c553808" defer></script>
+    <script>document.documentElement.classList.add("js");</script>
+    <script src="assets/tasks.js?v=f78b1c257c4f" defer></script>
+    <script src="assets/main.js?v=3407ed44e749" defer></script>
   </head>
-  <body>
+  <body class="observatory-shell">
     <a class="skip-link" href="#main">跳到主要内容</a>
 
     <header class="site-header" data-header>
-      <a class="brand" href="#top" aria-label="回到页面顶部">
-        <svg
-          class="brand__mark"
-          viewBox="0 0 40 40"
-          aria-hidden="true"
-          focusable="false"
-        >
-          <rect width="40" height="40" rx="11" fill="currentColor" />
-          <path
-            d="M11 20.5 17.4 27 30 13.5"
-            fill="none"
-            stroke="#f2efe7"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            stroke-width="3.2"
-          />
-        </svg>
-        <span class="brand__name">RoboRSI</span>
+      <a class="brand" href="#top" aria-label="RoboRSI 任务观测站首页">
+        <span class="brand__signal" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>
+          <strong class="brand__name">RoboRSI</strong>
+          <small>TASK OBSERVATORY</small>
+        </span>
       </a>
 
       <button
@@ -48,223 +34,146 @@
         aria-controls="site-navigation"
         aria-label="打开导航菜单"
         data-nav-toggle
-      >
-        <span></span>
-        <span></span>
-      </button>
+      ><span></span><span></span></button>
 
       <nav class="site-nav" id="site-navigation" aria-label="主导航" data-nav>
-        <a href="#benchmarks">BM 任务</a>
+        <a href="#benchmarks">TASK INDEX</a>
       </nav>
 
       <a class="header-cta" href="#benchmarks">
-        查看任务结果
-        <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
-          <path d="M3 8h10M9 4l4 4-4 4" />
-        </svg>
+        <span class="header-cta__status" aria-hidden="true"></span>
+        LIVE CATALOG
       </a>
     </header>
 
     <main id="main">
-      <section class="hero" id="top" aria-labelledby="hero-title">
-        <div class="hero__backdrop" aria-hidden="true"></div>
-
+      <section class="hero hero--observatory" id="top" aria-labelledby="hero-title">
+        <div class="hero__grid" aria-hidden="true"></div>
         <div class="hero__content">
-          <div class="eyebrow hero__eyebrow" data-reveal>
-            <span class="status-pill">
-              <span class="status-pill__dot"></span>
-              PROJECT / ACTIVE
-            </span>
-            <span>MULTI-AGENT / SELF-EVOLUTION</span>
+          <div class="hero__system-line" data-reveal>
+            <span>ROBORSI / PUBLIC INDEX</span>
+            <span>CATALOG V2</span>
+            <span>UPDATED 2026.12</span>
           </div>
 
+          <p class="hero__overline" data-reveal>ROBOT TASK OBSERVATORY</p>
           <h1 id="hero-title" data-reveal>
-            让机器人从完成任务，
-            <span class="hero__accent">到积累能力</span>。
+            看清任务，<br />
+            <span>再判断能力。</span>
           </h1>
-
           <p class="hero__lead" data-reveal>
-            RoboRSI 把一次任务执行变成可复用的能力：Manager 拆解目标，
-            Planner 写出计划，Engineer 在仿真或真机中调用技能，Reviewer
-            依据可见 trace 定位失败根因。稳定路径被固化为代码，执行数据可以继续训练策略。
+            一个面向机器人评测的公开任务索引。每个 BM 任务都绑定稳定身份、
+            场景概况、目标条件、执行结果与证据等级。模型的声明、仿真谓词和
+            可回放轨迹在这里被明确分开。
           </p>
 
           <div class="hero__actions" data-reveal>
             <a class="button button--primary" href="#benchmarks">
-              浏览 <span data-catalog-total>BM</span> 个任务
-              <svg viewBox="0 0 18 18" aria-hidden="true" focusable="false">
-                <path d="M4 9h10M10 5l4 4-4 4" />
-              </svg>
+              进入任务矩阵
+              <span aria-hidden="true">↘</span>
             </a>
+            <span class="hero__microcopy">NO CLAIM WITHOUT EVIDENCE</span>
           </div>
-
-          <dl class="hero__meta" data-reveal>
-            <div>
-              <dt>项目类型</dt>
-              <dd>多 Agent 机器人框架</dd>
-            </div>
-            <div>
-              <dt>当前阶段</dt>
-              <dd>可运行原型</dd>
-            </div>
-            <div>
-              <dt>最后更新</dt>
-              <dd>2026.11</dd>
-            </div>
-          </dl>
         </div>
 
-        <div class="hero__visual" data-reveal>
-          <div class="orbit-card" aria-label="RoboRSI 自进化闭环">
-            <div class="orbit-card__topline">
-              <span>CLOSED LOOP</span>
-              <span>SELF-EVOLUTION</span>
-            </div>
-
-            <div class="orbit" aria-hidden="true">
-              <span class="orbit__ring orbit__ring--outer"></span>
-              <span class="orbit__ring orbit__ring--inner"></span>
-              <span class="orbit__satellite orbit__satellite--one"></span>
-              <span class="orbit__satellite orbit__satellite--two"></span>
-              <span class="orbit__axis orbit__axis--horizontal"></span>
-              <span class="orbit__axis orbit__axis--vertical"></span>
-              <span class="orbit__core">
-                <span>SELF EVOLUTION</span>
-                <strong>RSI</strong>
-              </span>
-            </div>
-
-            <span class="orbit-card__note">TASK → SKILL<br />SKILL → POLICY<br />FAILURE → REVISION</span>
-            <span class="orbit-card__index" aria-hidden="true">01</span>
+        <aside class="hero-console" aria-label="任务目录概况" data-reveal>
+          <div class="hero-console__header">
+            <span>OBSERVATORY / 01</span>
+            <span class="console-live"><i></i> ONLINE</span>
           </div>
+          <div class="hero-console__scope">
+            <span>PUBLIC TASK SCOPE</span>
+            <strong data-catalog-total>438</strong>
+            <small>BM TASKS</small>
+          </div>
+          <dl class="hero-console__metrics">
+            <div><dt>BENCHMARKS</dt><dd data-catalog-groups>6</dd></div>
+            <div><dt>3RD-PERSON</dt><dd data-overview-count>—</dd></div>
+            <div><dt>FALLBACK</dt><dd data-fallback-count>—</dd></div>
+          </dl>
+          <div class="hero-console__trace" aria-hidden="true">
+            <span style="--h: 28%"></span><span style="--h: 44%"></span>
+            <span style="--h: 62%"></span><span style="--h: 36%"></span>
+            <span style="--h: 78%"></span><span style="--h: 55%"></span>
+            <span style="--h: 88%"></span><span style="--h: 48%"></span>
+            <span style="--h: 70%"></span><span style="--h: 96%"></span>
+            <span style="--h: 64%"></span><span style="--h: 82%"></span>
+          </div>
+          <p>SCENE → ACTION → PREDICATE → ARTIFACT</p>
+        </aside>
+
+        <div class="hero__rail" aria-hidden="true">
+          <span>01 / TASK DEFINITION</span>
+          <span>02 / EXECUTION RESULT</span>
+          <span>03 / ARTIFACT CERTIFICATION</span>
         </div>
       </section>
 
-      <div class="process-strip" aria-hidden="true">
-        <div class="process-strip__track">
-          <span>OBSERVE</span><i></i>
-          <span>PLAN</span><i></i>
-          <span>EXECUTE</span><i></i>
-          <span>REVIEW</span><i></i>
-          <span>EVOLVE</span><i></i>
-          <span>OBSERVE</span><i></i>
-          <span>PLAN</span><i></i>
-          <span>EXECUTE</span><i></i>
-          <span>REVIEW</span><i></i>
-          <span>EVOLVE</span><i></i>
-        </div>
-      </div>
+      <section class="principles" aria-label="证据原则">
+        <article data-reveal><span>01</span><strong>任务是什么</strong><p>统一第三视角、instruction 与机器目标共同定义任务。</p></article>
+        <article data-reveal><span>02</span><strong>执行发生了什么</strong><p>环境谓词决定成功，视频只负责展示过程。</p></article>
+        <article data-reveal><span>03</span><strong>证据可信到哪一层</strong><p>完整记录、独立回放和训练接纳分别认证。</p></article>
+      </section>
 
-      <section class="section benchmarks" aria-labelledby="benchmarks-title">
-        <div class="section__label" id="benchmarks" data-reveal>
-          <span>01</span>
-          <span>Benchmarks</span>
-        </div>
-
-        <div class="benchmarks__header" data-reveal>
+      <section class="benchmarks" aria-labelledby="benchmarks-title">
+        <div class="catalog-heading" id="benchmarks" data-reveal>
           <div>
-            <p class="kicker">BM 任务目标集</p>
-            <h2 id="benchmarks-title"><span data-catalog-groups>多个</span> benchmark，<span data-catalog-total>BM</span> 个任务。</h2>
+            <p class="section-code">INDEX / BM</p>
+            <h2 id="benchmarks-title">任务矩阵</h2>
           </div>
           <p>
-            按 BM 统一编号，覆盖 LIBERO、RoboTwin、BEHAVIOR-1K、robosuite、RoboDojo
-            与自生成任务（SceneGen）。每张卡片包含渲染图、BM 编号、任务名称、instruction、目标条件与最新执行状态。
+            <span data-catalog-groups>6</span> 类 benchmark，
+            <span data-catalog-total>438</span> 个稳定任务身份。
+            先看场景，再看结果；点开任务查看四轴证据与媒体。
           </p>
         </div>
 
-        <aside class="bm-definition" data-reveal aria-label="BM 编号说明">
-          <span class="bm-definition__mark">BM</span>
-          <div>
-            <strong>Embodied Brain Task Goal Set</strong>
-            <p>
-              BM 是 RoboRSI 需要让具身大脑完成的任务目标集合。当前 catalog 共
-              <span data-catalog-total>若干</span> 个任务；稳定身份、执行记录和技能都挂到对应任务下。
-            </p>
-          </div>
-        </aside>
-
-        <p class="task-note" data-reveal>
-          LIBERO 130 + RoboTwin 50 + BEHAVIOR-1K 100 + robosuite 11（19 个注册环境按 11 个任务族合并）
-          + RoboDojo 42（54 个可运行配置按 42 个标准任务合并）
-          + 自生成任务（场景生成 agent 产出，每任务含目标谓词与场景演示视频）。
-          截至 2026-11-24：统一结果中 LIBERO 为 56/130 成功（已合并 2026-11-13 → 16
-          的失败重试），RoboTwin 为 9/50 成功（2026-11-23 首轮 + 11-24 失败重跑，
-          成功为 Agent 声明、按候选成功且未验证标记），53 个 robosuite / RoboDojo 任务尚未完成
-          当前闭环评测，100 个 BEHAVIOR-1K 任务因 OmniGibson / Isaac Sim 启动失败仍被阻塞。
-          每张卡片保留尝试次数、轮次、耗时与成功 / 失败执行视频。
-        </p>
-
         <aside class="run-summary" data-run-summary data-reveal aria-label="任务执行结果">
-          <strong>本轮真实执行结果</strong>
-          <p>正在从 catalog 汇总成功、失败、infra、阻塞与迭代轮次。</p>
+          <strong>正在读取执行结果</strong>
+          <p>从 catalog 汇总谓词、失败、基础设施状态与迭代信息。</p>
         </aside>
 
         <div class="task-toolbar" data-reveal>
-          <div class="task-filters" role="group" aria-label="按 benchmark 筛选">
-            <button class="task-filter is-active" type="button" data-benchmark-filter="all" aria-pressed="true">
-              全部 <span data-filter-count="all">0</span>
-            </button>
-            <button class="task-filter" type="button" data-benchmark-filter="libero" aria-pressed="false">
-              LIBERO <span data-filter-count="libero">0</span>
-            </button>
-            <button class="task-filter" type="button" data-benchmark-filter="robotwin" aria-pressed="false">
-              RoboTwin <span data-filter-count="robotwin">0</span>
-            </button>
-            <button class="task-filter" type="button" data-benchmark-filter="behavior" aria-pressed="false">
-              BEHAVIOR-1K <span data-filter-count="behavior">0</span>
-            </button>
-            <button class="task-filter" type="button" data-benchmark-filter="robosuite" aria-pressed="false">
-              robosuite <span data-filter-count="robosuite">0</span>
-            </button>
-            <button class="task-filter" type="button" data-benchmark-filter="robodojo" aria-pressed="false">
-              RoboDojo <span data-filter-count="robodojo">0</span>
-            </button>
-            <button class="task-filter" type="button" data-benchmark-filter="scenegen" aria-pressed="false">
-              自生成 <span data-filter-count="scenegen">0</span>
-            </button>
+          <div class="task-toolbar__topline">
+            <span>FILTER BY BENCHMARK</span>
+            <span>STABLE ID / THIRD-PERSON / EVIDENCE</span>
           </div>
-
-          <div class="task-search">
-            <label class="visually-hidden" for="task-search-input">搜索任务</label>
-            <input
-              id="task-search-input"
-              type="search"
-              placeholder="搜索 BM 编号、任务 id、名称或 instruction"
-              autocomplete="off"
-              data-task-search
-            />
+          <div class="task-toolbar__controls">
+            <div class="task-filters" role="group" aria-label="按 benchmark 筛选">
+              <button class="task-filter is-active" type="button" data-benchmark-filter="all" aria-pressed="true">全部 <span data-filter-count="all">0</span></button>
+              <button class="task-filter" type="button" data-benchmark-filter="libero" aria-pressed="false">LIBERO <span data-filter-count="libero">0</span></button>
+              <button class="task-filter" type="button" data-benchmark-filter="robotwin" aria-pressed="false">RoboTwin <span data-filter-count="robotwin">0</span></button>
+              <button class="task-filter" type="button" data-benchmark-filter="behavior" aria-pressed="false">BEHAVIOR <span data-filter-count="behavior">0</span></button>
+              <button class="task-filter" type="button" data-benchmark-filter="robosuite" aria-pressed="false">robosuite <span data-filter-count="robosuite">0</span></button>
+              <button class="task-filter" type="button" data-benchmark-filter="robodojo" aria-pressed="false">RoboDojo <span data-filter-count="robodojo">0</span></button>
+              <button class="task-filter" type="button" data-benchmark-filter="scenegen" aria-pressed="false">SceneGen <span data-filter-count="scenegen">0</span></button>
+            </div>
+            <div class="task-search">
+              <label class="visually-hidden" for="task-search-input">搜索任务</label>
+              <span aria-hidden="true">⌕</span>
+              <input id="task-search-input" type="search" placeholder="BM ID / TASK / INSTRUCTION" autocomplete="off" data-task-search />
+            </div>
           </div>
         </div>
 
-        <p class="task-status" role="status" aria-live="polite" data-task-status>
-          正在加载 BM 任务
-        </p>
-
+        <div class="catalog-readout">
+          <p class="task-status" role="status" aria-live="polite" data-task-status>正在加载 BM 任务</p>
+          <span>CLICK CARD FOR EVIDENCE</span>
+        </div>
         <div class="task-groups" data-task-groups></div>
-
-        <p class="task-empty" data-task-empty hidden>
-          没有匹配的任务，试试其他关键词或切换 benchmark。
-        </p>
+        <p class="task-empty" data-task-empty hidden>没有匹配的任务。请调整关键词或 benchmark。</p>
       </section>
 
-      <section class="contact" aria-labelledby="contact-title">
-        <div class="contact__decor" aria-hidden="true"></div>
-        <div class="contact__content" id="contact" data-reveal>
-          <p class="kicker kicker--light">Reproduce / Next</p>
-          <h2 id="contact-title">从一条任务开始，跑通完整闭环。</h2>
-          <p>
-            仓库包含 CLI、分层技能树、5 个仿真后端和 frozen / evolve 两种评测模式。
-            当前优先事项是把失败重跑扩展到 RoboTwin、robosuite、RoboDojo 的 103 个
-            待执行任务，继续降低抓取与放置失败，并打通 BEHAVIOR-1K 与真机后端。
-          </p>
-          <a class="button button--light" href="#benchmarks">
-             查看 <span data-catalog-total>BM</span> 个任务
-            <svg viewBox="0 0 18 18" aria-hidden="true" focusable="false">
-              <path d="M4 9h10M10 5l4 4-4 4" />
-            </svg>
-          </a>
+      <section class="method-strip" aria-labelledby="method-title">
+        <div>
+          <p class="section-code">METHOD / EVIDENCE</p>
+          <h2 id="method-title">成功不是一个标签，<br />而是一条证据链。</h2>
         </div>
-        <p class="contact__aside" aria-hidden="true">TASK<br />SKILL<br />POLICY</p>
+        <ol>
+          <li><span>01</span><strong>ENVIRONMENT PREDICATE</strong><p>任务结果由环境最终状态裁定。</p></li>
+          <li><span>02</span><strong>CONTROL RECORD</strong><p>完整动作、初态和版本经过哈希验证。</p></li>
+          <li><span>03</span><strong>INDEPENDENT REPLAY</strong><p>支持的后端在新环境中重放并重新判定。</p></li>
+        </ol>
       </section>
     </main>
 
@@ -273,9 +182,9 @@
     </dialog>
 
     <footer class="site-footer">
-      <p>© <span data-current-year>2026</span> RoboRSI</p>
-      <p>A multi-agent harness for robot self-evolution.</p>
-      <a href="#top">BACK TO TOP ↑</a>
+      <div><strong>RoboRSI</strong><span>ROBOT TASK OBSERVATORY</span></div>
+      <p>© <span data-current-year>2026</span> / APACHE-2.0</p>
+      <a href="#top">RETURN TO TOP ↑</a>
     </footer>
   </body>
 </html>

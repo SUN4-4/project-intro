@@ -59,7 +59,8 @@ test("navigation and progressive reveal behavior are initialized", () => {
 test("site introduces RoboRSI and reports the BM campaign", () => {
   assert.match(html, /RoboRSI/);
   assert.match(html, /data-catalog-total/);
-  assert.match(html, /56\/130/);
+  assert.match(html, /data-run-summary/);
+  assert.match(js, /renderRunSummary/);
   assert.doesNotMatch(html, /433 个 BM 任务/);
   assert.doesNotMatch(
     html,
