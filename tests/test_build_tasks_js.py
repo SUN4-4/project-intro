@@ -85,6 +85,35 @@ class CatalogIdentityTest(unittest.TestCase):
                 "data/videos/robotwin/BM-001-task-rerun-success.mp4", sources
             )
 
+    def test_partial_pending_campaign_does_not_erase_historical_success(self) -> None:
+        task = {
+            "id": "libero_goal/1",
+            "suite": "libero_goal",
+            "name": "one",
+            "instruction": "do one",
+            "image": "missing.jpg",
+        }
+        prepared = build._prepare_task(
+            task,
+            "libero",
+            "LIBERO",
+            "BM-002",
+            {},
+            {"BM-002": {**task, "benchmark": "libero", "agent_status": "pending"}},
+            {
+                "BM-002": {
+                    **task,
+                    "benchmark": "libero",
+                    "exec_status": "success",
+                    "agent_status": "success",
+                    "agent_verified": True,
+                }
+            },
+        )
+        self.assertEqual(prepared["exec_status"], "success")
+        self.assertEqual(prepared["agent_status"], "success")
+        self.assertTrue(prepared["agent_verified"])
+
 
 if __name__ == "__main__":
     unittest.main()

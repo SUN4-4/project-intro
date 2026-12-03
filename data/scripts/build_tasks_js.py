@@ -155,6 +155,64 @@ def _previous_indexes(payload: dict) -> tuple[dict[str, dict], dict[str, dict]]:
     return by_uid, by_bm
 
 
+def _historical_results(root: Path | None) -> dict[str, dict]:
+    """Project the last unified per-task results into catalog execution fields.
+
+    ``data/bm/tasks.json`` can be a partial live campaign. It must not erase a
+    prior closed verdict merely because most rows are pending or lack status.
+    The per-task rows are authoritative over the older summary, whose totals
+    are retained only as reported metadata.
+    """
+    if root is None:
+        return {}
+    path = root / "data" / "results.json"
+    if not path.is_file():
+        return {}
+    try:
+        payload = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    projected: dict[str, dict] = {}
+    for row in payload.get("tasks") or []:
+        if not isinstance(row, dict) or not row.get("bm_id"):
+            continue
+        status = str(row.get("status") or "pending")
+        benchmark = str(row.get("benchmark") or "")
+        task_outcome = (
+            status if status in {"success", "failure"} else "unknown"
+        )
+        result = {
+            "bm_id": str(row["bm_id"]),
+            "id": row.get("id") or row.get("task"),
+            "benchmark": benchmark,
+            "exec_status": status,
+            "agent_status": status,
+            "agent_execution_status": (
+                "completed" if status in {"success", "failure"} else status
+            ),
+            "agent_task_outcome": task_outcome,
+            "exec_success_rate": row.get("success_rate"),
+            "exec_attempts": row.get("attempts"),
+            "agent_attempts": row.get("attempts"),
+            "exec_rounds": row.get("rounds"),
+            "agent_rounds": row.get("rounds"),
+            "exec_duration_s": row.get("duration_s"),
+            "agent_duration_s": row.get("duration_s"),
+            "exec_failure_reason": row.get("reason"),
+            "agent_failure_reason": row.get("reason"),
+            "exec_checked_at": row.get("checked_at"),
+            "result_provenance": "unified_historical_results",
+        }
+        if status in {"success", "failure"} and benchmark == "libero":
+            result["agent_verified"] = True
+            result["task_verification"] = "environment_predicate"
+        elif status == "success":
+            result["agent_success_kind"] = "soft"
+            result["task_verification"] = "unverified_agent_claim"
+        projected[result["bm_id"]] = result
+    return projected
+
+
 def _previous_results_summary() -> dict | None:
     path = SOURCE_ROOT / "data" / "bm" / "tasks.json"
     if not path.exists():
@@ -429,6 +487,7 @@ def _prepare_task(
     bm_id: str | int,
     previous_by_uid: dict[str, dict],
     previous_by_bm: dict[str, dict] | None = None,
+    historical_by_bm: dict[str, dict] | None = None,
 ) -> dict:
     # Compatibility for internal callers from the v1 builder: the fourth
     # argument was a sequence number and the fifth was a BM-keyed overlay.
@@ -438,6 +497,7 @@ def _prepare_task(
             previous_by_bm = previous_by_uid
             previous_by_uid = {}
     previous_by_bm = previous_by_bm or {}
+    historical_by_bm = historical_by_bm or {}
     prepared = dict(task)
     uid = _task_uid(task, benchmark)
     prepared["bm_id"] = bm_id
@@ -448,6 +508,19 @@ def _prepare_task(
     prepared["benchmark_label"] = benchmark_label
 
     artifact_root = os.environ.get("ROBORSI_SITE_ARTIFACT_DIR")
+    historical = historical_by_bm.get(bm_id) or {}
+    if historical and (
+        str(historical.get("benchmark") or "") != benchmark
+        or str(historical.get("id") or "") != str(task.get("id") or "")
+    ):
+        historical = {}
+    for field in _EXEC_FIELDS:
+        if field in historical and historical[field] is not None:
+            prepared[field] = historical[field]
+    for field in ("result_provenance", "task_verification"):
+        if field in historical:
+            prepared[field] = historical[field]
+
     prior = previous_by_uid.get(uid) or {}
     if not prior:
         bm_candidate = previous_by_bm.get(bm_id) or {}
@@ -458,8 +531,21 @@ def _prepare_task(
     for field in ("video_status", "success_video_url"):
         if field in prior:
             prepared[field] = prior[field]
+    prior_status = str(prior.get("exec_status") or prior.get("agent_status") or "")
+    prior_has_verdict = prior_status in {
+        "success", "failure", "blocked", "infra", "unknown"
+    }
     for field in _EXEC_FIELDS:
-        if field in prior:
+        if field not in prior:
+            continue
+        # A partial campaign's pending/running/empty row cannot erase an older
+        # closed verdict. Media and diagnostics remain mergeable independently.
+        if historical and field in {
+            "exec_status", "agent_status", "agent_execution_status",
+            "agent_task_outcome", "agent_verified", "exec_success_rate",
+        } and not prior_has_verdict:
+            continue
+        if prior[field] is not None:
             prepared[field] = prior[field]
 
     success = str(prepared.get("exec_status") or prepared.get("agent_status") or "") == "success"
@@ -510,6 +596,7 @@ def main() -> int:
     flat_tasks: list[dict] = []
     previous_catalog = _previous_catalog()
     previous_by_uid, previous_by_bm = _previous_indexes(previous_catalog)
+    historical_by_bm = _historical_results(ARTIFACT_ROOT)
     used_sequences: set[int] = set()
     previous_sequences = [
         int(match.group(1))
@@ -549,6 +636,7 @@ def main() -> int:
                     bm_id,
                     previous_by_uid,
                     previous_by_bm,
+                    historical_by_bm,
                 )
             )
 

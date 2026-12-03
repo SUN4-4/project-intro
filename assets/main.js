@@ -495,15 +495,14 @@ function renderRunSummary() {
     : [];
   if (!all.length) return;
 
-  const executed = all.filter(
-    (task) => task.exec_status === "success" || task.exec_status === "failure",
-  );
-  const failures = all.filter((task) => task.exec_status === "failure").length;
-  const success = all.filter((task) => task.exec_status === "success" && (task.agent_verified === true || task.agent_confirmed_success === true)).length;
-  const unverified = all.filter((task) => task.exec_status === "success" && task.agent_verified !== true && task.agent_confirmed_success !== true).length;
-  const blocked = all.filter((task) => task.exec_status === "blocked").length;
-  const infra = all.filter((task) => task.exec_status === "infra").length;
-  const notRun = all.filter((task) => task.exec_status === "not_run").length;
+  const statusOf = (task) => task.exec_status || task.agent_status || "pending";
+  const executed = all.filter((task) => ["success", "failure"].includes(statusOf(task)));
+  const failures = all.filter((task) => statusOf(task) === "failure").length;
+  const success = all.filter((task) => statusOf(task) === "success" && (task.agent_verified === true || task.agent_confirmed_success === true)).length;
+  const unverified = all.filter((task) => statusOf(task) === "success" && task.agent_verified !== true && task.agent_confirmed_success !== true).length;
+  const blocked = all.filter((task) => statusOf(task) === "blocked").length;
+  const infra = all.filter((task) => statusOf(task) === "infra").length;
+  const notRun = all.filter((task) => ["not_run", "pending"].includes(statusOf(task))).length;
   const rounds = executed
     .map((task) => task.exec_rounds)
     .filter((value) => typeof value === "number");
