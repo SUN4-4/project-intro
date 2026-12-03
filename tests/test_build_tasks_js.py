@@ -1,0 +1,64 @@
+import importlib.util
+import unittest
+from pathlib import Path
+
+SCRIPT = Path(__file__).parents[1] / "data" / "scripts" / "build_tasks_js.py"
+SPEC = importlib.util.spec_from_file_location("build_tasks_js", SCRIPT)
+assert SPEC and SPEC.loader
+build = importlib.util.module_from_spec(SPEC)
+SPEC.loader.exec_module(build)
+
+
+class CatalogIdentityTest(unittest.TestCase):
+    def test_uid_uses_benchmark_suite_and_source_id(self) -> None:
+        task = {"id": "task/1", "suite": "suite", "instruction": "first"}
+        self.assertEqual(
+            build._task_uid(task, "benchmark"),
+            build._task_uid({**task, "instruction": "changed"}, "benchmark"),
+        )
+        self.assertNotEqual(
+            build._task_uid(task, "benchmark"),
+            build._task_uid(task, "other"),
+        )
+
+    def test_bm_fallback_requires_matching_identity(self) -> None:
+        task = {"id": "task/1", "suite": "suite"}
+        self.assertTrue(build._same_identity(task, {**task, "benchmark": "bench"}, "bench"))
+        self.assertFalse(
+            build._same_identity(task, {"id": "task/2", "suite": "suite", "benchmark": "bench"}, "bench")
+        )
+
+    def test_revision_changes_with_task_definition(self) -> None:
+        task = {"id": "task/1", "suite": "suite", "instruction": "first"}
+        self.assertNotEqual(
+            build._definition_revision(task, "bench"),
+            build._definition_revision({**task, "instruction": "changed"}, "bench"),
+        )
+
+    def test_overlay_never_uses_bm_id_for_a_different_task(self) -> None:
+        task = {"id": "task/1", "suite": "suite", "name": "one", "instruction": "do one", "image": "missing.jpg"}
+        wrong = {
+            "bm_id": "BM-001",
+            "benchmark": "bench",
+            "suite": "suite",
+            "id": "task/2",
+            "exec_status": "success",
+        }
+        original_artifact_root = build.ARTIFACT_ROOT
+        build.ARTIFACT_ROOT = Path("/tmp")
+        try:
+            prepared = build._prepare_task(
+                task,
+                "bench",
+                "Bench",
+                "BM-001",
+                {},
+                {"BM-001": wrong},
+            )
+        finally:
+            build.ARTIFACT_ROOT = original_artifact_root
+        self.assertNotIn("exec_status", prepared)
+
+
+if __name__ == "__main__":
+    unittest.main()

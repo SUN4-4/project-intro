@@ -2,7 +2,7 @@
   "benchmark": "scenegen",
   "label": "自生成 · SceneGen",
   "generated_by": "website/data/scripts/export_scenegen.py",
-  "canonical_tasks": 100,
+  "canonical_tasks": 105,
   "description": "自生成家庭场景任务：场景生成 agent 基于 MuJoCo Menagerie 与 YCB-V 资产库在 MuJoCo 中生成的 100 个可执行家庭任务（厨房放置/堆叠、食品储藏分类、餐厅布置、客厅整理），每任务含指令、目标谓词、渲染图与场景演示视频。",
   "tasks": [
     {
@@ -24,7 +24,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_put/0"
-      ]
+      ],
+      "bm_id": "BM-334",
+      "overview": {
+        "src": "overviews/scenegen__kitchen_put__0.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：pick the red mug from the table and place it on the blue tray"
+      }
     },
     {
       "id": "scenegen/kitchen_put/1",
@@ -45,7 +58,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_put/1"
-      ]
+      ],
+      "bm_id": "BM-335",
+      "overview": {
+        "src": "overviews/scenegen__kitchen_put__1.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：pick the blue bowl from the table and place it on the blue tray"
+      }
     },
     {
       "id": "scenegen/kitchen_put/2",
@@ -66,7 +92,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_put/2"
-      ]
+      ],
+      "bm_id": "BM-336",
+      "overview": {
+        "src": "overviews/scenegen__kitchen_put__2.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：pick the red mug from the table and place it on the gray tray"
+      }
     },
     {
       "id": "scenegen/kitchen_put/3",
@@ -87,7 +126,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_put/3"
-      ]
+      ],
+      "bm_id": "BM-337",
+      "overview": {
+        "src": "overviews/scenegen__kitchen_put__3.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：pick the blue pitcher from the table and place it on the blue tray"
+      }
     },
     {
       "id": "scenegen/kitchen_put/4",
@@ -108,7 +160,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_put/4"
-      ]
+      ],
+      "bm_id": "BM-338",
+      "overview": {
+        "src": "overviews/scenegen__kitchen_put__4.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：pick the brown mug from the table and place it on the gray tray"
+      }
     },
     {
       "id": "scenegen/kitchen_put/5",
@@ -129,7 +194,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_put/5"
-      ]
+      ],
+      "bm_id": "BM-339",
+      "overview": {
+        "src": "overviews/scenegen__kitchen_put__5.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：pick the blue bowl from the table and place it on the blue tray"
+      }
     },
     {
       "id": "scenegen/kitchen_put/6",
@@ -150,7 +228,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_put/6"
-      ]
+      ],
+      "bm_id": "BM-340",
+      "overview": {
+        "src": "overviews/scenegen__kitchen_put__6.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：pick the blue bowl from the table and place it on the green tray"
+      }
     },
     {
       "id": "scenegen/kitchen_put/7",
@@ -171,7 +262,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_put/7"
-      ]
+      ],
+      "bm_id": "BM-341",
+      "overview": {
+        "src": "overviews/scenegen__kitchen_put__7.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：pick the blue pitcher from the table and place it on the gray tray"
+      }
     },
     {
       "id": "scenegen/kitchen_put/8",
@@ -192,7 +296,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_put/8"
-      ]
+      ],
+      "bm_id": "BM-342",
+      "overview": {
+        "src": "overviews/scenegen__kitchen_put__8.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：pick the blue bowl from the table and place it on the gray tray"
+      }
     },
     {
       "id": "scenegen/kitchen_put/9",
@@ -213,7 +330,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_put/9"
-      ]
+      ],
+      "bm_id": "BM-343",
+      "overview": {
+        "src": "overviews/scenegen__kitchen_put__9.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：pick the red mug from the table and place it on the gray tray"
+      }
     },
     {
       "id": "scenegen/kitchen_put/10",
@@ -234,7 +364,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_put/10"
-      ]
+      ],
+      "bm_id": "BM-344",
+      "overview": {
+        "src": "overviews/scenegen__kitchen_put__10.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：pick the blue bowl from the table and place it on the green tray"
+      }
     },
     {
       "id": "scenegen/kitchen_put/11",
@@ -255,7 +398,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_put/11"
-      ]
+      ],
+      "bm_id": "BM-345",
+      "overview": {
+        "src": "overviews/scenegen__kitchen_put__11.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：pick the blue bowl from the table and place it on the blue tray"
+      }
     },
     {
       "id": "scenegen/kitchen_put/12",
@@ -276,7 +432,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_put/12"
-      ]
+      ],
+      "bm_id": "BM-346",
+      "overview": {
+        "src": "overviews/scenegen__kitchen_put__12.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：pick the red mug from the table and place it on the green tray"
+      }
     },
     {
       "id": "scenegen/kitchen_put/13",
@@ -297,7 +466,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_put/13"
-      ]
+      ],
+      "bm_id": "BM-347",
+      "overview": {
+        "src": "overviews/scenegen__kitchen_put__13.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：pick the blue bowl from the table and place it on the blue tray"
+      }
     },
     {
       "id": "scenegen/kitchen_put/14",
@@ -318,7 +500,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_put/14"
-      ]
+      ],
+      "bm_id": "BM-348",
+      "overview": {
+        "src": "overviews/scenegen__kitchen_put__14.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：pick the blue pitcher from the table and place it on the blue tray"
+      }
     },
     {
       "id": "scenegen/kitchen_put/15",
@@ -339,7 +534,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_put/15"
-      ]
+      ],
+      "bm_id": "BM-349",
+      "overview": {
+        "src": "overviews/scenegen__kitchen_put__15.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：pick the blue pitcher from the table and place it on the blue tray"
+      }
     },
     {
       "id": "scenegen/kitchen_put/16",
@@ -360,7 +568,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_put/16"
-      ]
+      ],
+      "bm_id": "BM-350",
+      "overview": {
+        "src": "overviews/scenegen__kitchen_put__16.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：pick the blue pitcher from the table and place it on the green tray"
+      }
     },
     {
       "id": "scenegen/kitchen_put/17",
@@ -381,7 +602,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_put/17"
-      ]
+      ],
+      "bm_id": "BM-351",
+      "overview": {
+        "src": "overviews/scenegen__kitchen_put__17.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：pick the blue bowl from the table and place it on the green tray"
+      }
     },
     {
       "id": "scenegen/kitchen_put/18",
@@ -402,7 +636,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_put/18"
-      ]
+      ],
+      "bm_id": "BM-352",
+      "overview": {
+        "src": "overviews/scenegen__kitchen_put__18.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：pick the red mug from the table and place it on the green tray"
+      }
     },
     {
       "id": "scenegen/kitchen_put/19",
@@ -423,7 +670,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_put/19"
-      ]
+      ],
+      "bm_id": "BM-353",
+      "overview": {
+        "src": "overviews/scenegen__kitchen_put__19.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：pick the red mug from the table and place it on the blue tray"
+      }
     },
     {
       "id": "scenegen/kitchen_stack/0",
@@ -444,7 +704,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_stack/0"
-      ]
+      ],
+      "bm_id": "BM-354",
+      "overview": {
+        "src": "overviews/scenegen__kitchen_stack__0.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：stack the brown block on top of the red box without knocking them over"
+      }
     },
     {
       "id": "scenegen/kitchen_stack/1",
@@ -465,7 +738,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_stack/1"
-      ]
+      ],
+      "bm_id": "BM-355",
+      "overview": {
+        "src": "overviews/scenegen__kitchen_stack__1.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：stack the blue can on top of the red box without knocking them over"
+      }
     },
     {
       "id": "scenegen/kitchen_stack/2",
@@ -486,7 +772,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_stack/2"
-      ]
+      ],
+      "bm_id": "BM-356",
+      "overview": {
+        "src": "overviews/scenegen__kitchen_stack__2.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：stack the green block on top of the red can without knocking them over"
+      }
     },
     {
       "id": "scenegen/kitchen_stack/3",
@@ -507,7 +806,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_stack/3"
-      ]
+      ],
+      "bm_id": "BM-357",
+      "overview": {
+        "src": "overviews/scenegen__kitchen_stack__3.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：stack the red can on top of the green block without knocking them over"
+      }
     },
     {
       "id": "scenegen/kitchen_stack/4",
@@ -528,7 +840,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_stack/4"
-      ]
+      ],
+      "bm_id": "BM-358",
+      "overview": {
+        "src": "overviews/scenegen__kitchen_stack__4.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：stack the blue box on top of the brown block without knocking them over"
+      }
     },
     {
       "id": "scenegen/kitchen_stack/5",
@@ -549,7 +874,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_stack/5"
-      ]
+      ],
+      "bm_id": "BM-359",
+      "overview": {
+        "src": "overviews/scenegen__kitchen_stack__5.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：stack the blue box on top of the brown block without knocking them over"
+      }
     },
     {
       "id": "scenegen/kitchen_stack/6",
@@ -570,7 +908,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_stack/6"
-      ]
+      ],
+      "bm_id": "BM-360",
+      "overview": {
+        "src": "overviews/scenegen__kitchen_stack__6.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：stack the gray can on top of the blue block without knocking them over"
+      }
     },
     {
       "id": "scenegen/kitchen_stack/7",
@@ -591,7 +942,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_stack/7"
-      ]
+      ],
+      "bm_id": "BM-361",
+      "overview": {
+        "src": "overviews/scenegen__kitchen_stack__7.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：stack the blue can on top of the blue box without knocking them over"
+      }
     },
     {
       "id": "scenegen/kitchen_stack/8",
@@ -612,7 +976,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_stack/8"
-      ]
+      ],
+      "bm_id": "BM-362",
+      "overview": {
+        "src": "overviews/scenegen__kitchen_stack__8.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：stack the red box on top of the brown block without knocking them over"
+      }
     },
     {
       "id": "scenegen/kitchen_stack/9",
@@ -633,7 +1010,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_stack/9"
-      ]
+      ],
+      "bm_id": "BM-363",
+      "overview": {
+        "src": "overviews/scenegen__kitchen_stack__9.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：stack the brown block on top of the red box without knocking them over"
+      }
     },
     {
       "id": "scenegen/kitchen_stack/10",
@@ -654,7 +1044,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_stack/10"
-      ]
+      ],
+      "bm_id": "BM-364",
+      "overview": {
+        "src": "overviews/scenegen__kitchen_stack__10.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：stack the red box on top of the blue can without knocking them over"
+      }
     },
     {
       "id": "scenegen/kitchen_stack/11",
@@ -675,7 +1078,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_stack/11"
-      ]
+      ],
+      "bm_id": "BM-365",
+      "overview": {
+        "src": "overviews/scenegen__kitchen_stack__11.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：stack the red can on top of the blue box without knocking them over"
+      }
     },
     {
       "id": "scenegen/kitchen_stack/12",
@@ -696,7 +1112,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_stack/12"
-      ]
+      ],
+      "bm_id": "BM-366",
+      "overview": {
+        "src": "overviews/scenegen__kitchen_stack__12.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：stack the blue can on top of the gray block without knocking them over"
+      }
     },
     {
       "id": "scenegen/kitchen_stack/13",
@@ -717,7 +1146,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_stack/13"
-      ]
+      ],
+      "bm_id": "BM-367",
+      "overview": {
+        "src": "overviews/scenegen__kitchen_stack__13.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：stack the yellow box on top of the brown block without knocking them over"
+      }
     },
     {
       "id": "scenegen/kitchen_stack/14",
@@ -738,7 +1180,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_stack/14"
-      ]
+      ],
+      "bm_id": "BM-368",
+      "overview": {
+        "src": "overviews/scenegen__kitchen_stack__14.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：stack the gray block on top of the blue can without knocking them over"
+      }
     },
     {
       "id": "scenegen/kitchen_stack/15",
@@ -759,7 +1214,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_stack/15"
-      ]
+      ],
+      "bm_id": "BM-369",
+      "overview": {
+        "src": "overviews/scenegen__kitchen_stack__15.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：stack the blue box on top of the blue can without knocking them over"
+      }
     },
     {
       "id": "scenegen/kitchen_stack/16",
@@ -780,7 +1248,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_stack/16"
-      ]
+      ],
+      "bm_id": "BM-370",
+      "overview": {
+        "src": "overviews/scenegen__kitchen_stack__16.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：stack the brown block on top of the red box without knocking them over"
+      }
     },
     {
       "id": "scenegen/kitchen_stack/17",
@@ -801,7 +1282,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_stack/17"
-      ]
+      ],
+      "bm_id": "BM-371",
+      "overview": {
+        "src": "overviews/scenegen__kitchen_stack__17.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：stack the red box on top of the red can without knocking them over"
+      }
     },
     {
       "id": "scenegen/kitchen_stack/18",
@@ -822,7 +1316,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_stack/18"
-      ]
+      ],
+      "bm_id": "BM-372",
+      "overview": {
+        "src": "overviews/scenegen__kitchen_stack__18.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：stack the blue can on top of the red box without knocking them over"
+      }
     },
     {
       "id": "scenegen/kitchen_stack/19",
@@ -843,7 +1350,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/kitchen_stack/19"
-      ]
+      ],
+      "bm_id": "BM-373",
+      "overview": {
+        "src": "overviews/scenegen__kitchen_stack__19.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：stack the red can on top of the blue block without knocking them over"
+      }
     },
     {
       "id": "scenegen/pantry_sort/0",
@@ -864,7 +1384,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/pantry_sort/0"
-      ]
+      ],
+      "bm_id": "BM-374",
+      "overview": {
+        "src": "overviews/scenegen__pantry_sort__0.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：sort the pantry: put the red cans into the left green bin and the gray bottles into the right blue bin"
+      }
     },
     {
       "id": "scenegen/pantry_sort/1",
@@ -885,7 +1418,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/pantry_sort/1"
-      ]
+      ],
+      "bm_id": "BM-375",
+      "overview": {
+        "src": "overviews/scenegen__pantry_sort__1.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：sort the pantry: put the blue cans into the left blue bin and the gray bottles into the right gray bin"
+      }
     },
     {
       "id": "scenegen/pantry_sort/2",
@@ -906,7 +1452,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/pantry_sort/2"
-      ]
+      ],
+      "bm_id": "BM-376",
+      "overview": {
+        "src": "overviews/scenegen__pantry_sort__2.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：sort the pantry: put the gray cans into the left green bin and the yellow bottles into the right gray bin"
+      }
     },
     {
       "id": "scenegen/pantry_sort/3",
@@ -927,7 +1486,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/pantry_sort/3"
-      ]
+      ],
+      "bm_id": "BM-377",
+      "overview": {
+        "src": "overviews/scenegen__pantry_sort__3.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：sort the pantry: put the red cans into the left blue bin and the yellow bottles into the right gray bin"
+      }
     },
     {
       "id": "scenegen/pantry_sort/4",
@@ -948,7 +1520,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/pantry_sort/4"
-      ]
+      ],
+      "bm_id": "BM-378",
+      "overview": {
+        "src": "overviews/scenegen__pantry_sort__4.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：sort the pantry: put the gray cans into the left green bin and the white bottles into the right blue bin"
+      }
     },
     {
       "id": "scenegen/pantry_sort/5",
@@ -969,7 +1554,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/pantry_sort/5"
-      ]
+      ],
+      "bm_id": "BM-379",
+      "overview": {
+        "src": "overviews/scenegen__pantry_sort__5.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：sort the pantry: put the blue cans into the left green bin and the yellow bottles into the right gray bin"
+      }
     },
     {
       "id": "scenegen/pantry_sort/6",
@@ -990,7 +1588,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/pantry_sort/6"
-      ]
+      ],
+      "bm_id": "BM-380",
+      "overview": {
+        "src": "overviews/scenegen__pantry_sort__6.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：sort the pantry: put the blue cans into the left gray bin and the yellow bottles into the right green bin"
+      }
     },
     {
       "id": "scenegen/pantry_sort/7",
@@ -1011,7 +1622,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/pantry_sort/7"
-      ]
+      ],
+      "bm_id": "BM-381",
+      "overview": {
+        "src": "overviews/scenegen__pantry_sort__7.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：sort the pantry: put the gray cans into the left gray bin and the yellow bottles into the right green bin"
+      }
     },
     {
       "id": "scenegen/pantry_sort/8",
@@ -1032,7 +1656,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/pantry_sort/8"
-      ]
+      ],
+      "bm_id": "BM-382",
+      "overview": {
+        "src": "overviews/scenegen__pantry_sort__8.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：sort the pantry: put the red cans into the left green bin and the gray bottles into the right blue bin"
+      }
     },
     {
       "id": "scenegen/pantry_sort/9",
@@ -1053,7 +1690,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/pantry_sort/9"
-      ]
+      ],
+      "bm_id": "BM-383",
+      "overview": {
+        "src": "overviews/scenegen__pantry_sort__9.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：sort the pantry: put the gray cans into the left gray bin and the white bottles into the right green bin"
+      }
     },
     {
       "id": "scenegen/pantry_sort/10",
@@ -1074,7 +1724,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/pantry_sort/10"
-      ]
+      ],
+      "bm_id": "BM-384",
+      "overview": {
+        "src": "overviews/scenegen__pantry_sort__10.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：sort the pantry: put the red cans into the left gray bin and the gray bottles into the right blue bin"
+      }
     },
     {
       "id": "scenegen/pantry_sort/11",
@@ -1095,7 +1758,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/pantry_sort/11"
-      ]
+      ],
+      "bm_id": "BM-385",
+      "overview": {
+        "src": "overviews/scenegen__pantry_sort__11.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：sort the pantry: put the gray cans into the left gray bin and the yellow bottles into the right blue bin"
+      }
     },
     {
       "id": "scenegen/pantry_sort/12",
@@ -1116,7 +1792,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/pantry_sort/12"
-      ]
+      ],
+      "bm_id": "BM-386",
+      "overview": {
+        "src": "overviews/scenegen__pantry_sort__12.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：sort the pantry: put the blue cans into the left blue bin and the yellow bottles into the right gray bin"
+      }
     },
     {
       "id": "scenegen/pantry_sort/13",
@@ -1137,7 +1826,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/pantry_sort/13"
-      ]
+      ],
+      "bm_id": "BM-387",
+      "overview": {
+        "src": "overviews/scenegen__pantry_sort__13.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：sort the pantry: put the blue cans into the left green bin and the yellow bottles into the right gray bin"
+      }
     },
     {
       "id": "scenegen/pantry_sort/14",
@@ -1158,7 +1860,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/pantry_sort/14"
-      ]
+      ],
+      "bm_id": "BM-388",
+      "overview": {
+        "src": "overviews/scenegen__pantry_sort__14.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：sort the pantry: put the gray cans into the left green bin and the white bottles into the right gray bin"
+      }
     },
     {
       "id": "scenegen/pantry_sort/15",
@@ -1179,7 +1894,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/pantry_sort/15"
-      ]
+      ],
+      "bm_id": "BM-389",
+      "overview": {
+        "src": "overviews/scenegen__pantry_sort__15.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：sort the pantry: put the blue cans into the left gray bin and the white bottles into the right blue bin"
+      }
     },
     {
       "id": "scenegen/pantry_sort/16",
@@ -1200,7 +1928,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/pantry_sort/16"
-      ]
+      ],
+      "bm_id": "BM-390",
+      "overview": {
+        "src": "overviews/scenegen__pantry_sort__16.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：sort the pantry: put the blue cans into the left gray bin and the yellow bottles into the right green bin"
+      }
     },
     {
       "id": "scenegen/pantry_sort/17",
@@ -1221,7 +1962,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/pantry_sort/17"
-      ]
+      ],
+      "bm_id": "BM-391",
+      "overview": {
+        "src": "overviews/scenegen__pantry_sort__17.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：sort the pantry: put the gray cans into the left green bin and the white bottles into the right gray bin"
+      }
     },
     {
       "id": "scenegen/pantry_sort/18",
@@ -1242,7 +1996,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/pantry_sort/18"
-      ]
+      ],
+      "bm_id": "BM-392",
+      "overview": {
+        "src": "overviews/scenegen__pantry_sort__18.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：sort the pantry: put the blue cans into the left blue bin and the white bottles into the right gray bin"
+      }
     },
     {
       "id": "scenegen/pantry_sort/19",
@@ -1263,7 +2030,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/pantry_sort/19"
-      ]
+      ],
+      "bm_id": "BM-393",
+      "overview": {
+        "src": "overviews/scenegen__pantry_sort__19.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：sort the pantry: put the red cans into the left blue bin and the yellow bottles into the right gray bin"
+      }
     },
     {
       "id": "scenegen/dining_set/0",
@@ -1284,7 +2064,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/dining_set/0"
-      ]
+      ],
+      "bm_id": "BM-394",
+      "overview": {
+        "src": "overviews/scenegen__dining_set__0.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：set the dining table: place the blue bowl on the left blue plate and the brown mug on the right gray plate"
+      }
     },
     {
       "id": "scenegen/dining_set/1",
@@ -1305,7 +2098,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/dining_set/1"
-      ]
+      ],
+      "bm_id": "BM-395",
+      "overview": {
+        "src": "overviews/scenegen__dining_set__1.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：set the dining table: place the blue bowl on the left blue plate and the red mug on the right green plate"
+      }
     },
     {
       "id": "scenegen/dining_set/2",
@@ -1326,7 +2132,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/dining_set/2"
-      ]
+      ],
+      "bm_id": "BM-396",
+      "overview": {
+        "src": "overviews/scenegen__dining_set__2.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：set the dining table: place the blue bowl on the left blue plate and the red mug on the right gray plate"
+      }
     },
     {
       "id": "scenegen/dining_set/3",
@@ -1347,7 +2166,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/dining_set/3"
-      ]
+      ],
+      "bm_id": "BM-397",
+      "overview": {
+        "src": "overviews/scenegen__dining_set__3.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：set the dining table: place the blue bowl on the left green plate and the red mug on the right blue plate"
+      }
     },
     {
       "id": "scenegen/dining_set/4",
@@ -1368,7 +2200,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/dining_set/4"
-      ]
+      ],
+      "bm_id": "BM-398",
+      "overview": {
+        "src": "overviews/scenegen__dining_set__4.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：set the dining table: place the blue bowl on the left green plate and the red mug on the right blue plate"
+      }
     },
     {
       "id": "scenegen/dining_set/5",
@@ -1389,7 +2234,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/dining_set/5"
-      ]
+      ],
+      "bm_id": "BM-399",
+      "overview": {
+        "src": "overviews/scenegen__dining_set__5.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：set the dining table: place the blue bowl on the left blue plate and the red mug on the right green plate"
+      }
     },
     {
       "id": "scenegen/dining_set/6",
@@ -1410,7 +2268,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/dining_set/6"
-      ]
+      ],
+      "bm_id": "BM-400",
+      "overview": {
+        "src": "overviews/scenegen__dining_set__6.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：set the dining table: place the blue bowl on the left blue plate and the red mug on the right gray plate"
+      }
     },
     {
       "id": "scenegen/dining_set/7",
@@ -1431,7 +2302,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/dining_set/7"
-      ]
+      ],
+      "bm_id": "BM-401",
+      "overview": {
+        "src": "overviews/scenegen__dining_set__7.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：set the dining table: place the blue bowl on the left blue plate and the red mug on the right gray plate"
+      }
     },
     {
       "id": "scenegen/dining_set/8",
@@ -1452,7 +2336,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/dining_set/8"
-      ]
+      ],
+      "bm_id": "BM-402",
+      "overview": {
+        "src": "overviews/scenegen__dining_set__8.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：set the dining table: place the blue bowl on the left gray plate and the brown mug on the right blue plate"
+      }
     },
     {
       "id": "scenegen/dining_set/9",
@@ -1473,7 +2370,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/dining_set/9"
-      ]
+      ],
+      "bm_id": "BM-403",
+      "overview": {
+        "src": "overviews/scenegen__dining_set__9.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：set the dining table: place the blue bowl on the left blue plate and the red mug on the right green plate"
+      }
     },
     {
       "id": "scenegen/dining_set/10",
@@ -1494,7 +2404,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/dining_set/10"
-      ]
+      ],
+      "bm_id": "BM-404",
+      "overview": {
+        "src": "overviews/scenegen__dining_set__10.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：set the dining table: place the blue bowl on the left blue plate and the brown mug on the right green plate"
+      }
     },
     {
       "id": "scenegen/dining_set/11",
@@ -1515,7 +2438,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/dining_set/11"
-      ]
+      ],
+      "bm_id": "BM-405",
+      "overview": {
+        "src": "overviews/scenegen__dining_set__11.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：set the dining table: place the blue bowl on the left green plate and the brown mug on the right gray plate"
+      }
     },
     {
       "id": "scenegen/dining_set/12",
@@ -1536,7 +2472,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/dining_set/12"
-      ]
+      ],
+      "bm_id": "BM-406",
+      "overview": {
+        "src": "overviews/scenegen__dining_set__12.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：set the dining table: place the blue bowl on the left gray plate and the red mug on the right green plate"
+      }
     },
     {
       "id": "scenegen/dining_set/13",
@@ -1557,7 +2506,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/dining_set/13"
-      ]
+      ],
+      "bm_id": "BM-407",
+      "overview": {
+        "src": "overviews/scenegen__dining_set__13.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：set the dining table: place the blue bowl on the left gray plate and the red mug on the right green plate"
+      }
     },
     {
       "id": "scenegen/dining_set/14",
@@ -1578,7 +2540,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/dining_set/14"
-      ]
+      ],
+      "bm_id": "BM-408",
+      "overview": {
+        "src": "overviews/scenegen__dining_set__14.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：set the dining table: place the blue bowl on the left blue plate and the red mug on the right gray plate"
+      }
     },
     {
       "id": "scenegen/dining_set/15",
@@ -1599,7 +2574,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/dining_set/15"
-      ]
+      ],
+      "bm_id": "BM-409",
+      "overview": {
+        "src": "overviews/scenegen__dining_set__15.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：set the dining table: place the blue bowl on the left blue plate and the red mug on the right gray plate"
+      }
     },
     {
       "id": "scenegen/dining_set/16",
@@ -1620,7 +2608,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/dining_set/16"
-      ]
+      ],
+      "bm_id": "BM-410",
+      "overview": {
+        "src": "overviews/scenegen__dining_set__16.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：set the dining table: place the blue bowl on the left gray plate and the brown mug on the right blue plate"
+      }
     },
     {
       "id": "scenegen/dining_set/17",
@@ -1641,7 +2642,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/dining_set/17"
-      ]
+      ],
+      "bm_id": "BM-411",
+      "overview": {
+        "src": "overviews/scenegen__dining_set__17.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：set the dining table: place the blue bowl on the left blue plate and the red mug on the right gray plate"
+      }
     },
     {
       "id": "scenegen/dining_set/18",
@@ -1662,7 +2676,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/dining_set/18"
-      ]
+      ],
+      "bm_id": "BM-412",
+      "overview": {
+        "src": "overviews/scenegen__dining_set__18.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：set the dining table: place the blue bowl on the left gray plate and the brown mug on the right green plate"
+      }
     },
     {
       "id": "scenegen/dining_set/19",
@@ -1683,7 +2710,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/dining_set/19"
-      ]
+      ],
+      "bm_id": "BM-413",
+      "overview": {
+        "src": "overviews/scenegen__dining_set__19.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：set the dining table: place the blue bowl on the left gray plate and the red mug on the right green plate"
+      }
     },
     {
       "id": "scenegen/livingroom_tidy/0",
@@ -1704,7 +2744,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/livingroom_tidy/0"
-      ]
+      ],
+      "bm_id": "BM-414",
+      "overview": {
+        "src": "overviews/scenegen__livingroom_tidy__0.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：tidy the living room: collect the marker and the fruit into the left green bin, and the can and bottle into the right blue bin"
+      }
     },
     {
       "id": "scenegen/livingroom_tidy/1",
@@ -1725,7 +2778,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/livingroom_tidy/1"
-      ]
+      ],
+      "bm_id": "BM-415",
+      "overview": {
+        "src": "overviews/scenegen__livingroom_tidy__1.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：tidy the living room: collect the ball and the fruit into the left blue bin, and the can and bottle into the right green bin"
+      }
     },
     {
       "id": "scenegen/livingroom_tidy/2",
@@ -1746,7 +2812,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/livingroom_tidy/2"
-      ]
+      ],
+      "bm_id": "BM-416",
+      "overview": {
+        "src": "overviews/scenegen__livingroom_tidy__2.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：tidy the living room: collect the block and the fruit into the left gray bin, and the can and bottle into the right green bin"
+      }
     },
     {
       "id": "scenegen/livingroom_tidy/3",
@@ -1767,7 +2846,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/livingroom_tidy/3"
-      ]
+      ],
+      "bm_id": "BM-417",
+      "overview": {
+        "src": "overviews/scenegen__livingroom_tidy__3.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：tidy the living room: collect the ball and the cutlery into the left gray bin, and the can and bottle into the right green bin"
+      }
     },
     {
       "id": "scenegen/livingroom_tidy/4",
@@ -1788,7 +2880,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/livingroom_tidy/4"
-      ]
+      ],
+      "bm_id": "BM-418",
+      "overview": {
+        "src": "overviews/scenegen__livingroom_tidy__4.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：tidy the living room: collect the ball and the block into the left blue bin, and the can and bottle into the right gray bin"
+      }
     },
     {
       "id": "scenegen/livingroom_tidy/5",
@@ -1809,7 +2914,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/livingroom_tidy/5"
-      ]
+      ],
+      "bm_id": "BM-419",
+      "overview": {
+        "src": "overviews/scenegen__livingroom_tidy__5.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：tidy the living room: collect the ball and the cutlery into the left gray bin, and the can and bottle into the right blue bin"
+      }
     },
     {
       "id": "scenegen/livingroom_tidy/6",
@@ -1830,7 +2948,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/livingroom_tidy/6"
-      ]
+      ],
+      "bm_id": "BM-420",
+      "overview": {
+        "src": "overviews/scenegen__livingroom_tidy__6.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：tidy the living room: collect the cutlery and the block into the left blue bin, and the can and bottle into the right green bin"
+      }
     },
     {
       "id": "scenegen/livingroom_tidy/7",
@@ -1851,7 +2982,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/livingroom_tidy/7"
-      ]
+      ],
+      "bm_id": "BM-421",
+      "overview": {
+        "src": "overviews/scenegen__livingroom_tidy__7.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：tidy the living room: collect the cutlery and the marker into the left green bin, and the bottle and can into the right gray bin"
+      }
     },
     {
       "id": "scenegen/livingroom_tidy/8",
@@ -1872,7 +3016,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/livingroom_tidy/8"
-      ]
+      ],
+      "bm_id": "BM-422",
+      "overview": {
+        "src": "overviews/scenegen__livingroom_tidy__8.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：tidy the living room: collect the marker and the fruit into the left blue bin, and the can and bottle into the right green bin"
+      }
     },
     {
       "id": "scenegen/livingroom_tidy/9",
@@ -1893,7 +3050,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/livingroom_tidy/9"
-      ]
+      ],
+      "bm_id": "BM-423",
+      "overview": {
+        "src": "overviews/scenegen__livingroom_tidy__9.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：tidy the living room: collect the ball and the cutlery into the left gray bin, and the can and bottle into the right green bin"
+      }
     },
     {
       "id": "scenegen/livingroom_tidy/10",
@@ -1914,7 +3084,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/livingroom_tidy/10"
-      ]
+      ],
+      "bm_id": "BM-424",
+      "overview": {
+        "src": "overviews/scenegen__livingroom_tidy__10.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：tidy the living room: collect the ball and the marker into the left blue bin, and the can and bottle into the right green bin"
+      }
     },
     {
       "id": "scenegen/livingroom_tidy/11",
@@ -1935,7 +3118,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/livingroom_tidy/11"
-      ]
+      ],
+      "bm_id": "BM-425",
+      "overview": {
+        "src": "overviews/scenegen__livingroom_tidy__11.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：tidy the living room: collect the fruit and the block into the left gray bin, and the can and bottle into the right green bin"
+      }
     },
     {
       "id": "scenegen/livingroom_tidy/12",
@@ -1956,7 +3152,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/livingroom_tidy/12"
-      ]
+      ],
+      "bm_id": "BM-426",
+      "overview": {
+        "src": "overviews/scenegen__livingroom_tidy__12.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：tidy the living room: collect the marker and the cutlery into the left blue bin, and the can and bottle into the right green bin"
+      }
     },
     {
       "id": "scenegen/livingroom_tidy/13",
@@ -1977,7 +3186,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/livingroom_tidy/13"
-      ]
+      ],
+      "bm_id": "BM-427",
+      "overview": {
+        "src": "overviews/scenegen__livingroom_tidy__13.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：tidy the living room: collect the block and the marker into the left green bin, and the bottle and can into the right blue bin"
+      }
     },
     {
       "id": "scenegen/livingroom_tidy/14",
@@ -1998,7 +3220,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/livingroom_tidy/14"
-      ]
+      ],
+      "bm_id": "BM-428",
+      "overview": {
+        "src": "overviews/scenegen__livingroom_tidy__14.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：tidy the living room: collect the ball and the fruit into the left gray bin, and the bottle and can into the right green bin"
+      }
     },
     {
       "id": "scenegen/livingroom_tidy/15",
@@ -2019,7 +3254,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/livingroom_tidy/15"
-      ]
+      ],
+      "bm_id": "BM-429",
+      "overview": {
+        "src": "overviews/scenegen__livingroom_tidy__15.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：tidy the living room: collect the block and the cutlery into the left gray bin, and the can and bottle into the right green bin"
+      }
     },
     {
       "id": "scenegen/livingroom_tidy/16",
@@ -2040,7 +3288,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/livingroom_tidy/16"
-      ]
+      ],
+      "bm_id": "BM-430",
+      "overview": {
+        "src": "overviews/scenegen__livingroom_tidy__16.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：tidy the living room: collect the block and the cutlery into the left green bin, and the bottle and can into the right gray bin"
+      }
     },
     {
       "id": "scenegen/livingroom_tidy/17",
@@ -2061,7 +3322,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/livingroom_tidy/17"
-      ]
+      ],
+      "bm_id": "BM-431",
+      "overview": {
+        "src": "overviews/scenegen__livingroom_tidy__17.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：tidy the living room: collect the marker and the ball into the left green bin, and the bottle and can into the right blue bin"
+      }
     },
     {
       "id": "scenegen/livingroom_tidy/18",
@@ -2082,7 +3356,20 @@
       "variants": [],
       "source_ids": [
         "scenegen/livingroom_tidy/18"
-      ]
+      ],
+      "bm_id": "BM-432",
+      "overview": {
+        "src": "overviews/scenegen__livingroom_tidy__18.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：tidy the living room: collect the fruit and the cutlery into the left blue bin, and the can and bottle into the right gray bin"
+      }
     },
     {
       "id": "scenegen/livingroom_tidy/19",
@@ -2103,7 +3390,190 @@
       "variants": [],
       "source_ids": [
         "scenegen/livingroom_tidy/19"
-      ]
+      ],
+      "bm_id": "BM-433",
+      "overview": {
+        "src": "overviews/scenegen__livingroom_tidy__19.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：tidy the living room: collect the marker and the fruit into the left gray bin, and the bottle and can into the right green bin"
+      }
+    },
+    {
+      "id": "scenegen/kitchen_spill_cleanup_and_stow/0",
+      "benchmark": "scenegen",
+      "suite": "kitchen_spill_cleanup_and_stow",
+      "suite_label": "Kitchen Spill Cleanup and Bowl Stowing",
+      "index": 0,
+      "name": "kitchen_spill_cleanup_and_stow_0",
+      "display_name": "Kitchen Spill Cleanup and Bowl Stowing",
+      "instruction": "Put the crumpled yellow cloth into the stainless compost bin and set the white bowl on the wooden wall shelf.",
+      "image": "images/kitchen_spill_cleanup_and_stow_0.jpg",
+      "image_kind": "generated_render",
+      "dimension": "cleaning",
+      "goal_raw": "(in cloth_1 bin_1) (place bowl_1 shelf_1)",
+      "goal_summary": "放进「布料」→「收纳箱」（cloth_1 / bin_1）；放到「碗」→「置物架」（bowl_1 / shelf_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-434-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_spill_cleanup_and_stow/0"
+      ],
+      "bm_id": "BM-434",
+      "overview": {
+        "src": "overviews/scenegen__kitchen_spill_cleanup_and_stow__0.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Put the crumpled yellow cloth into the stainless compost bin and set the white bowl on the wooden wall shelf."
+      }
+    },
+    {
+      "id": "scenegen/living_room_game_piece_tidy/0",
+      "benchmark": "scenegen",
+      "suite": "living_room_game_piece_tidy",
+      "suite_label": "Living Room Game Piece Tidy",
+      "index": 0,
+      "name": "living_room_game_piece_tidy_0",
+      "display_name": "Living Room Game Piece Tidy",
+      "instruction": "Place the red block in the game box, put the blue block in the storage bin, and set the marker on the table.",
+      "image": "images/living_room_game_piece_tidy_0.jpg",
+      "image_kind": "generated_render",
+      "dimension": "entertainment_and_leisure",
+      "goal_raw": "(in block_1 box_container_1) (in block_2 bin_1) (place marker_1 table_1)",
+      "goal_summary": "放进「积木」→「纸箱」（block_1 / box_container_1）；放进「积木」→「收纳箱」（block_2 / bin_1）；放到「马克笔」→「桌子」（marker_1 / table_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-435-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/living_room_game_piece_tidy/0"
+      ],
+      "bm_id": "BM-435",
+      "overview": {
+        "src": "overviews/scenegen__living_room_game_piece_tidy__0.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Place the red block in the game box, put the blue block in the storage bin, and set the marker on the table."
+      }
+    },
+    {
+      "id": "scenegen/maintenance_repair_bench_tidy/0",
+      "benchmark": "scenegen",
+      "suite": "maintenance_repair_bench_tidy",
+      "suite_label": "Repair Bench Tidy-Up",
+      "index": 0,
+      "name": "maintenance_repair_bench_tidy_0",
+      "display_name": "Repair Bench Tidy-Up",
+      "instruction": "Tidy the repair station: place the wrench on the workbench, put the rag on the low shelf, and drop the lubricant can into the parts bin.",
+      "image": "images/maintenance_repair_bench_tidy_0.jpg",
+      "image_kind": "generated_render",
+      "dimension": "maintenance_and_repair",
+      "goal_raw": "(place tool_1 table_1) (place cloth_1 shelf_1) (in can_1 bin_1)",
+      "goal_summary": "放到「工具」→「台面」（tool_1 / table_1）；放到「布料」→「置物架」（cloth_1 / shelf_1）；放进「罐头」→「收纳箱」（can_1 / bin_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-436-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/maintenance_repair_bench_tidy/0"
+      ],
+      "bm_id": "BM-436",
+      "overview": {
+        "src": "overviews/scenegen__maintenance_repair_bench_tidy__0.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Tidy the repair station: place the wrench on the workbench, put the rag on the low shelf, and drop the lubricant can into the parts bin."
+      }
+    },
+    {
+      "id": "scenegen/cooking_prep_counter_setup/0",
+      "benchmark": "scenegen",
+      "suite": "cooking_prep_counter_setup",
+      "suite_label": "Cooking Prep Counter Setup",
+      "index": 0,
+      "name": "cooking_prep_counter_setup_0",
+      "display_name": "Cooking Prep Counter Setup",
+      "instruction": "Put the green apple into the produce basket, place the cream prep bowl on the counter, and place the white plate on the counter.",
+      "image": "images/cooking_prep_counter_setup_0.jpg",
+      "image_kind": "generated_render",
+      "dimension": "cooking",
+      "goal_raw": "(in fruit_1 basket_1) (place bowl_1 table_1) (place plate_1 table_1)",
+      "goal_summary": "放进「水果」→「篮子」（fruit_1 / basket_1）；放到「碗」→「台面」（bowl_1 / table_1）；放到「盘子」→「台面」（plate_1 / table_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-437-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/cooking_prep_counter_setup/0"
+      ],
+      "bm_id": "BM-437",
+      "overview": {
+        "src": "overviews/scenegen__cooking_prep_counter_setup__0.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Put the green apple into the produce basket, place the cream prep bowl on the counter, and place the white plate on the counter."
+      }
+    },
+    {
+      "id": "scenegen/laundry_room_towel_and_shirt_stow/0",
+      "benchmark": "scenegen",
+      "suite": "laundry_room_towel_and_shirt_stow",
+      "suite_label": "Laundry Room Towel and Shirt Stow",
+      "index": 0,
+      "name": "laundry_room_towel_and_shirt_stow_0",
+      "display_name": "Laundry Room Towel and Shirt Stow",
+      "instruction": "Put the blue towel into the hamper and place the striped shirt on the empty lower shelf.",
+      "image": "images/laundry_room_towel_and_shirt_stow_0.jpg",
+      "image_kind": "generated_render",
+      "dimension": "laundry_and_clothing",
+      "goal_raw": "(in cloth_1 basket_1) (place cloth_2 shelf_1)",
+      "goal_summary": "放进「布料」→「篮子」（cloth_1 / basket_1）；放到「布料」→「置物架」（cloth_2 / shelf_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-438-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/laundry_room_towel_and_shirt_stow/0"
+      ],
+      "bm_id": "BM-438",
+      "overview": {
+        "src": "overviews/scenegen__laundry_room_towel_and_shirt_stow__0.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Put the blue towel into the hamper and place the striped shirt on the empty lower shelf."
+      }
     }
   ]
 }

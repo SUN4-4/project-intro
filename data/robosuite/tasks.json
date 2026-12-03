@@ -10,7 +10,19 @@
       "index": 0,
       "name": "Door",
       "instruction": "Pull the door handle to open the door: the hinge angle must exceed 0.3 rad (door.py:425).",
-      "image": "images/Door.jpg"
+      "image": "images/Door.jpg",
+      "overview": {
+        "src": "overviews/robosuite__Door.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Pull the door handle to open the door: the hinge angle must exceed 0.3 rad (door.py:425)."
+      }
     },
     {
       "id": "Lift",
@@ -19,7 +31,19 @@
       "index": 1,
       "name": "Lift",
       "instruction": "Lift the cube off the table: the cube must end higher than the table top by more than 4 cm (lift.py:433).",
-      "image": "images/Lift.jpg"
+      "image": "images/Lift.jpg",
+      "overview": {
+        "src": "overviews/robosuite__Lift.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Lift the cube off the table: the cube must end higher than the table top by more than 4 cm (lift.py:433)."
+      }
     },
     {
       "id": "NutAssembly",
@@ -28,7 +52,19 @@
       "index": 2,
       "name": "NutAssembly",
       "instruction": "Pick up each nut and place it around its matching peg, then move the arm away (nut_assembly.py:622).",
-      "image": "images/NutAssembly.jpg"
+      "image": "images/NutAssembly.jpg",
+      "overview": {
+        "src": "overviews/robosuite__NutAssembly.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Pick up each nut and place it around its matching peg, then move the arm away (nut_assembly.py:622)."
+      }
     },
     {
       "id": "NutAssemblyRound",
@@ -64,7 +100,19 @@
       "index": 6,
       "name": "PickPlace",
       "instruction": "Pick up each object and drop it into its matching bin, then move the arm away (pick_place.py:737).",
-      "image": "images/PickPlace.jpg"
+      "image": "images/PickPlace.jpg",
+      "overview": {
+        "src": "overviews/robosuite__PickPlace.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Pick up each object and drop it into its matching bin, then move the arm away (pick_place.py:737)."
+      }
     },
     {
       "id": "PickPlaceBread",
@@ -118,7 +166,19 @@
       "index": 12,
       "name": "Stack",
       "instruction": "Stack cube A on top of cube B: A is lifted above the table, released by the gripper and in contact with B (stack.py:268,485).",
-      "image": "images/Stack.jpg"
+      "image": "images/Stack.jpg",
+      "overview": {
+        "src": "overviews/robosuite__Stack.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Stack cube A on top of cube B: A is lifted above the table, released by the gripper and in contact with B (stack.py:268,485)."
+      }
     },
     {
       "id": "ToolHang",
@@ -127,7 +187,19 @@
       "index": 13,
       "name": "ToolHang",
       "instruction": "Assemble the frame and hang the tool on its hook so the tool rests on the frame without the robot holding it (tool_hang.py:597,661).",
-      "image": "images/ToolHang.jpg"
+      "image": "images/ToolHang.jpg",
+      "overview": {
+        "src": "overviews/robosuite__ToolHang.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Assemble the frame and hang the tool on its hook so the tool rests on the frame without the robot holding it (tool_hang.py:597,661)."
+      }
     },
     {
       "id": "TwoArmHandover",
@@ -136,7 +208,19 @@
       "index": 14,
       "name": "TwoArmHandover",
       "instruction": "Hand the hammer from one arm to the other: the receiving arm holds the handle, the giving arm has released it and the hammer is lifted above the table (two_arm_handover.py:545).",
-      "image": "images/TwoArmHandover.jpg"
+      "image": "images/TwoArmHandover.jpg",
+      "overview": {
+        "src": "overviews/robosuite__TwoArmHandover.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Hand the hammer from one arm to the other: the receiving arm holds the handle, the giving arm has released it and the hammer is lifted above the table (two_arm_handover.py:545)."
+      }
     },
     {
       "id": "TwoArmLift",
@@ -145,7 +229,19 @@
       "index": 15,
       "name": "TwoArmLift",
       "instruction": "Both arms lift the pot together: the pot bottom must rise more than 10 cm above the table (two_arm_lift.py:490).",
-      "image": "images/TwoArmLift.jpg"
+      "image": "images/TwoArmLift.jpg",
+      "overview": {
+        "src": "overviews/robosuite__TwoArmLift.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Both arms lift the pot together: the pot bottom must rise more than 10 cm above the table (two_arm_lift.py:490)."
+      }
     },
     {
       "id": "TwoArmPegInHole",
@@ -154,7 +250,19 @@
       "index": 16,
       "name": "TwoArmPegInHole",
       "instruction": "Insert the peg into the hole: the peg must be aligned with the hole axis and inserted to the right depth (two_arm_peg_in_hole.py:488).",
-      "image": "images/TwoArmPegInHole.jpg"
+      "image": "images/TwoArmPegInHole.jpg",
+      "overview": {
+        "src": "overviews/robosuite__TwoArmPegInHole.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Insert the peg into the hole: the peg must be aligned with the hole axis and inserted to the right depth (two_arm_peg_in_hole.py:488)."
+      }
     },
     {
       "id": "TwoArmTransport",
@@ -163,7 +271,19 @@
       "index": 17,
       "name": "TwoArmTransport",
       "instruction": "Carry the payload into the target bin and the trash into the trash bin (two_arm_transport.py:596).",
-      "image": "images/TwoArmTransport.jpg"
+      "image": "images/TwoArmTransport.jpg",
+      "overview": {
+        "src": "overviews/robosuite__TwoArmTransport.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Carry the payload into the target bin and the trash into the trash bin (two_arm_transport.py:596)."
+      }
     },
     {
       "id": "Wipe",
@@ -172,7 +292,19 @@
       "index": 18,
       "name": "Wipe",
       "instruction": "Wipe the table clean: every dirt marker must be wiped (wipe.py:698).",
-      "image": "images/Wipe.jpg"
+      "image": "images/Wipe.jpg",
+      "overview": {
+        "src": "overviews/robosuite__Wipe.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Wipe the table clean: every dirt marker must be wiped (wipe.py:698)."
+      }
     }
   ]
 }

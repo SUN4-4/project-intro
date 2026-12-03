@@ -2,12 +2,12 @@
 
 > 项目里两个网页的固定称呼：**展示页**（本目录，公网 GitHub Pages）与
 > **复盘页**（本地 `analysis-site/`，故障详情分析，不上公网）。
-> 本目录已归并到 RoboRSI 仓库的 `website/`，由 `website-agent` 负责维护。
+> 本目录已归并到 RoboRSI 仓库的 `website/`，由 `website-subagent` 对应的网站工作流维护。
 > 预览、测试与归属说明见 [`../docs/WEBSITE.md`](../docs/WEBSITE.md)。
 
 RoboRSI 的项目介绍页：5 个 benchmark 的 333 个 BM 任务目录与最新执行状态。
 统一结果中 LIBERO 为 56/130（43.1%）成功，RoboTwin 为 9/50 成功
-（2026-11-23 首轮 + 11-24 失败重跑，成功为 Agent 声明、按软成功标记），
+（2026-11-23 首轮 + 11-24 失败重跑，成功为模型声明、按软成功标记），
 53 个 robosuite / RoboDojo 任务待完成当前闭环评测，
 100 个 BEHAVIOR-1K 任务因后端启动失败被阻塞。
 

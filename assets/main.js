@@ -126,6 +126,7 @@ const benchmarkData = Array.isArray(window.BM_CATALOG?.groups)
     : [];
 
 const IMAGE_KIND_LABELS = {
+  source_image: "来源图像",
   scene_layout: "场景平面图",
   demo_thumbnail: "官方演示截图",
   generated_render: "生成场景渲染图",
@@ -140,6 +141,38 @@ const IMAGE_KIND_ALT = {
 const taskCards = [];
 const taskGroupElements = [];
 let activeBenchmark = "all";
+let lastDialogTrigger = null;
+
+function executionPresentation(task) {
+  const status = task.agent_execution_status || task.agent_status || task.exec_status || "pending";
+  if (status === "success") {
+    if (task.agent_verified === true || task.agent_confirmed_success === true) {
+      return { status, label: "成功（已验证）" };
+    }
+    if (task.agent_replay_status === "running") {
+      return { status: "running", label: "候选成功（复现中）" };
+    }
+    return { status: "unverified", label: "候选成功（未验证）" };
+  }
+  const labels = {
+    failure: "失败",
+    blocked: "阻塞",
+    infra: "基础设施异常",
+    not_run: "未运行",
+    pending: "待执行",
+    running: "运行中",
+    unknown: "状态未知",
+  };
+  return { status, label: labels[status] || status };
+}
+
+function appendText(parent, tag, className, text) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  node.textContent = text;
+  parent.append(node);
+  return node;
+}
 
 function createTaskCard(task, dataDir) {
   const card = document.createElement("article");
@@ -168,83 +201,27 @@ function createTaskCard(task, dataDir) {
   const media = document.createElement("div");
   media.className = "task-card__media";
 
-  if (task.image_kind) {
+  const overview = task.overview || {
+    src: `${dataDir}/${task.image}`,
+    alt: `${task.name} ${IMAGE_KIND_ALT[task.image_kind] || "任务图像"}`,
+    original_image_kind: task.image_kind,
+  };
+  if (overview.original_image_kind) {
     const badge = document.createElement("span");
     badge.className = "task-card__badge";
-    badge.textContent = IMAGE_KIND_LABELS[task.image_kind] || task.image_kind;
+    badge.textContent = IMAGE_KIND_LABELS[overview.original_image_kind] || overview.original_image_kind;
     if (task.note) badge.title = task.note;
     media.append(badge);
   }
 
   const image = document.createElement("img");
-  image.src = `${dataDir}/${task.image}`;
-  image.alt = `${task.name} ${IMAGE_KIND_ALT[task.image_kind] || "渲染图"}`;
+  image.src = overview.src;
+  image.alt = overview.alt || `${task.name} ${IMAGE_KIND_ALT[task.image_kind] || "任务图像"}`;
   image.loading = "lazy";
   image.decoding = "async";
-  image.width = 320;
-  image.height = 240;
+  image.width = overview.width || 512;
+  image.height = overview.height || 512;
   media.append(image);
-
-  const videoSlot = document.createElement("div");
-  videoSlot.className = "task-card__video-slot";
-  videoSlot.dataset.videoSlot = task.bm_id;
-
-  const successVideo =
-    task.success_video_url || task.agent_success_video_url || null;
-  const failureVideo =
-    task.failure_video_url || task.agent_last_failure_video_url || null;
-  const sceneDemoVideo = task.scene_demo_video_url || null;
-
-  if (successVideo || failureVideo || sceneDemoVideo) {
-    const appendPlayer = (src, kind, label) => {
-      const player = document.createElement("video");
-      player.className = "task-card__video-player";
-      player.controls = true;
-      player.preload = "metadata";
-      player.src = src;
-
-      const caption = document.createElement("span");
-      caption.className = `task-card__video-kind task-card__video-kind--${kind}`;
-      caption.textContent = label;
-
-      videoSlot.append(player, caption);
-    };
-
-    if (successVideo) {
-      appendPlayer(
-        successVideo,
-        "success",
-        task.success_video_label || "Agent 成功执行视频",
-      );
-    }
-    if (failureVideo && failureVideo !== successVideo) {
-      appendPlayer(failureVideo, "failure", "最后一次失败回放");
-    }
-    if (sceneDemoVideo && sceneDemoVideo !== successVideo) {
-      appendPlayer(
-        sceneDemoVideo,
-        "scene-demo",
-        task.demo_video_label || "场景演示视频",
-      );
-    }
-  } else {
-    const play = document.createElement("span");
-    play.className = "task-card__video-play";
-    play.setAttribute("aria-hidden", "true");
-    play.textContent = "▶";
-
-    const copy = document.createElement("span");
-    copy.className = "task-card__video-copy";
-
-    const title = document.createElement("strong");
-    title.textContent = "视频待接入";
-
-    const subtitle = document.createElement("small");
-    subtitle.textContent = `${task.bm_id} · VIDEO SLOT`;
-
-    copy.append(title, subtitle);
-    videoSlot.append(play, copy);
-  }
 
   const body = document.createElement("div");
   body.className = "task-card__body";
@@ -272,36 +249,14 @@ function createTaskCard(task, dataDir) {
 
   body.append(ids, name, instruction);
 
-  const execStatus = task.agent_status || task.exec_status;
-  if (execStatus) {
-    const statusLabels = {
-      success: "成功",
-      failure: "失败",
-      blocked: "阻塞",
-      infra: "基础设施",
-      not_run: "未运行",
-      pending: "待执行",
-      running: "运行中",
-    };
+  const presentation = executionPresentation(task);
+  if (presentation.status) {
     const exec = document.createElement("div");
-    exec.className = `task-card__exec task-card__exec--${execStatus}`;
+    exec.className = `task-card__exec task-card__exec--${presentation.status}`;
 
     const badge = document.createElement("span");
     badge.className = "exec-badge";
-    if (execStatus === "success") {
-      if (task.agent_confirmed_success === true) {
-        badge.textContent = "成功（已复现）";
-      } else if (task.agent_replay_status === "running") {
-        badge.textContent = "成功（复现中）";
-      } else if (task.agent_confirmed_success === false) {
-        badge.textContent = "成功（未复现）";
-      } else {
-        badge.textContent =
-          task.agent_success_kind === "soft" ? "软成功" : "成功";
-      }
-    } else {
-      badge.textContent = statusLabels[execStatus] || execStatus;
-    }
+    badge.textContent = presentation.label;
     exec.append(badge);
 
     const metrics = [];
@@ -360,39 +315,165 @@ function createTaskCard(task, dataDir) {
     body.append(variants);
   }
 
-  if (task.demo_video_url) {
-    const video = document.createElement("a");
-    video.className = "task-card__video";
-    video.href = task.demo_video_url;
-    video.target = "_blank";
-    video.rel = "noopener";
-    video.textContent = "官方演示视频";
-    body.append(video);
-  }
+  const actions = document.createElement("div");
+  actions.className = "task-card__actions";
+  appendText(actions, "span", "task-card__media-count", `${task.media?.length || 0} 个媒体`);
+  const detail = appendText(actions, "button", "task-card__detail", "查看详情");
+  detail.type = "button";
+  detail.dataset.taskDetail = task.task_uid;
+  detail.setAttribute("aria-haspopup", "dialog");
+  body.append(actions);
 
-  if (task.goal_raw) {
-    const goal = document.createElement("details");
-    goal.className = "task-card__goal";
-
-    const goalSummary = document.createElement("summary");
-    goalSummary.textContent = task.goal_summary
-      ? `查看目标条件 · ${task.goal_summary}`
-      : "查看目标条件";
-
-    const goalRaw = document.createElement("code");
-    goalRaw.className = "task-card__goal-raw";
-    goalRaw.textContent = task.goal_raw;
-
-    goal.append(goalSummary, goalRaw);
-    body.append(goal);
-  }
-
-  card.append(media, videoSlot, body);
+  card.append(media, body);
 
   return card;
 }
 
 const runSummaryRoot = document.querySelector("[data-run-summary]");
+const taskDialog = document.querySelector("[data-task-dialog]");
+const taskDialogContent = document.querySelector("[data-task-dialog-content]");
+const allCatalogTasks = Array.isArray(window.BM_CATALOG?.tasks) ? window.BM_CATALOG.tasks : [];
+const tasksByUid = new Map(allCatalogTasks.map((task) => [task.task_uid, task]));
+
+function evidenceValue(task, axis) {
+  if (axis === "执行结果") return executionPresentation(task).label;
+  if (axis === "验证") {
+    if (task.agent_verified === true || task.agent_confirmed_success === true) return "已验证";
+    if (task.agent_verified === false || task.agent_confirmed_success === false) return "验证未通过";
+    return "未验证";
+  }
+  if (axis === "产物") return task.agent_artifact_status || (task.media?.length ? "有媒体证据" : "无媒体证据");
+  if (task.agent_success_for_training === true) return "可用于训练";
+  if (task.agent_success_for_training === false) return "不可用于训练";
+  return "未评估";
+}
+
+function closeTaskDialog({ updateHash = true } = {}) {
+  if (taskDialog?.open) taskDialog.close();
+  if (updateHash && location.hash.startsWith("#task=")) {
+    history.replaceState(null, "", `${location.pathname}${location.search}#benchmarks`);
+  }
+  lastDialogTrigger?.focus();
+}
+
+function openTaskDialog(task, trigger = null, { updateHash = true } = {}) {
+  if (!taskDialog || !taskDialogContent || !task) return;
+  lastDialogTrigger = trigger || lastDialogTrigger;
+  taskDialogContent.replaceChildren();
+
+  const header = document.createElement("header");
+  header.className = "task-dialog__header";
+  const heading = document.createElement("div");
+  appendText(heading, "span", "task-dialog__id", `${task.bm_id} · ${task.id}`);
+  const title = appendText(heading, "h2", "", task.display_name || task.name);
+  title.id = "task-dialog-title";
+  const close = appendText(header, "button", "task-dialog__close", "关闭");
+  close.type = "button";
+  close.addEventListener("click", () => closeTaskDialog());
+  header.prepend(heading);
+  taskDialogContent.append(header);
+
+  const overview = document.createElement("section");
+  overview.className = "task-dialog__overview";
+  const image = document.createElement("img");
+  image.src = task.overview.src;
+  image.alt = task.overview.alt;
+  image.width = task.overview.width || 512;
+  image.height = task.overview.height || 512;
+  const copy = document.createElement("div");
+  appendText(copy, "h3", "", "任务概况");
+  appendText(copy, "p", "", task.instruction || "暂无 instruction");
+  if (task.goal_summary) appendText(copy, "p", "task-dialog__muted", task.goal_summary);
+  if (task.overview.fallback) {
+    appendText(copy, "p", "task-dialog__notice", `当前没有真实第三视角概览，展示原始 ${IMAGE_KIND_LABELS[task.overview.original_image_kind] || task.overview.original_image_kind}。`);
+  }
+  overview.append(image, copy);
+  taskDialogContent.append(overview);
+
+  const evidence = document.createElement("section");
+  appendText(evidence, "h3", "", "四轴证据状态");
+  const evidenceList = document.createElement("dl");
+  evidenceList.className = "task-dialog__evidence";
+  ["执行结果", "验证", "产物", "训练可用性"].forEach((axis) => {
+    const item = document.createElement("div");
+    appendText(item, "dt", "", axis);
+    appendText(item, "dd", "", evidenceValue(task, axis));
+    evidenceList.append(item);
+  });
+  evidence.append(evidenceList);
+  taskDialogContent.append(evidence);
+
+  const mediaSection = document.createElement("section");
+  appendText(mediaSection, "h3", "", `媒体（${task.media?.length || 0}）`);
+  const mediaList = document.createElement("div");
+  mediaList.className = "task-dialog__media";
+  if (!task.media?.length) appendText(mediaList, "p", "task-dialog__muted", "暂无可用媒体。");
+  (task.media || []).forEach((item) => {
+    const row = document.createElement("div");
+    appendText(row, "span", "", `${item.label} · ${item.kind}`);
+    const link = appendText(row, "a", "", "新窗口打开");
+    link.href = item.src;
+    link.target = "_blank";
+    link.rel = "noopener";
+    if (/\.(mp4|webm|ogg)(?:$|[?#])/i.test(item.src)) {
+      const load = appendText(row, "button", "", "点击加载播放器");
+      load.type = "button";
+      load.addEventListener("click", () => {
+        const player = document.createElement("video");
+        player.controls = true;
+        player.preload = "metadata";
+        player.src = item.src;
+        player.setAttribute("aria-label", item.label);
+        row.append(player);
+        load.remove();
+      }, { once: true });
+    }
+    mediaList.append(row);
+  });
+  mediaSection.append(mediaList);
+  taskDialogContent.append(mediaSection);
+
+  const technical = document.createElement("details");
+  technical.className = "task-dialog__technical";
+  appendText(technical, "summary", "", "技术信息");
+  appendText(technical, "pre", "", JSON.stringify({
+    task_uid: task.task_uid,
+    catalog_revision: task.catalog_revision,
+    benchmark: task.benchmark,
+    suite: task.suite,
+    overview: task.overview,
+    goal_raw: task.goal_raw,
+    variants: task.variants,
+    source_ids: task.source_ids,
+  }, null, 2));
+  taskDialogContent.append(technical);
+
+  if (!taskDialog.open) taskDialog.showModal();
+  close.focus();
+  if (updateHash) history.pushState(null, "", `#task=${encodeURIComponent(task.task_uid)}`);
+}
+
+taskDialog?.addEventListener("click", (event) => {
+  if (event.target === taskDialog) closeTaskDialog();
+});
+taskDialog?.addEventListener("cancel", (event) => {
+  event.preventDefault();
+  closeTaskDialog();
+});
+document.addEventListener("click", (event) => {
+  const trigger = event.target.closest("[data-task-detail]");
+  if (trigger) openTaskDialog(tasksByUid.get(trigger.dataset.taskDetail), trigger);
+});
+
+function openTaskFromHash() {
+  if (!location.hash.startsWith("#task=")) {
+    if (taskDialog?.open) closeTaskDialog({ updateHash: false });
+    return;
+  }
+  const uid = decodeURIComponent(location.hash.slice(6));
+  if (tasksByUid.has(uid)) openTaskDialog(tasksByUid.get(uid), null, { updateHash: false });
+}
+window.addEventListener("hashchange", openTaskFromHash);
 
 function renderRunSummary() {
   if (!runSummaryRoot) return;
@@ -405,7 +486,9 @@ function renderRunSummary() {
   const executed = all.filter(
     (task) => task.exec_status === "success" || task.exec_status === "failure",
   );
-  const success = all.filter((task) => task.exec_status === "success").length;
+  const failures = all.filter((task) => task.exec_status === "failure").length;
+  const success = all.filter((task) => task.exec_status === "success" && (task.agent_verified === true || task.agent_confirmed_success === true)).length;
+  const unverified = all.filter((task) => task.exec_status === "success" && task.agent_verified !== true && task.agent_confirmed_success !== true).length;
   const blocked = all.filter((task) => task.exec_status === "blocked").length;
   const infra = all.filter((task) => task.exec_status === "infra").length;
   const notRun = all.filter((task) => task.exec_status === "not_run").length;
@@ -425,9 +508,10 @@ function renderRunSummary() {
   const rows = [
     ["有效判定", `${executed.length} / ${all.length}`],
     ["成功", `${success}`],
-    ["失败", `${executed.length - success}`],
+    ["候选成功（未验证）", `${unverified}`],
+    ["失败", `${failures}`],
     ["阻塞 / 基础设施 / 未运行", `${blocked} / ${infra} / ${notRun}`],
-    ["成功率（有效判定）", executed.length ? `${Math.round((success / executed.length) * 100)}%` : "—"],
+    ["成功率（有效判定）", success + failures ? `${Math.round((success / (success + failures)) * 100)}%` : "—"],
     ["平均迭代轮数", avgRounds],
     ["累计执行时长", `${totalHours} h`],
   ];
@@ -453,8 +537,8 @@ function renderRunSummary() {
   const note = document.createElement("p");
   note.className = "run-summary__note";
   note.textContent =
-    "范围：6 个 benchmark、433 个 BM 任务。LIBERO 成功由仿真器谓词判定；RoboTwin 无仿真谓词，" +
-    "成功为 Agent 声明（按软成功标记）。自生成（SceneGen）任务由场景生成 agent 产出，" +
+    `范围：${benchmarkData.length} 个 benchmark、${all.length} 个 BM 任务。LIBERO 成功由仿真器谓词判定；RoboTwin 无仿真谓词，` +
+    "成功为 Agent 声明（按候选成功、未验证标记）。自生成（SceneGen）任务由场景生成 agent 产出，" +
     "卡片附带生成场景渲染图、目标谓词与场景演示视频。infra 表示没有拿到有效判定（配额、网络或环境问题），不计为任务失败。" +
     "BEHAVIOR-1K 的 100 个任务因 OmniGibson / Isaac Sim 启动失败未执行，标为阻塞。";
   runSummaryRoot.append(note);
@@ -511,6 +595,23 @@ function renderTaskGroups() {
   });
 }
 
+function renderCatalogCounts() {
+  const total = window.BM_CATALOG?.total || allCatalogTasks.length;
+  document.querySelectorAll("[data-catalog-total]").forEach((node) => {
+    node.textContent = String(total);
+  });
+  document.querySelectorAll("[data-catalog-groups]").forEach((node) => {
+    node.textContent = String(benchmarkData.length);
+  });
+  const counts = Object.fromEntries(
+    benchmarkData.map((group) => [group.benchmark, group.tasks.length]),
+  );
+  counts.all = total;
+  document.querySelectorAll("[data-filter-count]").forEach((node) => {
+    node.textContent = String(counts[node.dataset.filterCount] || 0);
+  });
+}
+
 function applyTaskFilters() {
   const query = (taskSearchInput?.value || "").trim().toLowerCase();
   let visible = 0;
@@ -557,6 +658,8 @@ benchmarkFilters.forEach((button) => {
 
 taskSearchInput?.addEventListener("input", applyTaskFilters);
 
+renderCatalogCounts();
 renderRunSummary();
 renderTaskGroups();
 applyTaskFilters();
+openTaskFromHash();

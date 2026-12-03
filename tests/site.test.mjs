@@ -58,8 +58,13 @@ test("navigation and progressive reveal behavior are initialized", () => {
 
 test("site introduces RoboRSI and reports the BM campaign", () => {
   assert.match(html, /RoboRSI/);
-  assert.match(html, /433 个 BM 任务/);
+  assert.match(html, /data-catalog-total/);
   assert.match(html, /56\/130/);
+  assert.doesNotMatch(html, /433 个 BM 任务/);
+  assert.doesNotMatch(
+    html,
+    /data-benchmark-filter="scenegen"[^>]*>[\s\S]*?data-filter-count="scenegen">100</,
+  );
   assert.doesNotMatch(html, /arxiv|2610\.12424|论文/i);
 });
 
@@ -72,14 +77,17 @@ test("site is scoped to the BM task catalog", () => {
   assert.match(nav, /href="#benchmarks"/);
 });
 
-test("benchmark section is the 433-task BM catalog", () => {
-  assert.match(html, /433 个 BM 任务/);
-  assert.match(html, /BM-001/);
-  assert.match(html, /BM-433/);
-  assert.match(html, /data-benchmark-filter="robosuite"[\s\S]*?11/);
-  assert.match(html, /data-benchmark-filter="robodojo"[\s\S]*?42/);
-  assert.match(html, /data-benchmark-filter="scenegen"[\s\S]*?100/);
+test("benchmark section renders catalog counts and task details dynamically", () => {
+  assert.match(html, /data-catalog-total/);
+  assert.match(html, /data-catalog-groups/);
+  assert.match(html, /data-filter-count="robosuite">0/);
+  assert.match(html, /data-filter-count="robodojo">0/);
+  assert.match(html, /data-benchmark-filter="scenegen"/);
+  assert.match(html, /data-task-dialog/);
   assert.match(js, /window\.BM_CATALOG/);
-  assert.match(js, /task\.bm_id/);
-  assert.match(js, /视频待接入/);
+  assert.match(js, /task\.task_uid/);
+  assert.match(js, /showModal/);
+  assert.match(js, /#task=/);
+  assert.match(js, /点击加载播放器/);
+  assert.doesNotMatch(js, /task-card__video-player/);
 });

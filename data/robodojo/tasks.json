@@ -19,7 +19,19 @@
       "variants": [],
       "source_ids": [
         "align_blocks"
-      ]
+      ],
+      "overview": {
+        "src": "overviews/robodojo__align_blocks.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Use the set square to push the three blocks into a straight, aligned row, then reset the robot arm."
+      }
     },
     {
       "id": "arrange_largest_number",
@@ -38,7 +50,19 @@
       "source_ids": [
         "arrange_largest_number",
         "arrange_largest_number_random"
-      ]
+      ],
+      "overview": {
+        "src": "overviews/robodojo__arrange_largest_number.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Arrange the numbers from left to right to form the largest possible number, and place them on the pad."
+      }
     },
     {
       "id": "build_tower",
@@ -54,7 +78,19 @@
       "variants": [],
       "source_ids": [
         "build_tower"
-      ]
+      ],
+      "overview": {
+        "src": "overviews/robodojo__build_tower.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Build a tower using the wooden blocks and wooden boards."
+      }
     },
     {
       "id": "classify_objects",
@@ -70,7 +106,19 @@
       "variants": [],
       "source_ids": [
         "classify_objects"
-      ]
+      ],
+      "overview": {
+        "src": "overviews/robodojo__classify_objects.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Sort the objects by category into the three baskets."
+      }
     },
     {
       "id": "classify_objects_by_language",
@@ -86,7 +134,19 @@
       "variants": [],
       "source_ids": [
         "classify_objects_by_language"
-      ]
+      ],
+      "overview": {
+        "src": "overviews/robodojo__classify_objects_by_language.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Sort the objects into the left, middle, and right baskets according to the language labels, then reset the robot arm."
+      }
     },
     {
       "id": "cover_blocks",
@@ -102,7 +162,19 @@
       "variants": [],
       "source_ids": [
         "cover_blocks"
-      ]
+      ],
+      "overview": {
+        "src": "overviews/robodojo__cover_blocks.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Cover the blocks from left to right, remember their colors, then uncover them in the order: red, green, and blue."
+      }
     },
     {
       "id": "deposit_coin",
@@ -118,7 +190,19 @@
       "variants": [],
       "source_ids": [
         "deposit_coin"
-      ]
+      ],
+      "overview": {
+        "src": "overviews/robodojo__deposit_coin.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Pick up the coin from the holder and insert it precisely into the coin bank."
+      }
     },
     {
       "id": "fasten_screws",
@@ -134,7 +218,19 @@
       "variants": [],
       "source_ids": [
         "fasten_screws"
-      ]
+      ],
+      "overview": {
+        "src": "overviews/robodojo__fasten_screws.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Insert and tighten each screw into the nut of the same color."
+      }
     },
     {
       "id": "fill_egg_holder",
@@ -150,7 +246,19 @@
       "variants": [],
       "source_ids": [
         "fill_egg_holder"
-      ]
+      ],
+      "overview": {
+        "src": "overviews/robodojo__fill_egg_holder.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Place the four eggs from the basket into the egg holder, then close the lid."
+      }
     },
     {
       "id": "fill_pen_holder",
@@ -166,7 +274,19 @@
       "variants": [],
       "source_ids": [
         "fill_pen_holder"
-      ]
+      ],
+      "overview": {
+        "src": "overviews/robodojo__fill_pen_holder.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Hold the pen holder with one hand, place all pens into it with the other hand, then put it back down."
+      }
     },
     {
       "id": "fold_clothes",
@@ -185,7 +305,19 @@
       "source_ids": [
         "fold_clothes",
         "fold_clothes_random"
-      ]
+      ],
+      "overview": {
+        "src": "overviews/robodojo__fold_clothes.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Fold the clothes neatly."
+      }
     },
     {
       "id": "general_pickup",
@@ -201,7 +333,19 @@
       "variants": [],
       "source_ids": [
         "general_pickup"
-      ]
+      ],
+      "overview": {
+        "src": "overviews/robodojo__general_pickup.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Pick up the <target> by 10 cm."
+      }
     },
     {
       "id": "hang_mugs",
@@ -220,7 +364,19 @@
       "source_ids": [
         "hang_mugs",
         "hang_mugs_random"
-      ]
+      ],
+      "overview": {
+        "src": "overviews/robodojo__hang_mugs.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Hang all the mugs on the mug rack."
+      }
     },
     {
       "id": "imitate_sorting_sequence",
@@ -236,7 +392,19 @@
       "variants": [],
       "source_ids": [
         "imitate_sorting_sequence"
-      ]
+      ],
+      "overview": {
+        "src": "overviews/robodojo__imitate_sorting_sequence.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Observe the object placement order, remember it, then place the corresponding objects into the basket in the same order."
+      }
     },
     {
       "id": "insert_key",
@@ -252,7 +420,19 @@
       "variants": [],
       "source_ids": [
         "insert_key"
-      ]
+      ],
+      "overview": {
+        "src": "overviews/robodojo__insert_key.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Pick up the key, hand it over to the other hand, insert it into the keyhole, then turn it."
+      }
     },
     {
       "id": "insert_tubes",
@@ -268,7 +448,19 @@
       "variants": [],
       "source_ids": [
         "insert_tubes"
-      ]
+      ],
+      "overview": {
+        "src": "overviews/robodojo__insert_tubes.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Insert the three tubes into the rack one by one."
+      }
     },
     {
       "id": "make_kong",
@@ -284,7 +476,19 @@
       "variants": [],
       "source_ids": [
         "make_kong"
-      ]
+      ],
+      "overview": {
+        "src": "overviews/robodojo__make_kong.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Wait for the opponent to discard a tile, then declare a kong with the matching tiles."
+      }
     },
     {
       "id": "make_toast",
@@ -303,7 +507,19 @@
       "source_ids": [
         "make_toast",
         "make_toast_random"
-      ]
+      ],
+      "overview": {
+        "src": "overviews/robodojo__make_toast.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Pick up two slices of bread, place them into the toaster, and press the lever down."
+      }
     },
     {
       "id": "match_and_pick_from_conveyor",
@@ -319,7 +535,19 @@
       "variants": [],
       "source_ids": [
         "match_and_pick_from_conveyor"
-      ]
+      ],
+      "overview": {
+        "src": "overviews/robodojo__match_and_pick_from_conveyor.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Remember the first object on the conveyor, then pick the matching object when it appears again."
+      }
     },
     {
       "id": "organize_table",
@@ -335,7 +563,19 @@
       "variants": [],
       "source_ids": [
         "organize_table"
-      ]
+      ],
+      "overview": {
+        "src": "overviews/robodojo__organize_table.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Place the alarm clock on the drawer, put the figurine on the stand, place the mouse on the mouse pad, and push the keyboard into the frame."
+      }
     },
     {
       "id": "pack_objects_into_box",
@@ -354,7 +594,19 @@
       "source_ids": [
         "pack_objects_into_box",
         "pack_objects_into_box_random"
-      ]
+      ],
+      "overview": {
+        "src": "overviews/robodojo__pack_objects_into_box.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Place all the objects into the box with their front sides facing left."
+      }
     },
     {
       "id": "pick_from_conveyor_by_image",
@@ -370,7 +622,19 @@
       "variants": [],
       "source_ids": [
         "pick_from_conveyor_by_image"
-      ]
+      ],
+      "overview": {
+        "src": "overviews/robodojo__pick_from_conveyor_by_image.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Lift the basket more than 8 cm, identify the target object on the conveyor according to the image on the board, pick it up, and place it into the basket."
+      }
     },
     {
       "id": "play_Xylophone",
@@ -386,7 +650,19 @@
       "variants": [],
       "source_ids": [
         "play_Xylophone"
-      ]
+      ],
+      "overview": {
+        "src": "overviews/robodojo__play_Xylophone.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Pick up the mallet and strike all xylophone keys from left to right."
+      }
     },
     {
       "id": "play_stacking_toy",
@@ -402,7 +678,19 @@
       "variants": [],
       "source_ids": [
         "play_stacking_toy"
-      ]
+      ],
+      "overview": {
+        "src": "overviews/robodojo__play_stacking_toy.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Place all stacking toy pieces onto the correct pegs."
+      }
     },
     {
       "id": "play_tic_tac_toe",
@@ -418,7 +706,19 @@
       "variants": [],
       "source_ids": [
         "play_tic_tac_toe"
-      ]
+      ],
+      "overview": {
+        "src": "overviews/robodojo__play_tic_tac_toe.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Play tic-tac-toe as the first player and fill the board with the opponent."
+      }
     },
     {
       "id": "plug_in_charger",
@@ -434,7 +734,19 @@
       "variants": [],
       "source_ids": [
         "plug_in_charger"
-      ]
+      ],
+      "overview": {
+        "src": "overviews/robodojo__plug_in_charger.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Plug the charger into the power strip."
+      }
     },
     {
       "id": "pour_balls_into_vase",
@@ -450,7 +762,19 @@
       "variants": [],
       "source_ids": [
         "pour_balls_into_vase"
-      ]
+      ],
+      "overview": {
+        "src": "overviews/robodojo__pour_balls_into_vase.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Pour all the balls from the cup into the vase."
+      }
     },
     {
       "id": "pour_by_language",
@@ -466,7 +790,19 @@
       "variants": [],
       "source_ids": [
         "pour_by_language"
-      ]
+      ],
+      "overview": {
+        "src": "overviews/robodojo__pour_by_language.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Pour each bottle into the matching bowl according to the language labels, then reset the robot arm."
+      }
     },
     {
       "id": "pour_liquid_into_cup",
@@ -485,7 +821,19 @@
       "source_ids": [
         "pour_liquid_into_cup",
         "pour_liquid_into_cup_random"
-      ]
+      ],
+      "overview": {
+        "src": "overviews/robodojo__pour_liquid_into_cup.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Pour the liquid from the bottle into the cup."
+      }
     },
     {
       "id": "press_by_number",
@@ -501,7 +849,19 @@
       "variants": [],
       "source_ids": [
         "press_by_number"
-      ]
+      ],
+      "overview": {
+        "src": "overviews/robodojo__press_by_number.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Press the two red buttons the required number of times according to the number cards, then press the blue button to confirm."
+      }
     },
     {
       "id": "push_T",
@@ -520,7 +880,19 @@
       "source_ids": [
         "push_T",
         "push_T_random"
-      ]
+      ],
+      "overview": {
+        "src": "overviews/robodojo__push_T.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Push the T-shaped block to align it precisely with the gray T-shaped pad."
+      }
     },
     {
       "id": "put_bottles_into_dustbin",
@@ -536,7 +908,19 @@
       "variants": [],
       "source_ids": [
         "put_bottles_into_dustbin"
-      ]
+      ],
+      "overview": {
+        "src": "overviews/robodojo__put_bottles_into_dustbin.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Pick up the bottles and throw them into the dustbin, using handover when needed."
+      }
     },
     {
       "id": "solve_equation",
@@ -552,7 +936,19 @@
       "variants": [],
       "source_ids": [
         "solve_equation"
-      ]
+      ],
+      "overview": {
+        "src": "overviews/robodojo__solve_equation.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Complete the equation by selecting the correct missing number or operator and placing it on the pad, then reset the robot arm."
+      }
     },
     {
       "id": "sort_nesting_dolls_by_size",
@@ -571,7 +967,19 @@
       "source_ids": [
         "sort_nesting_dolls_by_size",
         "sort_nesting_dolls_by_size_random"
-      ]
+      ],
+      "overview": {
+        "src": "overviews/robodojo__sort_nesting_dolls_by_size.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Arrange the five nesting dolls in a row from left to right, from smallest to largest."
+      }
     },
     {
       "id": "stack_blocks",
@@ -590,7 +998,19 @@
       "source_ids": [
         "stack_blocks",
         "stack_blocks_random"
-      ]
+      ],
+      "overview": {
+        "src": "overviews/robodojo__stack_blocks.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Stack the three blocks with different textures."
+      }
     },
     {
       "id": "stack_blocks_by_language",
@@ -606,7 +1026,19 @@
       "variants": [],
       "source_ids": [
         "stack_blocks_by_language"
-      ]
+      ],
+      "overview": {
+        "src": "overviews/robodojo__stack_blocks_by_language.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Stack the blocks from bottom to top in the order given by the language labels, then reset the robot arm."
+      }
     },
     {
       "id": "stack_bowls",
@@ -625,7 +1057,19 @@
       "source_ids": [
         "stack_bowls",
         "stack_bowls_random"
-      ]
+      ],
+      "overview": {
+        "src": "overviews/robodojo__stack_bowls.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Stack the three bowls together."
+      }
     },
     {
       "id": "store_laptop_and_headphones",
@@ -644,7 +1088,19 @@
       "source_ids": [
         "store_laptop_and_headphones",
         "store_laptop_and_headphones_random"
-      ]
+      ],
+      "overview": {
+        "src": "overviews/robodojo__store_laptop_and_headphones.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Hang the headphones on the headphone stand, close the laptop, then place it into the vertical laptop stand."
+      }
     },
     {
       "id": "store_tools_in_toolbox",
@@ -660,7 +1116,19 @@
       "variants": [],
       "source_ids": [
         "store_tools_in_toolbox"
-      ]
+      ],
+      "overview": {
+        "src": "overviews/robodojo__store_tools_in_toolbox.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Place each tool into its matching position in the toolbox, then reset the robot arm."
+      }
     },
     {
       "id": "swap_T",
@@ -676,7 +1144,19 @@
       "variants": [],
       "source_ids": [
         "swap_T"
-      ]
+      ],
+      "overview": {
+        "src": "overviews/robodojo__swap_T.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Pick up the two T-shaped blocks, swap their positions, and place them back with the correct orientations."
+      }
     },
     {
       "id": "swap_blocks",
@@ -692,7 +1172,19 @@
       "variants": [],
       "source_ids": [
         "swap_blocks"
-      ]
+      ],
+      "overview": {
+        "src": "overviews/robodojo__swap_blocks.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Swap the two blocks using the empty mat, pressing the button after each move."
+      }
     },
     {
       "id": "sweep_blocks",
@@ -711,7 +1203,19 @@
       "source_ids": [
         "sweep_blocks",
         "sweep_blocks_random"
-      ]
+      ],
+      "overview": {
+        "src": "overviews/robodojo__sweep_blocks.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "unified_mujoco_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Pick up the broom, hand it over to the right hand, then use the dustpan to sweep the blocks."
+      }
     }
   ]
 }

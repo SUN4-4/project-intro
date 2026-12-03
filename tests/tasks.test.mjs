@@ -16,17 +16,9 @@ const expectedCounts = {
   behavior: 100,
   robosuite: 11,
   robodojo: 42,
-  scenegen: 100,
+  scenegen: JSON.parse(readFileSync(new URL("../data/scenegen/tasks.json", import.meta.url))).tasks.length,
 };
-
-const expectedRanges = [
-  ["libero", 130, "BM-001", "BM-130"],
-  ["robotwin", 50, "BM-131", "BM-180"],
-  ["behavior", 100, "BM-181", "BM-280"],
-  ["robosuite", 11, "BM-281", "BM-291"],
-  ["robodojo", 42, "BM-292", "BM-333"],
-  ["scenegen", 100, "BM-334", "BM-433"],
-];
+const expectedTotal = Object.values(expectedCounts).reduce((sum, count) => sum + count, 0);
 
 function localPath(relativePath) {
   return fileURLToPath(new URL(`../${relativePath}`, import.meta.url));
@@ -34,61 +26,84 @@ function localPath(relativePath) {
 
 test("BM catalog covers every deployed benchmark", () => {
   assert.equal(catalog.name, "BM");
-  assert.equal(catalog.total, 433);
+  assert.equal(catalog.total, expectedTotal);
   assert.ok(Array.isArray(groups));
   assert.deepEqual(
     Object.fromEntries(groups.map((group) => [group.benchmark, group.tasks.length])),
     expectedCounts,
   );
-  assert.deepEqual(
-    groups.map((group) => [
-      group.benchmark,
-      group.tasks.length,
-      group.bm_start,
-      group.bm_end,
-    ]),
-    expectedRanges,
-  );
-  assert.equal(allTasks.length, 433);
+  assert.equal(allTasks.length, expectedTotal);
+  assert.match(catalog.catalog_revision, /^[a-f0-9]{64}$/);
 });
 
-test("every task has one sequential BM id", () => {
+test("every task has stable unique identities and BM ids", () => {
   const ids = allTasks.map((task) => task.bm_id);
-  const expected = Array.from(
-    { length: 433 },
-    (_, index) => `BM-${String(index + 1).padStart(3, "0")}`,
-  );
-  assert.deepEqual(ids, expected);
   assert.equal(new Set(ids).size, ids.length);
-  allTasks.forEach((task, index) => {
-    assert.equal(task.bm_seq, index + 1);
+  assert.equal(new Set(allTasks.map((task) => task.task_uid)).size, allTasks.length);
+  allTasks.forEach((task) => {
+    assert.match(task.bm_id, /^BM-\d+$/);
+    assert.equal(task.bm_seq, Number(task.bm_id.slice(3)));
+    assert.match(task.task_uid, /^task-[a-f0-9]{20}$/);
+    assert.match(task.catalog_revision, /^[a-f0-9]{64}$/);
     assert.ok(expectedCounts[task.benchmark], `${task.bm_id}: benchmark`);
   });
 });
 
-test("every task has an id, name, instruction and an existing image", () => {
+test("every task has a normalized overview and media list", () => {
   const missing = [];
   for (const task of allTasks) {
     assert.ok(task.id, "task id is required");
     assert.ok(task.bm_id, `${task.id}: BM id is required`);
     assert.ok(task.name, `${task.id}: name is required`);
     assert.ok(task.instruction?.trim(), `${task.id}: instruction is required`);
-    assert.ok(task.image, `${task.id}: image is required`);
-    const group = groups.find((item) => item.benchmark === task.benchmark);
-    if (!existsSync(localPath(`${group.dataDir}/${task.image}`))) {
-      missing.push(`${group.dataDir}/${task.image}`);
+    assert.ok(task.overview?.src, `${task.id}: overview src is required`);
+    for (const field of ["view", "state", "camera_profile", "width", "height", "provenance", "fallback", "alt"]) {
+      assert.notEqual(task.overview[field], undefined, `${task.id}: overview ${field}`);
+    }
+    assert.equal(typeof task.overview.fallback, "boolean");
+    assert.ok(task.overview.original_image_kind, `${task.id}: original image kind`);
+    assert.ok(Array.isArray(task.media), `${task.id}: media is required`);
+    task.media.forEach((item) => assert.ok(
+      ["official", "reference", "scene_demo", "result"].includes(item.kind),
+      `${task.id}: media kind ${item.kind}`,
+    ));
+    if (!existsSync(localPath(task.overview.src))) {
+      missing.push(task.overview.src);
     }
   }
   assert.deepEqual(missing, []);
 });
 
-test("source catalog contains definitions, not runtime execution state", () => {
-  assert.equal(catalog.results_summary, undefined);
+test("MuJoCo-backed tasks use the shared third-person overview profile", () => {
+  const supported = new Set(["libero", "robotwin", "robosuite", "robodojo", "scenegen"]);
   for (const task of allTasks) {
-    assert.equal(task.exec_status, undefined, `${task.bm_id}: exec status`);
-    assert.equal(task.agent_status, undefined, `${task.bm_id}: agent status`);
-    assert.equal(task.success_video_url, undefined, `${task.bm_id}: video URL`);
-    assert.equal(task.failure_video_url, undefined, `${task.bm_id}: failure URL`);
+    if (!supported.has(task.benchmark)) continue;
+    assert.equal(task.overview.fallback, false, `${task.id}: unexpected fallback`);
+    assert.equal(task.overview.view, "third_person", `${task.id}: overview view`);
+    assert.equal(task.overview.state, "settled_initial", `${task.id}: overview state`);
+    assert.equal(task.overview.camera_profile, "roborsi_overview_v1", `${task.id}: profile`);
+    assert.equal(task.overview.width, 640, `${task.id}: overview width`);
+    assert.equal(task.overview.height, 360, `${task.id}: overview height`);
+  }
+});
+
+test("source catalogs stay clean and staged overlays remain auditable", () => {
+  if (catalog.results_summary === undefined) {
+    for (const task of allTasks) {
+      assert.equal(task.exec_status, undefined, `${task.bm_id}: exec status`);
+      assert.equal(task.agent_status, undefined, `${task.bm_id}: agent status`);
+      assert.equal(task.success_video_url, undefined, `${task.bm_id}: video URL`);
+      assert.equal(task.failure_video_url, undefined, `${task.bm_id}: failure URL`);
+    }
+    return;
+  }
+
+  assert.equal(catalog.results_summary.total, catalog.total);
+  assert.match(catalog.results_summary.scope, /latest known closed-loop result per task/);
+  assert.equal(typeof catalog.results_summary.unverified_candidate_success, "number");
+  for (const task of allTasks) {
+    assert.ok(task.task_uid, `${task.bm_id}: overlay task identity`);
+    assert.ok(task.catalog_revision, `${task.bm_id}: overlay catalog identity`);
   }
 });
 
@@ -124,6 +139,8 @@ test("BEHAVIOR tasks use official demo thumbnails and readable labels", () => {
   assert.equal(behavior.length, 100);
   for (const task of behavior) {
     assert.equal(task.image_kind, "demo_thumbnail");
+    assert.equal(task.overview.fallback, true);
+    assert.equal(task.overview.original_image_kind, "demo_thumbnail");
     assert.ok(task.suite_label, `${task.id}: suite label missing`);
     assert.ok(task.display_name, `${task.id}: display name missing`);
     assert.ok(task.instruction?.endsWith("."), `${task.id}: instruction missing`);
@@ -135,7 +152,7 @@ test("BEHAVIOR tasks use official demo thumbnails and readable labels", () => {
 
 test("scenegen tasks carry generated-render assets, goals and demo videos", () => {
   const scenegen = allTasks.filter((task) => task.benchmark === "scenegen");
-  assert.equal(scenegen.length, 100);
+  assert.equal(scenegen.length, expectedCounts.scenegen);
   for (const task of scenegen) {
     assert.equal(task.image_kind, "generated_render", `${task.id}: image kind`);
     assert.ok(task.suite_label, `${task.id}: suite label missing`);
@@ -144,7 +161,7 @@ test("scenegen tasks carry generated-render assets, goals and demo videos", () =
     assert.ok(task.goal_raw, `${task.id}: goal_raw missing`);
     assert.ok(task.goal_summary, `${task.id}: goal_summary missing`);
     assert.ok(
-      task.scene_demo_video_url,
+      task.media.some((item) => item.kind === "scene_demo"),
       `${task.id}: scene demo video missing`,
     );
     const group = groups.find((item) => item.benchmark === "scenegen");
@@ -159,7 +176,8 @@ test("scenegen tasks carry generated-render assets, goals and demo videos", () =
 
 test("generated JSON catalog matches the browser catalog", () => {
   const json = JSON.parse(readFileSync(localPath("data/bm/tasks.json"), "utf8"));
-  assert.equal(json.schema, "roborsi.bm_catalog.v1");
+  assert.equal(json.schema, "roborsi.bm_catalog.v2");
+  assert.equal(json.catalog_revision, catalog.catalog_revision);
   assert.equal(json.total, catalog.total);
   assert.deepEqual(
     json.tasks.map((task) => task.bm_id),

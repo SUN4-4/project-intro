@@ -18,6 +18,7 @@ import hashlib
 import json
 import os
 import re
+import struct
 from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
@@ -88,17 +89,70 @@ def _robosuite_family_tasks(tasks: list[dict]) -> list[dict]:
     return family_tasks
 
 
-def _previous_video_state() -> dict[str, dict]:
-    """Keep video slots attached to their BM id across catalog rebuilds."""
+def _canonical_json(value: object) -> str:
+    return json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+
+
+def _source_identity(task: dict, benchmark: str | None = None) -> dict:
+    benchmark = str(benchmark or task.get("benchmark") or "").strip()
+    source_id = str(task.get("id") or "").strip()
+    suite = str(task.get("suite") or "").strip()
+    if source_id:
+        return {"benchmark": benchmark, "suite": suite, "source_id": source_id}
+    definition = {
+        key: value
+        for key, value in task.items()
+        if key not in {"bm_id", "bm_seq", "task_uid", "catalog_revision", *_EXEC_FIELDS}
+    }
+    return {
+        "benchmark": benchmark,
+        "suite": suite,
+        "canonical_hash": hashlib.sha256(_canonical_json(definition).encode()).hexdigest(),
+    }
+
+
+def _task_uid(task: dict, benchmark: str | None = None) -> str:
+    identity = _source_identity(task, benchmark)
+    if identity.get("source_id"):
+        raw = "\0".join(
+            (identity["benchmark"], identity.get("suite", ""), identity["source_id"])
+        )
+    else:
+        raw = _canonical_json(identity)
+    return f"task-{hashlib.sha256(raw.encode()).hexdigest()[:20]}"
+
+
+def _same_identity(left: dict, right: dict, benchmark: str) -> bool:
+    return _source_identity(left, left.get("benchmark") or benchmark) == _source_identity(
+        right, right.get("benchmark") or benchmark
+    )
+
+
+def _previous_catalog() -> dict:
+    """Load the last catalog used for stable BM allocation and optional overlays."""
     path = SOURCE_ROOT / "data" / "bm" / "tasks.json"
     if ARTIFACT_ROOT is not None:
         artifact_state = ARTIFACT_ROOT / "data" / "bm" / "tasks.json"
         if artifact_state.is_file():
             path = artifact_state
     if not path.exists():
-        return {}
+        return {"tasks": []}
     payload = json.loads(path.read_text(encoding="utf-8"))
-    return {task["bm_id"]: task for task in payload.get("tasks") or [] if task.get("bm_id")}
+    return payload if isinstance(payload, dict) else {"tasks": []}
+
+
+def _previous_indexes(payload: dict) -> tuple[dict[str, dict], dict[str, dict]]:
+    by_uid: dict[str, dict] = {}
+    by_bm: dict[str, dict] = {}
+    for task in payload.get("tasks") or []:
+        if not isinstance(task, dict):
+            continue
+        uid = str(task.get("task_uid") or _task_uid(task))
+        if uid and uid not in by_uid:
+            by_uid[uid] = task
+        if task.get("bm_id"):
+            by_bm[str(task["bm_id"])] = task
+    return by_uid, by_bm
 
 
 def _previous_results_summary() -> dict | None:
@@ -121,7 +175,13 @@ def _catalog_results_summary(
     statuses = Counter(
         str(task.get("exec_status") or task.get("agent_status") or "pending") for task in tasks
     )
-    success = statuses["success"] + statuses.get("passed", 0)
+    candidate_success = statuses["success"] + statuses.get("passed", 0)
+    success = sum(
+        1
+        for task in tasks
+        if str(task.get("exec_status") or task.get("agent_status") or "") in {"success", "passed"}
+        and (task.get("agent_verified") is True or task.get("agent_confirmed_success") is True)
+    )
     failure = statuses["failure"]
     valid = success + failure
     clean = sum(
@@ -138,16 +198,18 @@ def _catalog_results_summary(
     prior.update(
         {
             "generated_at": datetime.now(timezone.utc).isoformat(),
-            "scope": "333 BM tasks · latest known closed-loop result per task",
+            "scope": f"{len(tasks)} BM tasks · latest known closed-loop result per task",
             "total": len(tasks),
             "success": success,
+            "unverified_candidate_success": max(0, candidate_success - success),
             "failure": failure,
             "infra": statuses["infra"],
             "blocked": statuses["blocked"],
             "pending": statuses["pending"] + statuses.get("not_run", 0),
             "running": statuses["running"],
+            "unknown": statuses["unknown"],
             "clean_success": clean,
-            "soft_success": max(0, success - clean),
+            "soft_success": max(0, candidate_success - clean),
             "confirmed_success": confirmed,
             "valid_verdicts": valid,
             "success_rate": success / valid if valid else None,
@@ -177,6 +239,11 @@ def _versioned_asset_references() -> None:
 
 
 _EXEC_FIELDS = (
+    "agent_execution_status",
+    "agent_task_outcome",
+    "agent_artifact_status",
+    "agent_verified",
+    "agent_success_for_training",
     "failure_video_url",
     "failure_video_status",
     "video_kind",
@@ -230,21 +297,134 @@ _EXEC_FIELDS = (
 )
 
 
+def _image_dimensions(path: Path) -> tuple[int | None, int | None]:
+    try:
+        data = path.read_bytes()
+    except OSError:
+        return None, None
+    if data.startswith(b"\x89PNG\r\n\x1a\n") and len(data) >= 24:
+        return struct.unpack(">II", data[16:24])
+    if not data.startswith(b"\xff\xd8"):
+        return None, None
+    offset = 2
+    while offset + 9 < len(data):
+        if data[offset] != 0xFF:
+            offset += 1
+            continue
+        marker = data[offset + 1]
+        offset += 2
+        if marker in {0xD8, 0xD9}:
+            continue
+        if offset + 2 > len(data):
+            break
+        size = int.from_bytes(data[offset : offset + 2], "big")
+        if marker in {0xC0, 0xC1, 0xC2, 0xC3, 0xC5, 0xC6, 0xC7, 0xC9, 0xCA, 0xCB, 0xCD, 0xCE, 0xCF}:
+            if offset + 7 <= len(data):
+                return (
+                    int.from_bytes(data[offset + 5 : offset + 7], "big"),
+                    int.from_bytes(data[offset + 3 : offset + 5], "big"),
+                )
+            break
+        if size < 2:
+            break
+        offset += size
+    return None, None
+
+
+def _definition_revision(task: dict, benchmark: str) -> str:
+    definition_fields = (
+        "id", "suite", "index", "name", "display_name", "instruction", "goal_raw",
+        "goal_summary", "rooms", "room_labels", "duration_seconds", "dimension",
+        "variants", "source_ids", "image", "image_kind", "image_source", "seed",
+        "video_url", "demo_video_url", "scene_demo_video_url", "reference_video_url",
+    )
+    definition = {"benchmark": benchmark}
+    definition.update({key: task[key] for key in definition_fields if key in task})
+    return hashlib.sha256(_canonical_json(definition).encode()).hexdigest()
+
+
+def _normalise_overview(task: dict, benchmark: str, data_dir: str) -> dict:
+    existing = task.get("overview") if isinstance(task.get("overview"), dict) else {}
+    image = str(existing.get("src") or task.get("image") or "")
+    src = image if image.startswith(("data/", "http://", "https://")) else f"{data_dir}/{image}"
+    image_path = SOURCE_ROOT / "data" / benchmark / image
+    width, height = _image_dimensions(image_path)
+    original_kind = str(task.get("image_kind") or existing.get("original_image_kind") or "source_image")
+    has_true_overview = existing.get("fallback") is False and existing.get("view") == "third_person"
+    fallback = not has_true_overview
+    return {
+        "src": src,
+        "view": existing.get("view") or ("third_person" if has_true_overview else "source_view"),
+        "state": existing.get("state") or ("available" if image else "missing"),
+        "camera_profile": existing.get("camera_profile") or ("provided" if has_true_overview else "unknown"),
+        "width": existing.get("width") or width,
+        "height": existing.get("height") or height,
+        "seed": existing.get("seed", task.get("seed")),
+        "provenance": existing.get("provenance") or task.get("image_source") or "source_catalog",
+        "fallback": fallback,
+        "original_image_kind": original_kind,
+        "alt": existing.get("alt") or f"{task.get('display_name') or task.get('name') or task.get('id')} 的任务概览（{original_kind}）",
+    }
+
+
+def _normalise_media(task: dict) -> list[dict]:
+    media: list[dict] = []
+    seen: set[tuple[str, str]] = set()
+
+    def add(kind: str, src: object, label: str, status: str = "available") -> None:
+        if not src:
+            return
+        key = (kind, str(src))
+        if key in seen:
+            return
+        seen.add(key)
+        media.append({"kind": kind, "src": str(src), "label": label, "status": status})
+
+    existing = task.get("media") if isinstance(task.get("media"), list) else []
+    for item in existing:
+        if isinstance(item, dict) and item.get("kind") in {"official", "reference", "scene_demo", "result"}:
+            add(str(item["kind"]), item.get("src"), str(item.get("label") or item["kind"]), str(item.get("status") or "available"))
+    add("official", task.get("demo_video_url"), "官方演示视频")
+    add("reference", task.get("reference_video_url"), "参考视频")
+    add("scene_demo", task.get("scene_demo_video_url"), task.get("demo_video_label") or "场景演示视频")
+    add("result", task.get("success_video_url") or task.get("agent_success_video_url"), task.get("success_video_label") or "执行结果视频")
+    add("result", task.get("failure_video_url") or task.get("agent_last_failure_video_url"), "最后一次失败回放")
+    return media
+
+
 def _prepare_task(
     task: dict,
     benchmark: str,
     benchmark_label: str,
-    seq: int,
-    previous: dict[str, dict],
+    bm_id: str | int,
+    previous_by_uid: dict[str, dict],
+    previous_by_bm: dict[str, dict] | None = None,
 ) -> dict:
+    # Compatibility for internal callers from the v1 builder: the fourth
+    # argument was a sequence number and the fifth was a BM-keyed overlay.
+    if isinstance(bm_id, int):
+        bm_id = f"BM-{bm_id:03d}"
+        if previous_by_bm is None:
+            previous_by_bm = previous_by_uid
+            previous_by_uid = {}
+    previous_by_bm = previous_by_bm or {}
     prepared = dict(task)
-    bm_id = f"BM-{seq:03d}"
+    uid = _task_uid(task, benchmark)
     prepared["bm_id"] = bm_id
-    prepared["bm_seq"] = seq
+    prepared["bm_seq"] = int(bm_id.removeprefix("BM-"))
+    prepared["task_uid"] = uid
+    prepared["catalog_revision"] = _definition_revision(task, benchmark)
     prepared["benchmark"] = benchmark
     prepared["benchmark_label"] = benchmark_label
 
-    prior = (previous.get(bm_id) or {}) if ARTIFACT_ROOT is not None else {}
+    artifact_root = os.environ.get("ROBORSI_SITE_ARTIFACT_DIR")
+    prior = previous_by_uid.get(uid) or {}
+    if not prior:
+        bm_candidate = previous_by_bm.get(bm_id) or {}
+        if bm_candidate and _same_identity(task, bm_candidate, benchmark):
+            prior = bm_candidate
+    if ARTIFACT_ROOT is None and not artifact_root:
+        prior = {}
     for field in ("video_status", "success_video_url"):
         if field in prior:
             prepared[field] = prior[field]
@@ -253,7 +433,6 @@ def _prepare_task(
             prepared[field] = prior[field]
 
     success = str(prepared.get("exec_status") or prepared.get("agent_status") or "") == "success"
-    artifact_root = os.environ.get("ROBORSI_SITE_ARTIFACT_DIR")
     if artifact_root:
         video_dir = Path(artifact_root).expanduser() / "data/videos/agent"
         success_path = video_dir / f"{bm_id}-success.mp4"
@@ -265,30 +444,55 @@ def _prepare_task(
             label = str(prepared.get("success_video_label") or "")
             if not label or "等待" in label or "失败" in label:
                 prepared["success_video_label"] = (
-                    "Agent 成功视频（仿真谓词确认，干净抓取）"
+                    "Agent 成功视频（仿真谓词确认）"
                     if prepared.get("agent_clean_success") is True
-                    else "Agent 成功视频（soft success）"
+                    else "Agent 成功视频（轨迹未认证）"
                 )
             prepared["agent_success_videos"] = [prepared["success_video_url"]]
             prepared["failure_video_url"] = None
             prepared["agent_last_failure_video_url"] = None
             prepared["agent_replay_failure_video_url"] = None
             prepared["failure_video_status"] = "not_applicable"
-        if not success and failure_path.is_file():
+        if not success_path.is_file() and not success and failure_path.is_file():
             prepared["failure_video_url"] = f"data/videos/agent/{failure_path.name}"
             prepared["agent_last_failure_video_url"] = prepared["failure_video_url"]
             prepared["failure_video_status"] = "published"
 
     if "video_url" in prepared:
         prepared["demo_video_url"] = prepared.pop("video_url")
+    data_dir = f"data/{benchmark}"
+    prepared["overview"] = _normalise_overview(prepared, benchmark, data_dir)
+    prepared["media"] = _normalise_media(prepared)
     return prepared
 
 
 def main() -> int:
     groups: list[dict] = []
     flat_tasks: list[dict] = []
-    previous = _previous_video_state()
-    seq = 0
+    previous_catalog = _previous_catalog()
+    previous_by_uid, previous_by_bm = _previous_indexes(previous_catalog)
+    used_sequences: set[int] = set()
+    previous_sequences = [
+        int(match.group(1))
+        for task in previous_by_uid.values()
+        if (match := re.fullmatch(r"BM-(\d+)", str(task.get("bm_id") or "")))
+    ]
+    next_sequence = max(previous_sequences, default=0) + 1
+
+    def allocate_bm_id(task: dict, benchmark: str) -> str:
+        nonlocal next_sequence
+        prior = previous_by_uid.get(_task_uid(task, benchmark))
+        if prior and re.fullmatch(r"BM-\d+", str(prior.get("bm_id") or "")):
+            sequence = int(str(prior["bm_id"])[3:])
+            if sequence not in used_sequences:
+                used_sequences.add(sequence)
+                return f"BM-{sequence:03d}"
+        while next_sequence in used_sequences:
+            next_sequence += 1
+        sequence = next_sequence
+        used_sequences.add(sequence)
+        next_sequence += 1
+        return f"BM-{sequence:03d}"
 
     for benchmark, label in GROUPS:
         tasks = _load_tasks(benchmark)
@@ -297,22 +501,40 @@ def main() -> int:
 
         prepared_tasks = []
         for task in tasks:
-            seq += 1
-            prepared_tasks.append(_prepare_task(task, benchmark, label, seq, previous))
+            bm_id = allocate_bm_id(task, benchmark)
+            prepared_tasks.append(
+                _prepare_task(
+                    task,
+                    benchmark,
+                    label,
+                    bm_id,
+                    previous_by_uid,
+                    previous_by_bm,
+                )
+            )
 
         group = {
             "benchmark": benchmark,
             "label": label,
             "dataDir": f"data/{benchmark}",
-            "bm_start": prepared_tasks[0]["bm_id"],
-            "bm_end": prepared_tasks[-1]["bm_id"],
+            "bm_start": min(prepared_tasks, key=lambda item: item["bm_seq"])["bm_id"],
+            "bm_end": max(prepared_tasks, key=lambda item: item["bm_seq"])["bm_id"],
             "tasks": prepared_tasks,
         }
         groups.append(group)
         flat_tasks.extend(prepared_tasks)
 
+    catalog_revision = hashlib.sha256(
+        _canonical_json(
+            [
+                {"task_uid": task["task_uid"], "catalog_revision": task["catalog_revision"]}
+                for task in flat_tasks
+            ]
+        ).encode()
+    ).hexdigest()
     catalog = {
-        "schema": "roborsi.bm_catalog.v1",
+        "schema": "roborsi.bm_catalog.v2",
+        "catalog_revision": catalog_revision,
         "name": "BM",
         "description": BM_DESCRIPTION,
         "total": len(flat_tasks),

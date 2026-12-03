@@ -14,8 +14,8 @@
     <script>
       document.documentElement.classList.add("js");
     </script>
-    <script src="assets/tasks.js?v=c72db19e8980" defer></script>
-    <script src="assets/main.js?v=dedd9e750c55" defer></script>
+    <script src="assets/tasks.js?v=1646f0bd45b0" defer></script>
+    <script src="assets/main.js?v=c8825c553808" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">跳到主要内容</a>
@@ -91,7 +91,7 @@
 
           <div class="hero__actions" data-reveal>
             <a class="button button--primary" href="#benchmarks">
-              浏览 433 个 BM 任务
+              浏览 <span data-catalog-total>BM</span> 个任务
               <svg viewBox="0 0 18 18" aria-hidden="true" focusable="false">
                 <path d="M4 9h10M10 5l4 4-4 4" />
               </svg>
@@ -164,7 +164,7 @@
         <div class="benchmarks__header" data-reveal>
           <div>
             <p class="kicker">BM 任务目标集</p>
-            <h2 id="benchmarks-title">六个 benchmark，433 个 BM 任务。</h2>
+            <h2 id="benchmarks-title"><span data-catalog-groups>多个</span> benchmark，<span data-catalog-total>BM</span> 个任务。</h2>
           </div>
           <p>
             按 BM 统一编号，覆盖 LIBERO、RoboTwin、BEHAVIOR-1K、robosuite、RoboDojo
@@ -177,8 +177,8 @@
           <div>
             <strong>Embodied Brain Task Goal Set</strong>
             <p>
-              BM 是 RoboRSI 需要让具身大脑完成的任务目标集合。433 个任务从 BM-001
-              连续编号到 BM-433；成功视频、执行记录和技能都挂到对应 BM 编号下。
+              BM 是 RoboRSI 需要让具身大脑完成的任务目标集合。当前 catalog 共
+              <span data-catalog-total>若干</span> 个任务；稳定身份、执行记录和技能都挂到对应任务下。
             </p>
           </div>
         </aside>
@@ -186,41 +186,41 @@
         <p class="task-note" data-reveal>
           LIBERO 130 + RoboTwin 50 + BEHAVIOR-1K 100 + robosuite 11（19 个注册环境按 11 个任务族合并）
           + RoboDojo 42（54 个可运行配置按 42 个标准任务合并）
-          + 自生成 100（场景生成 agent 的 5 个家庭套件，每任务含目标谓词与场景演示视频）= 433。
+          + 自生成任务（场景生成 agent 产出，每任务含目标谓词与场景演示视频）。
           截至 2026-11-24：统一结果中 LIBERO 为 56/130 成功（已合并 2026-11-13 → 16
           的失败重试），RoboTwin 为 9/50 成功（2026-11-23 首轮 + 11-24 失败重跑，
-          成功为 Agent 声明、按软成功标记），53 个 robosuite / RoboDojo 任务尚未完成
+          成功为 Agent 声明、按候选成功且未验证标记），53 个 robosuite / RoboDojo 任务尚未完成
           当前闭环评测，100 个 BEHAVIOR-1K 任务因 OmniGibson / Isaac Sim 启动失败仍被阻塞。
           每张卡片保留尝试次数、轮次、耗时与成功 / 失败执行视频。
         </p>
 
         <aside class="run-summary" data-run-summary data-reveal aria-label="任务执行结果">
           <strong>本轮真实执行结果</strong>
-          <p>正在从 433 个 BM 任务汇总成功、失败、infra、阻塞与迭代轮次。</p>
+          <p>正在从 catalog 汇总成功、失败、infra、阻塞与迭代轮次。</p>
         </aside>
 
         <div class="task-toolbar" data-reveal>
           <div class="task-filters" role="group" aria-label="按 benchmark 筛选">
             <button class="task-filter is-active" type="button" data-benchmark-filter="all" aria-pressed="true">
-              全部 <span data-filter-count="all">433</span>
+              全部 <span data-filter-count="all">0</span>
             </button>
             <button class="task-filter" type="button" data-benchmark-filter="libero" aria-pressed="false">
-              LIBERO <span data-filter-count="libero">130</span>
+              LIBERO <span data-filter-count="libero">0</span>
             </button>
             <button class="task-filter" type="button" data-benchmark-filter="robotwin" aria-pressed="false">
-              RoboTwin <span data-filter-count="robotwin">50</span>
+              RoboTwin <span data-filter-count="robotwin">0</span>
             </button>
             <button class="task-filter" type="button" data-benchmark-filter="behavior" aria-pressed="false">
-              BEHAVIOR-1K <span data-filter-count="behavior">100</span>
+              BEHAVIOR-1K <span data-filter-count="behavior">0</span>
             </button>
             <button class="task-filter" type="button" data-benchmark-filter="robosuite" aria-pressed="false">
-              robosuite <span data-filter-count="robosuite">11</span>
+              robosuite <span data-filter-count="robosuite">0</span>
             </button>
             <button class="task-filter" type="button" data-benchmark-filter="robodojo" aria-pressed="false">
-              RoboDojo <span data-filter-count="robodojo">42</span>
+              RoboDojo <span data-filter-count="robodojo">0</span>
             </button>
             <button class="task-filter" type="button" data-benchmark-filter="scenegen" aria-pressed="false">
-              自生成 <span data-filter-count="scenegen">100</span>
+              自生成 <span data-filter-count="scenegen">0</span>
             </button>
           </div>
 
@@ -237,7 +237,7 @@
         </div>
 
         <p class="task-status" role="status" aria-live="polite" data-task-status>
-          显示 433 / 433 个 BM 任务
+          正在加载 BM 任务
         </p>
 
         <div class="task-groups" data-task-groups></div>
@@ -258,7 +258,7 @@
             待执行任务，继续降低抓取与放置失败，并打通 BEHAVIOR-1K 与真机后端。
           </p>
           <a class="button button--light" href="#benchmarks">
-            查看 333 个 BM 任务
+             查看 <span data-catalog-total>BM</span> 个任务
             <svg viewBox="0 0 18 18" aria-hidden="true" focusable="false">
               <path d="M4 9h10M10 5l4 4-4 4" />
             </svg>
@@ -267,6 +267,10 @@
         <p class="contact__aside" aria-hidden="true">TASK<br />SKILL<br />POLICY</p>
       </section>
     </main>
+
+    <dialog class="task-dialog" data-task-dialog aria-labelledby="task-dialog-title">
+      <div class="task-dialog__panel" data-task-dialog-content></div>
+    </dialog>
 
     <footer class="site-footer">
       <p>© <span data-current-year>2026</span> RoboRSI</p>
