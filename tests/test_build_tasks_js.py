@@ -1,4 +1,5 @@
 import importlib.util
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -58,6 +59,31 @@ class CatalogIdentityTest(unittest.TestCase):
         finally:
             build.ARTIFACT_ROOT = original_artifact_root
         self.assertNotIn("exec_status", prepared)
+
+    def test_legacy_result_videos_are_restored_as_task_media(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            for relative in (
+                "data/videos/BM-001.mp4",
+                "data/videos/agent/BM-001-success.mp4",
+                "data/videos/agent/BM-001-last-failure.mp4",
+                "data/videos/failures/BM-001.mp4",
+                "data/videos/robotwin/BM-001-task-rerun-success.mp4",
+            ):
+                path = root / relative
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_bytes(b"video")
+
+            media = build._artifact_result_media(root, "BM-001")
+            sources = {item["src"] for item in media}
+            self.assertEqual(len(media), 5)
+            self.assertIn("data/videos/BM-001.mp4", sources)
+            self.assertIn("data/videos/agent/BM-001-success.mp4", sources)
+            self.assertIn("data/videos/agent/BM-001-last-failure.mp4", sources)
+            self.assertIn("data/videos/failures/BM-001.mp4", sources)
+            self.assertIn(
+                "data/videos/robotwin/BM-001-task-rerun-success.mp4", sources
+            )
 
 
 if __name__ == "__main__":

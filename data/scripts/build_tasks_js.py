@@ -392,6 +392,36 @@ def _normalise_media(task: dict) -> list[dict]:
     return media
 
 
+def _artifact_result_media(root: Path | None, bm_id: str) -> list[dict]:
+    """Discover current and legacy result videos staged for one stable BM id."""
+    if root is None:
+        return []
+    videos = root / "data" / "videos"
+    candidates: list[tuple[Path, str]] = [
+        (videos / "agent" / f"{bm_id}-success.mp4", "成功执行视频"),
+        (videos / f"{bm_id}.mp4", "历史成功执行视频"),
+        (videos / f"{bm_id}-agent-loop.mp4", "Agent 工具循环视频"),
+        (videos / "agent" / f"{bm_id}-last-failure.mp4", "最后一次失败回放"),
+        (videos / "agent" / f"{bm_id}-replay-failure.mp4", "独立复现失败视频"),
+        (videos / "failures" / f"{bm_id}.mp4", "历史失败回放"),
+    ]
+    candidates.extend(
+        (path, "RoboTwin 成功执行视频")
+        for path in sorted((videos / "robotwin").glob(f"{bm_id}-*.mp4"))
+    )
+    media = []
+    seen: set[str] = set()
+    for path, label in candidates:
+        if not path.is_file():
+            continue
+        relative = path.relative_to(root).as_posix()
+        if relative in seen:
+            continue
+        seen.add(relative)
+        media.append({"kind": "result", "src": relative, "label": label, "status": "available"})
+    return media
+
+
 def _prepare_task(
     task: dict,
     benchmark: str,
@@ -463,6 +493,15 @@ def _prepare_task(
     data_dir = f"data/{benchmark}"
     prepared["overview"] = _normalise_overview(prepared, benchmark, data_dir)
     prepared["media"] = _normalise_media(prepared)
+    media_root = ARTIFACT_ROOT
+    if media_root is None and artifact_root:
+        media_root = Path(artifact_root).expanduser()
+    known_sources = {str(item.get("src")) for item in prepared["media"]}
+    prepared["media"].extend(
+        item
+        for item in _artifact_result_media(media_root, bm_id)
+        if item["src"] not in known_sources
+    )
     return prepared
 
 
