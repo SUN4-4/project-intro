@@ -3411,7 +3411,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "b081666ac91b5b3abbc8e36b5d0be0a407b8f62efb98dc214f9a3ebdc576a18e",
+        "sha256": "3fec98eb23a10d63dd166f56ae78bf2e42c4e848550f57bd28865c9a060149da",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -3451,7 +3451,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "38e0e991c216240cb1f53ebd229162e63fbfe03dc447a80338f3aa3a6fca820f",
+        "sha256": "fb8d1245d3da812da30aa0ccf914cf1f2f3c1b9fdf1f43a540baa4aed2ce1ecb",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -3491,7 +3491,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "7e68a1113c38e3f5b85d71a2ac4327e317b3b19b61c11149d06e3a9533b45055",
+        "sha256": "fe5b0ee82d85eccd0fe39058efd8bafe5b118e3fc6c937863843ea9763f94eaf",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -3531,7 +3531,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "ee0c62b9c05a48a5f310046bfbca44fbe4914f5794a7bcf8c90b42f65f6bd7e7",
+        "sha256": "75d4116ac3910b1933e08c72e5cd99c007a994dc7dae6e1b4d71e95a957a4ecd",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -3571,7 +3571,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "253c8a659db67b99cbe18fd030baf891b7a63fc4fa3098da3686a3b68d2aa1e2",
+        "sha256": "cd72cda7a6093a75407e197c888621d0bd90c88ba0c653122cc199003cf93b28",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -3612,7 +3612,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "32a766e24a6b08131e052a02c9caa99a41a10c56a68397f9aaae0f36339314b2",
+        "sha256": "58ffc2faa235a82a8d5b6800572bc0e014c045c50f4e4213f2f709feb73d096c",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -3668,7 +3668,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "9dd8918f1697b4c151f99d4971cd713ca34ea39a7fde0e65858d9d0addebe8d9",
+        "sha256": "500babf373261650df49b69f7c6bf5d8238a756ead4d19624a4754733e11b013",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -3724,7 +3724,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "0601d1b0f94c4865041ce7e55653b56ac36c0223dd56193ea35346462e85e07d",
+        "sha256": "9e0b2bc9725c93873c0040268899782ee037ad3edd9e348e0151d685195d6c59",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -3781,7 +3781,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "f85a5a0686127c117d01906e824624d6ed22bb641d6e54394000b4d403b36952",
+        "sha256": "cb5b617f37c0ce37787d83cbb9be9c128af36e655e08b1c25de4482fff22ed95",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -3838,7 +3838,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "1724ca716924caf18e7f36bd4d24e211bee21f52d3c58081fd8df3940af60f6f",
+        "sha256": "5a40eb0d3b8746e46a97869174446174394ad5ac887bfa5a44c66babd0f55563",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -3895,7 +3895,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "0ef6e3996df7bfd243952eea134c4338a7a1c87c1ed0fb148e7a382c21e22809",
+        "sha256": "b2b7901fbf98b9786058beb0c4d0240ac0659d93fdbeddd2d8c12153e4527dcb",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -3952,7 +3952,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "bb19c87add7025a1f1bba895e52030ccc559b7fd53b8ba3483b9d95bac9f87fc",
+        "sha256": "e91b8b174f902ef095736462de867228d57ab48de03420fd001012cccc1bf5d1",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -4009,7 +4009,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "1f3df341403c203d645c3d45f6c01e642840249afc717859c7a7b526543de96e",
+        "sha256": "f4771e37c9e0de7aba606e5cae559855674eccf0876ec14dd1f78e22eaa49d1f",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -4066,7 +4066,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "fd004e663fbe47a5f1885dd9f097c9bebac8c1393700806bf40eb3cc19e6e5a4",
+        "sha256": "3150d147b6b39104b1ab2959d84aebb8cdfa1954056179c8c75e335c13de30fa",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -4123,7 +4123,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "31d14cca64dc6acbdce8bbdf9ccdef486adf0e8f8d65e2c37fda43b8f070e491",
+        "sha256": "fb51f4754fba1ce97260dcb6ce353485b892d9cc67d72fe616db37aee5d53e9d",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -4180,7 +4180,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "19c10d5736d7c26adff69eaf375f45e6d9e58bc4a23ca73ab6bbb13a65fe205a",
+        "sha256": "2c93f837b9677b43e7ed21a3434aff66cdc8798c37b9300b94e62c01827a9515",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -4237,7 +4237,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "09a680ed95f13932b1f638af4ef379529229e61d726c5e371ef43f1fe5ce4dd6",
+        "sha256": "cbc5b97120eebfc876340565937bc1d5024651aec276f5fc8d9c1299b322116d",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -4294,7 +4294,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "ae0bc91348a2c91e3ac3d8e525adde2acdaafad832dfe9f1d2a0675744fda8dc",
+        "sha256": "fd36bc25cf8454d2a14d90f076fddb58149d991df7b107ddfc62ba0d39557092",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -4351,7 +4351,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "21f9e3da98fb74e6baf4e8281bdc6dc7e0638a3602236a5e2caeda6e4ebbd1a7",
+        "sha256": "8664bc2a62657b98d8554cd7af6f1a8c81253e141607d5a8404fdf8ac48014f5",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -4408,7 +4408,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "b059ea9490cddbb0e214f800d315bedee90e0c3bc0a9594a16b8aef1ca0c6f4f",
+        "sha256": "542bda78c48aa42c682a619070fba38c5251e53dbc6d7c836c3ac085cece50f9",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -4465,7 +4465,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "a8e79537287467778f8fc955f00a7ac03006f914f13a8c9a3ed4b2933725a50f",
+        "sha256": "eb7fdbc3e416cd5b75d35497818f9390ee3a9f5ad7970b6e3e344edfc1454eca",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -4522,7 +4522,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "30292556f39379bd26574fba72792f9a2cebc68473d06d2d10630e50c73875c7",
+        "sha256": "5e5a4685eb782d46e4f2dba14fe02348a19c4dcc7e4c457b4259092e87f3a663",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -4579,7 +4579,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "c229b951e5b1244d3b8e2ed51f37cbc496277ccfac7bf3f8aebbd508e99feb43",
+        "sha256": "e51eb7ccdcef781c8bb0d0b0e530ca80552447572892312a54e08483155276ac",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -4636,7 +4636,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "13a55e3f69c99bcd73f4f98afb449857d03bf5502440b55230a37a4b705fefdd",
+        "sha256": "79cf0569769fcc820aadda0297250069b893ad99482cdb6f271726a7e08ad77a",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -4693,7 +4693,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "8c0eb65bc59845c4b7f3e27819e44a5f55d00d92e99441d8cbcf941a6a162018",
+        "sha256": "f498707e57cc15d600cb5561819d319c6a2037736a1087b72d26ce77e85c6fc9",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -4750,7 +4750,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "fee09cc21bbbc48284e0a8b64d83d2ac45a02726ebdeb48412d8dda06f921cbd",
+        "sha256": "916dc1596fc80255293e8d466ff06c06c0e17342a2b3083e361bd7c0ccd2af3a",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -4807,7 +4807,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "369736879fc756a7cac06dc1bffbb2ff52ab79e88f5e1433fe703e750f94dec0",
+        "sha256": "15d179a278e319a1a51edbdff443ccdfa36e37cabcc0fff6c46d9a97476459e2",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -4864,7 +4864,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "b453464baa1627bad30b1c182374b41808144a641a697030bcc2c146db92aed5",
+        "sha256": "febf879ad6aaf86842027b75c56a0e59f1aca243c04c74dd2387b601b9ef9150",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -4921,7 +4921,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "82d83c1341828dd96aa71d286808aa556944a2a94a6b0c29315f2a923cda4529",
+        "sha256": "62e46c01a645193941aca8adcc9963a90bc83db1af51656e2bdaf6f151a22f84",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -4978,7 +4978,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "2b483fab643c7f5d99d3554280a090d29041060c68fbebb4a2f8597d67fe82e0",
+        "sha256": "6e7236cde63b91ba4e2de031cc447be7207bc0c2bd6d59fb18e9ca3dede0ec24",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -5035,7 +5035,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "8489c8f602fcecdc238d753ff5fe6e47ffb0ee86e0d87f6ace64443345c53e6d",
+        "sha256": "5fb457886858974a92606cc02ecaf7b619ced590024c438b6cc5dc9bc5770f95",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -5092,7 +5092,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "78afff12e9e4e529ad99b5694345a899a6721de0b0c04ae1b39fae04427f3ab1",
+        "sha256": "a95b70c04d5254b287d37b581c453fc2fdaea903d47c2ec03d6d7b9c930cb1d3",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -5149,7 +5149,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "ad78fd9803ff9d6020bb12bc1f0668c4419405f7dd7736d403a236c36e464dd7",
+        "sha256": "7f072f6dc33f82e3342937ffda95debd78b77ad83ea702faeea3edce1cc23f67",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -5206,7 +5206,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "164bede350b2cde1f257c3cbeeb3557382fce28769f8d420e59213c4b6047b3d",
+        "sha256": "a83b565b7e24babea566cc2c8f0181cdfa30619da076cd6294829529090b55cd",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -5263,7 +5263,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "6e81b12d3745ee3934b4158c61b59d95d22b6279055c905e6184f9700a30f214",
+        "sha256": "c17e6fdbc1838d3a1bf2bdcb9e77fef401387d78cc1c7a79ea04d5142af19a6b",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -5320,7 +5320,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "41a98dc49dfd89eb1af6a5af670afae591c9c3ca871d3c6c609396a281cdd6e3",
+        "sha256": "57a33d6c2a296f73e29fc8b4e36b67fb3443052cfc2a38875988ee08e3061ff0",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -5377,7 +5377,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "1aefd63904c85fd57951cca73986e2bc4d79869c57b1f32388701f13bd53b333",
+        "sha256": "181019c1eb6472785faa1122752cacd416b7528f6643639a160e2b6e7b3ff205",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -5434,7 +5434,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "6786d487001d1a47ca997eca0736a3f5e4892f0d6f92a0f08d149b0b4d501a50",
+        "sha256": "da8a1c6aa6e20661f3690a7d3a114784bb6466297e35ffb3f149f4dabe4825a5",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -5491,7 +5491,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "b2d4c85c7e30a564b2fd1e1991c3cd7061a135a9c696f593dd3f95e83ad1932a",
+        "sha256": "dcb81b05250841b1be896f56eb70a45ed8833bcfd9a1b67843e473d8f857ce6e",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -5548,7 +5548,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "b9d483c48b6a867844dd78e9b0f34a12ea7820736c92165b4e1aa9dda249824d",
+        "sha256": "955e1a6d8f6d8b98d5f9ed50f2046922ae71c57e78661e161df4b61ba65ed507",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -5605,7 +5605,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "85895b4c08b448eb028b5f3983d4ac5c653b43c5d164740c997fa546c043154a",
+        "sha256": "3a710dcba2b9ddddd53524c1a1410ea3aa798328576a7acba94f2bcc7ae01d77",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -5662,7 +5662,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "ed9b00897794d4d7ac15f035e3e90ce4dca6e5227777b134bf46109c545bc3b9",
+        "sha256": "3b2dc74ba5a90da4a1f8ca04bee860a4a5d2711c42c101ba9358dd66ab49317e",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -5719,7 +5719,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "09172c67ab90a379a9f1f52dbf22fb47a0f581554e11e494443f295da699985c",
+        "sha256": "dd82b66873b0be8b30fe22ff6337a33dcfc01dd932982e6f9aae72f8c2388adf",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -5776,7 +5776,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "bc800093268b0f6448773a3fba28ccb71eb8c1e4d6ee0caf43d18ecb6b17470a",
+        "sha256": "dccd3259b3c0bb5f637729dc869be242d80df76943ff5b83f0d135e9f8ce7406",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -5833,7 +5833,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "5c45201c0ee141f5aa5819d39c848612667b6b2859595d20af3a83451e47457b",
+        "sha256": "317eb1ca58d7966c9bf1cb022c56efb0e081f66ed6f3576cb78c2a5c677e8967",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -5890,7 +5890,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "95e7ed02f6fdb071b7daf2cf678bd9db35400e1866ba2f494486ebfae005dc4a",
+        "sha256": "4a170514fed2e654395b6770bff4e40e7713fa8c1a04fd22198e6d9b975161e4",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -5947,7 +5947,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "4960f5f408cd5efdff16891ea0fee75aa4e35b1dd08ec21beee95dcdf0c5b430",
+        "sha256": "cc5edd7157c9d39a09ccdc630c953df6da0b31082188f6ac2ddbf9f4bcd8da6c",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -6004,7 +6004,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "2735b007878b5fa195aafffc05bf21095c7664b8d65334e44e7c940688733a2e",
+        "sha256": "bf53061ce4e949ffb2122bdb6333c47daa450c84cfb94d12da4886ab9048f156",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -6061,7 +6061,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "443e2f90fba80d0100d46419c3aa85894015de1e731d867d7f7140cdd01e19b4",
+        "sha256": "87e7d104255e6c4e7845f795b7cda792a1a8c8ef16479a6a706c255072f230cb",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -6118,7 +6118,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "a26e7801e7291ba1a621f7dae3d8ba190a66f0fba1de3ac68500b6cf58b5fa5a",
+        "sha256": "fb02ce30c3c80d791f730643366a051abb7370f2965e9904934a883ecf75d83b",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -6175,7 +6175,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "25adf7532e8d81b69ba6d3d16de793ce2a2c29e2d4382f9a135ab837b859715b",
+        "sha256": "21ec143db16f576fc346dddf6d9c589443014c0e3a37fb72a9ee6d1a96e0c4e2",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -6232,7 +6232,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "fc05bd82835af6b5fdc1ec2d10f609e3ec19851754cf45fbc770731983178ff9",
+        "sha256": "d410226660e978cbc609e209998ee0dc7373656336a8b2a5c2f7e126100973b8",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -6289,7 +6289,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "90fe8d7fb07d33342fb305adcef5cd475e30ba7052889c7b7f36d325e30311e2",
+        "sha256": "0e85e7cec89990158d901e3608000771f8986587a5e36c4c80436a8bc62f8a2e",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -6346,7 +6346,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "3ea66ea603fd913e280955a2bcb85492d26d3027be8df2539a4ac71c3015c6e4",
+        "sha256": "d712dd0c769f6491bb9b4cd03cdd2966e71fac644deb40da3b1fbf873469b160",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -6403,7 +6403,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "c579d218517464dea20ebf6b81b2deea61dff0f989c3a0e9580fac013057ab36",
+        "sha256": "82b09d0e5406a0728b9aec5c70870ddf246f953f102f97c52567f4228d647e0c",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -6460,7 +6460,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "6cc3fb2a6c43149d1d279318cdaabed53b3a4dc28b4d0f2e0a7202e3da4c3669",
+        "sha256": "c607d556e5213fedbeea3cedfef19a77d427aeb24b39fdfffdb2e91cc8c300bb",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -6517,7 +6517,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "32944291090500f53009d4e042d93c65e4ad650f6cb1674c11af6ced8fa4fd9d",
+        "sha256": "d5a8833b6eebf2c8c28bd7ff6221c6cf6c1a656383b65c3869f3936081cce888",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -6574,7 +6574,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "2bf1ee3ba87771a9a848ee7c691df000060a754df286514b765f4a08397226f1",
+        "sha256": "48bd7e60db7fc41ce171f4253a1d2c4fc67d35c3badd01ee2e703e9a8b67c75f",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -6631,7 +6631,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "abf8a221c984a6631112c3b8d4f4e3329a8baa17ec60afc93874fb92ddf02b36",
+        "sha256": "edb7f8057b72a6a6f7de337cc73811690862ca6b102c29324ad057bcb40b83eb",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -6688,7 +6688,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "2e974778729a428b66f6d559a60de89eafe6fa96d09edf2a10e996f99a3ef46e",
+        "sha256": "8ea87f014e4fd404d68d5abf866fb64208f6568a06a406ad191f875c7e0c0712",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -6745,7 +6745,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "610ff24112f7438c8da9936b122fc97f9c3cc8661d6d990ebb903a944abbfdc6",
+        "sha256": "0b57f64cbbf9895e8299eef8bef069d62b4d44da38533468f026b188486715f9",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -6802,7 +6802,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "27f90fdf608ae77b2f497eb76af2eb706b13391a3461f94b0ba77a8749720b04",
+        "sha256": "07e0bcf568af61eb3fb8ad74b15a8e617831d58ff34eb880392be6cbbcdaeca6",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -6859,7 +6859,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "ecb5b71cc5130999918010ce1e9b22bf2bbaf384bf3afa0526110291952e4dd1",
+        "sha256": "884b6e70ff39cc9031f3dce0fa3cb218c451c58a3881fa2729f9813668386f18",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -6916,7 +6916,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "0e0b170bfd47f81340283819a82c35e1eff094393a4f4407f53f3365773c9eb7",
+        "sha256": "02134ae7fa9b902ef8187afacfecd36fe506e0a78fe89cc19384602b5e1a1066",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -6973,7 +6973,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "e63eb7cdab8c7397e293288897d43483a5f93f6b6efe286de80e98b6f14dd0b5",
+        "sha256": "b5029650495dff39fbb913886b4a021d4d1bfe5ef12ab139048abc28a1d23ae2",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -7030,7 +7030,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "992daa0476d4242806038644b52d205bb4e9232f4d93d3d137a84ee6a9dc9e9d",
+        "sha256": "87f2a75644a66d6f27588ef4b638b87480ff594cfe09af2a212af4f416f46abe",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -7087,7 +7087,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "df36a506bb43ab6bc968c8f4b17c5b9a7a700abac867fd75f8564e941ffd1fb0",
+        "sha256": "29b1c46742ee7ff03638aee7eed9015698f6bf9f5329c988129f38c1c99430f6",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -7144,7 +7144,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "f58e4465d31d8ba87ab649956a940db00271b0957891bc8abad92acd5ecd736e",
+        "sha256": "8045f2aadeede58b4e14a82178be51fb89bab2ccee3ed64c673383697c6e42b0",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -7201,7 +7201,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "9fdd7b8d94036a715b3e5f5c8cb2c39a724df9320f11340f0582842ad2ab5f1d",
+        "sha256": "47e1bf9f1fbf69db1dcaf5bce88c17a288c19c1ac45a5452e4b09abf60b02980",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -7258,7 +7258,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "6869f78d31d6e37acc300a92ca106901341926459246c2ecfe092a89f4f63655",
+        "sha256": "244894476a55e9732194519eac249f9b2555db17bb63904e96035d29fbb9e050",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -7315,7 +7315,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "99ca98fda46875049e67f5f28b8910ac5ce0be8adaffef4d5e8cd85a7b17a6d9",
+        "sha256": "f113615a92ac1cab44968a1e8331553aacdbb33253bed43cfdc288588098a959",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -7372,7 +7372,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "b5fc528e24e0638b016579fe1b082006f288faac6cf2110e57009f441467fde3",
+        "sha256": "6bad39482db3c0619d4399c98be44c05d103dc8eb1b7e46e81d5210553cebb0e",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -7429,7 +7429,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "3d426b0eea8160267103f479ae1190ad669721abbff29b3af53ce6ef7b5f6a58",
+        "sha256": "2a01704588c8dbcb4d158def367713cb1792d7a8e8929b801f5f497175db656a",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -7486,7 +7486,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "7ecceb80bf9c9972649dbf9f45cb0249d8edbd2ad87348896077076c75b57cee",
+        "sha256": "59b382b3c1138e3c58adf1e95e7c8f66cb5834f31c0203fe8586a8a8cf2bfa0e",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -7543,7 +7543,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "b80f578b1795f91fff55d2b915894a9e19b45e7c06dd0dc5d54e577775fc990d",
+        "sha256": "972937d1aed2029c51bb5fbb7da5be7765299f654b440fd31817f5b1a1144577",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -7600,7 +7600,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "704fdf87d565bb8caa1cda171bb620dc7d1a61fdecf4496497ac8ff9f3123dd7",
+        "sha256": "aca1122ca3c58dcce11f714b3987e46564faba500a1b9acf9085ff5b5a427f9b",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -7657,7 +7657,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "88788b409f60f8ba64e3309d13188682189c87c6e0d013e8727969e8aea424e5",
+        "sha256": "ede17bac94d8b7099186c49f7e685e17c44ce8a1d95c9a438a8121c01d24c833",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -7714,7 +7714,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "15fbc7ebe4820b7a5dec5bb3888229f2ced2f1451248b5e41e755c6ef4126a60",
+        "sha256": "56ddd1b45139fc04e69853e7989821f8ef3e91af4f082c76754635e8cafcd3e2",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -7771,7 +7771,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "b3c669fcef9824bc7b3c85a4bf1907e1dde8ebf4576a659d1bbd62a755d3d6ba",
+        "sha256": "361089cb5e3753117d52db910601102dfc3a43d526686c0ab12d710f0d462807",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -7828,7 +7828,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "d501c865a60b48856e0ab89076ccda30fbb0827c03690e95a1c1bb5f83e077f2",
+        "sha256": "d49a037d677a4ae3442900c688e8b4736dd036ac30fa57c01c2ad38469bb6033",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -7885,7 +7885,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "a2df3fede57d1a312ef7799873c0b2498a20919a0e92651d2a8086048f11d4e9",
+        "sha256": "d89420f7fbefde1a8bb9359220b858947f8e65404ebe3f09e4613696b15f473d",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -7942,7 +7942,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "fba1711d3fb40df998b797ce44e89b3d1362233de6acc4bcbccbbf6e6f4f5137",
+        "sha256": "b6b02c1b3d8b960ffafb567b04a676bdc4f08d6760611ddcaf80bae4f49badf3",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -7999,7 +7999,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "bc6e6ee8e9ee91859f3d664ac1683192491f33186eb814d6f9d98d8efbbc988e",
+        "sha256": "cd17de59913e4b84bbb7ccedfe71314390bfb3f977d22811b804f6956f08a0ba",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -8056,7 +8056,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "38f1221f0129d6b88f6b20dda35c6676e762c719ef29298c04d23325d1bc158a",
+        "sha256": "34cbc6b12a0fc3e94ce3acb65613b52a08556d7c84b6fb89730a5dd1694049aa",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -8113,7 +8113,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "7096fe300bcc0c748c6ad6c25a43a1da2efeb9084ca612cd565dc1a4cdf11f90",
+        "sha256": "fcd9b025c7743453ef458d31f0fbae123ab4be10b9304e5d5e48e6570b26c7ff",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -8170,7 +8170,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "fd8eb099ef76bb5324240d564c29f745cbb3692749151405decb319e9ba70e65",
+        "sha256": "19e0d1e67ffde2c44077091d7d6f83dc0e2b8273954fd400b100200565c49ca9",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -8227,7 +8227,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "8b8bf4aea099ea18aa28e2c9e475d699dd13bb8220fdc2350feae5c63944195d",
+        "sha256": "db46183f7adaf6b185bdcda0df7253e0fb374d6542704ca23ba1a36d30800378",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -8284,7 +8284,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "e8fb5939a85fba316bfa2704d684fedf775940b0ca4275c5926547317d05168c",
+        "sha256": "2a22ed872ca3535abcf2d9efbd113f3de879ba6a4d3280dd81728bb0b71c2577",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -8341,7 +8341,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "e309feeb2a7b376b7b1741245823ac11f94e73c4c634747247c4142ea5b7c95d",
+        "sha256": "da6f2e0f3eeb508097e5761f412fae66693a13cd08482583b451a7d04bdbfd65",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -8398,7 +8398,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "23fb28bcad546107623118d512b58fbc350dc548ca430ee990d81e56a169351a",
+        "sha256": "3cf401824b475cfd49440ab44c926f9b142754125ee3f3bd932846b7cde8cfa5",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -8455,7 +8455,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "16c72909eedd234c99e1c62a16cdf6f9cc3b6890404b3ea1d7f90efe26105c2a",
+        "sha256": "deb75cdd0f9d9ae31267ed92bc793aa1acf2f8321eaa8c679a181ba33ada545c",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -8512,7 +8512,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "5d0d94e96f3625056c0bc2dbe499b4b59cb1dcde1ac2aee708eb8fa293b489a5",
+        "sha256": "155a6231517cad8b169a99f281383abe97b616d90f2fd003e97d44c136cd3355",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -8569,7 +8569,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "79d51fd15449b8d5059753010b65cdbbbabf75dfbc8da1e1accc2e6f4e50a909",
+        "sha256": "307b8a6edeb1d79bca221336be4849f21c6a674f1bebc1e29ede3ed851f21743",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -8626,7 +8626,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "536ec92c0f478ea283cee004d0c5a02b6e44bdc20598f591414d43b0c59efa46",
+        "sha256": "65ee0efcac98bedd2c15817a37e108851c9271b70a7c7f34f75dbe73232e94d8",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -8683,7 +8683,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "dd369c4d3e2e8ad7fd4ff34f12e5165749f182f4e666e1345df0e8c00c26ca1a",
+        "sha256": "30bd455017240144b2dcee0b0d5659b9aac66307f96433959284c8326ad1294d",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -8740,7 +8740,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "e1e2e4f29160e4ffa752e9a466dc0f57063b51440681ff7e0f23daae21ea7f50",
+        "sha256": "ea39c9a3b9948143836ca66b0fb017700372eddad308798e7d79a4957da1fabe",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -8797,7 +8797,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "da9110ac1fec32ae90843413988fb304908fd69829c07ec2afe49353f22432f8",
+        "sha256": "9bb13c5742e3d839525831f8c5851d2f63f85c8f1cb998be27285587b17a01ea",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -8854,7 +8854,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "8f9f730fd920d682328c399668d8bb4fe043966441cd8d5d9b796a1407a60032",
+        "sha256": "8aab51472e4cff016f7f22aeacccfa995f393851cdbade7487cbfe2b272eaa55",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -8911,7 +8911,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "f3bb5b6c761559bfb5e3a59a70eba85afae90daca4c09e6bcba57b9997d3b147",
+        "sha256": "2c63dd8d23b0ba5474adca55eeee2e38a697c1f04628e15b87eb5480eb081e61",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -8968,7 +8968,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "899cd3fff2e20fd8d897160d49086e3dacb91f7acc486f7e89a7a5c2bb0f8152",
+        "sha256": "e75327acb72840a252d88065ce31863ef5bacb40b32074522b97c01db4b6a109",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -9025,7 +9025,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "14a33960202c28118d605db06707eb75a699cdf2e2ac5e75cc3a0db5aa2fbf60",
+        "sha256": "38b1c9ffe318f523990a1a2b6252cbc5282b649d599e2a0e2b9da116d646e478",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -9082,7 +9082,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "d2c85728307598e4eeef8fe58fb7cf5e78ad10b01154dea0e4c090db18444e1e",
+        "sha256": "39ad3e9df1045f0a641406edde164665d6e073eb2c827b0347d2f297d421f61a",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -9139,7 +9139,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "88594dea4ba67d46967b6efdb4893596f18654c08e38188db9f2d7bafd01997b",
+        "sha256": "6e1417e6bb19dd3f63a322ad7da2f731363f2810825b10ce7e5758afdab0f6c7",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -9196,7 +9196,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "187c868f96cf1fc7cb5400cc48c0524f8319faaa45271dc768be3fccab78f53d",
+        "sha256": "9e49798356f16c066c655fed3bc087a1c56b1c4bc066303a4811ee446431e032",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -9253,7 +9253,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "3e94cdf76c7e8e7a3a5ffd41c296d63d1e033949cfd9cf3a019880dea55adbec",
+        "sha256": "a2d3954e570a65c9bdd9f608b0e00b5615a1b34a37a9c5d2639a1c59da960a00",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -9310,7 +9310,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "bbaf33e668789d133dcdf1e37a6d499945bc588b433438adfee7c975b777f835",
+        "sha256": "8e74fb62c72b0c1a0ab450bf9541a3367d49ccd37c27bf7f1c7c444c24925c27",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -9367,7 +9367,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "bfbd3727acba986e390f8c6a05c614544f7cd0122e17932190592f649246e845",
+        "sha256": "2c0fe955c001994899e4cf956b8d59a070edde0b9a89e54733111da49bc3237e",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -9424,7 +9424,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "533a3f1e10790221a945bff9992c27a4e458e1253aa99ef2ef08469e894afe9d",
+        "sha256": "477cc524d04a64fa0a7b6de2ebd5d235432eabbdddc9055a4dadb6af9e18f113",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -9481,7 +9481,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "d78706879d7e4be30c76328d70544edd4cc75c055c36f472b4238393ff693199",
+        "sha256": "ad9645f55215fac27733724ed70a807d0429db5013b48f3b2acffb523250ffd9",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -9538,7 +9538,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "3cb79680bacf54ce5349de7d0063dbfb61e8e0be37b27e6d95e360a7dcf4c001",
+        "sha256": "9a944ce113aefa988c209f0a495028f63c6c19f36dcf882656f7da47c1c2b3ed",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -9595,7 +9595,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "158625d9d51b1692cd598eb9c3c8d5beb324082979b32455374f7a149d5f0b8b",
+        "sha256": "20b7de67d857ff529b0e931bb6cd7f4a0f236eb87a699a8a5dff493c71a00ad2",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -9652,7 +9652,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "bed01cc7e0a0eb49d50101fdc2d87a30533cb930b72a6c229e49c7c10a5091c2",
+        "sha256": "62a53a12d1121d1a61673096f8ad0c62e8fd5f8cf9218bbb6608ba9bcb1f1a9c",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -9709,7 +9709,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "bdcbdb33c19a41678743f4e57961dd3b96857542cf710b91c2a1f0426d1aae1f",
+        "sha256": "359135051883c165a70ab459853aebf2cf660701dd240092ae50586f11f9cb84",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -9766,7 +9766,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "b5bb8a79bc1842736537dbf7add26f6f920ed387fb800f39befefb06a621ffd7",
+        "sha256": "443b190766ce1f38f30acf82a45d014d1df2de710e81be99023cca3e17243bef",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -9823,7 +9823,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "711cb1581a1e7df3fc779431bb620220c57e012a77acd3adc7361563f6e3e0b2",
+        "sha256": "2dbe6d2a68d28b28a8d737544562e8be0e2fd4ae052ee41d550425b83fe3efd8",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -9880,7 +9880,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "6353b0eb499b2518c1857c69671b4d1ce1d623a68449b8aec1df601b334500de",
+        "sha256": "ce6f6fc808b046fc0bb85ead17dff748e2642c614eabd562f21d4ad007e97dab",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -9937,7 +9937,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "3835a81a5b59482f77ae5ea556021eb5b947c9f10326e7fffcd50328a6c49ead",
+        "sha256": "e9adf624ce93f318439658c68380d058c43cb8b36894d2ec88d66cb919026c69",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -9994,7 +9994,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "9dc96b26214fcb4ea3bdfec7eb2f739a5cdf7b2cfd4a8cc317c91ee30c804065",
+        "sha256": "b89968dcc4d68aba67587eab4f1985e5188b106675711decad60177dee0c0fd7",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -10051,7 +10051,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "e67bee1baf6e2ff22c8e52b3e468f5b90ba07f15dc09326e873255eae77d786c",
+        "sha256": "b5446be7baa9a017033bcdf4bac55cdedb427fcb34f789ac4b11a307a4f9dd19",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -10108,7 +10108,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "15865611d1de5a4d0e40fff095663e5fae1af7af76e0fa3f152c501a3041b02b",
+        "sha256": "15b17222a152e8f1d21d8a25a1c18e61edf64288d63d93e86404e370934726f7",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -10165,7 +10165,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "17938e783f6cc6d022e151e8cc46b71ac6cecccc1ca93cf4c53787de11ddb7dc",
+        "sha256": "6b6e635711f5cde1f040ef944eebed7423647aff48cc8855a1920ab648ed0027",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -10222,7 +10222,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "215c516f44dba3ffa99bf2a35d2c38553ffd86e4669783b389b9edaccea8fd82",
+        "sha256": "37c5e1bece9b1c2f6239844f5cf280c4621f6fe7436bdafd477fff08a9fc2f12",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -10279,7 +10279,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "d8f40a331cc5598aa50e8e28f631c1ad16ed7b3d2a38a7c50556de1ca76dc1f2",
+        "sha256": "3b9b672ad347b63c677288285a9a127f7edbb55c136518b2c938f79525dd5a32",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -10336,7 +10336,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "92b0d2b050b27e7af5afa2f1cfa73c72b3ef17201e38ed007efbe7c61bbefada",
+        "sha256": "714a0f47bca4df771cfc04d1ca925fb0237dde759095c61f4336eb67b607d73f",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -10393,7 +10393,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "b8dee1201275ff79bd6afaa969965dfea1bbb708961bd868c92f616c695f31ec",
+        "sha256": "9ac52e8e7f7a25b9d1c8bfab0e19608fcc73c02ed46242d2f45ece657c1a2fdb",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -10450,7 +10450,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "791404155be608f103482e8e299165d78a4c08e2c602e94024b7bac91908304f",
+        "sha256": "611993506f6564e32fd10be8a8d8f4388657e66a2a824b085ca5f72a43d8507e",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -10507,7 +10507,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "0dcfbd1a3a042763a9f81f46fdeb481ec43b01b3ea973bed10e8ce66c2881f43",
+        "sha256": "1c274e53f90f21779f5383538dfe139a497e1e4bf9b3043db9401559fc73e8f1",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -10564,7 +10564,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "91924f53fe26b21b9a6ad746a868994b3e38eab526f64e7a8520395c157d691c",
+        "sha256": "20656d294350a09e34c83bf21176bc41254ba8865eb869ce9104e3ed21d4a34a",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -10621,7 +10621,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "f5b04ddd9b2e0aebe0c85b6485a49c396f99f2f80a12238eb4aaac41ab8bfe27",
+        "sha256": "09cd05ba7a4c883152ec13d084c4e9c86b7769faaf75b1272af9a15751cf4283",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -10678,7 +10678,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "98fc42cb72080842644e79245a9df8a85047c8869d14b26223557480d3bd3ead",
+        "sha256": "3048a111f2ac2f6c97d3c0838b35939d054f8ef73f7937934ccaf7da0935a349",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -10735,7 +10735,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "7a28f5ef79d271044dbfac9785eab6b31d6b026a38c8715461b0a26cef7d5992",
+        "sha256": "8d3f596e086d562bf9df4489676d3dabbe1ca56531c47086aab4289d7a0fecaf",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -10792,7 +10792,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "6621cd41cb8d1a8aca22459433e290fa375ed7c09d056c3eecada6851b42364a",
+        "sha256": "4d674c297860d4edda896b590a331742f6199c07d24fd8422146f0372ad15cd6",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -10849,7 +10849,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "c99f0764109db6450b1f00bf318215e4567a4f3e40422256e0c4dabf81193f5c",
+        "sha256": "abc0dcc226093b98b50fd9751e75a4202b8fc3145a04de59d2c739bf577a86f4",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -10906,7 +10906,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "f79f8516e1d7ee284c7fdd8f9acd45d0b58a0dd0b8f78e013636fa9a06ce6f32",
+        "sha256": "00a6b6311581d318bfbf058978c191089cb06cb8d1ca5aceefb0d8a71a02427c",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -10963,7 +10963,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "ed1ac1b5c8f23a342009eebed424b98822c6e0874ebc9ba09af3113b06096a1e",
+        "sha256": "07becf38189b948d8199cee804a2c5ea7a0f1f0d877c6ab7c7572e28b5fdcaf6",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -11020,7 +11020,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "83da00517aa49a14a5b9f19e553eab719f6ddd7a34aef9f0288d847468fd312f",
+        "sha256": "a9030d40028d6b2a5c56fb74f6abcaab052e879bfcef54226e9c216e7ad71150",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -11077,7 +11077,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "d1f955c3f83bb0850fbef12ed0f7a1fb43ad6e242afa499505c6b4e512bda067",
+        "sha256": "634b0fce634160ecf6cd82ec4296221bbd66a182afbc3a6a96ff32ffd4b5340e",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -11134,7 +11134,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "2d8d3b10f6a3ee808ffc148eb6cef16f0509ad7756c9aa5433daeceeb0b59e8c",
+        "sha256": "54894e8203edc1bbf31127be5dab62b3185c7a3188bd02968bc033f9ffbc7b9b",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -11191,7 +11191,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "9834f384a8f1a1a34f0da0405b2f12389349772e5f924a09305c8478aeae4a0b",
+        "sha256": "55fd9bc4b7c3cfe84291f4356c288d2728c69b4a5e87d557e8555215d4412b6c",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -11248,7 +11248,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "169eeb2ebc95cf8915519655ec6993300c4ddf91979f2ee57e120cfa9dcea52e",
+        "sha256": "da8d30d8b0bc1c9714d1a4aefae1cfc484124a6aca6f3ff0c695bb98407be346",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -11305,7 +11305,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "0ffb21ebdc52fa0479fe746e1e35f41f6904a68d57d126791ff77212cadd47db",
+        "sha256": "a93509b2e89e11779d184ee455bca5cd4872bf88e6b28de05262d69297c8a54b",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -11362,7 +11362,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "3c8ac1085b411a228af3f5e2878cf19891b238067371c88dbc758549ed622195",
+        "sha256": "7b4eb66f6955fc99b28d22f21f9315bd8d24b4f3b60165571e998a36db3922d5",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -11419,7 +11419,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "fcfb658bdf911f955ae27d52b4e9ba3fe504b428400c1a7252de8dbeaadd6b17",
+        "sha256": "c00c710f76c5fd7d77232c3187c9be6e337f435bdb2b36f2a73f3387717e65e6",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -11476,7 +11476,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "82df8c08236bec03f7dc2ffc0301496ac8ca6b0255a134c332bac95e18474d2e",
+        "sha256": "20178c138936ac51ac2077f2e5c49f3b65c3ee420073a4d9fdfa832f1b54c7bb",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -11533,7 +11533,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "0f9b7339f9e104217b566ccac979acc119b34818d229dd8d85801619797b45da",
+        "sha256": "f5e7e35acfaeef0b6b1a980cd65592ff0da5eb118111126c44c6d82c8391d4fd",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -11590,7 +11590,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "03212f629e4f53d51c130ee541f071aa2f1bb8936b61fd5df7609f3b961e48e6",
+        "sha256": "230c99b72cb6d2ae094633c09477a668289b1b29d1d080ab3f236c231d2703f7",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -11647,7 +11647,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "adc3d5368ad93f386545fa7349dab4bfe0bdb18a0835847d86691a3a98d5d189",
+        "sha256": "a495651ca8289e6cd76be83e5222110ea1fea7e1e768ea99612e671ff7b58339",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -11704,7 +11704,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "c23fc9578fb0c355d2d10bc3e97055c13b2a480cceae1328e4c6123f5611fead",
+        "sha256": "2c913d8dff0f819788e2aea0c812649a126df0852404f01bee83b667f11b52f2",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -11761,7 +11761,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "b31867d767273250ee6ce56a3c4a8ede0a8260b40c9314cd2503da256a69ee1f",
+        "sha256": "56a5bd5d3656ece76ac0d09fc8b39ceabf43b62c63fedb6824759a2056fa4e1f",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -11818,7 +11818,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "28b4feb819de4dbd5a88abc11c6adaba55042dfb3a5575192a34dd22604ec47f",
+        "sha256": "0c2124348ba4e493182334e2dbb94385d45b736f48656d020f8d57d0f3222cc1",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -11875,7 +11875,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "4e7962738d8a577b6af366a7736c03cab0fa4c90135f6ce9f26e13e80b5957b6",
+        "sha256": "7f70bd40ddcd3115783ca0b338ccd2d8fe9cb31c7e180c9d1e1392f0bd83ff1e",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -11932,7 +11932,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "8b873f7b0332cb6ea18263661ecc4d3aa919aad5c3956196a48b7fcfff5063aa",
+        "sha256": "7901f6d3f9c443c45943373364cfa876c31ebcbdcafe15545e85e270cf67d99c",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -11989,7 +11989,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "bd4d5d31de3f62b6488a849432c6745c7e8fc77330567aed68e7d953fdd0506e",
+        "sha256": "1dcff45b4e9829fc55ea6cee20e3e5ce57a58bfffd9136f816e32e033b8e6bf1",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -12046,7 +12046,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "64d25302d1d67b949508b05123807fedc56acd6b444b91ff710a006427acb24e",
+        "sha256": "ad1730b61a5af28ad876344fc3aa099ecb8f6c2f8d737662e69cb29d1f1e222b",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -12103,7 +12103,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "2670b7c30cdfb3eabc602de077b6aeb0931ce628c647e002d7b584d3e1a8de7a",
+        "sha256": "99fa92a0bb407ab2254931512d5bd035adc3d191812b3b7491bbcae3e7d64920",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -12160,7 +12160,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "7a38f0d14b23419e74c7789be0ca30f458456d3aa19efb89f0c55bcd802907f7",
+        "sha256": "3bf0eb3557384ff5ad5ce636d2e2826758b34da7f5e63816a2c3d97db297b008",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -12217,7 +12217,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "83fb363bd1ab51dc55ca71025a98bfec4cfa1c1fd60c38954a9c00bfbc9e46b2",
+        "sha256": "1bcccfde3c1ba593a33caa366247f70beed0524685a87d229e697231184a50bb",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -12274,7 +12274,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "ba4aa3521bce9df47412b8b02b460b4280b15891febb0ee9e649a5ed930618f1",
+        "sha256": "d4ae65d04a0a132a07b569d77232626b1ea31dd594b4ff5caaa517026d0aaf95",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -12331,7 +12331,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "5196202140a6ebc16ce0f15279f03d04372e57bec7496c60ff2566ecd687c226",
+        "sha256": "7392953d5e9b555b6d023d54cabd1cac68222aab68807ab95d8e0941b468f829",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -12388,7 +12388,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "b184fae617c6aaa317197cac0a634646fe60f3aa4e714ad06b2c1581d887e666",
+        "sha256": "3dd6132a8928fecc9aa6b379080a8ace5d7494602fe28f8e37e36e99db060615",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -12445,7 +12445,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "c2e34799539913f7ddf0ee98b45ee07bec81dea18b3ed5ee290c924f9a66a3e0",
+        "sha256": "504474dc427f2bf062495fe084cafd748fe15ffa91a5e79a8c08fead5855dfad",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -12502,7 +12502,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "c2f38fe98fac3e005e43f92bbc9569e1595266d3593f1f663ad15db513d581fd",
+        "sha256": "b0e90f75a5ae717cd5b7135824a7ac557e16d68c039890a272a648bdbeff3292",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -12559,7 +12559,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "5d05bc1297d592f1276dac38bc4039414b5ed3dcbc08dca1d4dfa2036efb8f46",
+        "sha256": "838fd364f5a1972884a76bc872e48a57807c3f11b1309d1e099f7074d9a22ec0",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -12616,7 +12616,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "ee74d7aedd34adb66d4e7a5109f4e37cb12cdbc9b7f4db44ff7a33fde6001d0a",
+        "sha256": "064309fb1bd66cdb046eaf59e1bdfa179d3f8880751f09de8b881e7ba8e5c971",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -12673,7 +12673,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "f2744a25f2ca2281c7f456d50b5c040d1bc6d3ea51032a04465d1f1a2790724d",
+        "sha256": "ae5b7037041655e915b78e62edb04338b8ea17c2a9cc44b5a4b6bcfb84a6e1ff",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -12730,7 +12730,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "9f23b9e784c60477360cdb2e2276d492a226312a07d17f02ea0a720c4c67cf98",
+        "sha256": "1b12864b04f03d997932be95d00fe78949f79be5a723e071164e0011938a73c3",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -12787,7 +12787,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "d897a34d7e8def4e8b26ab60d5ba24d37cc2d084d8fcbae429f85d44e6bb05c8",
+        "sha256": "9ec20e37f772a8fd5264649f633be0a311c2921eceb64f08cc8f02b5affe5ae1",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -12844,7 +12844,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "71156d205500d7742cef8a00c7fb32b41b822fc3eb0b755504086375c1feb4cf",
+        "sha256": "3a178e69588c1956d49d90d384fc525d0f653d63144fdc609177e27ad5d9d699",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -12901,7 +12901,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "c9e224a0ab0cf2950f19cd70f921ada98034e4512fc53daa532cb037456f8397",
+        "sha256": "8523e9349db4566be6a97e40fe52dadd5709e1fdcf2a90657e13d89e6f62307b",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -12958,7 +12958,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "c7e0321c3193e35434dd32181488ff9670e7280d813d67e63a834e4347fddd57",
+        "sha256": "056706140b02b7a2dfe66880a2ba1c099f788d5fde467b6335f61b91b7594e6e",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -13015,7 +13015,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "b89489f3a8b4549b3aeac070404ac77c5f2a5e7b703e9140e06e2bdcb07ecf3c",
+        "sha256": "39f6ba2f62fb26ee1544a3d612de1c86558362dbd03e69aae5f061e104c5d6d2",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -13072,7 +13072,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "bfc31c27303d087d4cf99470e4bc7619718101c23effbea00961b4ab823b6532",
+        "sha256": "2c59d3a538ced23cf49ea74fafaab166c035e55877701d9ae8b23f4ff5e2e232",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -13129,7 +13129,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "d7f2c14c6746703d6fd1cfc129a46326b79c434a69b82d4eb5b627abfb380705",
+        "sha256": "4bc643b15b9e97de2b8e05ae31ac50314ad7e2c3f025427e93f3111ab16a9eeb",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -13186,7 +13186,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "acb3b2c0f50dad3eef9b26c99ba0c270fea550c7dca0ccbfc38cc2fa8be4255a",
+        "sha256": "ce0b116b08f53386684019c8d413f699a9fe00414ba0159692535d1674fd6d5c",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -13243,7 +13243,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "657a9f9561d7958bc3e4a6f3b42318abda02c0cd5b2c2f75cca6c67d327c7154",
+        "sha256": "934717327c3d813378131b0598b2e809ecae567a5c6037580405030358b2a5d5",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -13300,7 +13300,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "adcefe53f1d766401dd297cef3f06258c335550ccc497099b62058fe43c9a098",
+        "sha256": "01419353b34888cea2e9f0054375dda394a69a7519911e8677b193cc93699f0a",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -13357,7 +13357,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "9d5edfcc2faae49801efc16122c01685e3052b4f260bb2f06a97f82550b7caae",
+        "sha256": "aeda6210acb7afe26054da318120b481aac5a1cda8ef10331920e841990f0c09",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -13414,7 +13414,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "28e3a561c6be99d1981e0c708991b3a97bf53aa89323cebb44c719bb27ff9ff1",
+        "sha256": "f7c8e183da21db0a312cd2c5bf6f89f0b799188194a7161b68729a1ad7e69947",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -13471,7 +13471,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "6b7a6a955653cf44cb146db97346843726d75bd75987d478033cef17a9f36530",
+        "sha256": "8aa3a8626d032cf2def0da54376ecd19a1be63c8597b9d33db20a9ef20e20ebb",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -13528,7 +13528,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "3bf16e15ebb8e9ade33d233ea21c51f2ab8b06e7a47beb9ae041e844096c8476",
+        "sha256": "4d67be36dfe953fdfb2a9b22163de0cda9afed2000727434b75bf574ee113550",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -13585,7 +13585,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "675b8dbf85c82db04b2e977e89d757f76594386a8723b4956b583ee6d4b76763",
+        "sha256": "cb74fda7679a61875fcb283bfa138079afa3e627d1bbd1a29708ba12ed5142a9",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -13642,7 +13642,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "69a54d32a23356b61d136ebc6c026c7c3d8af4711b41736aa9cfb2b9d19d10e8",
+        "sha256": "f8c1961676ffee8cab6235d1908a7489096709e4d6ce7aac8471e40b0ce490d8",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -13699,7 +13699,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "14dab0b490e962b7fed09eec1eea366e2c3f5dd34e7c757f3c5061b3fbe89122",
+        "sha256": "bafe8046b6ca51568bfaf0524699b79b025865f8f32340cf0703d80ac9f0cf79",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -13756,7 +13756,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "1e057a21a603a4e358131d86a63bea753e3b6778a9386a4191e54989cdf1672e",
+        "sha256": "8924e63be873deaf8b9b8633c0c966235756d590bce4ddc3737694a6bd4e0e7f",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -13813,7 +13813,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "512849382dc99751ea5d427644f675d319ce242919da35098f6fc842a4bcce3b",
+        "sha256": "e4e0bc426254f7de7e22a06e9367d678774566f5ef6193553f365661b289c6aa",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -13870,7 +13870,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "2d277a72a5803c66521886067e0cb66d066032acaf35605a60e8227b574c9705",
+        "sha256": "e3d244b59b7782195fe0657b3fdc6c8411f64ffee1e80f3634b100a20825383b",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -13927,7 +13927,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "a42cedcbeda6ec7fdc7cfe62ac84efa9c043b55e8cdf7e935a8bc397d89a5916",
+        "sha256": "b02a8f25733326695c8242aaf248311c78d2ed3e9add4735bcffe4d002de909a",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -13984,7 +13984,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "2dd9b370f8e62070f18bb664f1b1366052abeb5bca165d971dc155c0d6259e30",
+        "sha256": "83c6ad8f11462bc9459afa9c23f9c83b47ff7c4c93084188dc9863b39e606908",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -14041,7 +14041,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "4960104128ed30e37f3120a364cb6dc65b45173a33993034ddef1e15db23bd19",
+        "sha256": "a6266206671099eb6c5c1809465ae4e9a04ead2d752f3d646c5abb9dc580da9e",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -14098,7 +14098,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "addb17d7c778291c6d8c6aa2788bcc05f7e652a89132867f19d7aeac66ecbfb4",
+        "sha256": "07a6db1b6c73c712e122a6a689811f165fcb832f722c2504ed28c1ab38b43103",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -14155,7 +14155,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "71074614c128b340b0584e40dca0379aa34baf2ce8a852ab610d995d615fa45f",
+        "sha256": "efe413b8b89cabc7bce5168a224707c15686494365c90cad3f072e1fc8b74d44",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -14212,7 +14212,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "ac07b63ad3a7886dba85f5eb029c38bc830915461214952bcef00972306cadb9",
+        "sha256": "03f89995758d38c597e78c462c288c61ff8ff1a92ac7c7655e34dcb67e06c1d6",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -14269,7 +14269,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "1c6d81b05ce0d1a727d1f80ae3a80484550f02e9f698351e4b16b85a95cbe91f",
+        "sha256": "88c81bc68f81151b92b29e069ad338ef85663454865d91becb9f346af763d92a",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -14326,7 +14326,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "18d46ff260637852d6aa5b0c11e62add999f1cfa17b38bcb0b06863e21d4c40e",
+        "sha256": "53219968643b53e6f13bba91125f31eec5129507ce229eee68695db7ef50c7f8",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -14383,7 +14383,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "9f3ebde2e76556d6aa6d9aaa176692cc034d308082ff7ee248d62912c2bbefb9",
+        "sha256": "b51487027fbca9949e6f6bc9a577654984dd7241324295d00637d5162a130af0",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -14440,7 +14440,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "be6f607df26c66d511593c443ce3a89712f6a616eb1f2762b1f96c80000f16e2",
+        "sha256": "d853d5a9e504e4d0a7843d605e804cbd522712a551238d1ff0323c30177e1f66",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -14497,7 +14497,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "1e0297e697d7429bcd141f99bcca74ca6b9daa357eb511f9b0065a62a03c52e4",
+        "sha256": "3abb2435877b77c4d26480f7e3f97e91dfcca91ec99095823467b15257a46f09",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -14554,7 +14554,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "f9ecd6549a5042a799f156dcbdb415961304e24aa080375f3ba63cc95086fa3f",
+        "sha256": "853795abec912469611281d21f92f0ddd840e5b00b581cb683927dfc8b2d844f",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -14611,7 +14611,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "10b856fa2de4ccf0907190b8ed9b0eabf20c67d561fe82ac7fa5d2fb3e8b966c",
+        "sha256": "5c3528d4d5093407105bd74d2fc2c6567dfee91ebfd367675c07da096a5060c1",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -14668,7 +14668,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "7b1526ff474cc0349b1c673c20b88867be7683ae232660277fa172bb6344a0c7",
+        "sha256": "d01a1702d3d042c1a05ad66cbe04c461235b66efa0194494127d72465278f631",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -14725,7 +14725,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "c67a67725be147d98e6f76b0db7452753e26cb90ef665ab58aa914b4de9291b5",
+        "sha256": "83ddef3dac3ae527cd4067b9e5f44a814ff4b342bc2ca8f7f5d0b878a64f3a41",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -14782,7 +14782,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "a926de78c984cd53b69e5d5901dbb009692a264408e0a7667213647fa52fba42",
+        "sha256": "ff0a566a25d1575ddf98adc75ae0178633b2d44a7ecc3535a0014dc3acd48b41",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -14839,7 +14839,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "f02523038401758edadc087a15fd289fe3af0211208e4548f15ced31934a46fb",
+        "sha256": "5e2f72ed4cb8325c659b36c91e6188c73d762c3434460029c1be324f8b6b9711",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -14896,7 +14896,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "64efd43fc67713fe5458851b880eb0842982e8ba591efccf0fa96a73dbb4b66b",
+        "sha256": "290e113163f6997d0ee086b29e133f81be0c7f09b253aa12fb0dfb66edcd291b",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
@@ -14953,7 +14953,7 @@
       "delivery": {
         "acceptance_level": "compiled_stable",
         "schema": "roborsi.scene_delivery.v1",
-        "sha256": "b61efbf07adaf679b7ec9509749c0ef7bad36e1a28bceb96fb7a7445b75f811a",
+        "sha256": "b3d07b5baad581274c7464b03eb4afaa05a6e1d085ca69de6cb7fdfef8acfdbd",
         "solvability_verified": false
       },
       "demo_video_label": "场景演示视频",
