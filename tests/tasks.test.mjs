@@ -174,6 +174,28 @@ test("scenegen tasks carry generated-render assets, goals and demo videos", () =
   }
 });
 
+test("household SceneGen 200 is grouped into forty concrete scene types", () => {
+  const plan = JSON.parse(
+    readFileSync(new URL("../data/scenegen/household-200-plan.json", import.meta.url)),
+  );
+  assert.equal(plan.total, 200);
+  assert.equal(plan.counts.families, 10);
+  assert.equal(plan.counts.scene_types, 40);
+
+  const household = allTasks.filter(
+    (task) => task.benchmark === "scenegen" && task.catalog_group,
+  );
+  assert.equal(household.length, 200);
+  assert.equal(new Set(household.map((task) => task.catalog_group)).size, 40);
+  assert.equal(new Set(household.map((task) => task.household_family)).size, 10);
+  household.forEach((task) => {
+    assert.ok(task.catalog_group_label, `${task.id}: catalog group label`);
+    assert.ok(task.household_family_label, `${task.id}: household family label`);
+    assert.ok(task.room_labels?.length, `${task.id}: room label`);
+    assert.equal(task.delivery?.solvability_verified, false);
+  });
+});
+
 test("generated JSON catalog matches the browser catalog", () => {
   const json = JSON.parse(readFileSync(localPath("data/bm/tasks.json"), "utf8"));
   assert.equal(json.schema, "roborsi.bm_catalog.v2");

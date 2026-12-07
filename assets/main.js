@@ -187,6 +187,10 @@ function createTaskCard(task, dataDir) {
     task.instruction,
     task.suite,
     task.suite_label,
+    task.catalog_group,
+    task.catalog_group_label,
+    task.household_family,
+    task.household_family_label,
     task.rooms,
     task.room_labels,
     task.variants,
@@ -562,7 +566,7 @@ function renderTaskGroups() {
     const suites = new Map();
 
     group.tasks.forEach((task) => {
-      const suite = task.suite || group.benchmark;
+      const suite = task.catalog_group || task.suite || group.benchmark;
       if (!suites.has(suite)) suites.set(suite, []);
       suites.get(suite).push({ ...task, benchmark: group.benchmark });
     });
@@ -578,7 +582,8 @@ function renderTaskGroups() {
 
       const title = document.createElement("h3");
       title.className = "task-group__title";
-      title.textContent = tasks[0].suite_label || suite;
+      title.textContent =
+        tasks[0].catalog_group_label || tasks[0].suite_label || suite;
 
       const label = document.createElement("small");
       label.textContent = `${group.label} · ${tasks[0].bm_id}–${tasks[tasks.length - 1].bm_id}`;
