@@ -92,3 +92,11 @@ test("benchmark section renders catalog counts and task details dynamically", ()
   assert.match(js, /点击加载播放器/);
   assert.doesNotMatch(js, /task-card__video-player/);
 });
+
+test("task status UI exposes only success, failure and untested", () => {
+  assert.match(js, /bm_status/);
+  assert.match(js, /未测试/);
+  assert.match(js, /失败/);
+  assert.match(js, /成功/);
+  assert.doesNotMatch(js, /候选成功|基础设施异常|状态未知/);
+});

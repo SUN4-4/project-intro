@@ -114,6 +114,31 @@ class CatalogIdentityTest(unittest.TestCase):
         self.assertEqual(prepared["agent_status"], "success")
         self.assertTrue(prepared["agent_verified"])
 
+    def test_public_bm_status_has_only_three_states(self) -> None:
+        cases = (
+            (
+                "libero",
+                {"exec_status": "success", "agent_task_outcome": "success",
+                 "task_verification": "environment_predicate"},
+                "success",
+            ),
+            (
+                "libero",
+                {"exec_status": "failure", "agent_task_outcome": "failure",
+                 "exec_failure_reason": "MOTION_FAILED"},
+                "failure",
+            ),
+            ("behavior", {"agent_status": "blocked"}, "untested"),
+            ("robosuite", {"agent_status": "pending"}, "untested"),
+            ("robotwin", {"agent_status": "infra"}, "untested"),
+            ("scenegen", {}, "untested"),
+        )
+        for benchmark, fields, expected in cases:
+            status = build._bm_status(fields, benchmark)
+            self.assertEqual(status["bm_status"], expected)
+            self.assertIn(status["bm_status_label"], {"成功", "失败", "未测试"})
+            self.assertTrue(status["bm_status_detail"])
+
 
 if __name__ == "__main__":
     unittest.main()

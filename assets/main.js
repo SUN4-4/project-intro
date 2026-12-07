@@ -144,26 +144,14 @@ let activeBenchmark = "all";
 let lastDialogTrigger = null;
 
 function executionPresentation(task) {
-  const status = task.agent_execution_status || task.agent_status || task.exec_status || "pending";
-  if (status === "success") {
-    if (task.agent_verified === true || task.agent_confirmed_success === true) {
-      return { status, label: "成功（已验证）" };
-    }
-    if (task.agent_replay_status === "running") {
-      return { status: "running", label: "候选成功（复现中）" };
-    }
-    return { status: "unverified", label: "候选成功（未验证）" };
-  }
-  const labels = {
-    failure: "失败",
-    blocked: "阻塞",
-    infra: "基础设施异常",
-    not_run: "未运行",
-    pending: "待执行",
-    running: "运行中",
-    unknown: "状态未知",
+  const status = ["success", "failure", "untested"].includes(task.bm_status)
+    ? task.bm_status
+    : "untested";
+  return {
+    status,
+    label: task.bm_status_label || ({ success: "成功", failure: "失败", untested: "未测试" })[status],
+    detail: task.bm_status_detail || "任务尚未执行测试。",
   };
-  return { status, label: labels[status] || status };
 }
 
 function appendText(parent, tag, className, text) {
@@ -189,6 +177,9 @@ function createTaskCard(task, dataDir) {
     task.suite_label,
     task.catalog_group,
     task.catalog_group_label,
+    task.bm_status,
+    task.bm_status_label,
+    task.bm_status_detail,
     task.household_family,
     task.household_family_label,
     task.rooms,
@@ -254,50 +245,46 @@ function createTaskCard(task, dataDir) {
   body.append(ids, name, instruction);
 
   const presentation = executionPresentation(task);
-  if (presentation.status) {
-    const exec = document.createElement("div");
-    exec.className = `task-card__exec task-card__exec--${presentation.status}`;
+  const exec = document.createElement("div");
+  exec.className = `task-card__exec task-card__exec--${presentation.status}`;
 
-    const badge = document.createElement("span");
-    badge.className = "exec-badge";
-    badge.textContent = presentation.label;
-    exec.append(badge);
+  const badge = document.createElement("span");
+  badge.className = "exec-badge";
+  badge.textContent = presentation.label;
+  exec.append(badge);
 
-    const metrics = [];
-    if (typeof task.exec_success_rate === "number") {
-      metrics.push(`成功率 ${Math.round(task.exec_success_rate * 100)}%`);
-    }
-    const attempts = task.agent_attempts ?? task.exec_attempts;
-    if (typeof attempts === "number") {
-      metrics.push(`${attempts} 次尝试`);
-    }
-    const rounds = task.agent_rounds ?? task.exec_rounds;
-    if (typeof rounds === "number") {
-      metrics.push(`${rounds} 轮`);
-    }
-    const duration = task.agent_duration_s ?? task.exec_duration_s;
-    if (typeof duration === "number") {
-      metrics.push(`${Math.round(duration)}s`);
-    }
-    if (typeof task.agent_thinking_s === "number") {
-      metrics.push(
-        `${task.agent_mode === "single" ? "Agent" : "思考"} ${Math.round(task.agent_thinking_s)}s`
-      );
-    }
-    if (task.agent_mode === "single") {
-      metrics.push("单Agent");
-    }
-    if (typeof task.agent_tool_calls === "number") {
-      metrics.push(`${task.agent_tool_calls} 工具`);
-    }
-    if (metrics.length) {
-      const line = document.createElement("span");
-      line.className = "task-card__exec-metrics";
-      line.textContent = metrics.join(" · ");
-      exec.append(line);
-    }
-    body.append(exec);
+  const metrics = [];
+  if (typeof task.exec_success_rate === "number") {
+    metrics.push(`成功率 ${Math.round(task.exec_success_rate * 100)}%`);
   }
+  const attempts = task.agent_attempts ?? task.exec_attempts;
+  if (typeof attempts === "number") {
+    metrics.push(`${attempts} 次尝试`);
+  }
+  const rounds = task.agent_rounds ?? task.exec_rounds;
+  if (typeof rounds === "number") {
+    metrics.push(`${rounds} 轮`);
+  }
+  const duration = task.agent_duration_s ?? task.exec_duration_s;
+  if (typeof duration === "number") {
+    metrics.push(`${Math.round(duration)}s`);
+  }
+  if (typeof task.agent_thinking_s === "number") {
+    metrics.push(
+      `${task.agent_mode === "single" ? "Agent" : "思考"} ${Math.round(task.agent_thinking_s)}s`
+    );
+  }
+  if (typeof task.agent_tool_calls === "number") {
+    metrics.push(`${task.agent_tool_calls} 工具`);
+  }
+  if (metrics.length) {
+    const line = document.createElement("span");
+    line.className = "task-card__exec-metrics";
+    line.textContent = metrics.join(" · ");
+    exec.append(line);
+  }
+  appendText(exec, "span", "task-card__status-detail", presentation.detail);
+  body.append(exec);
 
   const meta = [
     ...(task.room_labels || []),
@@ -388,6 +375,14 @@ function openTaskDialog(task, trigger = null, { updateHash = true } = {}) {
   close.addEventListener("click", () => closeTaskDialog());
   header.prepend(heading);
   taskDialogContent.append(header);
+
+  const publicStatus = executionPresentation(task);
+  const statusPanel = document.createElement("section");
+  statusPanel.className = `task-dialog__status task-dialog__status--${publicStatus.status}`;
+  appendText(statusPanel, "span", "task-dialog__status-label", "BM 任务状态");
+  appendText(statusPanel, "strong", "", publicStatus.label);
+  appendText(statusPanel, "p", "", publicStatus.detail);
+  taskDialogContent.append(statusPanel);
 
   const overview = document.createElement("section");
   overview.className = "task-dialog__overview";
@@ -499,18 +494,14 @@ function renderRunSummary() {
     : [];
   if (!all.length) return;
 
-  const statusOf = (task) => task.exec_status || task.agent_status || "pending";
-  const executed = all.filter((task) => ["success", "failure"].includes(statusOf(task)));
-  const failures = all.filter((task) => statusOf(task) === "failure").length;
-  const success = all.filter((task) => statusOf(task) === "success" && (task.agent_verified === true || task.agent_confirmed_success === true)).length;
-  const unverified = all.filter((task) => statusOf(task) === "success" && task.agent_verified !== true && task.agent_confirmed_success !== true).length;
-  const blocked = all.filter((task) => statusOf(task) === "blocked").length;
-  const infra = all.filter((task) => statusOf(task) === "infra").length;
-  const notRun = all.filter((task) => ["not_run", "pending"].includes(statusOf(task))).length;
-  const rounds = executed
+  const statusOf = (task) => executionPresentation(task).status;
+  const successes = all.filter((task) => statusOf(task) === "success");
+  const failures = all.filter((task) => statusOf(task) === "failure");
+  const untested = all.filter((task) => statusOf(task) === "untested");
+  const rounds = [...successes, ...failures]
     .map((task) => task.exec_rounds)
     .filter((value) => typeof value === "number");
-  const durations = executed
+  const durations = [...successes, ...failures]
     .map((task) => task.exec_duration_s)
     .filter((value) => typeof value === "number");
   const avgRounds = rounds.length
@@ -521,12 +512,16 @@ function renderRunSummary() {
     : "—";
 
   const rows = [
-    ["有效判定", `${executed.length} / ${all.length}`],
-    ["成功", `${success}`],
-    ["候选成功（未验证）", `${unverified}`],
-    ["失败", `${failures}`],
-    ["阻塞 / 基础设施 / 未运行", `${blocked} / ${infra} / ${notRun}`],
-    ["成功率（有效判定）", success + failures ? `${Math.round((success / (success + failures)) * 100)}%` : "—"],
+    ["全部任务", `${all.length}`],
+    ["成功", `${successes.length}`],
+    ["失败", `${failures.length}`],
+    ["未测试", `${untested.length}`],
+    [
+      "成功率（已测试）",
+      successes.length + failures.length
+        ? `${Math.round((successes.length / (successes.length + failures.length)) * 100)}%`
+        : "—",
+    ],
     ["平均迭代轮数", avgRounds],
     ["累计执行时长", `${totalHours} h`],
   ];
@@ -552,10 +547,9 @@ function renderRunSummary() {
   const note = document.createElement("p");
   note.className = "run-summary__note";
   note.textContent =
-    `范围：${benchmarkData.length} 个 benchmark、${all.length} 个 BM 任务。LIBERO 成功由仿真器谓词判定；RoboTwin 无仿真谓词，` +
-    "成功为 Agent 声明（按候选成功、未验证标记）。自生成（SceneGen）任务由场景生成 agent 产出，" +
-    "卡片附带生成场景渲染图、目标谓词与场景演示视频。infra 表示没有拿到有效判定（配额、网络或环境问题），不计为任务失败。" +
-    "BEHAVIOR-1K 的 100 个任务因 OmniGibson / Isaac Sim 启动失败未执行，标为阻塞。";
+    `范围：${benchmarkData.length} 个 benchmark、${all.length} 个 BM 任务。状态统一为“成功 / 失败 / 未测试”。` +
+    "LIBERO 成功由环境谓词判定；RoboTwin 成功为 Agent 声明，详情中会明确说明。" +
+    "pending、blocked、infra 和 unknown 均归为“未测试”，因为任务没有取得明确的有效判定。";
   runSummaryRoot.append(note);
 }
 

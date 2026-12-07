@@ -355,6 +355,45 @@ _EXEC_FIELDS = (
 )
 
 
+def _bm_status(task: dict, benchmark: str) -> dict[str, str]:
+    """Collapse detailed run evidence into the three public BM states."""
+    outcome = str(task.get("agent_task_outcome") or "").lower()
+    status = str(task.get("exec_status") or task.get("agent_status") or "").lower()
+    if outcome == "success" or status in {"success", "passed"}:
+        if task.get("task_verification") == "environment_predicate":
+            detail = "任务执行完成，环境谓词判定成功。"
+        elif benchmark == "robotwin":
+            detail = "任务执行完成，Agent 声明成功；RoboTwin 当前没有仿真谓词验证。"
+        elif task.get("agent_verified") is True or task.get("agent_confirmed_success") is True:
+            detail = "任务执行完成，成功结果已由独立证据确认。"
+        else:
+            detail = "任务执行完成并标记为成功，详细证据等级见任务详情。"
+        return {"bm_status": "success", "bm_status_label": "成功", "bm_status_detail": detail}
+    if outcome == "failure" or status in {"failure", "failed"}:
+        reason = (
+            task.get("exec_failure_reason")
+            or task.get("agent_failure_reason")
+            or task.get("agent_failure_primary")
+        )
+        detail = (
+            f"任务明确失败：{reason}"
+            if reason
+            else "任务执行完成，但环境判定或执行结果明确为失败。"
+        )
+        return {"bm_status": "failure", "bm_status_label": "失败", "bm_status_detail": detail}
+    if benchmark == "scenegen":
+        detail = "场景已生成并通过场景验收，但尚未执行机器人任务测试。"
+    elif status == "blocked":
+        detail = "任务尚未测试：运行环境阻塞，没有取得有效判定。"
+    elif status == "infra":
+        detail = "任务尚未测试：基础设施异常，没有取得有效判定。"
+    elif status == "unknown":
+        detail = "任务尚未测试：测试未形成有效结论。"
+    else:
+        detail = "任务尚未执行测试。"
+    return {"bm_status": "untested", "bm_status_label": "未测试", "bm_status_detail": detail}
+
+
 def _image_dimensions(path: Path) -> tuple[int | None, int | None]:
     try:
         data = path.read_bytes()
@@ -579,6 +618,7 @@ def _prepare_task(
     data_dir = f"data/{benchmark}"
     prepared["overview"] = _normalise_overview(prepared, benchmark, data_dir)
     prepared["media"] = _normalise_media(prepared)
+    prepared.update(_bm_status(prepared, benchmark))
     media_root = ARTIFACT_ROOT
     if media_root is None and artifact_root:
         media_root = Path(artifact_root).expanduser()

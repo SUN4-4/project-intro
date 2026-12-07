@@ -49,6 +49,18 @@ test("every task has stable unique identities and BM ids", () => {
   });
 });
 
+test("every BM task exposes one of three explicit public states", () => {
+  const allowed = new Set(["success", "failure", "untested"]);
+  for (const task of allTasks) {
+    assert.ok(allowed.has(task.bm_status), `${task.bm_id}: invalid bm_status`);
+    assert.ok(
+      ["成功", "失败", "未测试"].includes(task.bm_status_label),
+      `${task.bm_id}: invalid status label`,
+    );
+    assert.ok(task.bm_status_detail?.trim(), `${task.bm_id}: missing status detail`);
+  }
+});
+
 test("every task has a normalized overview and media list", () => {
   const missing = [];
   for (const task of allTasks) {
