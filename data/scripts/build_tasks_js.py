@@ -255,7 +255,8 @@ def _catalog_results_summary(
     prior = dict(previous or {})
     prior.update(
         {
-            "generated_at": datetime.now(timezone.utc).isoformat(),
+            "generated_at": os.environ.get("ROBORSI_GENERATED_AT")
+            or datetime.now(timezone.utc).isoformat(),
             "scope": f"{len(tasks)} BM tasks · latest known closed-loop result per task",
             "total": len(tasks),
             "success": success,
