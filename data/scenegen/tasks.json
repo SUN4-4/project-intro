@@ -1,6 +1,6 @@
 {
   "benchmark": "scenegen",
-  "canonical_tasks": 300,
+  "canonical_tasks": 342,
   "description": "独立验证可编译、初态稳定且无未授权物理穿透的家庭任务；可解性仍由参考轨迹独立认证。",
   "generated_by": "scripts/rebuild_scenegen_physics.py",
   "label": "自生成 · SceneGen",
@@ -31,7 +31,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-334-scene-demo-cc43a59aba7d.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-334-scene-demo.mp4",
       "source_ids": [
         "scenegen/kitchen_put/0"
       ],
@@ -65,7 +65,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-335-scene-demo-8c67dbb70420.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-335-scene-demo.mp4",
       "source_ids": [
         "scenegen/kitchen_put/1"
       ],
@@ -99,7 +99,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-336-scene-demo-1cef71ff118d.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-336-scene-demo.mp4",
       "source_ids": [
         "scenegen/kitchen_put/2"
       ],
@@ -133,7 +133,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-337-scene-demo-847e12984782.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-337-scene-demo.mp4",
       "source_ids": [
         "scenegen/kitchen_put/3"
       ],
@@ -167,7 +167,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-338-scene-demo-6b0d0db898db.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-338-scene-demo.mp4",
       "source_ids": [
         "scenegen/kitchen_put/4"
       ],
@@ -201,7 +201,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-339-scene-demo-9b19850f7e42.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-339-scene-demo.mp4",
       "source_ids": [
         "scenegen/kitchen_put/5"
       ],
@@ -235,7 +235,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-340-scene-demo-f4edd20e8aeb.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-340-scene-demo.mp4",
       "source_ids": [
         "scenegen/kitchen_put/6"
       ],
@@ -269,7 +269,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-341-scene-demo-52f3542bb7cf.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-341-scene-demo.mp4",
       "source_ids": [
         "scenegen/kitchen_put/7"
       ],
@@ -303,7 +303,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-342-scene-demo-f5f1f08c7374.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-342-scene-demo.mp4",
       "source_ids": [
         "scenegen/kitchen_put/8"
       ],
@@ -337,7 +337,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-343-scene-demo-1189df51ad37.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-343-scene-demo.mp4",
       "source_ids": [
         "scenegen/kitchen_put/9"
       ],
@@ -371,7 +371,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-344-scene-demo-25e915fccc8e.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-344-scene-demo.mp4",
       "source_ids": [
         "scenegen/kitchen_put/10"
       ],
@@ -405,7 +405,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-345-scene-demo-71bf5cf330fa.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-345-scene-demo.mp4",
       "source_ids": [
         "scenegen/kitchen_put/11"
       ],
@@ -439,7 +439,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-346-scene-demo-5e9b6b82978a.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-346-scene-demo.mp4",
       "source_ids": [
         "scenegen/kitchen_put/12"
       ],
@@ -473,7 +473,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-347-scene-demo-0a7bd2791791.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-347-scene-demo.mp4",
       "source_ids": [
         "scenegen/kitchen_put/13"
       ],
@@ -507,7 +507,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-348-scene-demo-80c63a13b0e9.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-348-scene-demo.mp4",
       "source_ids": [
         "scenegen/kitchen_put/14"
       ],
@@ -541,7 +541,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-349-scene-demo-4cf30fbbbf01.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-349-scene-demo.mp4",
       "source_ids": [
         "scenegen/kitchen_put/15"
       ],
@@ -575,7 +575,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-350-scene-demo-404f6caa4f70.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-350-scene-demo.mp4",
       "source_ids": [
         "scenegen/kitchen_put/16"
       ],
@@ -609,7 +609,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-351-scene-demo-90e858c39538.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-351-scene-demo.mp4",
       "source_ids": [
         "scenegen/kitchen_put/17"
       ],
@@ -643,7 +643,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-352-scene-demo-50ae9e49cfbb.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-352-scene-demo.mp4",
       "source_ids": [
         "scenegen/kitchen_put/18"
       ],
@@ -677,7 +677,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-353-scene-demo-2ad19c37ba08.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-353-scene-demo.mp4",
       "source_ids": [
         "scenegen/kitchen_put/19"
       ],
@@ -711,7 +711,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-354-scene-demo-b94c09ff0c79.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-354-scene-demo.mp4",
       "source_ids": [
         "scenegen/kitchen_stack/0"
       ],
@@ -745,7 +745,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-355-scene-demo-8e6a324aab23.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-355-scene-demo.mp4",
       "source_ids": [
         "scenegen/kitchen_stack/1"
       ],
@@ -779,7 +779,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-356-scene-demo-5acceea26762.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-356-scene-demo.mp4",
       "source_ids": [
         "scenegen/kitchen_stack/2"
       ],
@@ -813,7 +813,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-357-scene-demo-d63a347dd176.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-357-scene-demo.mp4",
       "source_ids": [
         "scenegen/kitchen_stack/3"
       ],
@@ -847,7 +847,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-358-scene-demo-aa4c4c204562.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-358-scene-demo.mp4",
       "source_ids": [
         "scenegen/kitchen_stack/4"
       ],
@@ -881,7 +881,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-359-scene-demo-c27407d03510.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-359-scene-demo.mp4",
       "source_ids": [
         "scenegen/kitchen_stack/5"
       ],
@@ -915,7 +915,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-360-scene-demo-aaacc8b8af3f.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-360-scene-demo.mp4",
       "source_ids": [
         "scenegen/kitchen_stack/6"
       ],
@@ -949,7 +949,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-361-scene-demo-3e466987b8b8.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-361-scene-demo.mp4",
       "source_ids": [
         "scenegen/kitchen_stack/7"
       ],
@@ -983,7 +983,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-362-scene-demo-b6701185b666.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-362-scene-demo.mp4",
       "source_ids": [
         "scenegen/kitchen_stack/8"
       ],
@@ -1017,7 +1017,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-363-scene-demo-ffca5199e264.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-363-scene-demo.mp4",
       "source_ids": [
         "scenegen/kitchen_stack/9"
       ],
@@ -1051,7 +1051,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-364-scene-demo-10ac192530ce.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-364-scene-demo.mp4",
       "source_ids": [
         "scenegen/kitchen_stack/10"
       ],
@@ -1085,7 +1085,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-365-scene-demo-e40cf8fdcdd4.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-365-scene-demo.mp4",
       "source_ids": [
         "scenegen/kitchen_stack/11"
       ],
@@ -1119,7 +1119,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-366-scene-demo-c1314f1abc1e.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-366-scene-demo.mp4",
       "source_ids": [
         "scenegen/kitchen_stack/12"
       ],
@@ -1153,7 +1153,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-367-scene-demo-279c78b6869b.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-367-scene-demo.mp4",
       "source_ids": [
         "scenegen/kitchen_stack/13"
       ],
@@ -1187,7 +1187,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-368-scene-demo-e86800dd2ada.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-368-scene-demo.mp4",
       "source_ids": [
         "scenegen/kitchen_stack/14"
       ],
@@ -1221,7 +1221,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-369-scene-demo-549b37982327.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-369-scene-demo.mp4",
       "source_ids": [
         "scenegen/kitchen_stack/15"
       ],
@@ -1255,7 +1255,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-370-scene-demo-ca0311602280.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-370-scene-demo.mp4",
       "source_ids": [
         "scenegen/kitchen_stack/16"
       ],
@@ -1289,7 +1289,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-371-scene-demo-c91f3b0bc442.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-371-scene-demo.mp4",
       "source_ids": [
         "scenegen/kitchen_stack/17"
       ],
@@ -1323,7 +1323,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-372-scene-demo-ea2a4e4f2061.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-372-scene-demo.mp4",
       "source_ids": [
         "scenegen/kitchen_stack/18"
       ],
@@ -1357,7 +1357,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-373-scene-demo-b06d6d2a5c6a.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-373-scene-demo.mp4",
       "source_ids": [
         "scenegen/kitchen_stack/19"
       ],
@@ -1391,7 +1391,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-374-scene-demo-64de5aea6a3f.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-374-scene-demo.mp4",
       "source_ids": [
         "scenegen/pantry_sort/0"
       ],
@@ -1425,7 +1425,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-375-scene-demo-e26d4f9470a3.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-375-scene-demo.mp4",
       "source_ids": [
         "scenegen/pantry_sort/1"
       ],
@@ -1459,7 +1459,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-376-scene-demo-c55ae1363113.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-376-scene-demo.mp4",
       "source_ids": [
         "scenegen/pantry_sort/2"
       ],
@@ -1493,7 +1493,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-377-scene-demo-56fdc59173b9.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-377-scene-demo.mp4",
       "source_ids": [
         "scenegen/pantry_sort/3"
       ],
@@ -1527,7 +1527,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-378-scene-demo-beb97fc686e7.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-378-scene-demo.mp4",
       "source_ids": [
         "scenegen/pantry_sort/4"
       ],
@@ -1561,7 +1561,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-379-scene-demo-64b33be31858.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-379-scene-demo.mp4",
       "source_ids": [
         "scenegen/pantry_sort/5"
       ],
@@ -1595,7 +1595,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-380-scene-demo-468dc240ea5f.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-380-scene-demo.mp4",
       "source_ids": [
         "scenegen/pantry_sort/6"
       ],
@@ -1629,7 +1629,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-381-scene-demo-46d69cd10665.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-381-scene-demo.mp4",
       "source_ids": [
         "scenegen/pantry_sort/7"
       ],
@@ -1663,7 +1663,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-382-scene-demo-591be162e787.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-382-scene-demo.mp4",
       "source_ids": [
         "scenegen/pantry_sort/8"
       ],
@@ -1697,7 +1697,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-383-scene-demo-886893444e00.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-383-scene-demo.mp4",
       "source_ids": [
         "scenegen/pantry_sort/9"
       ],
@@ -1731,7 +1731,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-384-scene-demo-378d313c095e.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-384-scene-demo.mp4",
       "source_ids": [
         "scenegen/pantry_sort/10"
       ],
@@ -1765,7 +1765,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-385-scene-demo-194e4b02464b.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-385-scene-demo.mp4",
       "source_ids": [
         "scenegen/pantry_sort/11"
       ],
@@ -1799,7 +1799,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-386-scene-demo-dcb3e79c8490.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-386-scene-demo.mp4",
       "source_ids": [
         "scenegen/pantry_sort/12"
       ],
@@ -1833,7 +1833,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-387-scene-demo-d971c3d88e38.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-387-scene-demo.mp4",
       "source_ids": [
         "scenegen/pantry_sort/13"
       ],
@@ -1867,7 +1867,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-388-scene-demo-f43c4d1e9a09.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-388-scene-demo.mp4",
       "source_ids": [
         "scenegen/pantry_sort/14"
       ],
@@ -1901,7 +1901,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-389-scene-demo-1b633c4713b0.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-389-scene-demo.mp4",
       "source_ids": [
         "scenegen/pantry_sort/15"
       ],
@@ -1935,7 +1935,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-390-scene-demo-42a0682e1abb.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-390-scene-demo.mp4",
       "source_ids": [
         "scenegen/pantry_sort/16"
       ],
@@ -1969,7 +1969,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-391-scene-demo-84f95f4cc9fa.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-391-scene-demo.mp4",
       "source_ids": [
         "scenegen/pantry_sort/17"
       ],
@@ -2003,7 +2003,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-392-scene-demo-8430b250ce92.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-392-scene-demo.mp4",
       "source_ids": [
         "scenegen/pantry_sort/18"
       ],
@@ -2037,7 +2037,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-393-scene-demo-4debf09a70e8.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-393-scene-demo.mp4",
       "source_ids": [
         "scenegen/pantry_sort/19"
       ],
@@ -2071,7 +2071,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-394-scene-demo-d5d2348f37b9.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-394-scene-demo.mp4",
       "source_ids": [
         "scenegen/dining_set/0"
       ],
@@ -2105,7 +2105,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-395-scene-demo-1fdd8ccb4036.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-395-scene-demo.mp4",
       "source_ids": [
         "scenegen/dining_set/1"
       ],
@@ -2139,7 +2139,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-396-scene-demo-89ace45401c3.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-396-scene-demo.mp4",
       "source_ids": [
         "scenegen/dining_set/2"
       ],
@@ -2173,7 +2173,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-397-scene-demo-2d84804fe682.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-397-scene-demo.mp4",
       "source_ids": [
         "scenegen/dining_set/3"
       ],
@@ -2207,7 +2207,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-398-scene-demo-e0ab50b6b19d.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-398-scene-demo.mp4",
       "source_ids": [
         "scenegen/dining_set/4"
       ],
@@ -2241,7 +2241,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-399-scene-demo-fc334ba19993.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-399-scene-demo.mp4",
       "source_ids": [
         "scenegen/dining_set/5"
       ],
@@ -2275,7 +2275,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-400-scene-demo-fc7dbdb3f3d9.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-400-scene-demo.mp4",
       "source_ids": [
         "scenegen/dining_set/6"
       ],
@@ -2309,7 +2309,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-401-scene-demo-2ccb67f70ae1.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-401-scene-demo.mp4",
       "source_ids": [
         "scenegen/dining_set/7"
       ],
@@ -2343,7 +2343,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-402-scene-demo-d25773418ae8.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-402-scene-demo.mp4",
       "source_ids": [
         "scenegen/dining_set/8"
       ],
@@ -2377,7 +2377,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-403-scene-demo-8038156fe51c.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-403-scene-demo.mp4",
       "source_ids": [
         "scenegen/dining_set/9"
       ],
@@ -2411,7 +2411,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-404-scene-demo-19afaffeacbe.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-404-scene-demo.mp4",
       "source_ids": [
         "scenegen/dining_set/10"
       ],
@@ -2445,7 +2445,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-405-scene-demo-1f968e897e97.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-405-scene-demo.mp4",
       "source_ids": [
         "scenegen/dining_set/11"
       ],
@@ -2479,7 +2479,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-406-scene-demo-3672d327aab7.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-406-scene-demo.mp4",
       "source_ids": [
         "scenegen/dining_set/12"
       ],
@@ -2513,7 +2513,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-407-scene-demo-2d2cdda5bf30.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-407-scene-demo.mp4",
       "source_ids": [
         "scenegen/dining_set/13"
       ],
@@ -2547,7 +2547,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-408-scene-demo-b51c3445bfd3.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-408-scene-demo.mp4",
       "source_ids": [
         "scenegen/dining_set/14"
       ],
@@ -2581,7 +2581,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-409-scene-demo-2d31e0d54165.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-409-scene-demo.mp4",
       "source_ids": [
         "scenegen/dining_set/15"
       ],
@@ -2615,7 +2615,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-410-scene-demo-a3c2a5a43d4d.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-410-scene-demo.mp4",
       "source_ids": [
         "scenegen/dining_set/16"
       ],
@@ -2649,7 +2649,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-411-scene-demo-4134860f3d06.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-411-scene-demo.mp4",
       "source_ids": [
         "scenegen/dining_set/17"
       ],
@@ -2683,7 +2683,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-412-scene-demo-6a1a54ddbc86.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-412-scene-demo.mp4",
       "source_ids": [
         "scenegen/dining_set/18"
       ],
@@ -2717,7 +2717,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-413-scene-demo-276fc18e91cc.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-413-scene-demo.mp4",
       "source_ids": [
         "scenegen/dining_set/19"
       ],
@@ -2751,7 +2751,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-414-scene-demo-9befedb5d94f.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-414-scene-demo.mp4",
       "source_ids": [
         "scenegen/livingroom_tidy/0"
       ],
@@ -2785,7 +2785,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-415-scene-demo-304360d2b894.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-415-scene-demo.mp4",
       "source_ids": [
         "scenegen/livingroom_tidy/1"
       ],
@@ -2819,7 +2819,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-416-scene-demo-5d771916c3ed.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-416-scene-demo.mp4",
       "source_ids": [
         "scenegen/livingroom_tidy/2"
       ],
@@ -2853,7 +2853,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-417-scene-demo-0d64a637a07b.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-417-scene-demo.mp4",
       "source_ids": [
         "scenegen/livingroom_tidy/3"
       ],
@@ -2887,7 +2887,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-418-scene-demo-882c04250752.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-418-scene-demo.mp4",
       "source_ids": [
         "scenegen/livingroom_tidy/4"
       ],
@@ -2921,7 +2921,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-419-scene-demo-ebe58533795f.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-419-scene-demo.mp4",
       "source_ids": [
         "scenegen/livingroom_tidy/5"
       ],
@@ -2955,7 +2955,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-420-scene-demo-9ec71ae4eec1.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-420-scene-demo.mp4",
       "source_ids": [
         "scenegen/livingroom_tidy/6"
       ],
@@ -2989,7 +2989,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-421-scene-demo-d0543ee7ae58.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-421-scene-demo.mp4",
       "source_ids": [
         "scenegen/livingroom_tidy/7"
       ],
@@ -3023,7 +3023,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-422-scene-demo-bff48cebcc05.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-422-scene-demo.mp4",
       "source_ids": [
         "scenegen/livingroom_tidy/8"
       ],
@@ -3057,7 +3057,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-423-scene-demo-a8df2d4fb0cb.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-423-scene-demo.mp4",
       "source_ids": [
         "scenegen/livingroom_tidy/9"
       ],
@@ -3091,7 +3091,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-424-scene-demo-58a5b0b4b8b7.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-424-scene-demo.mp4",
       "source_ids": [
         "scenegen/livingroom_tidy/10"
       ],
@@ -3125,7 +3125,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-425-scene-demo-23ac43987687.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-425-scene-demo.mp4",
       "source_ids": [
         "scenegen/livingroom_tidy/11"
       ],
@@ -3159,7 +3159,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-426-scene-demo-6218fb9f6be0.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-426-scene-demo.mp4",
       "source_ids": [
         "scenegen/livingroom_tidy/12"
       ],
@@ -3193,7 +3193,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-427-scene-demo-e71241b5a2f7.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-427-scene-demo.mp4",
       "source_ids": [
         "scenegen/livingroom_tidy/13"
       ],
@@ -3227,7 +3227,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-428-scene-demo-e03d3cc754ac.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-428-scene-demo.mp4",
       "source_ids": [
         "scenegen/livingroom_tidy/14"
       ],
@@ -3261,7 +3261,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-429-scene-demo-5eba55eeb640.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-429-scene-demo.mp4",
       "source_ids": [
         "scenegen/livingroom_tidy/15"
       ],
@@ -3295,7 +3295,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-430-scene-demo-ccc7036c45e8.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-430-scene-demo.mp4",
       "source_ids": [
         "scenegen/livingroom_tidy/16"
       ],
@@ -3329,7 +3329,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-431-scene-demo-6ea3564460d3.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-431-scene-demo.mp4",
       "source_ids": [
         "scenegen/livingroom_tidy/17"
       ],
@@ -3363,7 +3363,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-432-scene-demo-b0518f8c59f5.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-432-scene-demo.mp4",
       "source_ids": [
         "scenegen/livingroom_tidy/18"
       ],
@@ -3397,7 +3397,7 @@
         "view": "third_person",
         "width": 640
       },
-      "scene_demo_video_url": "data/videos/scenegen/BM-433-scene-demo-ee349390812a.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-433-scene-demo.mp4",
       "source_ids": [
         "scenegen/livingroom_tidy/19"
       ],
@@ -3448,7 +3448,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-439-scene-demo-6d4533096cc6.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-439-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_clean_tabletop_reset_v02/0"
       ],
@@ -3504,7 +3504,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-440-scene-demo-0a389aad42a0.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-440-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_clean_tabletop_reset_v03/0"
       ],
@@ -3561,7 +3561,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-441-scene-demo-df169c6c54b6.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-441-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_clean_tabletop_reset_v01/0"
       ],
@@ -3618,7 +3618,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-442-scene-demo-edf10bf12a4b.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-442-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_clean_tabletop_reset_v04/0"
       ],
@@ -3675,7 +3675,7 @@
       "rooms": [
         "dining_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-443-scene-demo-585f4aa4f6ba.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-443-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_clean_surface_recovery_v01/0"
       ],
@@ -3732,7 +3732,7 @@
       "rooms": [
         "dining_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-444-scene-demo-539d3fc1afd4.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-444-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_clean_surface_recovery_v02/0"
       ],
@@ -3789,7 +3789,7 @@
       "rooms": [
         "dining_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-445-scene-demo-14a106f22360.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-445-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_clean_surface_recovery_v03/0"
       ],
@@ -3846,7 +3846,7 @@
       "rooms": [
         "dining_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-446-scene-demo-cd80522ebb99.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-446-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_clean_surface_recovery_v04/0"
       ],
@@ -3903,7 +3903,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-447-scene-demo-4702bf638461.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-447-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_clean_waste_sort_v01/0"
       ],
@@ -3960,7 +3960,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-448-scene-demo-318cd9ce2e97.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-448-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_clean_waste_sort_v02/0"
       ],
@@ -4017,7 +4017,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-449-scene-demo-7fd6baeadb2f.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-449-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_clean_waste_sort_v04/0"
       ],
@@ -4074,7 +4074,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-450-scene-demo-f858371e0afd.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-450-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_clean_waste_sort_v05/0"
       ],
@@ -4131,7 +4131,7 @@
       "rooms": [
         "living_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-451-scene-demo-86cc491c1f33.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-451-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_clean_room_reset_v01/0"
       ],
@@ -4188,7 +4188,7 @@
       "rooms": [
         "living_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-452-scene-demo-f28700c9d65b.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-452-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_clean_room_reset_v03/0"
       ],
@@ -4245,7 +4245,7 @@
       "rooms": [
         "living_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-453-scene-demo-ee5238c45f0e.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-453-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_clean_room_reset_v04/0"
       ],
@@ -4302,7 +4302,7 @@
       "rooms": [
         "living_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-454-scene-demo-8365f6d9fb22.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-454-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_clean_room_reset_v05/0"
       ],
@@ -4359,7 +4359,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-455-scene-demo-f0648406a03e.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-455-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_cook_ingredient_staging_v01/0"
       ],
@@ -4416,7 +4416,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-456-scene-demo-03174b1e04c1.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-456-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_cook_ingredient_staging_v02/0"
       ],
@@ -4473,7 +4473,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-457-scene-demo-254c4b13f1cc.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-457-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_cook_ingredient_staging_v03/0"
       ],
@@ -4530,7 +4530,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-458-scene-demo-4f12a4ba1cc4.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-458-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_cook_ingredient_staging_v04/0"
       ],
@@ -4587,7 +4587,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-459-scene-demo-ed56c8a26fe8.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-459-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_cook_ingredient_staging_v05/0"
       ],
@@ -4644,7 +4644,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-460-scene-demo-5fff2361d9db.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-460-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_cook_cookware_setup_v01/0"
       ],
@@ -4701,7 +4701,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-461-scene-demo-5a913425107c.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-461-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_cook_cookware_setup_v02/0"
       ],
@@ -4758,7 +4758,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-462-scene-demo-67ac09281e99.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-462-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_cook_cookware_setup_v03/0"
       ],
@@ -4815,7 +4815,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-463-scene-demo-b76b818ab4a7.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-463-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_cook_cookware_setup_v04/0"
       ],
@@ -4872,7 +4872,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-464-scene-demo-1af5a2e07841.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-464-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_cook_cookware_setup_v05/0"
       ],
@@ -4929,7 +4929,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-465-scene-demo-aa184e10050d.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-465-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_cook_pantry_to_counter_v01/0"
       ],
@@ -4986,7 +4986,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-466-scene-demo-5ceed71f50dd.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-466-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_cook_pantry_to_counter_v02/0"
       ],
@@ -5043,7 +5043,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-467-scene-demo-bc583f8e7622.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-467-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_cook_pantry_to_counter_v03/0"
       ],
@@ -5100,7 +5100,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-468-scene-demo-46cff04e5e00.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-468-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_cook_pantry_to_counter_v04/0"
       ],
@@ -5157,7 +5157,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-469-scene-demo-abb1f10a99df.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-469-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_cook_pantry_to_counter_v05/0"
       ],
@@ -5214,7 +5214,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-470-scene-demo-6c7a91b64be1.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-470-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_cook_meal_staging_v01/0"
       ],
@@ -5271,7 +5271,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-471-scene-demo-29726b615512.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-471-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_cook_meal_staging_v02/0"
       ],
@@ -5328,7 +5328,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-472-scene-demo-dc4608a4d80c.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-472-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_cook_meal_staging_v03/0"
       ],
@@ -5385,7 +5385,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-473-scene-demo-51c360d6e0aa.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-473-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_cook_meal_staging_v04/0"
       ],
@@ -5442,7 +5442,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-474-scene-demo-716d954ad76c.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-474-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_cook_meal_staging_v05/0"
       ],
@@ -5499,7 +5499,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-475-scene-demo-f3ea9f1b63a2.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-475-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_food_produce_sort_v01/0"
       ],
@@ -5556,7 +5556,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-476-scene-demo-830b82f44fed.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-476-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_food_produce_sort_v02/0"
       ],
@@ -5613,7 +5613,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-477-scene-demo-07d788fdb333.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-477-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_food_produce_sort_v04/0"
       ],
@@ -5670,7 +5670,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-478-scene-demo-0b7f5a4bbf49.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-478-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_food_produce_sort_v05/0"
       ],
@@ -5727,7 +5727,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-479-scene-demo-13cd166a7d45.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-479-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_food_mixing_setup_v01/0"
       ],
@@ -5784,7 +5784,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-480-scene-demo-b8c8fc69f4d8.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-480-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_food_mixing_setup_v02/0"
       ],
@@ -5841,7 +5841,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-481-scene-demo-c4fb0f0d8a95.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-481-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_food_mixing_setup_v03/0"
       ],
@@ -5898,7 +5898,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-482-scene-demo-0fe32b4c6f5a.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-482-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_food_mixing_setup_v04/0"
       ],
@@ -5955,7 +5955,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-483-scene-demo-bcc3c908dce6.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-483-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_food_mixing_setup_v05/0"
       ],
@@ -6012,7 +6012,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-484-scene-demo-0830136d526a.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-484-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_food_ingredient_tray_v01/0"
       ],
@@ -6069,7 +6069,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-485-scene-demo-b3a24e3d1820.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-485-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_food_ingredient_tray_v02/0"
       ],
@@ -6126,7 +6126,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-486-scene-demo-a4f799461cf0.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-486-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_food_ingredient_tray_v03/0"
       ],
@@ -6183,7 +6183,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-487-scene-demo-ad6e1df1b4fa.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-487-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_food_ingredient_tray_v04/0"
       ],
@@ -6240,7 +6240,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-488-scene-demo-2c1f9e6fc716.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-488-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_food_ingredient_tray_v05/0"
       ],
@@ -6297,7 +6297,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-489-scene-demo-1411313a9a60.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-489-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_food_leftover_pack_v01/0"
       ],
@@ -6354,7 +6354,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-490-scene-demo-8951e92ed529.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-490-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_food_leftover_pack_v02/0"
       ],
@@ -6411,7 +6411,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-491-scene-demo-cbe73b1a5ad5.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-491-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_food_leftover_pack_v03/0"
       ],
@@ -6468,7 +6468,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-492-scene-demo-d9be15506e0c.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-492-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_food_leftover_pack_v04/0"
       ],
@@ -6525,7 +6525,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-493-scene-demo-6fa6483ed5a8.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-493-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_food_leftover_pack_v05/0"
       ],
@@ -6582,7 +6582,7 @@
       "rooms": [
         "dining_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-494-scene-demo-51f56584d803.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-494-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_serve_tray_service_v01/0"
       ],
@@ -6639,7 +6639,7 @@
       "rooms": [
         "dining_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-495-scene-demo-04d9b2e0afeb.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-495-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_serve_tray_service_v02/0"
       ],
@@ -6696,7 +6696,7 @@
       "rooms": [
         "dining_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-496-scene-demo-36435880fbf5.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-496-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_serve_tray_service_v03/0"
       ],
@@ -6753,7 +6753,7 @@
       "rooms": [
         "dining_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-497-scene-demo-8caa67686921.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-497-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_serve_tray_service_v04/0"
       ],
@@ -6810,7 +6810,7 @@
       "rooms": [
         "dining_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-498-scene-demo-2d8bd3710c59.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-498-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_serve_tray_service_v05/0"
       ],
@@ -6867,7 +6867,7 @@
       "rooms": [
         "dining_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-499-scene-demo-e4f3d6a80e6d.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-499-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_serve_table_setting_v01/0"
       ],
@@ -6924,7 +6924,7 @@
       "rooms": [
         "dining_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-500-scene-demo-2f50446f837a.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-500-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_serve_table_setting_v02/0"
       ],
@@ -6981,7 +6981,7 @@
       "rooms": [
         "dining_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-501-scene-demo-cd93651638ca.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-501-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_serve_table_setting_v03/0"
       ],
@@ -7038,7 +7038,7 @@
       "rooms": [
         "dining_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-502-scene-demo-ab89d1cc6235.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-502-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_serve_table_setting_v04/0"
       ],
@@ -7095,7 +7095,7 @@
       "rooms": [
         "dining_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-503-scene-demo-cfe3ddb92a78.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-503-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_serve_table_setting_v05/0"
       ],
@@ -7152,7 +7152,7 @@
       "rooms": [
         "dining_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-504-scene-demo-47d8052af2d3.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-504-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_serve_buffet_shelf_v01/0"
       ],
@@ -7209,7 +7209,7 @@
       "rooms": [
         "dining_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-505-scene-demo-e71d959210e0.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-505-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_serve_buffet_shelf_v02/0"
       ],
@@ -7266,7 +7266,7 @@
       "rooms": [
         "dining_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-506-scene-demo-4a9698f7c100.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-506-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_serve_buffet_shelf_v03/0"
       ],
@@ -7323,7 +7323,7 @@
       "rooms": [
         "dining_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-507-scene-demo-b95a46521f54.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-507-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_serve_buffet_shelf_v04/0"
       ],
@@ -7380,7 +7380,7 @@
       "rooms": [
         "dining_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-508-scene-demo-517db1890328.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-508-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_serve_buffet_shelf_v05/0"
       ],
@@ -7437,7 +7437,7 @@
       "rooms": [
         "dining_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-509-scene-demo-79bf0a30e2d4.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-509-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_serve_beverage_station_v01/0"
       ],
@@ -7494,7 +7494,7 @@
       "rooms": [
         "dining_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-510-scene-demo-d29a5d1a5df0.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-510-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_serve_beverage_station_v03/0"
       ],
@@ -7551,7 +7551,7 @@
       "rooms": [
         "dining_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-511-scene-demo-e3a88a287021.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-511-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_serve_beverage_station_v04/0"
       ],
@@ -7608,7 +7608,7 @@
       "rooms": [
         "dining_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-512-scene-demo-238cd4554e9c.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-512-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_serve_beverage_station_v05/0"
       ],
@@ -7665,7 +7665,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-513-scene-demo-e0e55ae34d67.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-513-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_store_pantry_sort_v01/0"
       ],
@@ -7722,7 +7722,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-514-scene-demo-6bfff39bee9a.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-514-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_store_pantry_sort_v02/0"
       ],
@@ -7779,7 +7779,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-515-scene-demo-d5c8d5eeb223.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-515-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_store_pantry_sort_v03/0"
       ],
@@ -7836,7 +7836,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-516-scene-demo-4d3ef5e03e78.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-516-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_store_pantry_sort_v04/0"
       ],
@@ -7893,7 +7893,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-517-scene-demo-e3a3be4f7b07.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-517-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_store_pantry_sort_v05/0"
       ],
@@ -7950,7 +7950,7 @@
       "rooms": [
         "living_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-518-scene-demo-e0a355471579.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-518-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_store_shelf_rotation_v01/0"
       ],
@@ -8007,7 +8007,7 @@
       "rooms": [
         "living_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-519-scene-demo-752f279808bd.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-519-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_store_shelf_rotation_v02/0"
       ],
@@ -8064,7 +8064,7 @@
       "rooms": [
         "living_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-520-scene-demo-8b93989a8405.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-520-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_store_shelf_rotation_v03/0"
       ],
@@ -8121,7 +8121,7 @@
       "rooms": [
         "living_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-521-scene-demo-228a714bca15.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-521-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_store_shelf_rotation_v04/0"
       ],
@@ -8178,7 +8178,7 @@
       "rooms": [
         "utility_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-522-scene-demo-ef9526353a8f.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-522-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_store_carton_packing_v02/0"
       ],
@@ -8235,7 +8235,7 @@
       "rooms": [
         "utility_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-523-scene-demo-eb782a43a500.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-523-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_store_carton_packing_v03/0"
       ],
@@ -8292,7 +8292,7 @@
       "rooms": [
         "utility_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-524-scene-demo-922133e39e60.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-524-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_store_carton_packing_v04/0"
       ],
@@ -8349,7 +8349,7 @@
       "rooms": [
         "utility_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-525-scene-demo-f1a74727e9a0.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-525-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_store_carton_packing_v05/0"
       ],
@@ -8406,7 +8406,7 @@
       "rooms": [
         "utility_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-526-scene-demo-c659ef66872f.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-526-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_store_utility_bins_v01/0"
       ],
@@ -8463,7 +8463,7 @@
       "rooms": [
         "utility_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-527-scene-demo-1f90d33c5925.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-527-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_store_utility_bins_v02/0"
       ],
@@ -8520,7 +8520,7 @@
       "rooms": [
         "utility_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-528-scene-demo-04b0d13db20c.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-528-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_store_utility_bins_v04/0"
       ],
@@ -8577,7 +8577,7 @@
       "rooms": [
         "utility_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-529-scene-demo-516d3c06de73.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-529-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_store_utility_bins_v05/0"
       ],
@@ -8634,7 +8634,7 @@
       "rooms": [
         "laundry_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-530-scene-demo-8946ae840a0a.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-530-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_laundry_cloth_sort_v01/0"
       ],
@@ -8691,7 +8691,7 @@
       "rooms": [
         "laundry_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-531-scene-demo-d29cb1630aba.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-531-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_laundry_cloth_sort_v02/0"
       ],
@@ -8748,7 +8748,7 @@
       "rooms": [
         "laundry_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-532-scene-demo-f10cf66da938.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-532-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_laundry_cloth_sort_v03/0"
       ],
@@ -8805,7 +8805,7 @@
       "rooms": [
         "laundry_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-533-scene-demo-c3898a5d5728.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-533-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_laundry_cloth_sort_v04/0"
       ],
@@ -8862,7 +8862,7 @@
       "rooms": [
         "laundry_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-534-scene-demo-b0fc29c2bc6e.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-534-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_laundry_cloth_sort_v05/0"
       ],
@@ -8919,7 +8919,7 @@
       "rooms": [
         "bedroom"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-535-scene-demo-9fab14fa8535.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-535-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_laundry_linen_shelf_v01/0"
       ],
@@ -8976,7 +8976,7 @@
       "rooms": [
         "bedroom"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-536-scene-demo-6c58522a102d.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-536-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_laundry_linen_shelf_v02/0"
       ],
@@ -9033,7 +9033,7 @@
       "rooms": [
         "bedroom"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-537-scene-demo-18385242abf2.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-537-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_laundry_linen_shelf_v03/0"
       ],
@@ -9090,7 +9090,7 @@
       "rooms": [
         "bedroom"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-538-scene-demo-df004501cdb7.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-538-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_laundry_linen_shelf_v04/0"
       ],
@@ -9147,7 +9147,7 @@
       "rooms": [
         "bedroom"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-539-scene-demo-7129e0870018.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-539-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_laundry_linen_shelf_v05/0"
       ],
@@ -9204,7 +9204,7 @@
       "rooms": [
         "laundry_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-540-scene-demo-de5be21a8a64.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-540-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_laundry_kit_staging_v01/0"
       ],
@@ -9261,7 +9261,7 @@
       "rooms": [
         "laundry_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-541-scene-demo-6b3e4f19e7c5.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-541-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_laundry_kit_staging_v02/0"
       ],
@@ -9318,7 +9318,7 @@
       "rooms": [
         "laundry_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-542-scene-demo-af4ced3bfeb9.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-542-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_laundry_kit_staging_v03/0"
       ],
@@ -9375,7 +9375,7 @@
       "rooms": [
         "laundry_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-543-scene-demo-863de545f3c7.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-543-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_laundry_kit_staging_v04/0"
       ],
@@ -9432,7 +9432,7 @@
       "rooms": [
         "laundry_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-544-scene-demo-097033580b1d.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-544-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_laundry_kit_staging_v05/0"
       ],
@@ -9489,7 +9489,7 @@
       "rooms": [
         "laundry_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-545-scene-demo-4067e0d62625.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-545-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_laundry_hamper_stage_v01/0"
       ],
@@ -9546,7 +9546,7 @@
       "rooms": [
         "laundry_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-546-scene-demo-e00347c4be16.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-546-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_laundry_hamper_stage_v02/0"
       ],
@@ -9603,7 +9603,7 @@
       "rooms": [
         "laundry_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-547-scene-demo-b7a74a045269.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-547-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_laundry_hamper_stage_v03/0"
       ],
@@ -9660,7 +9660,7 @@
       "rooms": [
         "laundry_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-548-scene-demo-710d0b278d2d.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-548-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_laundry_hamper_stage_v04/0"
       ],
@@ -9717,7 +9717,7 @@
       "rooms": [
         "laundry_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-549-scene-demo-bf8aca7acf0b.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-549-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_laundry_hamper_stage_v05/0"
       ],
@@ -9774,7 +9774,7 @@
       "rooms": [
         "utility_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-550-scene-demo-611961855194.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-550-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_repair_bench_reset_v01/0"
       ],
@@ -9831,7 +9831,7 @@
       "rooms": [
         "utility_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-551-scene-demo-e9b54cb1c6c4.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-551-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_repair_bench_reset_v02/0"
       ],
@@ -9888,7 +9888,7 @@
       "rooms": [
         "utility_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-552-scene-demo-d135a8ace1b8.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-552-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_repair_bench_reset_v03/0"
       ],
@@ -9945,7 +9945,7 @@
       "rooms": [
         "utility_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-553-scene-demo-b8ec8cfc77c7.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-553-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_repair_bench_reset_v04/0"
       ],
@@ -10002,7 +10002,7 @@
       "rooms": [
         "utility_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-554-scene-demo-0f7a8b2b35a0.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-554-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_repair_bench_reset_v05/0"
       ],
@@ -10059,7 +10059,7 @@
       "rooms": [
         "utility_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-555-scene-demo-0e3524db5936.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-555-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_repair_parts_sort_v01/0"
       ],
@@ -10116,7 +10116,7 @@
       "rooms": [
         "utility_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-556-scene-demo-c71b73d83e09.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-556-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_repair_parts_sort_v02/0"
       ],
@@ -10173,7 +10173,7 @@
       "rooms": [
         "utility_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-557-scene-demo-183216ee45cc.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-557-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_repair_parts_sort_v03/0"
       ],
@@ -10230,7 +10230,7 @@
       "rooms": [
         "utility_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-558-scene-demo-8b19f32ec543.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-558-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_repair_parts_sort_v04/0"
       ],
@@ -10287,7 +10287,7 @@
       "rooms": [
         "utility_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-559-scene-demo-a44a31f77879.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-559-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_repair_parts_sort_v05/0"
       ],
@@ -10344,7 +10344,7 @@
       "rooms": [
         "utility_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-560-scene-demo-0cb3f2b60a88.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-560-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_repair_kit_pack_v01/0"
       ],
@@ -10401,7 +10401,7 @@
       "rooms": [
         "utility_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-561-scene-demo-7ae31e6ddb1d.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-561-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_repair_kit_pack_v02/0"
       ],
@@ -10458,7 +10458,7 @@
       "rooms": [
         "utility_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-562-scene-demo-3063cc902086.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-562-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_repair_kit_pack_v03/0"
       ],
@@ -10515,7 +10515,7 @@
       "rooms": [
         "utility_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-563-scene-demo-d26d2473090e.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-563-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_repair_kit_pack_v04/0"
       ],
@@ -10572,7 +10572,7 @@
       "rooms": [
         "utility_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-564-scene-demo-0fb50f16a6f6.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-564-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_repair_kit_pack_v05/0"
       ],
@@ -10629,7 +10629,7 @@
       "rooms": [
         "utility_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-565-scene-demo-12ff12a43b9c.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-565-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_repair_hardware_stage_v01/0"
       ],
@@ -10686,7 +10686,7 @@
       "rooms": [
         "utility_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-566-scene-demo-fa909af6f607.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-566-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_repair_hardware_stage_v02/0"
       ],
@@ -10743,7 +10743,7 @@
       "rooms": [
         "utility_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-567-scene-demo-73f3ea59a75a.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-567-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_repair_hardware_stage_v03/0"
       ],
@@ -10800,7 +10800,7 @@
       "rooms": [
         "utility_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-568-scene-demo-f0a5558e8a44.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-568-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_repair_hardware_stage_v04/0"
       ],
@@ -10857,7 +10857,7 @@
       "rooms": [
         "utility_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-569-scene-demo-a3cf214ba85d.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-569-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_repair_hardware_stage_v05/0"
       ],
@@ -10914,7 +10914,7 @@
       "rooms": [
         "bathroom"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-570-scene-demo-31efe53e8c5d.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-570-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_care_vanity_tidy_v01/0"
       ],
@@ -10971,7 +10971,7 @@
       "rooms": [
         "bathroom"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-571-scene-demo-4ff57f9ee105.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-571-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_care_vanity_tidy_v02/0"
       ],
@@ -11028,7 +11028,7 @@
       "rooms": [
         "bathroom"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-572-scene-demo-b0cfdbc17282.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-572-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_care_vanity_tidy_v03/0"
       ],
@@ -11085,7 +11085,7 @@
       "rooms": [
         "bathroom"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-573-scene-demo-37a7d642bf65.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-573-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_care_vanity_tidy_v04/0"
       ],
@@ -11142,7 +11142,7 @@
       "rooms": [
         "bathroom"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-574-scene-demo-c8db873a1227.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-574-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_care_vanity_tidy_v05/0"
       ],
@@ -11199,7 +11199,7 @@
       "rooms": [
         "bathroom"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-575-scene-demo-21e6d586cce5.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-575-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_care_caddy_load_v01/0"
       ],
@@ -11256,7 +11256,7 @@
       "rooms": [
         "bathroom"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-576-scene-demo-45e1b40c373d.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-576-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_care_caddy_load_v03/0"
       ],
@@ -11313,7 +11313,7 @@
       "rooms": [
         "bathroom"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-577-scene-demo-2847bed6b01a.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-577-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_care_caddy_load_v04/0"
       ],
@@ -11370,7 +11370,7 @@
       "rooms": [
         "bathroom"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-578-scene-demo-5696884bea6b.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-578-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_care_caddy_load_v05/0"
       ],
@@ -11427,7 +11427,7 @@
       "rooms": [
         "bedroom"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-579-scene-demo-0f6ff78ce2a9.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-579-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_care_wellness_shelf_v01/0"
       ],
@@ -11484,7 +11484,7 @@
       "rooms": [
         "bedroom"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-580-scene-demo-b780f24f75fe.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-580-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_care_wellness_shelf_v02/0"
       ],
@@ -11541,7 +11541,7 @@
       "rooms": [
         "bedroom"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-581-scene-demo-64d83577f266.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-581-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_care_wellness_shelf_v03/0"
       ],
@@ -11598,7 +11598,7 @@
       "rooms": [
         "bedroom"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-582-scene-demo-df5fefefa403.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-582-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_care_wellness_shelf_v04/0"
       ],
@@ -11655,7 +11655,7 @@
       "rooms": [
         "bedroom"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-583-scene-demo-7b446a8a763b.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-583-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_care_wellness_shelf_v05/0"
       ],
@@ -11712,7 +11712,7 @@
       "rooms": [
         "bathroom"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-584-scene-demo-6ef218a1ab73.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-584-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_care_grooming_kit_v01/0"
       ],
@@ -11769,7 +11769,7 @@
       "rooms": [
         "bathroom"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-585-scene-demo-d0d309a5bc9e.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-585-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_care_grooming_kit_v02/0"
       ],
@@ -11826,7 +11826,7 @@
       "rooms": [
         "bathroom"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-586-scene-demo-a39721f29457.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-586-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_care_grooming_kit_v03/0"
       ],
@@ -11883,7 +11883,7 @@
       "rooms": [
         "bathroom"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-587-scene-demo-2f952c1492a1.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-587-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_care_grooming_kit_v04/0"
       ],
@@ -11940,7 +11940,7 @@
       "rooms": [
         "bathroom"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-588-scene-demo-bb6e0b7f8ca3.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-588-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_care_grooming_kit_v05/0"
       ],
@@ -11997,7 +11997,7 @@
       "rooms": [
         "living_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-589-scene-demo-b4e5c0931c75.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-589-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_leisure_game_reset_v02/0"
       ],
@@ -12054,7 +12054,7 @@
       "rooms": [
         "hobby_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-590-scene-demo-94206353d119.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-590-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_leisure_craft_tidy_v01/0"
       ],
@@ -12111,7 +12111,7 @@
       "rooms": [
         "hobby_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-591-scene-demo-05b6b00b26af.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-591-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_leisure_craft_tidy_v02/0"
       ],
@@ -12168,7 +12168,7 @@
       "rooms": [
         "hobby_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-592-scene-demo-5f17c0070c08.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-592-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_leisure_craft_tidy_v03/0"
       ],
@@ -12225,7 +12225,7 @@
       "rooms": [
         "hobby_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-593-scene-demo-cb50f87cf7da.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-593-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_leisure_craft_tidy_v04/0"
       ],
@@ -12282,7 +12282,7 @@
       "rooms": [
         "hobby_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-594-scene-demo-1725ceccecec.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-594-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_leisure_craft_tidy_v05/0"
       ],
@@ -12339,7 +12339,7 @@
       "rooms": [
         "living_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-595-scene-demo-ce1c216d224e.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-595-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_leisure_media_shelf_v01/0"
       ],
@@ -12396,7 +12396,7 @@
       "rooms": [
         "living_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-596-scene-demo-9e352c2994a0.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-596-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_leisure_media_shelf_v02/0"
       ],
@@ -12453,7 +12453,7 @@
       "rooms": [
         "living_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-597-scene-demo-eb629c966c28.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-597-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_leisure_media_shelf_v03/0"
       ],
@@ -12510,7 +12510,7 @@
       "rooms": [
         "living_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-598-scene-demo-3b913089494b.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-598-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_leisure_media_shelf_v05/0"
       ],
@@ -12567,7 +12567,7 @@
       "rooms": [
         "living_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-599-scene-demo-8a6250c8283e.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-599-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_leisure_toy_collection_v02/0"
       ],
@@ -12624,7 +12624,7 @@
       "rooms": [
         "living_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-600-scene-demo-b7126fccb223.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-600-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_leisure_toy_collection_v03/0"
       ],
@@ -12681,7 +12681,7 @@
       "rooms": [
         "garden_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-601-scene-demo-9379cd0d3a42.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-601-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_garden_care_station_v01/0"
       ],
@@ -12738,7 +12738,7 @@
       "rooms": [
         "garden_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-602-scene-demo-e5a33256aede.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-602-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_garden_care_station_v02/0"
       ],
@@ -12795,7 +12795,7 @@
       "rooms": [
         "garden_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-603-scene-demo-cb0c22441f11.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-603-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_garden_care_station_v03/0"
       ],
@@ -12852,7 +12852,7 @@
       "rooms": [
         "garden_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-604-scene-demo-7ddb578dc496.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-604-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_garden_care_station_v04/0"
       ],
@@ -12909,7 +12909,7 @@
       "rooms": [
         "garden_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-605-scene-demo-f7c56ee9986b.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-605-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_garden_care_station_v05/0"
       ],
@@ -12966,7 +12966,7 @@
       "rooms": [
         "garden_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-606-scene-demo-a7e0fbea8bf6.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-606-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_garden_potting_prep_v01/0"
       ],
@@ -13023,7 +13023,7 @@
       "rooms": [
         "garden_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-607-scene-demo-3446458baad7.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-607-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_garden_potting_prep_v02/0"
       ],
@@ -13080,7 +13080,7 @@
       "rooms": [
         "garden_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-608-scene-demo-56ea9f131cd5.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-608-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_garden_potting_prep_v03/0"
       ],
@@ -13137,7 +13137,7 @@
       "rooms": [
         "garden_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-609-scene-demo-7fea3fa060a9.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-609-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_garden_potting_prep_v04/0"
       ],
@@ -13194,7 +13194,7 @@
       "rooms": [
         "garden_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-610-scene-demo-635217940824.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-610-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_garden_potting_prep_v05/0"
       ],
@@ -13251,7 +13251,7 @@
       "rooms": [
         "garden_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-611-scene-demo-9739c44d5701.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-611-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_garden_tool_sort_v01/0"
       ],
@@ -13308,7 +13308,7 @@
       "rooms": [
         "garden_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-612-scene-demo-970155cb7df2.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-612-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_garden_tool_sort_v02/0"
       ],
@@ -13365,7 +13365,7 @@
       "rooms": [
         "garden_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-613-scene-demo-2f88da4f77ab.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-613-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_garden_tool_sort_v03/0"
       ],
@@ -13422,7 +13422,7 @@
       "rooms": [
         "garden_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-614-scene-demo-78af36d2ade9.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-614-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_garden_tool_sort_v04/0"
       ],
@@ -13479,7 +13479,7 @@
       "rooms": [
         "garden_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-615-scene-demo-b2bb456307ac.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-615-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_garden_tool_sort_v05/0"
       ],
@@ -13536,7 +13536,7 @@
       "rooms": [
         "garden_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-616-scene-demo-037fcadf487d.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-616-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_garden_supply_pack_v01/0"
       ],
@@ -13593,7 +13593,7 @@
       "rooms": [
         "garden_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-617-scene-demo-4194922860d8.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-617-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_garden_supply_pack_v02/0"
       ],
@@ -13650,7 +13650,7 @@
       "rooms": [
         "garden_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-618-scene-demo-ed4ef43d69d7.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-618-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_garden_supply_pack_v03/0"
       ],
@@ -13707,7 +13707,7 @@
       "rooms": [
         "garden_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-619-scene-demo-1da95eea9063.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-619-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_garden_supply_pack_v04/0"
       ],
@@ -13764,7 +13764,7 @@
       "rooms": [
         "garden_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-620-scene-demo-ee0bba4ac09f.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-620-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_garden_supply_pack_v05/0"
       ],
@@ -13821,7 +13821,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-621-scene-demo-ec93a0c0e6e0.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-621-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_clean_waste_sort_v03/0"
       ],
@@ -13878,7 +13878,7 @@
       "rooms": [
         "dining_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-622-scene-demo-27fa4ef7bffc.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-622-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_serve_beverage_station_v02/0"
       ],
@@ -13935,7 +13935,7 @@
       "rooms": [
         "utility_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-623-scene-demo-23f36faa78ba.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-623-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_store_carton_packing_v01/0"
       ],
@@ -13992,7 +13992,7 @@
       "rooms": [
         "bathroom"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-624-scene-demo-7a3ade019af5.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-624-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_care_caddy_load_v02/0"
       ],
@@ -14049,7 +14049,7 @@
       "rooms": [
         "living_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-625-scene-demo-4253f485dbaf.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-625-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_leisure_toy_collection_v01/0"
       ],
@@ -14106,7 +14106,7 @@
       "rooms": [
         "living_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-626-scene-demo-43f2ceb0c9a4.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-626-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_leisure_toy_collection_v05/0"
       ],
@@ -14163,7 +14163,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-627-scene-demo-20275b9dff14.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-627-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_clean_tabletop_reset_v05/0"
       ],
@@ -14220,7 +14220,7 @@
       "rooms": [
         "dining_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-628-scene-demo-159bffd42d9b.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-628-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_clean_surface_recovery_v05/0"
       ],
@@ -14277,7 +14277,7 @@
       "rooms": [
         "living_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-629-scene-demo-4c211f56f13e.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-629-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_clean_room_reset_v02/0"
       ],
@@ -14334,7 +14334,7 @@
       "rooms": [
         "kitchen"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-630-scene-demo-cf8da4ed5c58.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-630-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_food_produce_sort_v03/0"
       ],
@@ -14391,7 +14391,7 @@
       "rooms": [
         "living_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-631-scene-demo-9e0e301f101c.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-631-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_store_shelf_rotation_v05/0"
       ],
@@ -14448,7 +14448,7 @@
       "rooms": [
         "utility_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-632-scene-demo-fa5838908a5a.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-632-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_store_utility_bins_v03/0"
       ],
@@ -14505,7 +14505,7 @@
       "rooms": [
         "living_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-633-scene-demo-8a39e755e418.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-633-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_leisure_game_reset_v01/0"
       ],
@@ -14562,7 +14562,7 @@
       "rooms": [
         "living_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-634-scene-demo-d154c852cca0.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-634-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_leisure_game_reset_v03/0"
       ],
@@ -14619,7 +14619,7 @@
       "rooms": [
         "living_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-635-scene-demo-a5a982f29732.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-635-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_leisure_game_reset_v04/0"
       ],
@@ -14676,7 +14676,7 @@
       "rooms": [
         "living_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-636-scene-demo-073cb4821ab6.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-636-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_leisure_game_reset_v05/0"
       ],
@@ -14733,7 +14733,7 @@
       "rooms": [
         "living_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-637-scene-demo-5f43092c5d11.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-637-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_leisure_media_shelf_v04/0"
       ],
@@ -14790,7 +14790,7 @@
       "rooms": [
         "living_room"
       ],
-      "scene_demo_video_url": "data/videos/scenegen/BM-638-scene-demo-9fd756351901.mp4",
+      "scene_demo_video_url": "data/videos/scenegen/BM-638-scene-demo.mp4",
       "source_ids": [
         "scenegen/hh_leisure_toy_collection_v04/0"
       ],
@@ -14802,6 +14802,1854 @@
         "solvability_verified": false
       },
       "variants": []
+    },
+    {
+      "id": "scenegen/cleaning_wipe_table/0",
+      "benchmark": "scenegen",
+      "suite": "cleaning_wipe_table",
+      "suite_label": "Cleaning: wipe the dining table",
+      "index": 0,
+      "name": "cleaning_wipe_table_0",
+      "display_name": "Cleaning: wipe the dining table",
+      "instruction": "pick up the sponge and put it into the blue bin",
+      "image": "images/cleaning_wipe_table_0.jpg",
+      "image_kind": "generated_render",
+      "overview": {
+        "src": "images/cleaning_wipe_table_0.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "simulator_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Cleaning: wipe the dining table，pick up the sponge and put it into the blue bin"
+      },
+      "dimension": "cleaning",
+      "goal_raw": "(in cloth_1 bin_1)",
+      "goal_summary": "放进「布料」→「收纳箱」（cloth_1 / bin_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-639-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/cleaning_wipe_table/0"
+      ],
+      "validation": {
+        "level": "compiled_stable",
+        "passed": true,
+        "solvability_verified": false
+      },
+      "delivery": {
+        "schema": "roborsi.scene_delivery.v1",
+        "acceptance_level": "compiled_stable",
+        "solvability_verified": false,
+        "sha256": "e944f17c134c1b1f42bc45bb75f1b60eef6d95af0c9e79235fa6e4e04574cb7d"
+      }
+    },
+    {
+      "id": "scenegen/mudroom_cleaning_station_reset/0",
+      "benchmark": "scenegen",
+      "suite": "mudroom_cleaning_station_reset",
+      "suite_label": "Mudroom Cleaning Station Reset",
+      "index": 0,
+      "name": "mudroom_cleaning_station_reset_0",
+      "display_name": "Mudroom Cleaning Station Reset",
+      "instruction": "Reset the mudroom cleaning station by placing the blue spray bottle on the wall shelf, the white cloth on the corner shelf, the red can in the basket, and the yellow supply box on the counter.",
+      "image": "images/mudroom_cleaning_station_reset_0.jpg",
+      "image_kind": "generated_render",
+      "overview": {
+        "src": "images/mudroom_cleaning_station_reset_0.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "simulator_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Mudroom Cleaning Station Reset，Reset the mudroom cleaning station by placing the blue spray bottle on the wall shelf, the white cloth on the corner shelf, the red can in the basket, and the yellow supply box on the counter."
+      },
+      "dimension": "cleaning",
+      "goal_raw": "(place bottle_1 shelf_2) (place cloth_1 shelf_1) (in can_1 basket_1) (place box_1 table_1)",
+      "goal_summary": "放到「瓶子」→「置物架」（bottle_1 / shelf_2）；放到「布料」→「置物架」（cloth_1 / shelf_1）；放进「罐头」→「篮子」（can_1 / basket_1）；放到「盒子」→「台面」（box_1 / table_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-640-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/mudroom_cleaning_station_reset/0"
+      ],
+      "validation": {
+        "level": "compiled_stable",
+        "passed": true,
+        "solvability_verified": false
+      },
+      "delivery": {
+        "schema": "roborsi.scene_delivery.v1",
+        "acceptance_level": "compiled_stable",
+        "solvability_verified": false,
+        "sha256": "c7ef30bf9202816147dd32e0d293a448625228bb272ba27e2434be9b9b5a689c"
+      }
+    },
+    {
+      "id": "scenegen/print_studio_cleanup_reset/0",
+      "benchmark": "scenegen",
+      "suite": "print_studio_cleanup_reset",
+      "suite_label": "Reset the Print Studio Cleanup Station",
+      "index": 0,
+      "name": "print_studio_cleanup_reset_0",
+      "display_name": "Reset the Print Studio Cleanup Station",
+      "instruction": "Put the yellow cloth on the tray, the blue bottle in the basket, and the white mug on the shelf.",
+      "image": "images/print_studio_cleanup_reset_0.jpg",
+      "image_kind": "generated_render",
+      "overview": {
+        "src": "images/print_studio_cleanup_reset_0.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "simulator_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Reset the Print Studio Cleanup Station，Put the yellow cloth on the tray, the blue bottle in the basket, and the white mug on the shelf."
+      },
+      "dimension": "cleaning",
+      "goal_raw": "(place cloth_1 tray_1) (in bottle_1 basket_1) (place mug_1 shelf_1)",
+      "goal_summary": "放到「布料」→「托盘」（cloth_1 / tray_1）；放进「瓶子」→「篮子」（bottle_1 / basket_1）；放到「马克杯」→「置物架」（mug_1 / shelf_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-641-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/print_studio_cleanup_reset/0"
+      ],
+      "validation": {
+        "level": "compiled_stable",
+        "passed": true,
+        "solvability_verified": false
+      },
+      "delivery": {
+        "schema": "roborsi.scene_delivery.v1",
+        "acceptance_level": "compiled_stable",
+        "solvability_verified": false,
+        "sha256": "01aca80fccb5cbcb756ce2dfa08f6bdb8e4152e5e28a0c9af767446813f5b47c"
+      }
+    },
+    {
+      "id": "scenegen/cottage_tea_service_relay/0",
+      "benchmark": "scenegen",
+      "suite": "cottage_tea_service_relay",
+      "suite_label": "Cottage Tea Service Reset",
+      "index": 0,
+      "name": "cottage_tea_service_relay_0",
+      "display_name": "Cottage Tea Service Reset",
+      "instruction": "Reset the afternoon tea service by putting the apple in the basket, moving the mug onto the table, and returning the cloth to the low wall shelf.",
+      "image": "images/cottage_tea_service_relay_0.jpg",
+      "image_kind": "generated_render",
+      "overview": {
+        "src": "images/cottage_tea_service_relay_0.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "simulator_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Cottage Tea Service Reset，Reset the afternoon tea service by putting the apple in the basket, moving the mug onto the table, and returning the cloth to the low wall shelf."
+      },
+      "dimension": "serving_and_dining",
+      "goal_raw": "(in fruit_1 basket_1) (place mug_1 table_1) (place cloth_1 shelf_1)",
+      "goal_summary": "放进「水果」→「篮子」（fruit_1 / basket_1）；放到「马克杯」→「桌子」（mug_1 / table_1）；放到「布料」→「置物架」（cloth_1 / shelf_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-642-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/cottage_tea_service_relay/0"
+      ],
+      "validation": {
+        "level": "compiled_stable",
+        "passed": true,
+        "solvability_verified": false
+      },
+      "delivery": {
+        "schema": "roborsi.scene_delivery.v1",
+        "acceptance_level": "compiled_stable",
+        "solvability_verified": false,
+        "sha256": "421e8199209e6d7a80c978f85d440650dd12d9032edbc8b9942c39bf1c65f09c"
+      }
+    },
+    {
+      "id": "scenegen/lemon_baking_station_sort/0",
+      "benchmark": "scenegen",
+      "suite": "lemon_baking_station_sort",
+      "suite_label": "Lemon Baking Station Sort",
+      "index": 0,
+      "name": "lemon_baking_station_sort_0",
+      "display_name": "Lemon Baking Station Sort",
+      "instruction": "Organize the lemon-baking station by putting the white bowl on the counter, the yellow lemon in the basket, and the brown vanilla bottle on the shelf.",
+      "image": "images/lemon_baking_station_sort_0.jpg",
+      "image_kind": "generated_render",
+      "overview": {
+        "src": "images/lemon_baking_station_sort_0.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "simulator_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Lemon Baking Station Sort，Organize the lemon-baking station by putting the white bowl on the counter, the yellow lemon in the basket, and the brown vanilla bottle on the shelf."
+      },
+      "dimension": "food_preparation",
+      "goal_raw": "(place bowl_1 table_1) (in fruit_1 basket_1) (place bottle_1 shelf_1)",
+      "goal_summary": "放到「碗」→「台面」（bowl_1 / table_1）；放进「水果」→「篮子」（fruit_1 / basket_1）；放到「瓶子」→「置物架」（bottle_1 / shelf_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-643-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/lemon_baking_station_sort/0"
+      ],
+      "validation": {
+        "level": "compiled_stable",
+        "passed": true,
+        "solvability_verified": false
+      },
+      "delivery": {
+        "schema": "roborsi.scene_delivery.v1",
+        "acceptance_level": "compiled_stable",
+        "solvability_verified": false,
+        "sha256": "4d05e0b75b691e9152c76c0b86746ea94653b3fe7284457b32c9332729d623d2"
+      }
+    },
+    {
+      "id": "scenegen/electronics_service_corner_staging/0",
+      "benchmark": "scenegen",
+      "suite": "electronics_service_corner_staging",
+      "suite_label": "Stage an Electronics Service Corner",
+      "index": 0,
+      "name": "electronics_service_corner_staging_0",
+      "display_name": "Stage an Electronics Service Corner",
+      "instruction": "Put the gray electronic tester on the service tray, the red repair tool in the tool bin, and the blue marker on the worktable.",
+      "image": "images/electronics_service_corner_staging_0.jpg",
+      "image_kind": "generated_render",
+      "overview": {
+        "src": "images/electronics_service_corner_staging_0.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "simulator_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Stage an Electronics Service Corner，Put the gray electronic tester on the service tray, the red repair tool in the tool bin, and the blue marker on the worktable."
+      },
+      "dimension": "maintenance_and_repair",
+      "goal_raw": "(place electronics_1 tray_1) (in tool_1 bin_1) (place marker_1 table_1)",
+      "goal_summary": "放到「electronics」→「托盘」（electronics_1 / tray_1）；放进「工具」→「收纳箱」（tool_1 / bin_1）；放到「马克笔」→「桌子」（marker_1 / table_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-644-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/electronics_service_corner_staging/0"
+      ],
+      "validation": {
+        "level": "compiled_stable",
+        "passed": true,
+        "solvability_verified": false
+      },
+      "delivery": {
+        "schema": "roborsi.scene_delivery.v1",
+        "acceptance_level": "compiled_stable",
+        "solvability_verified": false,
+        "sha256": "f1eb536f74ee3086c1516902c153cd75ed3ea2dc31714e9b0cbeea10f487a8da"
+      }
+    },
+    {
+      "id": "scenegen/cleaning_wipe_table/1",
+      "benchmark": "scenegen",
+      "suite": "cleaning_wipe_table",
+      "suite_label": "Cleaning: wipe the dining table",
+      "index": 1,
+      "name": "cleaning_wipe_table_1",
+      "display_name": "Cleaning: wipe the dining table",
+      "instruction": "pick up the sponge and put it into the blue bin",
+      "image": "images/cleaning_wipe_table_1.jpg",
+      "image_kind": "generated_render",
+      "overview": {
+        "src": "images/cleaning_wipe_table_1.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "simulator_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Cleaning: wipe the dining table，pick up the sponge and put it into the blue bin"
+      },
+      "dimension": "cleaning",
+      "goal_raw": "(in cloth_1 bin_1)",
+      "goal_summary": "放进「布料」→「收纳箱」（cloth_1 / bin_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-645-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/cleaning_wipe_table/1"
+      ],
+      "validation": {
+        "level": "compiled_stable",
+        "passed": true,
+        "solvability_verified": false
+      },
+      "delivery": {
+        "schema": "roborsi.scene_delivery.v1",
+        "acceptance_level": "compiled_stable",
+        "solvability_verified": false,
+        "sha256": "1eeedaee872939ebed8c2421f6535dcc34b97104c9bbc7b8bad4adaf06a28cb5"
+      }
+    },
+    {
+      "id": "scenegen/orchard_cellar_preserving_reset/0",
+      "benchmark": "scenegen",
+      "suite": "orchard_cellar_preserving_reset",
+      "suite_label": "Reset the Interrupted Apple Station",
+      "index": 0,
+      "name": "orchard_cellar_preserving_reset_0",
+      "display_name": "Reset the Interrupted Apple Station",
+      "instruction": "Discard the bruised apple, place the prepared-apple bowl on the cooling tray with the knife across its rim, and position the empty pan on the table's clear left side.",
+      "image": "images/orchard_cellar_preserving_reset_0.jpg",
+      "image_kind": "generated_render",
+      "overview": {
+        "src": "images/orchard_cellar_preserving_reset_0.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "simulator_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Reset the Interrupted Apple Station，Discard the bruised apple, place the prepared-apple bowl on the cooling tray with the knife across its rim, and position the empty pan on the table's clear left side."
+      },
+      "dimension": "food_preparation",
+      "goal_raw": "(in fruit_1 bin_1) (place bowl_1 tray_1) (place cutlery_1 bowl_1) (place cookware_1 table_1)",
+      "goal_summary": "放进「水果」→「收纳箱」（fruit_1 / bin_1）；放到「碗」→「托盘」（bowl_1 / tray_1）；放到「餐具」→「碗」（cutlery_1 / bowl_1）；放到「厨具」→「桌子」（cookware_1 / table_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-646-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/orchard_cellar_preserving_reset/0"
+      ],
+      "validation": {
+        "level": "compiled_stable",
+        "passed": true,
+        "solvability_verified": false
+      },
+      "delivery": {
+        "schema": "roborsi.scene_delivery.v1",
+        "acceptance_level": "compiled_stable",
+        "solvability_verified": false,
+        "sha256": "6525f029962989d52e26813c80a906d1cef8bf3e0771ab742c4bfccc644d644e"
+      }
+    },
+    {
+      "id": "scenegen/tenement_rainy_laundry_sort_setup/0",
+      "benchmark": "scenegen",
+      "suite": "tenement_rainy_laundry_sort_setup",
+      "suite_label": "Rainy-Day Laundry Sorting Setup",
+      "index": 0,
+      "name": "tenement_rainy_laundry_sort_setup_0",
+      "display_name": "Rainy-Day Laundry Sorting Setup",
+      "instruction": "Lift the hamper onto the table, place the shirt on it, stack the towels on the shirt, and set the soap bottle on the table.",
+      "image": "images/tenement_rainy_laundry_sort_setup_0.jpg",
+      "image_kind": "generated_render",
+      "overview": {
+        "src": "images/tenement_rainy_laundry_sort_setup_0.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "simulator_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Rainy-Day Laundry Sorting Setup，Lift the hamper onto the table, place the shirt on it, stack the towels on the shirt, and set the soap bottle on the table."
+      },
+      "dimension": "laundry_and_clothing",
+      "goal_raw": "(place basket_1 table_1) (place cloth_1 basket_1) (place cloth_2 cloth_1) (place bottle_1 table_1)",
+      "goal_summary": "放到「篮子」→「桌子」（basket_1 / table_1）；放到「布料」→「篮子」（cloth_1 / basket_1）；放到「布料」→「布料」（cloth_2 / cloth_1）；放到「瓶子」→「桌子」（bottle_1 / table_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-647-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/tenement_rainy_laundry_sort_setup/0"
+      ],
+      "validation": {
+        "level": "compiled_stable",
+        "passed": true,
+        "solvability_verified": false
+      },
+      "delivery": {
+        "schema": "roborsi.scene_delivery.v1",
+        "acceptance_level": "compiled_stable",
+        "solvability_verified": false,
+        "sha256": "e0ce4fa1448b96e04f554a73d27591482f05f8ec82c965cc474923a8124c1058"
+      }
+    },
+    {
+      "id": "scenegen/cdmx_pothos_propagation_reset/0",
+      "benchmark": "scenegen",
+      "suite": "cdmx_pothos_propagation_reset",
+      "suite_label": "Pothos Propagation Reset",
+      "index": 0,
+      "name": "cdmx_pothos_propagation_reset_0",
+      "display_name": "Pothos Propagation Reset",
+      "instruction": "Place the pothos cuttings on the propagation tray, stow the bypass pruners in the rear supply box, and set the watering can on its mineral-ringed table spot.",
+      "image": "images/cdmx_pothos_propagation_reset_0.jpg",
+      "image_kind": "generated_render",
+      "overview": {
+        "src": "images/cdmx_pothos_propagation_reset_0.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "simulator_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Pothos Propagation Reset，Place the pothos cuttings on the propagation tray, stow the bypass pruners in the rear supply box, and set the watering can on its mineral-ringed table spot."
+      },
+      "dimension": "gardening_and_plants",
+      "goal_raw": "(place plant_1 tray_1) (in tool_1 box_container_1) (place can_1 table_1)",
+      "goal_summary": "放到「plant」→「托盘」（plant_1 / tray_1）；放进「工具」→「纸箱」（tool_1 / box_container_1）；放到「罐头」→「桌子」（can_1 / table_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-648-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/cdmx_pothos_propagation_reset/0"
+      ],
+      "validation": {
+        "level": "compiled_stable",
+        "passed": true,
+        "solvability_verified": false
+      },
+      "delivery": {
+        "schema": "roborsi.scene_delivery.v1",
+        "acceptance_level": "compiled_stable",
+        "solvability_verified": false,
+        "sha256": "b8c55a13507cacfdb64932d37042c00e53796068fe385c5e5ebce60729e09df8"
+      }
+    },
+    {
+      "id": "scenegen/maboneng_loggia_leaf_care_reset/0",
+      "benchmark": "scenegen",
+      "suite": "maboneng_loggia_leaf_care_reset",
+      "suite_label": "Loggia Leaf-Care Reset",
+      "index": 0,
+      "name": "maboneng_loggia_leaf_care_reset_0",
+      "display_name": "Loggia Leaf-Care Reset",
+      "instruction": "Center the rubber plant on the worktable, return the mist bottle to the right wall shelf, and drop the used microfiber cloth into the left utility basket.",
+      "image": "images/maboneng_loggia_leaf_care_reset_0.jpg",
+      "image_kind": "generated_render",
+      "overview": {
+        "src": "images/maboneng_loggia_leaf_care_reset_0.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "simulator_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Loggia Leaf-Care Reset，Center the rubber plant on the worktable, return the mist bottle to the right wall shelf, and drop the used microfiber cloth into the left utility basket."
+      },
+      "dimension": "gardening_and_plants",
+      "goal_raw": "(place plant_1 table_1) (place bottle_1 shelf_1) (in cloth_1 basket_1)",
+      "goal_summary": "放到「plant」→「桌子」（plant_1 / table_1）；放到「瓶子」→「置物架」（bottle_1 / shelf_1）；放进「布料」→「篮子」（cloth_1 / basket_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-649-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/maboneng_loggia_leaf_care_reset/0"
+      ],
+      "validation": {
+        "level": "compiled_stable",
+        "passed": true,
+        "solvability_verified": false
+      },
+      "delivery": {
+        "schema": "roborsi.scene_delivery.v1",
+        "acceptance_level": "compiled_stable",
+        "solvability_verified": false,
+        "sha256": "ef87d3cd13e991a88705d9e0e150cd1fffc74aaa2dba38c7128a47dad16c90ca"
+      }
+    },
+    {
+      "id": "scenegen/scarborough_braid_refresh_kit_grouping/0",
+      "benchmark": "scenegen",
+      "suite": "scarborough_braid_refresh_kit_grouping",
+      "suite_label": "Braid Refresh Kit Grouping",
+      "index": 0,
+      "name": "scarborough_braid_refresh_kit_grouping_0",
+      "display_name": "Braid Refresh Kit Grouping",
+      "instruction": "Consolidate the interrupted braid-refresh kit by placing the comb, conditioner, and satin bonnet on the haircare tray.",
+      "image": "images/scarborough_braid_refresh_kit_grouping_0.jpg",
+      "image_kind": "generated_render",
+      "overview": {
+        "src": "images/scarborough_braid_refresh_kit_grouping_0.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "simulator_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Braid Refresh Kit Grouping，Consolidate the interrupted braid-refresh kit by placing the comb, conditioner, and satin bonnet on the haircare tray."
+      },
+      "dimension": "personal_care",
+      "goal_raw": "(place tool_1 tray_1) (place toiletry_1 tray_1) (place hat_1 tray_1)",
+      "goal_summary": "放到「工具」→「托盘」（tool_1 / tray_1）；放到「toiletry」→「托盘」（toiletry_1 / tray_1）；放到「hat」→「托盘」（hat_1 / tray_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-650-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/scarborough_braid_refresh_kit_grouping/0"
+      ],
+      "validation": {
+        "level": "compiled_stable",
+        "passed": true,
+        "solvability_verified": false
+      },
+      "delivery": {
+        "schema": "roborsi.scene_delivery.v1",
+        "acceptance_level": "compiled_stable",
+        "solvability_verified": false,
+        "sha256": "e9c2ac7ba0dd23aa407d18c71dbbf26b3d790a76ac76682abbe0fef66e6caeaa"
+      }
+    },
+    {
+      "id": "scenegen/cleaning_wipe_table/2",
+      "benchmark": "scenegen",
+      "suite": "cleaning_wipe_table",
+      "suite_label": "Cleaning: wipe the dining table",
+      "index": 2,
+      "name": "cleaning_wipe_table_2",
+      "display_name": "Cleaning: wipe the dining table",
+      "instruction": "pick up the sponge and put it into the blue bin",
+      "image": "images/cleaning_wipe_table_2.jpg",
+      "image_kind": "generated_render",
+      "overview": {
+        "src": "images/cleaning_wipe_table_2.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "simulator_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Cleaning: wipe the dining table，pick up the sponge and put it into the blue bin"
+      },
+      "dimension": "cleaning",
+      "goal_raw": "(in cloth_1 bin_1)",
+      "goal_summary": "放进「布料」→「收纳箱」（cloth_1 / bin_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-651-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/cleaning_wipe_table/2"
+      ],
+      "validation": {
+        "level": "compiled_stable",
+        "passed": true,
+        "solvability_verified": false
+      },
+      "delivery": {
+        "schema": "roborsi.scene_delivery.v1",
+        "acceptance_level": "compiled_stable",
+        "solvability_verified": false,
+        "sha256": "72b57ce562ed39443fe14ab01c5715198e7c0735d465d4a5c5ba45b9fd5a809e"
+      }
+    },
+    {
+      "id": "scenegen/dining_set_cutlery/0",
+      "benchmark": "scenegen",
+      "suite": "dining_set_cutlery",
+      "suite_label": "Dining: set cutlery on a tray",
+      "index": 0,
+      "name": "dining_set_cutlery_0",
+      "display_name": "Dining: set cutlery on a tray",
+      "instruction": "place the fork on the gray tray",
+      "image": "images/dining_set_cutlery_0.jpg",
+      "image_kind": "generated_render",
+      "overview": {
+        "src": "images/dining_set_cutlery_0.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "simulator_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Dining: set cutlery on a tray，place the fork on the gray tray"
+      },
+      "dimension": "serving_and_dining",
+      "goal_raw": "(place cutlery_1 tray_1)",
+      "goal_summary": "放到「餐具」→「托盘」（cutlery_1 / tray_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-652-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/dining_set_cutlery/0"
+      ],
+      "validation": {
+        "level": "compiled_stable",
+        "passed": true,
+        "solvability_verified": false
+      },
+      "delivery": {
+        "schema": "roborsi.scene_delivery.v1",
+        "acceptance_level": "compiled_stable",
+        "solvability_verified": false,
+        "sha256": "c4ffb1bf82963855119d75ba4a1c12bc2cf2268fff1aaf731a3690f2c1509f15"
+      }
+    },
+    {
+      "id": "scenegen/pantry_sort_bottles/0",
+      "benchmark": "scenegen",
+      "suite": "pantry_sort_bottles",
+      "suite_label": "Pantry: sort bottles into the box",
+      "index": 0,
+      "name": "pantry_sort_bottles_0",
+      "display_name": "Pantry: sort bottles into the box",
+      "instruction": "put the green bottle into the cardboard box",
+      "image": "images/pantry_sort_bottles_0.jpg",
+      "image_kind": "generated_render",
+      "overview": {
+        "src": "images/pantry_sort_bottles_0.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "simulator_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Pantry: sort bottles into the box，put the green bottle into the cardboard box"
+      },
+      "dimension": "storage_and_organizing",
+      "goal_raw": "(in bottle_1 box_container_1)",
+      "goal_summary": "放进「瓶子」→「纸箱」（bottle_1 / box_container_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-653-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/pantry_sort_bottles/0"
+      ],
+      "validation": {
+        "level": "compiled_stable",
+        "passed": true,
+        "solvability_verified": false
+      },
+      "delivery": {
+        "schema": "roborsi.scene_delivery.v1",
+        "acceptance_level": "compiled_stable",
+        "solvability_verified": false,
+        "sha256": "f67abd9c4f12f59d04161f572e55117f5cd820ff10564f1de71ec9bdabe3c0f1"
+      }
+    },
+    {
+      "id": "scenegen/laundry_fold_towel/0",
+      "benchmark": "scenegen",
+      "suite": "laundry_fold_towel",
+      "suite_label": "Laundry: put the towel in the basket",
+      "index": 0,
+      "name": "laundry_fold_towel_0",
+      "display_name": "Laundry: put the towel in the basket",
+      "instruction": "place the towel into the basket",
+      "image": "images/laundry_fold_towel_0.jpg",
+      "image_kind": "generated_render",
+      "overview": {
+        "src": "images/laundry_fold_towel_0.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "simulator_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Laundry: put the towel in the basket，place the towel into the basket"
+      },
+      "dimension": "laundry_and_clothing",
+      "goal_raw": "(in cloth_1 basket_1)",
+      "goal_summary": "放进「布料」→「篮子」（cloth_1 / basket_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-654-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/laundry_fold_towel/0"
+      ],
+      "validation": {
+        "level": "compiled_stable",
+        "passed": true,
+        "solvability_verified": false
+      },
+      "delivery": {
+        "schema": "roborsi.scene_delivery.v1",
+        "acceptance_level": "compiled_stable",
+        "solvability_verified": false,
+        "sha256": "01df5aa4b0f637f7d32e23b29b65a07566f176628d02b85d747f3dfbf1f0247c"
+      }
+    },
+    {
+      "id": "scenegen/kitchen_put_mug/0",
+      "benchmark": "scenegen",
+      "suite": "kitchen_put_mug",
+      "suite_label": "Kitchen: put the mug on the shelf",
+      "index": 0,
+      "name": "kitchen_put_mug_0",
+      "display_name": "Kitchen: put the mug on the shelf",
+      "instruction": "pick the red mug and place it on the shelf",
+      "image": "images/kitchen_put_mug_0.jpg",
+      "image_kind": "generated_render",
+      "overview": {
+        "src": "images/kitchen_put_mug_0.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "simulator_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Kitchen: put the mug on the shelf，pick the red mug and place it on the shelf"
+      },
+      "dimension": "cooking",
+      "goal_raw": "(place mug_1 shelf_1)",
+      "goal_summary": "放到「马克杯」→「置物架」（mug_1 / shelf_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-655-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_put_mug/0"
+      ],
+      "validation": {
+        "level": "compiled_stable",
+        "passed": true,
+        "solvability_verified": false
+      },
+      "delivery": {
+        "schema": "roborsi.scene_delivery.v1",
+        "acceptance_level": "compiled_stable",
+        "solvability_verified": false,
+        "sha256": "4ed7e720400ffa85d4ba7bd1c0b3320f0eb646c1f8d339984fb77437459435ea"
+      }
+    },
+    {
+      "id": "scenegen/cleaning_wipe_table/3",
+      "benchmark": "scenegen",
+      "suite": "cleaning_wipe_table",
+      "suite_label": "Cleaning: wipe the dining table",
+      "index": 3,
+      "name": "cleaning_wipe_table_3",
+      "display_name": "Cleaning: wipe the dining table",
+      "instruction": "pick up the sponge and put it into the blue bin",
+      "image": "images/cleaning_wipe_table_3.jpg",
+      "image_kind": "generated_render",
+      "overview": {
+        "src": "images/cleaning_wipe_table_3.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "simulator_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Cleaning: wipe the dining table，pick up the sponge and put it into the blue bin"
+      },
+      "dimension": "cleaning",
+      "goal_raw": "(in cloth_1 bin_1)",
+      "goal_summary": "放进「布料」→「收纳箱」（cloth_1 / bin_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-656-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/cleaning_wipe_table/3"
+      ],
+      "validation": {
+        "level": "compiled_stable",
+        "passed": true,
+        "solvability_verified": false
+      },
+      "delivery": {
+        "schema": "roborsi.scene_delivery.v1",
+        "acceptance_level": "compiled_stable",
+        "solvability_verified": false,
+        "sha256": "c71e32d125c928d88bc74b1241da0d9ccd3d636476b0a579da884994dc00c14c"
+      }
+    },
+    {
+      "id": "scenegen/dining_set_cutlery/1",
+      "benchmark": "scenegen",
+      "suite": "dining_set_cutlery",
+      "suite_label": "Dining: set cutlery on a tray",
+      "index": 1,
+      "name": "dining_set_cutlery_1",
+      "display_name": "Dining: set cutlery on a tray",
+      "instruction": "place the fork on the gray tray",
+      "image": "images/dining_set_cutlery_1.jpg",
+      "image_kind": "generated_render",
+      "overview": {
+        "src": "images/dining_set_cutlery_1.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "simulator_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Dining: set cutlery on a tray，place the fork on the gray tray"
+      },
+      "dimension": "serving_and_dining",
+      "goal_raw": "(place cutlery_1 tray_1)",
+      "goal_summary": "放到「餐具」→「托盘」（cutlery_1 / tray_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-657-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/dining_set_cutlery/1"
+      ],
+      "validation": {
+        "level": "compiled_stable",
+        "passed": true,
+        "solvability_verified": false
+      },
+      "delivery": {
+        "schema": "roborsi.scene_delivery.v1",
+        "acceptance_level": "compiled_stable",
+        "solvability_verified": false,
+        "sha256": "f2e59fa423353bbc43c8fbc97bd2e8ae42c4a36cb376545b189fd661778a30c2"
+      }
+    },
+    {
+      "id": "scenegen/pantry_sort_bottles/1",
+      "benchmark": "scenegen",
+      "suite": "pantry_sort_bottles",
+      "suite_label": "Pantry: sort bottles into the box",
+      "index": 1,
+      "name": "pantry_sort_bottles_1",
+      "display_name": "Pantry: sort bottles into the box",
+      "instruction": "put the green bottle into the cardboard box",
+      "image": "images/pantry_sort_bottles_1.jpg",
+      "image_kind": "generated_render",
+      "overview": {
+        "src": "images/pantry_sort_bottles_1.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "simulator_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Pantry: sort bottles into the box，put the green bottle into the cardboard box"
+      },
+      "dimension": "storage_and_organizing",
+      "goal_raw": "(in bottle_1 box_container_1)",
+      "goal_summary": "放进「瓶子」→「纸箱」（bottle_1 / box_container_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-658-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/pantry_sort_bottles/1"
+      ],
+      "validation": {
+        "level": "compiled_stable",
+        "passed": true,
+        "solvability_verified": false
+      },
+      "delivery": {
+        "schema": "roborsi.scene_delivery.v1",
+        "acceptance_level": "compiled_stable",
+        "solvability_verified": false,
+        "sha256": "68577918f72ca5c00cd903a4ee28ae0a35d9ec2cb44c44ad0829107002d5d49c"
+      }
+    },
+    {
+      "id": "scenegen/laundry_fold_towel/1",
+      "benchmark": "scenegen",
+      "suite": "laundry_fold_towel",
+      "suite_label": "Laundry: put the towel in the basket",
+      "index": 1,
+      "name": "laundry_fold_towel_1",
+      "display_name": "Laundry: put the towel in the basket",
+      "instruction": "place the towel into the basket",
+      "image": "images/laundry_fold_towel_1.jpg",
+      "image_kind": "generated_render",
+      "overview": {
+        "src": "images/laundry_fold_towel_1.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "simulator_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Laundry: put the towel in the basket，place the towel into the basket"
+      },
+      "dimension": "laundry_and_clothing",
+      "goal_raw": "(in cloth_1 basket_1)",
+      "goal_summary": "放进「布料」→「篮子」（cloth_1 / basket_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-659-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/laundry_fold_towel/1"
+      ],
+      "validation": {
+        "level": "compiled_stable",
+        "passed": true,
+        "solvability_verified": false
+      },
+      "delivery": {
+        "schema": "roborsi.scene_delivery.v1",
+        "acceptance_level": "compiled_stable",
+        "solvability_verified": false,
+        "sha256": "24be5972819b71876fc77a348cbb1e0b6bad0df3cf1fbe95ea662ef8250f060a"
+      }
+    },
+    {
+      "id": "scenegen/kitchen_put_mug/1",
+      "benchmark": "scenegen",
+      "suite": "kitchen_put_mug",
+      "suite_label": "Kitchen: put the mug on the shelf",
+      "index": 1,
+      "name": "kitchen_put_mug_1",
+      "display_name": "Kitchen: put the mug on the shelf",
+      "instruction": "pick the red mug and place it on the shelf",
+      "image": "images/kitchen_put_mug_1.jpg",
+      "image_kind": "generated_render",
+      "overview": {
+        "src": "images/kitchen_put_mug_1.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "simulator_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Kitchen: put the mug on the shelf，pick the red mug and place it on the shelf"
+      },
+      "dimension": "cooking",
+      "goal_raw": "(place mug_1 shelf_1)",
+      "goal_summary": "放到「马克杯」→「置物架」（mug_1 / shelf_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-660-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_put_mug/1"
+      ],
+      "validation": {
+        "level": "compiled_stable",
+        "passed": true,
+        "solvability_verified": false
+      },
+      "delivery": {
+        "schema": "roborsi.scene_delivery.v1",
+        "acceptance_level": "compiled_stable",
+        "solvability_verified": false,
+        "sha256": "dd7956adf36b5450f8083bce066da60f56bb640207feca6503787610ae067af6"
+      }
+    },
+    {
+      "id": "scenegen/cleaning_wipe_table/4",
+      "benchmark": "scenegen",
+      "suite": "cleaning_wipe_table",
+      "suite_label": "Cleaning: wipe the dining table",
+      "index": 4,
+      "name": "cleaning_wipe_table_4",
+      "display_name": "Cleaning: wipe the dining table",
+      "instruction": "pick up the sponge and put it into the blue bin",
+      "image": "images/cleaning_wipe_table_4.jpg",
+      "image_kind": "generated_render",
+      "overview": {
+        "src": "images/cleaning_wipe_table_4.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "simulator_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Cleaning: wipe the dining table，pick up the sponge and put it into the blue bin"
+      },
+      "dimension": "cleaning",
+      "goal_raw": "(in cloth_1 bin_1)",
+      "goal_summary": "放进「布料」→「收纳箱」（cloth_1 / bin_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-661-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/cleaning_wipe_table/4"
+      ],
+      "validation": {
+        "level": "compiled_stable",
+        "passed": true,
+        "solvability_verified": false
+      },
+      "delivery": {
+        "schema": "roborsi.scene_delivery.v1",
+        "acceptance_level": "compiled_stable",
+        "solvability_verified": false,
+        "sha256": "74dac55a396168c585a94fe7c6abd1cea411184934ea796d28ac44186f58de61"
+      }
+    },
+    {
+      "id": "scenegen/dining_set_cutlery/2",
+      "benchmark": "scenegen",
+      "suite": "dining_set_cutlery",
+      "suite_label": "Dining: set cutlery on a tray",
+      "index": 2,
+      "name": "dining_set_cutlery_2",
+      "display_name": "Dining: set cutlery on a tray",
+      "instruction": "place the fork on the gray tray",
+      "image": "images/dining_set_cutlery_2.jpg",
+      "image_kind": "generated_render",
+      "overview": {
+        "src": "images/dining_set_cutlery_2.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "simulator_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Dining: set cutlery on a tray，place the fork on the gray tray"
+      },
+      "dimension": "serving_and_dining",
+      "goal_raw": "(place cutlery_1 tray_1)",
+      "goal_summary": "放到「餐具」→「托盘」（cutlery_1 / tray_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-662-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/dining_set_cutlery/2"
+      ],
+      "validation": {
+        "level": "compiled_stable",
+        "passed": true,
+        "solvability_verified": false
+      },
+      "delivery": {
+        "schema": "roborsi.scene_delivery.v1",
+        "acceptance_level": "compiled_stable",
+        "solvability_verified": false,
+        "sha256": "49c38d692d27ca1d5c3c300e8dbce0b8b77f70df79baebf6350f1e1238943af9"
+      }
+    },
+    {
+      "id": "scenegen/pantry_sort_bottles/2",
+      "benchmark": "scenegen",
+      "suite": "pantry_sort_bottles",
+      "suite_label": "Pantry: sort bottles into the box",
+      "index": 2,
+      "name": "pantry_sort_bottles_2",
+      "display_name": "Pantry: sort bottles into the box",
+      "instruction": "put the green bottle into the cardboard box",
+      "image": "images/pantry_sort_bottles_2.jpg",
+      "image_kind": "generated_render",
+      "overview": {
+        "src": "images/pantry_sort_bottles_2.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "simulator_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Pantry: sort bottles into the box，put the green bottle into the cardboard box"
+      },
+      "dimension": "storage_and_organizing",
+      "goal_raw": "(in bottle_1 box_container_1)",
+      "goal_summary": "放进「瓶子」→「纸箱」（bottle_1 / box_container_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-663-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/pantry_sort_bottles/2"
+      ],
+      "validation": {
+        "level": "compiled_stable",
+        "passed": true,
+        "solvability_verified": false
+      },
+      "delivery": {
+        "schema": "roborsi.scene_delivery.v1",
+        "acceptance_level": "compiled_stable",
+        "solvability_verified": false,
+        "sha256": "55c3e2d836d4905be16f594c44a42f7980d5cb566aa15b2f2b5c568704fa7811"
+      }
+    },
+    {
+      "id": "scenegen/laundry_fold_towel/2",
+      "benchmark": "scenegen",
+      "suite": "laundry_fold_towel",
+      "suite_label": "Laundry: put the towel in the basket",
+      "index": 2,
+      "name": "laundry_fold_towel_2",
+      "display_name": "Laundry: put the towel in the basket",
+      "instruction": "place the towel into the basket",
+      "image": "images/laundry_fold_towel_2.jpg",
+      "image_kind": "generated_render",
+      "overview": {
+        "src": "images/laundry_fold_towel_2.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "simulator_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Laundry: put the towel in the basket，place the towel into the basket"
+      },
+      "dimension": "laundry_and_clothing",
+      "goal_raw": "(in cloth_1 basket_1)",
+      "goal_summary": "放进「布料」→「篮子」（cloth_1 / basket_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-664-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/laundry_fold_towel/2"
+      ],
+      "validation": {
+        "level": "compiled_stable",
+        "passed": true,
+        "solvability_verified": false
+      },
+      "delivery": {
+        "schema": "roborsi.scene_delivery.v1",
+        "acceptance_level": "compiled_stable",
+        "solvability_verified": false,
+        "sha256": "a3ffdd81e9c04aab82ecae6b3f30e4017cc9208a6be84ef72e95978912472095"
+      }
+    },
+    {
+      "id": "scenegen/kitchen_put_mug/2",
+      "benchmark": "scenegen",
+      "suite": "kitchen_put_mug",
+      "suite_label": "Kitchen: put the mug on the shelf",
+      "index": 2,
+      "name": "kitchen_put_mug_2",
+      "display_name": "Kitchen: put the mug on the shelf",
+      "instruction": "pick the red mug and place it on the shelf",
+      "image": "images/kitchen_put_mug_2.jpg",
+      "image_kind": "generated_render",
+      "overview": {
+        "src": "images/kitchen_put_mug_2.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "simulator_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Kitchen: put the mug on the shelf，pick the red mug and place it on the shelf"
+      },
+      "dimension": "cooking",
+      "goal_raw": "(place mug_1 shelf_1)",
+      "goal_summary": "放到「马克杯」→「置物架」（mug_1 / shelf_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-665-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_put_mug/2"
+      ],
+      "validation": {
+        "level": "compiled_stable",
+        "passed": true,
+        "solvability_verified": false
+      },
+      "delivery": {
+        "schema": "roborsi.scene_delivery.v1",
+        "acceptance_level": "compiled_stable",
+        "solvability_verified": false,
+        "sha256": "5396aac2a286d292fd6ac4c2a628dd0ca433c1ca6e77c73c9d32e77e1cf7e781"
+      }
+    },
+    {
+      "id": "scenegen/cleaning_wipe_table/5",
+      "benchmark": "scenegen",
+      "suite": "cleaning_wipe_table",
+      "suite_label": "Cleaning: wipe the dining table",
+      "index": 5,
+      "name": "cleaning_wipe_table_5",
+      "display_name": "Cleaning: wipe the dining table",
+      "instruction": "pick up the sponge and put it into the blue bin",
+      "image": "images/cleaning_wipe_table_5.jpg",
+      "image_kind": "generated_render",
+      "overview": {
+        "src": "images/cleaning_wipe_table_5.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "simulator_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Cleaning: wipe the dining table，pick up the sponge and put it into the blue bin"
+      },
+      "dimension": "cleaning",
+      "goal_raw": "(in cloth_1 bin_1)",
+      "goal_summary": "放进「布料」→「收纳箱」（cloth_1 / bin_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-666-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/cleaning_wipe_table/5"
+      ],
+      "validation": {
+        "level": "compiled_stable",
+        "passed": true,
+        "solvability_verified": false
+      },
+      "delivery": {
+        "schema": "roborsi.scene_delivery.v1",
+        "acceptance_level": "compiled_stable",
+        "solvability_verified": false,
+        "sha256": "ed32857bb88109d32ac4a308123fa2011dcdce1e4633b6e25f6411224198095b"
+      }
+    },
+    {
+      "id": "scenegen/dining_set_cutlery/3",
+      "benchmark": "scenegen",
+      "suite": "dining_set_cutlery",
+      "suite_label": "Dining: set cutlery on a tray",
+      "index": 3,
+      "name": "dining_set_cutlery_3",
+      "display_name": "Dining: set cutlery on a tray",
+      "instruction": "place the fork on the gray tray",
+      "image": "images/dining_set_cutlery_3.jpg",
+      "image_kind": "generated_render",
+      "overview": {
+        "src": "images/dining_set_cutlery_3.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "simulator_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Dining: set cutlery on a tray，place the fork on the gray tray"
+      },
+      "dimension": "serving_and_dining",
+      "goal_raw": "(place cutlery_1 tray_1)",
+      "goal_summary": "放到「餐具」→「托盘」（cutlery_1 / tray_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-667-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/dining_set_cutlery/3"
+      ],
+      "validation": {
+        "level": "compiled_stable",
+        "passed": true,
+        "solvability_verified": false
+      },
+      "delivery": {
+        "schema": "roborsi.scene_delivery.v1",
+        "acceptance_level": "compiled_stable",
+        "solvability_verified": false,
+        "sha256": "87382b905d9fc83c694093a85746b1a34a0e7b228bcc48a0f31b57662b2ac08a"
+      }
+    },
+    {
+      "id": "scenegen/pantry_sort_bottles/3",
+      "benchmark": "scenegen",
+      "suite": "pantry_sort_bottles",
+      "suite_label": "Pantry: sort bottles into the box",
+      "index": 3,
+      "name": "pantry_sort_bottles_3",
+      "display_name": "Pantry: sort bottles into the box",
+      "instruction": "put the green bottle into the cardboard box",
+      "image": "images/pantry_sort_bottles_3.jpg",
+      "image_kind": "generated_render",
+      "overview": {
+        "src": "images/pantry_sort_bottles_3.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "simulator_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Pantry: sort bottles into the box，put the green bottle into the cardboard box"
+      },
+      "dimension": "storage_and_organizing",
+      "goal_raw": "(in bottle_1 box_container_1)",
+      "goal_summary": "放进「瓶子」→「纸箱」（bottle_1 / box_container_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-668-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/pantry_sort_bottles/3"
+      ],
+      "validation": {
+        "level": "compiled_stable",
+        "passed": true,
+        "solvability_verified": false
+      },
+      "delivery": {
+        "schema": "roborsi.scene_delivery.v1",
+        "acceptance_level": "compiled_stable",
+        "solvability_verified": false,
+        "sha256": "783d9f213c7f45a99f93f0d2ad949ba5ec9fd2cc5f3303baac51549307faefae"
+      }
+    },
+    {
+      "id": "scenegen/laundry_fold_towel/3",
+      "benchmark": "scenegen",
+      "suite": "laundry_fold_towel",
+      "suite_label": "Laundry: put the towel in the basket",
+      "index": 3,
+      "name": "laundry_fold_towel_3",
+      "display_name": "Laundry: put the towel in the basket",
+      "instruction": "place the towel into the basket",
+      "image": "images/laundry_fold_towel_3.jpg",
+      "image_kind": "generated_render",
+      "overview": {
+        "src": "images/laundry_fold_towel_3.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "simulator_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Laundry: put the towel in the basket，place the towel into the basket"
+      },
+      "dimension": "laundry_and_clothing",
+      "goal_raw": "(in cloth_1 basket_1)",
+      "goal_summary": "放进「布料」→「篮子」（cloth_1 / basket_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-669-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/laundry_fold_towel/3"
+      ],
+      "validation": {
+        "level": "compiled_stable",
+        "passed": true,
+        "solvability_verified": false
+      },
+      "delivery": {
+        "schema": "roborsi.scene_delivery.v1",
+        "acceptance_level": "compiled_stable",
+        "solvability_verified": false,
+        "sha256": "f49fc7c35898044955dbffe53bfb23f43d96df79b7f81564f7f42465c3585720"
+      }
+    },
+    {
+      "id": "scenegen/kitchen_put_mug/3",
+      "benchmark": "scenegen",
+      "suite": "kitchen_put_mug",
+      "suite_label": "Kitchen: put the mug on the shelf",
+      "index": 3,
+      "name": "kitchen_put_mug_3",
+      "display_name": "Kitchen: put the mug on the shelf",
+      "instruction": "pick the red mug and place it on the shelf",
+      "image": "images/kitchen_put_mug_3.jpg",
+      "image_kind": "generated_render",
+      "overview": {
+        "src": "images/kitchen_put_mug_3.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "simulator_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Kitchen: put the mug on the shelf，pick the red mug and place it on the shelf"
+      },
+      "dimension": "cooking",
+      "goal_raw": "(place mug_1 shelf_1)",
+      "goal_summary": "放到「马克杯」→「置物架」（mug_1 / shelf_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-670-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kitchen_put_mug/3"
+      ],
+      "validation": {
+        "level": "compiled_stable",
+        "passed": true,
+        "solvability_verified": false
+      },
+      "delivery": {
+        "schema": "roborsi.scene_delivery.v1",
+        "acceptance_level": "compiled_stable",
+        "solvability_verified": false,
+        "sha256": "6d62a1d69157259bb4e16fa721bfb6699e406d5942830c8a03d6348795b2c21b"
+      }
+    },
+    {
+      "id": "scenegen/kilimani_vanity_skincare_reset/0",
+      "benchmark": "scenegen",
+      "suite": "kilimani_vanity_skincare_reset",
+      "suite_label": "Kilimani Morning Vanity Reset",
+      "index": 0,
+      "name": "kilimani_vanity_skincare_reset_0",
+      "display_name": "Kilimani Morning Vanity Reset",
+      "instruction": "Move the cleanser and moisturizer to the clear ends of the lower shelf, then fold the face cloth on the front-right of the vanity.",
+      "image": "images/kilimani_vanity_skincare_reset_0.jpg",
+      "image_kind": "generated_render",
+      "overview": {
+        "src": "images/kilimani_vanity_skincare_reset_0.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "simulator_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Kilimani Morning Vanity Reset，Move the cleanser and moisturizer to the clear ends of the lower shelf, then fold the face cloth on the front-right of the vanity."
+      },
+      "dimension": "personal_care",
+      "goal_raw": "(place toiletry_1 shelf_1) (place bottle_1 shelf_1) (place cloth_1 table_1)",
+      "goal_summary": "放到「toiletry」→「置物架」（toiletry_1 / shelf_1）；放到「瓶子」→「置物架」（bottle_1 / shelf_1）；放到「布料」→「桌子」（cloth_1 / table_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-671-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/kilimani_vanity_skincare_reset/0"
+      ],
+      "validation": {
+        "level": "compiled_stable",
+        "passed": true,
+        "solvability_verified": false
+      },
+      "delivery": {
+        "schema": "roborsi.scene_delivery.v1",
+        "acceptance_level": "compiled_stable",
+        "solvability_verified": false,
+        "sha256": "c322839b8c04e0cc47f962aec2530d82c932a0f0298d67676c8d702a94fb5059"
+      }
+    },
+    {
+      "id": "scenegen/ikeja_washroom_haircare_station_reset/0",
+      "benchmark": "scenegen",
+      "suite": "ikeja_washroom_haircare_station_reset",
+      "suite_label": "Ikeja Hair-Care Station Reset",
+      "index": 0,
+      "name": "ikeja_washroom_haircare_station_reset_0",
+      "display_name": "Ikeja Hair-Care Station Reset",
+      "instruction": "Finish staging the interrupted hair-care kit by grouping the leave-in conditioner and curl cream on the back tray and setting the unplugged dryer and wide-tooth comb on the dry front strip of the vanity.",
+      "image": "images/ikeja_washroom_haircare_station_reset_0.jpg",
+      "image_kind": "generated_render",
+      "overview": {
+        "src": "images/ikeja_washroom_haircare_station_reset_0.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "simulator_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Ikeja Hair-Care Station Reset，Finish staging the interrupted hair-care kit by grouping the leave-in conditioner and curl cream on the back tray and setting the unplugged dryer and wide-tooth comb on the dry front strip of the vanity."
+      },
+      "dimension": "personal_care",
+      "goal_raw": "(place electronics_1 table_1) (place tool_1 table_1) (place bottle_1 tray_1) (place toiletry_1 tray_1)",
+      "goal_summary": "放到「electronics」→「台面」（electronics_1 / table_1）；放到「工具」→「台面」（tool_1 / table_1）；放到「瓶子」→「托盘」（bottle_1 / tray_1）；放到「toiletry」→「托盘」（toiletry_1 / tray_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-672-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/ikeja_washroom_haircare_station_reset/0"
+      ],
+      "validation": {
+        "level": "compiled_stable",
+        "passed": true,
+        "solvability_verified": false
+      },
+      "delivery": {
+        "schema": "roborsi.scene_delivery.v1",
+        "acceptance_level": "compiled_stable",
+        "solvability_verified": false,
+        "sha256": "1c3d81b07e929782c4e19fc8e5535e6e9c0dc8558e4590d445afedec72736689"
+      }
+    },
+    {
+      "id": "scenegen/accra_curl_station_counter_arrangement/0",
+      "benchmark": "scenegen",
+      "suite": "accra_curl_station_counter_arrangement",
+      "suite_label": "Accra Curl-Care Counter Reset",
+      "index": 0,
+      "name": "accra_curl_station_counter_arrangement_0",
+      "display_name": "Accra Curl-Care Counter Reset",
+      "instruction": "Arrange the switched-off dryer, mist bottle, and wide-tooth comb in a neat left-to-right row along the styling island’s back edge, leaving the front work area clear.",
+      "image": "images/accra_curl_station_counter_arrangement_0.jpg",
+      "image_kind": "generated_render",
+      "overview": {
+        "src": "images/accra_curl_station_counter_arrangement_0.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "simulator_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Accra Curl-Care Counter Reset，Arrange the switched-off dryer, mist bottle, and wide-tooth comb in a neat left-to-right row along the styling island’s back edge, leaving the front work area clear."
+      },
+      "dimension": "personal_care",
+      "goal_raw": "(place electronics_1 table_1) (place bottle_1 table_1) (place toiletry_1 table_1)",
+      "goal_summary": "放到「electronics」→「台面」（electronics_1 / table_1）；放到「瓶子」→「台面」（bottle_1 / table_1）；放到「toiletry」→「台面」（toiletry_1 / table_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-673-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/accra_curl_station_counter_arrangement/0"
+      ],
+      "validation": {
+        "level": "compiled_stable",
+        "passed": true,
+        "solvability_verified": false
+      },
+      "delivery": {
+        "schema": "roborsi.scene_delivery.v1",
+        "acceptance_level": "compiled_stable",
+        "solvability_verified": false,
+        "sha256": "45b33a905c298c7411a1c5059beacb4aff2bcd9c7e2286acc2b86026c23df979"
+      }
+    },
+    {
+      "id": "scenegen/brunswick_laundry_counter_clothing_stage/0",
+      "benchmark": "scenegen",
+      "suite": "brunswick_laundry_counter_clothing_stage",
+      "suite_label": "Brunswick Laundry Counter Reset",
+      "index": 0,
+      "name": "brunswick_laundry_counter_clothing_stage_0",
+      "display_name": "Brunswick Laundry Counter Reset",
+      "instruction": "Arrange the folded shirt and matched socks together in the clear center of the folding counter, and move the mesh delicates bag from the floor onto the counter’s front-right edge.",
+      "image": "images/brunswick_laundry_counter_clothing_stage_0.jpg",
+      "image_kind": "generated_render",
+      "overview": {
+        "src": "images/brunswick_laundry_counter_clothing_stage_0.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "simulator_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Brunswick Laundry Counter Reset，Arrange the folded shirt and matched socks together in the clear center of the folding counter, and move the mesh delicates bag from the floor onto the counter’s front-right edge."
+      },
+      "dimension": "laundry_and_clothing",
+      "goal_raw": "(place cloth_1 table_1) (place cloth_2 table_1) (place bag_1 table_1)",
+      "goal_summary": "放到「布料」→「台面」（cloth_1 / table_1）；放到「布料」→「台面」（cloth_2 / table_1）；放到「bag」→「台面」（bag_1 / table_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-674-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/brunswick_laundry_counter_clothing_stage/0"
+      ],
+      "validation": {
+        "level": "compiled_stable",
+        "passed": true,
+        "solvability_verified": false
+      },
+      "delivery": {
+        "schema": "roborsi.scene_delivery.v1",
+        "acceptance_level": "compiled_stable",
+        "solvability_verified": false,
+        "sha256": "f25199333a5388c41c509ec344aee30d71716dbedb5baaa6a24ecba2e3f569df"
+      }
+    },
+    {
+      "id": "scenegen/fukuoka_manicure_counter_reset/0",
+      "benchmark": "scenegen",
+      "suite": "fukuoka_manicure_counter_reset",
+      "suite_label": "Manicure Nook Reset",
+      "index": 0,
+      "name": "fukuoka_manicure_counter_reset_0",
+      "display_name": "Manicure Nook Reset",
+      "instruction": "Move the glass nail file, cuticle oil, and lint-free nail pad from the dressing table onto the left wipe-clean counter.",
+      "image": "images/fukuoka_manicure_counter_reset_0.jpg",
+      "image_kind": "generated_render",
+      "overview": {
+        "src": "images/fukuoka_manicure_counter_reset_0.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "simulator_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Manicure Nook Reset，Move the glass nail file, cuticle oil, and lint-free nail pad from the dressing table onto the left wipe-clean counter."
+      },
+      "dimension": "personal_care",
+      "goal_raw": "(place tool_1 counter_1) (place bottle_1 counter_1) (place cloth_1 counter_1)",
+      "goal_summary": "放到「工具」→「台面」（tool_1 / counter_1）；放到「瓶子」→「台面」（bottle_1 / counter_1）；放到「布料」→「台面」（cloth_1 / counter_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-675-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/fukuoka_manicure_counter_reset/0"
+      ],
+      "validation": {
+        "level": "compiled_stable",
+        "passed": true,
+        "solvability_verified": false
+      },
+      "delivery": {
+        "schema": "roborsi.scene_delivery.v1",
+        "acceptance_level": "compiled_stable",
+        "solvability_verified": false,
+        "sha256": "65df2d3b3e3b605a267af6db293fe76e8def9c03ec53bc7869956a6e44df91eb"
+      }
+    },
+    {
+      "id": "scenegen/pinheiros_grooming_tray_reset/0",
+      "benchmark": "scenegen",
+      "suite": "pinheiros_grooming_tray_reset",
+      "suite_label": "Reset the Beard-Grooming Tray",
+      "index": 0,
+      "name": "pinheiros_grooming_tray_reset_0",
+      "display_name": "Reset the Beard-Grooming Tray",
+      "instruction": "Place the cordless trimmer, beard comb, and beard balm together on the grooming tray at the back of the console.",
+      "image": "images/pinheiros_grooming_tray_reset_0.jpg",
+      "image_kind": "generated_render",
+      "overview": {
+        "src": "images/pinheiros_grooming_tray_reset_0.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "simulator_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Reset the Beard-Grooming Tray，Place the cordless trimmer, beard comb, and beard balm together on the grooming tray at the back of the console."
+      },
+      "dimension": "personal_care",
+      "goal_raw": "(place electronics_1 tray_1) (place tool_1 tray_1) (place toiletry_1 tray_1)",
+      "goal_summary": "放到「electronics」→「托盘」（electronics_1 / tray_1）；放到「工具」→「托盘」（tool_1 / tray_1）；放到「toiletry」→「托盘」（toiletry_1 / tray_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-676-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/pinheiros_grooming_tray_reset/0"
+      ],
+      "validation": {
+        "level": "compiled_stable",
+        "passed": true,
+        "solvability_verified": false
+      },
+      "delivery": {
+        "schema": "roborsi.scene_delivery.v1",
+        "acceptance_level": "compiled_stable",
+        "solvability_verified": false,
+        "sha256": "cc8fd11c9f3df84eab5a9715f109472f523173f5ea810a09381d0eac14ad842b"
+      }
+    },
+    {
+      "id": "scenegen/osaka_cardigan_de_pill_reset/0",
+      "benchmark": "scenegen",
+      "suite": "osaka_cardigan_de_pill_reset",
+      "suite_label": "Osaka Cardigan Care Reset",
+      "index": 0,
+      "name": "osaka_cardigan_de_pill_reset_0",
+      "display_name": "Osaka Cardigan Care Reset",
+      "instruction": "Move the cardigan onto the utility counter, then set the fabric shaver on top of the cardigan.",
+      "image": "images/osaka_cardigan_de_pill_reset_0.jpg",
+      "image_kind": "generated_render",
+      "overview": {
+        "src": "images/osaka_cardigan_de_pill_reset_0.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "simulator_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Osaka Cardigan Care Reset，Move the cardigan onto the utility counter, then set the fabric shaver on top of the cardigan."
+      },
+      "dimension": "laundry_and_clothing",
+      "goal_raw": "(place cloth_1 counter_1) (place tool_1 cloth_1)",
+      "goal_summary": "放到「布料」→「台面」（cloth_1 / counter_1）；放到「工具」→「布料」（tool_1 / cloth_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-677-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/osaka_cardigan_de_pill_reset/0"
+      ],
+      "validation": {
+        "level": "compiled_stable",
+        "passed": true,
+        "solvability_verified": false
+      },
+      "delivery": {
+        "schema": "roborsi.scene_delivery.v1",
+        "acceptance_level": "compiled_stable",
+        "solvability_verified": false,
+        "sha256": "692455f19a401de92a0e8996719898df71366177f3a93bbc9a8fb93130abab13"
+      }
+    },
+    {
+      "id": "scenegen/la_marsa_loggia_service_clear/0",
+      "benchmark": "scenegen",
+      "suite": "la_marsa_loggia_service_clear",
+      "suite_label": "Loggia Supper Service Clear",
+      "index": 0,
+      "name": "la_marsa_loggia_service_clear_0",
+      "display_name": "Loggia Supper Service Clear",
+      "instruction": "Clear the remaining meal service by moving the shared water pitcher and olive side plate to the left serving counter, then place the serving fork on the plate.",
+      "image": "images/la_marsa_loggia_service_clear_0.jpg",
+      "image_kind": "generated_render",
+      "overview": {
+        "src": "images/la_marsa_loggia_service_clear_0.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "simulator_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Loggia Supper Service Clear，Clear the remaining meal service by moving the shared water pitcher and olive side plate to the left serving counter, then place the serving fork on the plate."
+      },
+      "dimension": "serving_and_dining",
+      "goal_raw": "(place pitcher_1 counter_1) (place plate_1 counter_1) (place cutlery_1 plate_1)",
+      "goal_summary": "放到「水壶」→「台面」（pitcher_1 / counter_1）；放到「盘子」→「台面」（plate_1 / counter_1）；放到「餐具」→「盘子」（cutlery_1 / plate_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-678-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/la_marsa_loggia_service_clear/0"
+      ],
+      "validation": {
+        "level": "compiled_stable",
+        "passed": true,
+        "solvability_verified": false
+      },
+      "delivery": {
+        "schema": "roborsi.scene_delivery.v1",
+        "acceptance_level": "compiled_stable",
+        "solvability_verified": false,
+        "sha256": "a68e4dc2a0ab9362466111075a90dbd47fdbe6b0e6bb8593187ce838bf247a77"
+      }
+    },
+    {
+      "id": "scenegen/leeds_bootroom_threshold_cleanup_stow/0",
+      "benchmark": "scenegen",
+      "suite": "leeds_bootroom_threshold_cleanup_stow",
+      "suite_label": "Boot-Room Cleanup Reset",
+      "index": 0,
+      "name": "leeds_bootroom_threshold_cleanup_stow_0",
+      "display_name": "Boot-Room Cleanup Reset",
+      "instruction": "After the threshold cleanup, put the damp wipe in the floor-left basket, stow the spray on the right-wall shelf, and set the brush at the counter’s front-right edge.",
+      "image": "images/leeds_bootroom_threshold_cleanup_stow_0.jpg",
+      "image_kind": "generated_render",
+      "overview": {
+        "src": "images/leeds_bootroom_threshold_cleanup_stow_0.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "simulator_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Boot-Room Cleanup Reset，After the threshold cleanup, put the damp wipe in the floor-left basket, stow the spray on the right-wall shelf, and set the brush at the counter’s front-right edge."
+      },
+      "dimension": "cleaning",
+      "goal_raw": "(in cloth_1 basket_1) (place cleaning_supply_1 shelf_1) (place tool_1 table_1)",
+      "goal_summary": "放进「布料」→「篮子」（cloth_1 / basket_1）；放到「cleaning_supply」→「置物架」（cleaning_supply_1 / shelf_1）；放到「工具」→「台面」（tool_1 / table_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-679-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/leeds_bootroom_threshold_cleanup_stow/0"
+      ],
+      "validation": {
+        "level": "compiled_stable",
+        "passed": true,
+        "solvability_verified": false
+      },
+      "delivery": {
+        "schema": "roborsi.scene_delivery.v1",
+        "acceptance_level": "compiled_stable",
+        "solvability_verified": false,
+        "sha256": "5e0c65f211693426b1a8c1d2afb39b7c747d3f7b5b664833e8ebf10ba48fddeb"
+      }
+    },
+    {
+      "id": "scenegen/penang_wok_pause_staging/0",
+      "benchmark": "scenegen",
+      "suite": "penang_wok_pause_staging",
+      "suite_label": "Pause and Stage the Wok Session",
+      "index": 0,
+      "name": "penang_wok_pause_staging_0",
+      "display_name": "Pause and Stage the Wok Session",
+      "instruction": "Pause the interrupted stir-fry by moving the wok off the glowing hob to the island's clear front-right area, then place the aromatics bowl and bamboo spatula together on the back-edge ingredient tray.",
+      "image": "images/penang_wok_pause_staging_0.jpg",
+      "image_kind": "generated_render",
+      "overview": {
+        "src": "images/penang_wok_pause_staging_0.jpg",
+        "view": "third_person",
+        "state": "settled_initial",
+        "camera_profile": "roborsi_overview_v1",
+        "width": 640,
+        "height": 360,
+        "seed": 0,
+        "provenance": "simulator_render",
+        "fallback": false,
+        "alt": "第三视角任务概况：Pause and Stage the Wok Session，Pause the interrupted stir-fry by moving the wok off the glowing hob to the island's clear front-right area, then place the aromatics bowl and bamboo spatula together on the back-edge ingredient tray."
+      },
+      "dimension": "cooking",
+      "goal_raw": "(place cookware_1 table_1) (place bowl_1 tray_1) (place tool_1 tray_1)",
+      "goal_summary": "放到「厨具」→「台面」（cookware_1 / table_1）；放到「碗」→「托盘」（bowl_1 / tray_1）；放到「工具」→「托盘」（tool_1 / tray_1）",
+      "scene_demo_video_url": "data/videos/scenegen/BM-680-scene-demo.mp4",
+      "demo_video_label": "场景演示视频",
+      "variants": [],
+      "source_ids": [
+        "scenegen/penang_wok_pause_staging/0"
+      ],
+      "validation": {
+        "level": "compiled_stable",
+        "passed": true,
+        "solvability_verified": false
+      },
+      "delivery": {
+        "schema": "roborsi.scene_delivery.v1",
+        "acceptance_level": "compiled_stable",
+        "solvability_verified": false,
+        "sha256": "62fbe202806b530986294e5b54d647578dd45d267578064ffddd259c1e55b898"
+      }
     }
   ]
 }

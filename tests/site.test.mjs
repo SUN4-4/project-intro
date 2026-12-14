@@ -89,7 +89,11 @@ test("benchmark section renders catalog counts and task details dynamically", ()
   assert.match(js, /task\.task_uid/);
   assert.match(js, /showModal/);
   assert.match(js, /#task=/);
-  assert.match(js, /点击加载播放器/);
+  assert.match(js, /player.controls = true/);
+  assert.match(js, /player.playsInline = true/);
+  for (const type of ["success", "failure", "scene"]) {
+    assert.ok(html.includes(`data-recording="${type}"`));
+  }
   assert.doesNotMatch(js, /task-card__video-player/);
 });
 

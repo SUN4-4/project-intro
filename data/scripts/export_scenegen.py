@@ -108,7 +108,7 @@ def main(argv: list[str] | None = None) -> int:
     catalog = generator.catalog()
     robots = catalog.get("robots") or {}
     objects = catalog.get("objects") or {}
-    if "franka_emika_panda" not in robots or not objects:
+    if "unitree_g1_d_brainco" not in robots or not objects:
         print(
             "scene-gen asset library is incomplete; run "
             "`roborsi scene-gen assets --clone-menagerie --ingest-ycbv` first",

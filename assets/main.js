@@ -162,6 +162,17 @@ function appendText(parent, tag, className, text) {
   return node;
 }
 
+const recordingFilters = [...document.querySelectorAll("[data-recording]")];
+let recording = "all";
+
+function recordingType(item) {
+  if (!/\.(mp4|webm|ogg)(?:$|[?#])/i.test(item.src)) return "";
+  if (item.kind === "scene_demo") return "scene";
+  if (item.label?.includes("失败")) return "failure";
+  if (item.label?.includes("成功")) return "success";
+  return "other";
+}
+
 function createTaskCard(task, dataDir) {
   const card = document.createElement("article");
   card.className = "task-card";
@@ -217,6 +228,11 @@ function createTaskCard(task, dataDir) {
   image.width = overview.width || 512;
   image.height = overview.height || 512;
   media.append(image);
+  const types = new Set((task.media || []).map(recordingType).filter(Boolean));
+  card.dataset.recordings = [...types].join(" ");
+  const labels = { success: "成功", failure: "失败", scene: "场景", other: "其他" };
+  if (types.size) appendText(media, "span", "clip-label",
+    "▶ " + [...types].map(type => labels[type]).join(" / ") + "录像");
 
   const body = document.createElement("div");
   body.className = "task-card__body";
@@ -352,6 +368,7 @@ function evidenceValue(task, axis) {
 }
 
 function closeTaskDialog({ updateHash = true } = {}) {
+  taskDialog?.querySelectorAll("video").forEach(video => video.pause());
   if (taskDialog?.open) taskDialog.close();
   if (updateHash && location.hash.startsWith("#task=")) {
     history.replaceState(null, "", `${location.pathname}${location.search}#benchmarks`);
@@ -419,30 +436,36 @@ function openTaskDialog(task, trigger = null, { updateHash = true } = {}) {
   const mediaList = document.createElement("div");
   mediaList.className = "task-dialog__media";
   if (!task.media?.length) appendText(mediaList, "p", "task-dialog__muted", "暂无可用媒体。");
-  (task.media || []).forEach((item) => {
+  const clips = [...(task.media || [])];
+  clips.sort((a, b) => Number(recordingType(b) === recording) - Number(recordingType(a) === recording));
+  clips.forEach((item) => {
     const row = document.createElement("div");
     appendText(row, "span", "", `${item.label} · ${item.kind}`);
     const link = appendText(row, "a", "", "新窗口打开");
     link.href = item.src;
     link.target = "_blank";
     link.rel = "noopener";
-    if (/\.(mp4|webm|ogg)(?:$|[?#])/i.test(item.src)) {
-      const load = appendText(row, "button", "", "点击加载播放器");
-      load.type = "button";
-      load.addEventListener("click", () => {
-        const player = document.createElement("video");
-        player.controls = true;
-        player.preload = "metadata";
-        player.src = item.src;
-        player.setAttribute("aria-label", item.label);
-        row.append(player);
-        load.remove();
+    if (recordingType(item)) {
+      const player = document.createElement("video");
+      player.controls = true;
+      player.playsInline = true;
+      player.preload = "metadata";
+      player.src = item.src;
+      player.setAttribute("aria-label", item.label);
+      player.addEventListener("play", () => {
+        mediaList.querySelectorAll("video").forEach(other => {
+          if (other !== player) other.pause();
+        });
+      });
+      player.addEventListener("error", () => {
+        appendText(row, "p", "", "无法播放此录像，请尝试在新窗口打开。");
       }, { once: true });
+      row.prepend(player);
     }
     mediaList.append(row);
   });
   mediaSection.append(mediaList);
-  taskDialogContent.append(mediaSection);
+  statusPanel.after(mediaSection);
 
   const technical = document.createElement("details");
   technical.className = "task-dialog__technical";
@@ -461,6 +484,7 @@ function openTaskDialog(task, trigger = null, { updateHash = true } = {}) {
 
   if (!taskDialog.open) taskDialog.showModal();
   close.focus();
+  taskDialog.scrollTop = 0;
   if (updateHash) history.pushState(null, "", `#task=${encodeURIComponent(task.task_uid)}`);
 }
 
@@ -632,13 +656,19 @@ function renderCatalogCounts() {
 
 function applyTaskFilters() {
   const query = (taskSearchInput?.value || "").trim().toLowerCase();
+  recordingFilters.forEach(button => {
+    const selected = button.dataset.recording === recording;
+    button.classList.toggle("is-active", selected);
+    button.setAttribute("aria-pressed", String(selected));
+  });
   let visible = 0;
 
   taskCards.forEach((card) => {
     const matchesBenchmark =
       activeBenchmark === "all" || card.dataset.benchmark === activeBenchmark;
     const matchesQuery = !query || card.dataset.search.includes(query);
-    const show = matchesBenchmark && matchesQuery;
+    const matchesRecording = recording === "all" || card.dataset.recordings.split(" ").includes(recording);
+    const show = matchesBenchmark && matchesQuery && matchesRecording;
 
     card.hidden = !show;
     if (show) visible += 1;
@@ -674,7 +704,17 @@ benchmarkFilters.forEach((button) => {
   });
 });
 
+recordingFilters.forEach(button => button.addEventListener("click", () => {
+  recording = button.dataset.recording;
+  applyTaskFilters();
+}));
+document.querySelectorAll("[data-jump]").forEach(link => link.addEventListener("click", () => {
+  recording = link.dataset.jump;
+  taskSearchInput.value = "";
+  benchmarkFilters.find(button => button.dataset.benchmarkFilter === "all").click();
+}));
 taskSearchInput?.addEventListener("input", applyTaskFilters);
+
 
 renderCatalogCounts();
 renderRunSummary();

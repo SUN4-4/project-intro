@@ -7,13 +7,13 @@
       name="description"
       content="RoboRSI 机器人任务观测站：浏览跨六类 benchmark 的任务定义、第三视角场景、执行状态与轨迹证据。"
     />
-    <meta name="theme-color" content="#0b0e0d" />
+    <meta name="theme-color" content="#f7f8f4" />
     <title>RoboRSI Task Observatory</title>
     <link rel="icon" href="assets/brand-mark.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="assets/styles.css" />
+    <link rel="stylesheet" href="assets/styles.css?v=replays3" />
     <script>document.documentElement.classList.add("js");</script>
-    <script src="assets/tasks.js?v=3485552e86ef" defer></script>
-    <script src="assets/main.js?v=24eb23632e29" defer></script>
+    <script src="assets/tasks.js?v=58e42c1c85b3" defer></script>
+    <script src="assets/main.js?v=88bad022d622" defer></script>
   </head>
   <body class="observatory-shell">
     <a class="skip-link" href="#main">跳到主要内容</a>
@@ -37,94 +37,43 @@
       ><span></span><span></span></button>
 
       <nav class="site-nav" id="site-navigation" aria-label="主导航" data-nav>
-        <a href="#benchmarks">TASK INDEX</a>
+        <a href="#benchmarks">任务与录像</a>
       </nav>
 
       <a class="header-cta" href="#benchmarks">
         <span class="header-cta__status" aria-hidden="true"></span>
-        LIVE CATALOG
+        浏览任务 ↘
       </a>
     </header>
 
     <main id="main">
       <section class="hero hero--observatory" id="top" aria-labelledby="hero-title">
-        <div class="hero__grid" aria-hidden="true"></div>
         <div class="hero__content">
-          <div class="hero__system-line" data-reveal>
-            <span>ROBORSI / PUBLIC INDEX</span>
-            <span>CATALOG V2</span>
-            <span>UPDATED 2026.12</span>
-          </div>
-
-          <p class="hero__overline" data-reveal>ROBOT TASK OBSERVATORY</p>
-          <h1 id="hero-title" data-reveal>
-            看清任务，<br />
-            <span>再判断能力。</span>
-          </h1>
-          <p class="hero__lead" data-reveal>
-            一个面向机器人评测的公开任务索引。每个 BM 任务都绑定稳定身份、
-            场景概况、目标条件、执行结果与证据等级。模型的声明、仿真谓词和
-            可回放轨迹在这里被明确分开。
-          </p>
-
-          <div class="hero__actions" data-reveal>
-            <a class="button button--primary" href="#benchmarks">
-              进入任务矩阵
-              <span aria-hidden="true">↘</span>
-            </a>
-            <span class="hero__microcopy">NO CLAIM WITHOUT EVIDENCE</span>
+          <p class="section-code">ROBOT LEARNING　/　01</p>
+          <h1 id="hero-title">RoboRSI</h1>
+          <h2>机器人如何从尝试中学习？</h2>
+          <p class="hero__lead">从寻找物品到抓取、运送和放置，RoboRSI 将任务拆成一系列技能。执行失败时，系统会回看记录，定位出错的步骤，再改进相应的技能。</p>
+          <div class="hero__actions">
+            <a class="button button--primary" href="#benchmarks" data-jump="all">全部任务 ↘</a>
+            <a href="#benchmarks" data-jump="success">成功录像</a>
+            <a href="#benchmarks" data-jump="failure">失败录像</a>
           </div>
         </div>
-
-        <aside class="hero-console" aria-label="任务目录概况" data-reveal>
-          <div class="hero-console__header">
-            <span>OBSERVATORY / 01</span>
-            <span class="console-live"><i></i> ONLINE</span>
-          </div>
-          <div class="hero-console__scope">
-            <span>PUBLIC TASK SCOPE</span>
-            <strong data-catalog-total>438</strong>
-            <small>BM TASKS</small>
-          </div>
-          <dl class="hero-console__metrics">
-            <div><dt>BENCHMARKS</dt><dd data-catalog-groups>6</dd></div>
-            <div><dt>3RD-PERSON</dt><dd data-overview-count>—</dd></div>
-            <div><dt>FALLBACK</dt><dd data-fallback-count>—</dd></div>
-          </dl>
-          <div class="hero-console__trace" aria-hidden="true">
-            <span style="--h: 28%"></span><span style="--h: 44%"></span>
-            <span style="--h: 62%"></span><span style="--h: 36%"></span>
-            <span style="--h: 78%"></span><span style="--h: 55%"></span>
-            <span style="--h: 88%"></span><span style="--h: 48%"></span>
-            <span style="--h: 70%"></span><span style="--h: 96%"></span>
-            <span style="--h: 64%"></span><span style="--h: 82%"></span>
-          </div>
-          <p>SCENE → ACTION → PREDICATE → ARTIFACT</p>
-        </aside>
-
-        <div class="hero__rail" aria-hidden="true">
-          <span>01 / TASK DEFINITION</span>
-          <span>02 / EXECUTION RESULT</span>
-          <span>03 / ARTIFACT CERTIFICATION</span>
+        <div class="demo-placeholder">
+          <span>真机演示视频筹备中</span>
         </div>
-      </section>
-
-      <section class="principles" aria-label="证据原则">
-        <article data-reveal><span>01</span><strong>任务是什么</strong><p>统一第三视角、instruction 与机器目标共同定义任务。</p></article>
-        <article data-reveal><span>02</span><strong>执行发生了什么</strong><p>环境谓词决定成功，视频只负责展示过程。</p></article>
-        <article data-reveal><span>03</span><strong>证据可信到哪一层</strong><p>完整记录、独立回放和训练接纳分别认证。</p></article>
       </section>
 
       <section class="benchmarks" aria-labelledby="benchmarks-title">
         <div class="catalog-heading" id="benchmarks" data-reveal>
           <div>
-            <p class="section-code">INDEX / BM</p>
-            <h2 id="benchmarks-title">任务矩阵</h2>
+            <p class="section-code">TASK LIBRARY　/　02</p>
+            <h2 id="benchmarks-title">任务与录像</h2>
           </div>
           <p>
-            <span data-catalog-groups>6</span> 类 benchmark，
-            <span data-catalog-total>438</span> 个稳定任务身份。
-            先看场景，再看结果；点开任务查看四轴证据与媒体。
+            <span data-catalog-groups>—</span> 类 benchmark，
+            <span data-catalog-total>—</span> 个任务。
+            打开场景卡片查看录像与执行记录。同一任务可以同时有成功和失败录像。
           </p>
         </div>
 
@@ -134,9 +83,11 @@
         </aside>
 
         <div class="task-toolbar" data-reveal>
-          <div class="task-toolbar__topline">
-            <span>FILTER BY BENCHMARK</span>
-            <span>STABLE ID / THIRD-PERSON / EVIDENCE</span>
+          <div class="recordings" role="group" aria-label="按录像类型筛选">
+            <button class="task-filter" data-recording="all">全部任务</button>
+            <button class="task-filter" data-recording="success">成功录像</button>
+            <button class="task-filter" data-recording="failure">失败录像</button>
+            <button class="task-filter" data-recording="scene">场景演示</button>
           </div>
           <div class="task-toolbar__controls">
             <div class="task-filters" role="group" aria-label="按 benchmark 筛选">
@@ -151,29 +102,17 @@
             <div class="task-search">
               <label class="visually-hidden" for="task-search-input">搜索任务</label>
               <span aria-hidden="true">⌕</span>
-              <input id="task-search-input" type="search" placeholder="BM ID / TASK / INSTRUCTION" autocomplete="off" data-task-search />
+              <input id="task-search-input" type="search" placeholder="搜索编号、任务名或指令" autocomplete="off" data-task-search />
             </div>
           </div>
         </div>
 
         <div class="catalog-readout">
           <p class="task-status" role="status" aria-live="polite" data-task-status>正在加载 BM 任务</p>
-          <span>CLICK CARD FOR EVIDENCE</span>
+          <span>录像按尝试分类 · 卡片状态显示任务结果</span>
         </div>
         <div class="task-groups" data-task-groups></div>
         <p class="task-empty" data-task-empty hidden>没有匹配的任务。请调整关键词或 benchmark。</p>
-      </section>
-
-      <section class="method-strip" aria-labelledby="method-title">
-        <div>
-          <p class="section-code">METHOD / EVIDENCE</p>
-          <h2 id="method-title">成功不是一个标签，<br />而是一条证据链。</h2>
-        </div>
-        <ol>
-          <li><span>01</span><strong>ENVIRONMENT PREDICATE</strong><p>任务结果由环境最终状态裁定。</p></li>
-          <li><span>02</span><strong>CONTROL RECORD</strong><p>完整动作、初态和版本经过哈希验证。</p></li>
-          <li><span>03</span><strong>INDEPENDENT REPLAY</strong><p>支持的后端在新环境中重放并重新判定。</p></li>
-        </ol>
       </section>
     </main>
 
