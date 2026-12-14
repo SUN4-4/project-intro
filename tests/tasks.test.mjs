@@ -194,18 +194,27 @@ test("household SceneGen 200 is grouped into forty concrete scene types", () => 
   assert.equal(plan.counts.families, 10);
   assert.equal(plan.counts.scene_types, 40);
 
-  const household = allTasks.filter(
-    (task) => task.benchmark === "scenegen" && task.catalog_group,
-  );
-  assert.equal(household.length, 200);
-  assert.equal(new Set(household.map((task) => task.catalog_group)).size, 40);
-  assert.equal(new Set(household.map((task) => task.household_family)).size, 10);
-  household.forEach((task) => {
-    assert.ok(task.catalog_group_label, `${task.id}: catalog group label`);
-    assert.ok(task.household_family_label, `${task.id}: household family label`);
-    assert.ok(task.room_labels?.length, `${task.id}: room label`);
-    assert.equal(task.delivery?.solvability_verified, false);
-  });
+  assert.equal(new Set(plan.tasks.map((task) => task.scene_type)).size, 40);
+});
+
+test("Atlas replaces retired scenes with ten rooms and paired native cameras", () => {
+  const atlas = allTasks.filter(t => t.benchmark === "scenegen" && t.atlas);
+  assert.equal(atlas.length, 100);
+  assert.equal(new Set(atlas.map(t => t.atlas.number)).size, 100);
+  assert.equal(new Set(atlas.map(t => t.suite)).size, 10);
+  assert.equal(atlas.filter(t => t.atlas.cycles).length, 10);
+  for (const t of atlas) {
+    assert.equal(atlas.filter(other => other.suite === t.suite).length, 10);
+    assert.equal(t.bm_seq, 680 + t.atlas.number);
+    assert.equal(t.validation.passed, true);
+    assert.equal(t.validation.synthetic_predicate_check, true);
+    assert.equal(t.validation.solvability_verified, false);
+    const base = "data/scenegen/images/" + String(t.atlas.number).padStart(3, "0");
+    for (const camera of ["native","agent"]) {
+      assert.ok(existsSync(localPath(base+"-"+camera+".jpg")));
+    }
+    if (t.atlas.cycles) assert.ok(existsSync(localPath("data/scenegen/"+t.atlas.cycles)));
+  }
 });
 
 test("generated JSON catalog matches the browser catalog", () => {
