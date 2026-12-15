@@ -1,0 +1,21 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>机器人轨迹实验 · RoboRSI</title>
+<style>
+*{box-sizing:border-box}body{background:#f4f5ef;color:#102b29;margin:0 auto;padding:28px 5% 70px;max-width:1320px;font:16px/1.7 system-ui}a{color:#11695d}header{display:flex;justify-content:space-between;border-bottom:1px solid #b9c7be;padding-bottom:16px}h1{font-size:clamp(36px,5vw,62px);line-height:1.15;letter-spacing:-.04em}p{max-width:78ch}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}article{background:white;overflow:hidden;border-radius:15px}article div{padding:12px 18px 18px}strong{float:right;color:#026859}small{display:block;color:#48645e}video{width:100%;display:block;background:#102322;aspect-ratio:4/3}main{display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:center;margin:42px 0}main video{border-radius:16px}em{font:700 34px system-ui;color:#086b59}h2{margin:42px 0 4px}@media(max-width:760px){main{display:block}header{font-size:13px}}</style>
+<header><a href="index.html">← RoboRSI 项目首页</a><span>SKILL DISCOVERY　/　2026.12.15</span></header>
+<main><div><h1>机器人轨迹实验</h1><em>86 / 110</em>　新种子成功率 78.2%<p>固定控制策略后，Panda 在 robosuite 的 11 个任务上各测试 10 个新种子。双臂搬运成功 8 次，悬挂工具成功 2 次。</p><p>控制器读取仿真状态，向机器人发送动作，由原环境判定成功。该实验用于技能探索，单独统计，未合入标准评测。</p></div>
+<video controls playsinline preload="metadata" aria-label="11 项成功片段合集" src="data/videos/native15/highlights.mp4"></video></main>
+<h2>robosuite　/　Panda</h2>
+<p>每张卡片给出最终策略在种子 15–24 上的成功次数。视频展示首版策略在种子 0 上的成功回放，约两倍速。最终策略在全部 25 个种子上共成功 223/275 次，含调试数据。223 条成功轨迹均从重置状态重放通过。</p>
+<section><article><video controls preload="none" playsinline src="data/videos/native15/Lift.mp4"></video><div><b>提起方块</b><strong>10 / 10</strong><small>Lift</small></div></article>
+<article><video controls preload="none" playsinline src="data/videos/native15/Stack.mp4"></video><div><b>堆叠方块</b><strong>9 / 10</strong><small>Stack</small></div></article>
+<article><video controls preload="none" playsinline src="data/videos/native15/Door.mp4"></video><div><b>打开柜门</b><strong>8 / 10</strong><small>Door</small></div></article>
+<article><video controls preload="none" playsinline src="data/videos/native15/PickPlace.mp4"></video><div><b>分类放置</b><strong>8 / 10</strong><small>PickPlace</small></div></article>
+<article><video controls preload="none" playsinline src="data/videos/native15/Wipe.mp4"></video><div><b>擦拭桌面</b><strong>10 / 10</strong><small>Wipe</small></div></article>
+<article><video controls preload="none" playsinline src="data/videos/native15/NutAssembly.mp4"></video><div><b>装配螺母</b><strong>4 / 10</strong><small>NutAssembly</small></div></article>
+<article><video controls preload="none" playsinline src="data/videos/native15/ToolHang.mp4"></video><div><b>悬挂工具</b><strong>2 / 10</strong><small>ToolHang</small></div></article>
+<article><video controls preload="none" playsinline src="data/videos/native15/TwoArmLift.mp4"></video><div><b>双臂抬举</b><strong>10 / 10</strong><small>TwoArmLift</small></div></article>
+<article><video controls preload="none" playsinline src="data/videos/native15/TwoArmHandover.mp4"></video><div><b>双臂交接</b><strong>9 / 10</strong><small>TwoArmHandover</small></div></article>
+<article><video controls preload="none" playsinline src="data/videos/native15/TwoArmTransport.mp4"></video><div><b>跨箱搬运</b><strong>8 / 10</strong><small>TwoArmTransport</small></div></article>
+<article><video controls preload="none" playsinline src="data/videos/native15/TwoArmPegInHole.mp4"></video><div><b>双臂插销</b><strong>8 / 10</strong><small>TwoArmPegInHole</small></div></article>
+</section><h2>RoboDojo　/　ARX X5</h2><p>首批 39 个有动作记录的任务中，叠积木（stack_blocks）和按数字按键（press_by_number）通过了原生终局判定。这里统计的是至少成功一次的任务数。部分策略依赖已知布局与指令，跨布局表现仍待验证。</p><a href="index.html#benchmarks">返回任务与录像 ↗</a>
+<script>document.addEventListener('play',e=>document.querySelectorAll('video').forEach(v=>{if(v!==e.target)v.pause()}),true)</script></html>
