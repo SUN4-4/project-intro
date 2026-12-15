@@ -125,6 +125,24 @@ const benchmarkData = Array.isArray(window.BM_CATALOG?.groups)
     ? window.BENCHMARK_TASKS
     : [];
 
+// Verified Panda discovery panel, seeds 15–24. Preserve standard BM outcomes.
+const nativeWins = {
+  "Door": 8,
+  "Lift": 10,
+  "NutAssembly": 4,
+  "PickPlace": 8,
+  "Stack": 9,
+  "ToolHang": 2,
+  "TwoArmHandover": 9,
+  "TwoArmLift": 10,
+  "TwoArmPegInHole": 8,
+  "TwoArmTransport": 8,
+  "Wipe": 10
+};
+function discoveryWins(task) {
+  return task.benchmark === "robosuite" ? nativeWins[task.id] : undefined;
+}
+
 const IMAGE_KIND_LABELS = {
   source_image: "来源图像",
   scene_layout: "场景平面图",
@@ -144,6 +162,14 @@ let activeBenchmark = "all";
 let lastDialogTrigger = null;
 
 function executionPresentation(task) {
+  const wins = discoveryWins(task);
+  if (wins && (!task.bm_status || task.bm_status === "untested")) {
+    return {
+      status: "discovery",
+      label: "真值探索成功",
+      detail: `Panda 在 10 个新种子中成功 ${wins} 次，成功轨迹已重放验证。标准评测待执行。`,
+    };
+  }
   const status = ["success", "failure", "untested"].includes(task.bm_status)
     ? task.bm_status
     : "untested";
@@ -173,7 +199,19 @@ function recordingType(item) {
   return "other";
 }
 
+function withDiscoveryMedia(task) {
+  if (discoveryWins(task)) {
+    const src = `data/videos/native15/${task.id}.mp4`;
+    task = { ...task, media: [
+      { kind: "result", src, label: "真值探索成功回放 · 首版策略 · 种子 0", status: "available" },
+      ...(task.media || []).filter(item => item.src !== src),
+    ] };
+  }
+  return task;
+}
+
 function createTaskCard(task, dataDir) {
+  task = withDiscoveryMedia(task);
   const card = document.createElement("article");
   card.className = "task-card";
   card.dataset.benchmark = task.benchmark;
@@ -296,7 +334,7 @@ function createTaskCard(task, dataDir) {
   if (metrics.length) {
     const line = document.createElement("span");
     line.className = "task-card__exec-metrics";
-    line.textContent = metrics.join(" · ");
+    line.textContent = presentation.status === "discovery" ? `成功率 ${discoveryWins(task) * 10}% · 10 次尝试` : metrics.join(" · ");
     exec.append(line);
   }
   appendText(exec, "span", "task-card__status-detail", presentation.detail);
@@ -352,7 +390,7 @@ const runSummaryRoot = document.querySelector("[data-run-summary]");
 const taskDialog = document.querySelector("[data-task-dialog]");
 const taskDialogContent = document.querySelector("[data-task-dialog-content]");
 const allCatalogTasks = Array.isArray(window.BM_CATALOG?.tasks) ? window.BM_CATALOG.tasks : [];
-const tasksByUid = new Map(allCatalogTasks.map((task) => [task.task_uid, task]));
+const tasksByUid = new Map(allCatalogTasks.map((task) => [task.task_uid, withDiscoveryMedia(task)]));
 
 function evidenceValue(task, axis) {
   if (axis === "执行结果") return executionPresentation(task).label;
@@ -539,6 +577,7 @@ function renderRunSummary() {
     ["全部任务", `${all.length}`],
     ["成功", `${successes.length}`],
     ["失败", `${failures.length}`],
+    ["真值探索成功", String(all.filter(t => statusOf(t) === "discovery").length)],
     ["未测试", `${untested.length}`],
     [
       "成功率（已测试）",
@@ -571,7 +610,7 @@ function renderRunSummary() {
   const note = document.createElement("p");
   note.className = "run-summary__note";
   note.textContent =
-    `范围：${benchmarkData.length} 个 benchmark、${all.length} 个 BM 任务。状态统一为“成功 / 失败 / 未测试”。` +
+    `范围：${benchmarkData.length} 个 benchmark、${all.length} 个 BM 任务。真值探索成功单独统计，不计入标准评测成功率。` +
     "LIBERO 成功由环境谓词判定；RoboTwin 成功为 Agent 声明，详情中会明确说明。" +
     "pending、blocked、infra 和 unknown 均归为“未测试”，因为任务没有取得明确的有效判定。";
   runSummaryRoot.append(note);
