@@ -1,0 +1,20 @@
+task,seed,objects,log
+adjust_bottle,53,001_bottle,tw3.log
+shake_bottle,52,001_bottle,tw3.log
+shake_bottle,53,001_bottle,tw3.log
+shake_bottle_horizontally,52,001_bottle,tw3.log
+shake_bottle_horizontally,53,001_bottle,tw3.log
+dump_bin_bigbin,50,"garbage, garbage",tw3.log
+dump_bin_bigbin,51,"garbage, garbage, garbage, garbage, garbage",tw3.log
+dump_bin_bigbin,52,"garbage, garbage, garbage, garbage, garbage",tw3.log
+dump_bin_bigbin,54,"garbage, garbage",tw3.log
+move_can_pot,50,105_sauce-can,tw3.log
+pick_diverse_bottles,53,001_bottle,tw3.log
+pick_diverse_bottles,54,001_bottle,tw3.log
+dump_bin_bigbin,55,"garbage, garbage, garbage",tw6.log
+dump_bin_bigbin,56,garbage,tw6.log
+dump_bin_bigbin,57,"garbage, garbage, garbage",tw6.log
+dump_bin_bigbin,60,"garbage, garbage, garbage, garbage, garbage",tw6.log
+dump_bin_bigbin,61,"garbage, garbage, garbage, garbage, garbage",tw6.log
+dump_bin_bigbin,62,"garbage, garbage, garbage, garbage, garbage",tw6.log
+dump_bin_bigbin,64,garbage,tw6.log
