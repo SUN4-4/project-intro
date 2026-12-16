@@ -10,11 +10,11 @@
     <meta name="theme-color" content="#f7f8f4" />
     <title>RoboRSI Task Observatory</title>
     <link rel="icon" href="assets/brand-mark.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="assets/styles.css?v=ex1v1" />
+    <link rel="stylesheet" href="assets/styles.css?v=oneclip1" />
     <script>document.documentElement.classList.add("js");</script>
-    <script src="assets/tasks.js?v=0a4a87ccdcb3" defer></script>
+    <script src="assets/tasks.js?v=b6eba3060d76" defer></script>
     <script src="assets/ex1.js?v=ex1v1" defer></script>
-    <script src="assets/main.js?v=ex1v1" defer></script>
+    <script src="assets/main.js?v=oneclip1" defer></script>
   </head>
   <body class="observatory-shell">
     <a class="skip-link" href="#main">跳到主要内容</a>
@@ -107,12 +107,13 @@
           <p>从 catalog 汇总谓词、失败、基础设施状态与迭代信息。</p>
         </aside>
 
+        <p class="replay-note">五个基准共 333 项任务，每项一段录像。优先展示最近一次成功，五次均未成功时展示第 5 次。失败与未完成分开标注。录像按实验记录重建。BEHAVIOR 保留官方演示链接。</p>
         <div class="task-toolbar" data-reveal>
           <div class="recordings" role="group" aria-label="按录像类型筛选">
             <button class="task-filter" data-recording="all">全部任务</button>
             <button class="task-filter" data-recording="success">成功录像</button>
             <button class="task-filter" data-recording="failure">失败录像</button>
-            <button class="task-filter" data-recording="scene">场景演示</button>
+            <button class="task-filter" data-recording="incomplete">未完成录像</button>
           </div>
           <div class="task-toolbar__controls">
             <div class="task-filters" role="group" aria-label="按 benchmark 筛选">

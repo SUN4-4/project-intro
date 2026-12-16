@@ -213,26 +213,10 @@ const recordingFilters = [...document.querySelectorAll("[data-recording]")];
 let recording = "all";
 
 function recordingType(item) {
-  if (!/\.(mp4|webm|ogg)(?:$|[?#])/i.test(item.src)) return "";
-  if (item.kind === "scene_demo") return "scene";
-  if (item.label?.includes("失败")) return "failure";
-  if (item.label?.includes("成功")) return "success";
-  return "other";
-}
-
-function withDiscoveryMedia(task) {
-  if (discoveryWins(task)) {
-    const src = `data/videos/native15/${task.id}.mp4`;
-    task = { ...task, media: [
-      { kind: "result", src, label: "真值探索成功回放 · 首版策略 · 种子 0", status: "available" },
-      ...(task.media || []).filter(item => item.src !== src),
-    ] };
-  }
-  return task;
+  return item.outcome || "";
 }
 
 function createTaskCard(task, dataDir) {
-  task = withDiscoveryMedia(task);
   const card = document.createElement("article");
   card.className = "task-card";
   card.dataset.benchmark = task.benchmark;
@@ -289,7 +273,7 @@ function createTaskCard(task, dataDir) {
   media.append(image);
   const types = new Set((task.media || []).map(recordingType).filter(Boolean));
   card.dataset.recordings = [...types].join(" ");
-  const labels = { success: "成功", failure: "失败", scene: "场景", other: "其他" };
+  const labels = { success: "成功", failure: "失败", incomplete: "未完成" };
   if (types.size) appendText(media, "span", "clip-label",
     "▶ " + [...types].map(type => labels[type]).join(" / ") + "录像");
 
@@ -384,8 +368,8 @@ function createTaskCard(task, dataDir) {
 
   const actions = document.createElement("div");
   actions.className = "task-card__actions";
-  appendText(actions, "span", "task-card__media-count", `${task.media?.length || 0} 个媒体`);
-  const detail = appendText(actions, "button", "task-card__detail", "查看详情");
+  appendText(actions, "span", "task-card__media-count", task.media[0]?.label || "");
+  const detail = appendText(actions, "button", "task-card__detail", task.benchmark === "behavior" ? "查看详情" : "观看回放");
   detail.type = "button";
   detail.dataset.taskDetail = task.task_uid;
   detail.setAttribute("aria-haspopup", "dialog");
@@ -412,18 +396,15 @@ const runSummaryRoot = document.querySelector("[data-run-summary]");
 const taskDialog = document.querySelector("[data-task-dialog]");
 const taskDialogContent = document.querySelector("[data-task-dialog-content]");
 const allCatalogTasks = Array.isArray(window.BM_CATALOG?.tasks) ? window.BM_CATALOG.tasks : [];
-const tasksByUid = new Map(allCatalogTasks.map((task) => [task.task_uid, withDiscoveryMedia(task)]));
+const tasksByUid = new Map(allCatalogTasks.map((task) => [task.task_uid, task]));
 
 function evidenceValue(task, axis) {
   if (axis === "执行结果") return executionPresentation(task).label;
+  if (task.benchmark === "behavior" && axis === "产物") return "官方演示";
   if (axis === "验证") {
-    if (task.agent_verified === true || task.agent_confirmed_success === true) return "已验证";
-    if (task.agent_verified === false || task.agent_confirmed_success === false) return "验证未通过";
-    return "未验证";
+    return ({ pass: "回放通过", fail: "回放未通过", unknown: "待复核" })[task.media[0]?.replay] || "不适用";
   }
-  if (axis === "产物") return task.agent_artifact_status || (task.media?.length ? "有媒体证据" : "无媒体证据");
-  if (task.agent_success_for_training === true) return "可用于训练";
-  if (task.agent_success_for_training === false) return "不可用于训练";
+  if (axis === "产物") return task.media.length ? "执行录像" : "无录像";
   return "未评估";
 }
 
@@ -445,7 +426,7 @@ function openTaskDialog(task, trigger = null, { updateHash = true } = {}) {
   header.className = "task-dialog__header";
   const heading = document.createElement("div");
   appendText(heading, "span", "task-dialog__id", `${task.bm_id} · ${task.id}`);
-  const title = appendText(heading, "h2", "", task.display_name || task.name);
+  const title = appendText(heading, "h2", "", task.display_name || task.name.replaceAll("_", " "));
   title.id = "task-dialog-title";
   const close = appendText(header, "button", "task-dialog__close", "关闭");
   close.type = "button";
@@ -493,40 +474,43 @@ function openTaskDialog(task, trigger = null, { updateHash = true } = {}) {
   taskDialogContent.append(evidence);
 
   const mediaSection = document.createElement("section");
-  appendText(mediaSection, "h3", "", `媒体（${task.media?.length || 0}）`);
+  const item = task.media[0];
   const mediaList = document.createElement("div");
   mediaList.className = "task-dialog__media";
-  if (!task.media?.length) appendText(mediaList, "p", "task-dialog__muted", "暂无可用媒体。");
-  const clips = [...(task.media || [])];
-  clips.sort((a, b) => Number(recordingType(b) === recording) - Number(recordingType(a) === recording));
-  clips.forEach((item) => {
+  if (item?.kind === "official") {
     const row = document.createElement("div");
-    appendText(row, "span", "", `${item.label} · ${item.kind}`);
+    const link = appendText(row, "a", "", item.label + " ↗");
+    link.href = item.src;
+    link.target = "_blank";
+    link.rel = "noopener";
+    mediaList.append(row);
+  } else if (item) {
+    appendText(mediaSection, "h3", "", item.outcome === "success" ? "最近一次成功" : "五次均未成功 · 最后一次执行");
+    const row = document.createElement("div");
+    const player = document.createElement("video");
+    player.controls = true;
+    player.playsInline = true;
+    player.preload = "metadata";
+    player.src = item.src;
+    player.setAttribute("aria-label", item.label);
+    player.addEventListener("error", () => {
+      appendText(row, "p", "", "无法播放此录像，请尝试在新窗口打开。");
+    }, { once: true });
+    row.append(player);
+    const source = task.benchmark === "libero" ? "记录状态重建" : "模拟器动作重放";
+    appendText(row, "span", "", item.label + " · " + source);
+    if (item.pair_id === "BM-332-5") {
+      appendText(row, "p", "task-dialog__notice", "原记录在第 479 步失败，重放在第 467 步提前判定失败。");
+    }
     const link = appendText(row, "a", "", "新窗口打开");
     link.href = item.src;
     link.target = "_blank";
     link.rel = "noopener";
-    if (recordingType(item)) {
-      const player = document.createElement("video");
-      player.controls = true;
-      player.playsInline = true;
-      player.preload = "metadata";
-      player.src = item.src;
-      player.setAttribute("aria-label", item.label);
-      player.addEventListener("play", () => {
-        mediaList.querySelectorAll("video").forEach(other => {
-          if (other !== player) other.pause();
-        });
-      });
-      player.addEventListener("error", () => {
-        appendText(row, "p", "", "无法播放此录像，请尝试在新窗口打开。");
-      }, { once: true });
-      row.prepend(player);
-    }
     mediaList.append(row);
-  });
+  }
   mediaSection.append(mediaList);
-  statusPanel.after(mediaSection);
+  if (item?.kind === "result") header.after(mediaSection);
+  else statusPanel.after(mediaSection);
 
   const technical = document.createElement("details");
   technical.className = "task-dialog__technical";

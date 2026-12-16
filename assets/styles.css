@@ -314,3 +314,9 @@ img, video { display: block; max-width: 100%; }
 .ex1 td span { display:block; padding:.25rem; background:linear-gradient(to right,#cde9de var(--rate),transparent var(--rate)); }
 .ex1 tbody tr:last-child,.ex1 a,.ex1-task { font-weight:600; color:var(--signal); }
 .ex1 a { text-decoration:underline; text-underline-offset:4px; }
+
+.replay-note { color:var(--muted); font-size:.86rem; line-height:1.65; margin:.9rem 0; }
+.task-dialog__media video { display:block; width:100%; max-height:55vh; object-fit:contain; }
+.task-dialog__header h2 { font-size:clamp(1.35rem,2.6vw,2rem); letter-spacing:-.02em; overflow-wrap:anywhere; }
+.task-dialog__header > div { min-width:0; }
+.task-dialog__close { width:auto; min-width:3.5rem; flex-shrink:0; white-space:nowrap; }
