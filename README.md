@@ -5,7 +5,7 @@
 > 本目录已归并到 EDD 仓库的 `website/`，由 `website-subagent` 对应的网站工作流维护。
 > 预览、测试与归属说明见 [`../docs/WEBSITE.md`](../docs/WEBSITE.md)。
 
-当前目录包含 7 组共 438 项任务。实验一保留 333 项，每项一个录像。新增的 40 个 LIBERO-Plus 布局变体和 65 个 RoboCasa365 原子任务展示重置画面，暂未评测。历史记录保存在 `docs/paper/ex1`。
+当前目录包含 7 组共 438 项任务。每项执行五次，保留最近成功或最后一次失败的录像。历史记录保存在 `docs/paper/ex1`。
 
 RoboTwin 结果通过 `scripts/merge_robotwin_results.py` 合并进发布用的
 artifact 覆盖层（exec 状态、成功/失败视频、results.json），再随

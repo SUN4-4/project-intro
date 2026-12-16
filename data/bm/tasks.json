@@ -21423,10 +21423,22 @@
           "catalog_revision": "57cd676c21976ffb75b1590015f73070cf9865e613db8731724c3d5904897216",
           "benchmark": "libero-plus",
           "benchmark_label": "LIBERO-Plus",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-781-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-781-5.mp4",
+              "label": "第 5 次 · 成功 · 实例 34"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 5/5"
         },
         {
           "id": "libero_spatial/1911",
@@ -21459,10 +21471,22 @@
           "catalog_revision": "aad119ec45ff60ca4bd967d74517da472f2c50db3c563a928adde872cec9c4c7",
           "benchmark": "libero-plus",
           "benchmark_label": "LIBERO-Plus",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-782-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-782-5.mp4",
+              "label": "第 5 次 · 成功 · 实例 34"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 5/5"
         },
         {
           "id": "libero_spatial/1772",
@@ -21495,10 +21519,22 @@
           "catalog_revision": "dbe10321572a5136be67822fd911178bb5f391f786aadb92fb42df2eab60221a",
           "benchmark": "libero-plus",
           "benchmark_label": "LIBERO-Plus",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-783-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-783-5.mp4",
+              "label": "第 5 次 · 成功 · 实例 34"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 4/5"
         },
         {
           "id": "libero_spatial/1949",
@@ -21531,10 +21567,22 @@
           "catalog_revision": "d64c4bd2a3bf9499b420af103b0f2f3e40a8413c110a2841ffa14989debcb59c",
           "benchmark": "libero-plus",
           "benchmark_label": "LIBERO-Plus",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-784-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-784-5.mp4",
+              "label": "第 5 次 · 成功 · 实例 34"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 5/5"
         },
         {
           "id": "libero_spatial/1807",
@@ -21567,10 +21615,22 @@
           "catalog_revision": "6a8a0f1237b7a350a476d337ae18c9d57dccdab9fe5dcfbb78cb06026a25fe7f",
           "benchmark": "libero-plus",
           "benchmark_label": "LIBERO-Plus",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-785-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-785-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "libero_spatial/1999",
@@ -21603,10 +21663,22 @@
           "catalog_revision": "71203ca7fc5e2fc5524aeefec114fec3c345a937193dedf902e1df32d0d6d92c",
           "benchmark": "libero-plus",
           "benchmark_label": "LIBERO-Plus",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-786-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-786-5.mp4",
+              "label": "第 5 次 · 成功 · 实例 34"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 5/5"
         },
         {
           "id": "libero_spatial/1852",
@@ -21639,10 +21711,22 @@
           "catalog_revision": "60a6ca2a5bcee5a61b7979b039f32bb41c6319fe41e6b87d59f993e6f499ff09",
           "benchmark": "libero-plus",
           "benchmark_label": "LIBERO-Plus",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-787-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-787-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "libero_spatial/2033",
@@ -21675,10 +21759,22 @@
           "catalog_revision": "a588696bbdc2d365cfdec28edf3a49c8970c44a5c907961148ffa67634827236",
           "benchmark": "libero-plus",
           "benchmark_label": "LIBERO-Plus",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-788-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-788-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "libero_spatial/1885",
@@ -21711,10 +21807,22 @@
           "catalog_revision": "9c053d80aa5db83eef854d0e4144581f815c82c024b362ea2d2484b3901413de",
           "benchmark": "libero-plus",
           "benchmark_label": "LIBERO-Plus",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-789-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-789-5.mp4",
+              "label": "第 5 次 · 成功 · 实例 34"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 5/5"
         },
         {
           "id": "libero_spatial/2069",
@@ -21747,10 +21855,22 @@
           "catalog_revision": "c314415056663a790f292d478733dea9a6001943d360679cf858dd5148cffddd",
           "benchmark": "libero-plus",
           "benchmark_label": "LIBERO-Plus",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-790-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-790-5.mp4",
+              "label": "第 5 次 · 成功 · 实例 34"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 5/5"
         },
         {
           "id": "libero_object/1824",
@@ -21783,10 +21903,22 @@
           "catalog_revision": "e9eb17dc127d7270bf04e593b880be3fa9cca0b878e9bef29826251051e442a1",
           "benchmark": "libero-plus",
           "benchmark_label": "LIBERO-Plus",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-791-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-791-5.mp4",
+              "label": "第 5 次 · 成功 · 实例 34"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 5/5"
         },
         {
           "id": "libero_object/1991",
@@ -21819,10 +21951,22 @@
           "catalog_revision": "c7b2a74432881308e6d7720b75c91aaf79626276130dd10cd2bbe570066c314b",
           "benchmark": "libero-plus",
           "benchmark_label": "LIBERO-Plus",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-792-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-792-5.mp4",
+              "label": "第 5 次 · 成功 · 实例 34"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 5/5"
         },
         {
           "id": "libero_object/2136",
@@ -21855,10 +21999,22 @@
           "catalog_revision": "42c266bba5468af6a2b6fd547aa00bcb94272e91bf7c1e8da2956ed2f4b4fdc6",
           "benchmark": "libero-plus",
           "benchmark_label": "LIBERO-Plus",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-793-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-793-5.mp4",
+              "label": "第 5 次 · 成功 · 实例 34"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 5/5"
         },
         {
           "id": "libero_object/1863",
@@ -21891,10 +22047,22 @@
           "catalog_revision": "94c4c905aa9031cff5799373d113f8ca356f0e1b8bbbc1b5b0d164587868cdae",
           "benchmark": "libero-plus",
           "benchmark_label": "LIBERO-Plus",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-794-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-794-5.mp4",
+              "label": "第 5 次 · 成功 · 实例 34"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 5/5"
         },
         {
           "id": "libero_object/2012",
@@ -21927,10 +22095,22 @@
           "catalog_revision": "ae4dde5328bc43964f8d35d69544e942de1ae88a040235dc75e896587bf8b4d1",
           "benchmark": "libero-plus",
           "benchmark_label": "LIBERO-Plus",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-795-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-795-5.mp4",
+              "label": "第 5 次 · 成功 · 实例 34"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 5/5"
         },
         {
           "id": "libero_object/2176",
@@ -21963,10 +22143,22 @@
           "catalog_revision": "0689650f2c26e31150b413de93aa70d0499355276b09c0a12df04b15f95f20da",
           "benchmark": "libero-plus",
           "benchmark_label": "LIBERO-Plus",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-796-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-796-5.mp4",
+              "label": "第 5 次 · 成功 · 实例 34"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 5/5"
         },
         {
           "id": "libero_object/1917",
@@ -21999,10 +22191,22 @@
           "catalog_revision": "14c778b1f3c04afe99ba0439aa6641c4782f81a78da55fe18052e40efa1ce425",
           "benchmark": "libero-plus",
           "benchmark_label": "LIBERO-Plus",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-797-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-797-5.mp4",
+              "label": "第 5 次 · 成功 · 实例 34"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 5/5"
         },
         {
           "id": "libero_object/2037",
@@ -22035,10 +22239,22 @@
           "catalog_revision": "c5527f84a3bda3a6722a359ef0564961b68d48a5aaf1a91cc8c87234877b4354",
           "benchmark": "libero-plus",
           "benchmark_label": "LIBERO-Plus",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-798-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-798-5.mp4",
+              "label": "第 5 次 · 成功 · 实例 34"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 3/5"
         },
         {
           "id": "libero_object/1960",
@@ -22071,10 +22287,22 @@
           "catalog_revision": "08fe17baa9959c7714cadcfef5c8da2061cb5fd13f38b00c7de5f65c302e67c0",
           "benchmark": "libero-plus",
           "benchmark_label": "LIBERO-Plus",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-799-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-799-5.mp4",
+              "label": "第 5 次 · 成功 · 实例 34"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 5/5"
         },
         {
           "id": "libero_object/2082",
@@ -22107,10 +22335,22 @@
           "catalog_revision": "6af4fdef289eb58bc0e0d274db23d15cd72b3a5aaf9cb688ec7e450505181471",
           "benchmark": "libero-plus",
           "benchmark_label": "LIBERO-Plus",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-800-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-800-5.mp4",
+              "label": "第 5 次 · 成功 · 实例 34"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 5/5"
         },
         {
           "id": "libero_goal/1892",
@@ -22143,10 +22383,22 @@
           "catalog_revision": "fea19732c680806ed51425b3a6ab8245d866b058c28b3b23dc95a612e39c2e02",
           "benchmark": "libero-plus",
           "benchmark_label": "LIBERO-Plus",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-801-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-801-5.mp4",
+              "label": "第 5 次 · 成功 · 实例 34"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 5/5"
         },
         {
           "id": "libero_goal/2076",
@@ -22179,10 +22431,22 @@
           "catalog_revision": "8f7daf70e12c02355374eafea41fba0fe86b61e84c8789ad32bdd3bb10be1b2f",
           "benchmark": "libero-plus",
           "benchmark_label": "LIBERO-Plus",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-802-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-802-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "libero_goal/2221",
@@ -22215,10 +22479,22 @@
           "catalog_revision": "290e7648985f4485469f844f96b93ff7876e4a917af6b9000e40e4d54fcd8c37",
           "benchmark": "libero-plus",
           "benchmark_label": "LIBERO-Plus",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-803-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-803-5.mp4",
+              "label": "第 5 次 · 成功 · 实例 34"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 5/5"
         },
         {
           "id": "libero_goal/1933",
@@ -22251,10 +22527,22 @@
           "catalog_revision": "b9f7bc610f440bdb9005a485b91d3ee5a64befadbfd92aba5f2ade6f746e2006",
           "benchmark": "libero-plus",
           "benchmark_label": "LIBERO-Plus",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-804-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-804-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "libero_goal/2096",
@@ -22287,10 +22575,22 @@
           "catalog_revision": "f8a8e3e20c14ad1f1f5448ec604298816a104109ba33fe4a8889c5b4ddb2aba4",
           "benchmark": "libero-plus",
           "benchmark_label": "LIBERO-Plus",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-805-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-805-5.mp4",
+              "label": "第 5 次 · 成功 · 实例 34"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 5/5"
         },
         {
           "id": "libero_goal/1984",
@@ -22323,10 +22623,22 @@
           "catalog_revision": "966541f388e6b207bcd40d5c339d9d0bf6a473b098aa8c9dc41109241ef878ff",
           "benchmark": "libero-plus",
           "benchmark_label": "LIBERO-Plus",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-806-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-806-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "libero_goal/2128",
@@ -22359,10 +22671,22 @@
           "catalog_revision": "f71868db052f923551dc79b29f3b0e4d5bb05952521bd7f5debffe529a9625da",
           "benchmark": "libero-plus",
           "benchmark_label": "LIBERO-Plus",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-807-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-807-5.mp4",
+              "label": "第 5 次 · 成功 · 实例 34"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 5/5"
         },
         {
           "id": "libero_goal/2276",
@@ -22395,10 +22719,22 @@
           "catalog_revision": "bde2ddb12d679cd2d9eaf7bd5c9ae83f76230a70a4d73480ef43ca6dc678d488",
           "benchmark": "libero-plus",
           "benchmark_label": "LIBERO-Plus",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-808-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-808-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "libero_goal/2023",
@@ -22431,10 +22767,22 @@
           "catalog_revision": "25174c37606bd5bffc8816288a2ddcf8119129919da5c4d548b17cd8e1c21d85",
           "benchmark": "libero-plus",
           "benchmark_label": "LIBERO-Plus",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-809-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-809-5.mp4",
+              "label": "第 5 次 · 成功 · 实例 34"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 5/5"
         },
         {
           "id": "libero_goal/2209",
@@ -22467,10 +22815,22 @@
           "catalog_revision": "eae801246305abb79f33fec34c947b6933797c4b5fefe3f6a612b81d396e1b33",
           "benchmark": "libero-plus",
           "benchmark_label": "LIBERO-Plus",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-810-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-810-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "libero_10/2060",
@@ -22503,10 +22863,22 @@
           "catalog_revision": "1f89ad6044c0267d04f2b031bd813b691834436359848487f36be33103f89391",
           "benchmark": "libero-plus",
           "benchmark_label": "LIBERO-Plus",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-811-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-811-5.mp4",
+              "label": "第 5 次 · 成功 · 实例 34"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 5/5"
         },
         {
           "id": "libero_10/2097",
@@ -22539,10 +22911,22 @@
           "catalog_revision": "31ab945b0ea9f2b94e67651b1d3c82449a34f2c26a966531ef711c839608aa9d",
           "benchmark": "libero-plus",
           "benchmark_label": "LIBERO-Plus",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-812-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-812-5.mp4",
+              "label": "第 5 次 · 成功 · 实例 34"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 5/5"
         },
         {
           "id": "libero_10/1957",
@@ -22575,10 +22959,22 @@
           "catalog_revision": "ac682e7224b8a2c955738cfba88962dec3d3dd012d7a726551c485a2b712de16",
           "benchmark": "libero-plus",
           "benchmark_label": "LIBERO-Plus",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-813-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-813-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "libero_10/1974",
@@ -22611,10 +23007,22 @@
           "catalog_revision": "6ff069e6ea805d30cd12c2dc738acefa41f96dfe0efc84bd6aa7b3295d3734cb",
           "benchmark": "libero-plus",
           "benchmark_label": "LIBERO-Plus",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-814-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-814-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "libero_10/2156",
@@ -22647,10 +23055,22 @@
           "catalog_revision": "c15c3b75767e32cb2ffbe91f6b88307177cb972763f454510278e85f02b16434",
           "benchmark": "libero-plus",
           "benchmark_label": "LIBERO-Plus",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-815-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-815-5.mp4",
+              "label": "第 5 次 · 成功 · 实例 34"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 5/5"
         },
         {
           "id": "libero_10/2197",
@@ -22683,10 +23103,22 @@
           "catalog_revision": "e1f346bab30f8ee18b9d507cbf37b91695f9130f731897dd6887d2093f8d526c",
           "benchmark": "libero-plus",
           "benchmark_label": "LIBERO-Plus",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-816-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-816-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "libero_10/2189",
@@ -22719,10 +23151,22 @@
           "catalog_revision": "7650aa31789c6bd60e651f1600581fcd2c8e1d99e3a798c49e1e753178b4d142",
           "benchmark": "libero-plus",
           "benchmark_label": "LIBERO-Plus",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-817-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-817-5.mp4",
+              "label": "第 5 次 · 成功 · 实例 34"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 5/5"
         },
         {
           "id": "libero_10/2057",
@@ -22755,10 +23199,22 @@
           "catalog_revision": "a7b9347551258eacec337caa8b0aedde4789810d0d5dba559ca341e57915eff7",
           "benchmark": "libero-plus",
           "benchmark_label": "LIBERO-Plus",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-818-4",
+              "slot": 4,
+              "seed": 33,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-818-4.mp4",
+              "label": "第 4 次 · 成功 · 实例 33"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 3/5"
         },
         {
           "id": "libero_10/2039",
@@ -22791,10 +23247,22 @@
           "catalog_revision": "b057e2e1fcaf8ed573a555d75ed11f3ab234a9ae23adda49d7abbe79164825e6",
           "benchmark": "libero-plus",
           "benchmark_label": "LIBERO-Plus",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-819-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-819-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "libero_10/1988",
@@ -22827,10 +23295,22 @@
           "catalog_revision": "3ae2aca426d33e487dfac93dd8b25385c2db200bcc28e2e3051030f7e7634bdf",
           "benchmark": "libero-plus",
           "benchmark_label": "LIBERO-Plus",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-820-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-820-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         }
       ]
     },
@@ -22869,10 +23349,22 @@
           "catalog_revision": "0b5000873812cbc2eabcfed9b16f3c4ce195151640f8d0f28a4b6ffb59070cd6",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-821-4",
+              "slot": 4,
+              "seed": 33,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-821-4.mp4",
+              "label": "第 4 次 · 成功 · 实例 33"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 3/5"
         },
         {
           "id": "AdjustWaterTemperature",
@@ -22902,10 +23394,22 @@
           "catalog_revision": "7852d49507ecf30d3dab8a7ec61c3d1531551a9ec8a93afeda474fb7308a1109",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-822-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-822-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "CloseBlenderLid",
@@ -22935,10 +23439,22 @@
           "catalog_revision": "12ceab69108113fd2e06e219d5d4f5f1231e9c01409fead3f9964ac0fea8a187",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-823-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-823-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "CloseCabinet",
@@ -22968,10 +23484,22 @@
           "catalog_revision": "3952ff8fb0c154f630c8c7f4075ff75f484ec098732690c3a423952173407327",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-824-1",
+              "slot": 1,
+              "seed": 30,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-824-1.mp4",
+              "label": "第 1 次 · 成功 · 实例 30"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 1/5"
         },
         {
           "id": "CloseDishwasher",
@@ -23001,10 +23529,22 @@
           "catalog_revision": "72ee754d0e4e366571f6292f52b9a25a9a6f698f94757d2027dc4856a8cc4c1d",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-825-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-825-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "CloseDrawer",
@@ -23034,10 +23574,22 @@
           "catalog_revision": "d33e5aab10014077138341ae7c37cce797bf136d2d958cbf9d70048a6912a000",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-826-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-826-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "CloseElectricKettleLid",
@@ -23067,10 +23619,22 @@
           "catalog_revision": "7eefb6c326a542d04d538cd314b914271651c90f9395f809cd5436eb3435f515",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-827-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-827-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "CloseFridge",
@@ -23100,10 +23664,22 @@
           "catalog_revision": "733568e6a709e59eb1421f42a601255ee791890f438b0776e211ea10d6b6bba4",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-828-1",
+              "slot": 1,
+              "seed": 30,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-828-1.mp4",
+              "label": "第 1 次 · 成功 · 实例 30"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 1/5"
         },
         {
           "id": "CloseFridgeDrawer",
@@ -23133,10 +23709,22 @@
           "catalog_revision": "cb4986407339807934302e45d0f74c46ed0b0191bcdb39d6d3a4f02521b2af84",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-829-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-829-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "CloseMicrowave",
@@ -23166,10 +23754,22 @@
           "catalog_revision": "00670eed41781f9b12b3f99b293c7f3b722dcc494dd80ac6beac69f9030aa6d2",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-830-1",
+              "slot": 1,
+              "seed": 30,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-830-1.mp4",
+              "label": "第 1 次 · 成功 · 实例 30"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 1/5"
         },
         {
           "id": "CloseOven",
@@ -23199,10 +23799,22 @@
           "catalog_revision": "0933c31a65a541510e9b765f4eb66731b20766e4f68a8f92e565e6803ebd1986",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-831-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-831-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "CloseStandMixerHead",
@@ -23232,10 +23844,22 @@
           "catalog_revision": "92c632bb002ac460293fc0b18742b1632347433964f5127ded8db4eb7d11b035",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-832-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-832-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "CloseToasterOvenDoor",
@@ -23265,10 +23889,22 @@
           "catalog_revision": "82c09c4aea2a6638fa41f4f6f577110d8e3190d5efabfb6a81ace4230a96ee84",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-833-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-833-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "CoffeeServeMug",
@@ -23298,10 +23934,22 @@
           "catalog_revision": "29d549b8148c529be8a72de1e0255d50d38571ab338184ac45b6b2450c15fce0",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-834-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-834-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "CoffeeSetupMug",
@@ -23331,10 +23979,22 @@
           "catalog_revision": "7004e2c57be354769f674a63fbc82ca0157a62f7f97b92b3536ad5d965ab937e",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-835-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-835-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "NavigateKitchen",
@@ -23364,10 +24024,22 @@
           "catalog_revision": "3657775fbfc9198d9b9c8daa7bb9baf2785e691a0e4239bc85abb0275ef069d3",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-836-4",
+              "slot": 4,
+              "seed": 33,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-836-4.mp4",
+              "label": "第 4 次 · 成功 · 实例 33"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 4/5"
         },
         {
           "id": "OpenBlenderLid",
@@ -23397,10 +24069,22 @@
           "catalog_revision": "ccac2547896c6beb583e3d5a73e50de9b7199afee4218dc87523a3141e27bc0a",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-837-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-837-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "OpenCabinet",
@@ -23430,10 +24114,22 @@
           "catalog_revision": "04f95a445e14035fbe7a96dd4ca38556a38bedad98904af499fd1600b45bc642",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-838-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-838-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "OpenDishwasher",
@@ -23463,10 +24159,22 @@
           "catalog_revision": "a3b4d603ab0dcbd7f3684756af7fa6c23b1158aed5827acc35db483d42d82811",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-839-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-839-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "OpenDrawer",
@@ -23496,10 +24204,22 @@
           "catalog_revision": "17ea455275ea8a508cc38a3709dbd85b89a0efe70fb54cf43a9e721dad509006",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-840-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-840-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "OpenElectricKettleLid",
@@ -23529,10 +24249,22 @@
           "catalog_revision": "34c1d414dfc47572afacf0acb29a3223c8d50142e08aba8b16d40db0c687e4c6",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-841-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-841-5.mp4",
+              "label": "第 5 次 · 成功 · 实例 34"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 2/5"
         },
         {
           "id": "OpenFridge",
@@ -23562,10 +24294,22 @@
           "catalog_revision": "93b11c2f8ae154078736053ce4467bb3a82fa95c70aa340eea7c1477b76f1da9",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-842-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-842-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "OpenFridgeDrawer",
@@ -23595,10 +24339,22 @@
           "catalog_revision": "17befd96aeed75a83ee3acdff6ac33f8dec2e83d6b87e3a47336a164c721c9f5",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-843-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-843-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "OpenMicrowave",
@@ -23628,10 +24384,22 @@
           "catalog_revision": "ba9f736dad98dd0741099cd42dac3577db3d9f8bc917bdb09c07885d78dcc5c7",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-844-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-844-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "OpenOven",
@@ -23661,10 +24429,22 @@
           "catalog_revision": "ec050672c9d9f8b2e099b264b60926b611a1df3412a184c9ceff0fdc95d033f2",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-845-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-845-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "OpenStandMixerHead",
@@ -23694,10 +24474,22 @@
           "catalog_revision": "d101bc297cd37ce7e901edae226fe63615ad5626bdf6bb9836784512d942eca2",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-846-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-846-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "OpenToasterOvenDoor",
@@ -23727,10 +24519,22 @@
           "catalog_revision": "e984206d3fae99b3d4d19c0663b152923fed3e625673cd8d11540f5b8eee2093",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-847-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-847-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "PickPlaceCabinetToCounter",
@@ -23760,10 +24564,22 @@
           "catalog_revision": "ac588c34409042dd80698a4d133d86bb615189edb0939f6bb0306cfbd492d067",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-848-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-848-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "PickPlaceCounterToBlender",
@@ -23793,10 +24609,22 @@
           "catalog_revision": "2c84cc1e8bf4afa1aa5d9f41e4414fcb53618c2c84e3ab91bb74d93509cb199e",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-849-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-849-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "PickPlaceCounterToCabinet",
@@ -23826,10 +24654,22 @@
           "catalog_revision": "a3be80803be933fd0d21c42bdcae82a121c9ae4cf481ce79594a5b16fde8d3f2",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-850-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-850-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "PickPlaceCounterToDrawer",
@@ -23859,10 +24699,22 @@
           "catalog_revision": "6866d3ade056209802a044fafcc215d834f9444829de887b06fbd6879200f7bf",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-851-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-851-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "PickPlaceCounterToMicrowave",
@@ -23892,10 +24744,22 @@
           "catalog_revision": "eaee931790aa6274ce2cde6386be7894e362fb7fdf04e46f5425b32a196eb7d7",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-852-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-852-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "PickPlaceCounterToOven",
@@ -23925,10 +24789,22 @@
           "catalog_revision": "34d5ab463de4284d0ef19fa048ac7aa6530cdb24daad6c2fcbefb612650f1d81",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-853-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-853-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "PickPlaceCounterToSink",
@@ -23958,10 +24834,22 @@
           "catalog_revision": "95dbd870bd77779dcf171dc26be425818db59de783aeab8e867f76a2aedd4a66",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-854-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-854-5.mp4",
+              "label": "第 5 次 · 成功 · 实例 34"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 2/5"
         },
         {
           "id": "PickPlaceCounterToStandMixer",
@@ -23991,10 +24879,22 @@
           "catalog_revision": "f4a0cdd13cc40a106abd50348560d900b765f12e6e9683eee4fe9d1e4e53995f",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-855-2",
+              "slot": 2,
+              "seed": 31,
+              "replay": "fail",
+              "src": "data/videos/ex1/BM-855-2.mp4",
+              "label": "第 2 次 · 成功 · 实例 31"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 1/5"
         },
         {
           "id": "PickPlaceCounterToStove",
@@ -24024,10 +24924,22 @@
           "catalog_revision": "61d3fe152fdfa83606302f9c3761cf5ab98ac1a142eabb0db37b00cbf8e49770",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-856-2",
+              "slot": 2,
+              "seed": 31,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-856-2.mp4",
+              "label": "第 2 次 · 成功 · 实例 31"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 2/5"
         },
         {
           "id": "PickPlaceCounterToToasterOven",
@@ -24057,10 +24969,22 @@
           "catalog_revision": "1600fa790ad4e8a317177663ac4631b8cc86921a448e04dcfe6f7468d6944608",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-857-1",
+              "slot": 1,
+              "seed": 30,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-857-1.mp4",
+              "label": "第 1 次 · 成功 · 实例 30"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 1/5"
         },
         {
           "id": "PickPlaceDrawerToCounter",
@@ -24090,10 +25014,22 @@
           "catalog_revision": "41d3d4c522e9a9778832eb398928b59a61acfa5ceb850ce8a273ab9872ea1239",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-858-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-858-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "PickPlaceFridgeDrawerToShelf",
@@ -24123,10 +25059,22 @@
           "catalog_revision": "8554fd184d4a00a5f53173209039be8f58eed32bb2559a0a93f8a6e132a845f9",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-859-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-859-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "PickPlaceFridgeShelfToDrawer",
@@ -24156,10 +25104,22 @@
           "catalog_revision": "458af16675d0c32965310bc688de0d41f84744e643f35843ceda098f99bb5e2d",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-860-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-860-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "PickPlaceMicrowaveToCounter",
@@ -24189,10 +25149,22 @@
           "catalog_revision": "a82b642eb12a39d8cd70854c84197844c5fa5aed918c21de04722b3f628714d2",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-861-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-861-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "PickPlaceSinkToCounter",
@@ -24222,10 +25194,22 @@
           "catalog_revision": "ac886ae67e206687eadf8dbd7bac7a27361ff9538c6774fd739945b8b712d1d8",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-862-2",
+              "slot": 2,
+              "seed": 31,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-862-2.mp4",
+              "label": "第 2 次 · 成功 · 实例 31"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 1/5"
         },
         {
           "id": "PickPlaceStoveToCounter",
@@ -24255,10 +25239,22 @@
           "catalog_revision": "8f0579dd021d4f063cc02bbcbc06450c2bc66eadcc536bbc92f0025785c4bd1c",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-863-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-863-5.mp4",
+              "label": "第 5 次 · 成功 · 实例 34"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 2/5"
         },
         {
           "id": "PickPlaceToasterOvenToCounter",
@@ -24288,10 +25284,22 @@
           "catalog_revision": "f0b4ef6b492162f7d243b82639abe8004bb9472056c9aa77be118e264dc53ae8",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-864-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-864-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "PickPlaceToasterToCounter",
@@ -24321,10 +25329,22 @@
           "catalog_revision": "7118176e9ed72c109629af751cfbe173e59921a4f8369bab1ca45065c2a9b903",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-865-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-865-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "PreheatOven",
@@ -24354,10 +25374,22 @@
           "catalog_revision": "b28576ee8d5a15bc5385c4e927c690b0123d446dedaa8ae368db2026c039bb87",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-866-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-866-5.mp4",
+              "label": "第 5 次 · 成功 · 实例 34"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 4/5"
         },
         {
           "id": "SlideDishwasherRack",
@@ -24387,10 +25419,22 @@
           "catalog_revision": "4abf213098578f6e289b45698ee3dd08d7cadc3db2033fbdd5f94944904481fd",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-867-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-867-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "SlideOvenRack",
@@ -24420,10 +25464,22 @@
           "catalog_revision": "a962389f88ee57270dc1e7e18e8572dec120433075388bfc77d4a53d8b0ab762",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-868-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-868-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "SlideToasterOvenRack",
@@ -24453,10 +25509,22 @@
           "catalog_revision": "7d3eecd22798ba22b97e76c6a8390daf2b0e03268886c425597cba6d81a2c42c",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-869-1",
+              "slot": 1,
+              "seed": 30,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-869-1.mp4",
+              "label": "第 1 次 · 成功 · 实例 30"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 1/5"
         },
         {
           "id": "StartCoffeeMachine",
@@ -24486,10 +25554,22 @@
           "catalog_revision": "87fdf6004295d4bf04f6529ec4b7264b00aa50814a8a9a2c2c9db21953619787",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-870-4",
+              "slot": 4,
+              "seed": 33,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-870-4.mp4",
+              "label": "第 4 次 · 成功 · 实例 33"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 3/5"
         },
         {
           "id": "TurnOffMicrowave",
@@ -24519,10 +25599,22 @@
           "catalog_revision": "2bc0c4434f4fa474b63ee3c19a34b1c4f8e53e09cde374f03526ea3dbae270ae",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-871-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-871-5.mp4",
+              "label": "第 5 次 · 成功 · 实例 34"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 3/5"
         },
         {
           "id": "TurnOffSinkFaucet",
@@ -24552,10 +25644,22 @@
           "catalog_revision": "94ee5aaf3b9e60d6c540bf669801e40be2cff613a0ed73a8a910bc252998723b",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-872-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-872-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "TurnOffStove",
@@ -24585,10 +25689,22 @@
           "catalog_revision": "dca2c4ad90203d5de500bbb09d966141d61992e76b306109810392448ed9c552",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-873-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-873-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "TurnOnBlender",
@@ -24618,10 +25734,22 @@
           "catalog_revision": "7a8e74502b037334094c55cb2e16fe61abc1f92f7594693efc49aba1a0d7fd5d",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-874-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-874-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "TurnOnElectricKettle",
@@ -24651,10 +25779,22 @@
           "catalog_revision": "fd885601c8111dbb1b05b19e43af61b4b9365155ff31c7b4c3e4e6f3da05dff7",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-875-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-875-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "TurnOnMicrowave",
@@ -24684,10 +25824,22 @@
           "catalog_revision": "998433086e7dce42cb182701ee69b71f9dc903ed66ab3b6577fdda760f289712",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-876-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-876-5.mp4",
+              "label": "第 5 次 · 成功 · 实例 34"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 4/5"
         },
         {
           "id": "TurnOnSinkFaucet",
@@ -24717,10 +25869,22 @@
           "catalog_revision": "c6af36bc7a1b07899072d21710e3853c9c2adee28b78a42e3e1b3b0e2b2d3066",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-877-4",
+              "slot": 4,
+              "seed": 33,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-877-4.mp4",
+              "label": "第 4 次 · 成功 · 实例 33"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 1/5"
         },
         {
           "id": "TurnOnStove",
@@ -24750,10 +25914,22 @@
           "catalog_revision": "cde5c46deea789ae645031c9fdf9ea6da88ba0c4d13d976d618e06f4644c0a9d",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-878-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-878-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "TurnOnToaster",
@@ -24783,10 +25959,22 @@
           "catalog_revision": "49b7673b25cdfc7ac72bec3d9f8321323e5c17bfa8cbec734ccfd566efe1f57b",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-879-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-879-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "TurnOnToasterOven",
@@ -24816,10 +26004,22 @@
           "catalog_revision": "82497acae0e5ff508d51688e120b2e014fdfd0bf6f60f9643707670d2e654ab7",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-880-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-880-5.mp4",
+              "label": "第 5 次 · 成功 · 实例 34"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 4/5"
         },
         {
           "id": "TurnSinkSpout",
@@ -24849,10 +26049,22 @@
           "catalog_revision": "6b334da8854ac7c362805bf17b4fa4e19381a970ee982a3bf9822116530fc186",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-881-3",
+              "slot": 3,
+              "seed": 32,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-881-3.mp4",
+              "label": "第 3 次 · 成功 · 实例 32"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 1/5"
         },
         {
           "id": "MakeIcedCoffee",
@@ -24882,10 +26094,22 @@
           "catalog_revision": "1dd43bdc0d5e6d6bb097bcff37792a9c779a65a297533bc22f5c162d8dfabd09",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-882-4",
+              "slot": 4,
+              "seed": 33,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-882-4.mp4",
+              "label": "第 4 次 · 成功 · 实例 33"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 4/5"
         },
         {
           "id": "CheesyBread",
@@ -24915,10 +26139,22 @@
           "catalog_revision": "6044d99b82e6f876f93c9477ee8582145fba355f4a3ba0a36fc141ba67c6bfa6",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "failure",
+              "pair_id": "BM-883-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "",
+              "src": "data/videos/ex1/BM-883-5.mp4",
+              "label": "第 5 次 · 失败 · 实例 34"
+            }
+          ],
+          "bm_status": "failure",
+          "bm_status_label": "失败",
+          "bm_status_detail": "实验一控制器基线，成功 0/5"
         },
         {
           "id": "LowerHeat",
@@ -24948,10 +26184,22 @@
           "catalog_revision": "cc9b0b7201dd109e8a6e4bd5868170beeab8c0c419463efa971abc3a9b9a7e9d",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-884-3",
+              "slot": 3,
+              "seed": 32,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-884-3.mp4",
+              "label": "第 3 次 · 成功 · 实例 32"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 1/5"
         },
         {
           "id": "PackDessert",
@@ -24981,10 +26229,22 @@
           "catalog_revision": "5d24ec80b4e55cfb8f37af25b8bb9e815ddbf92366461ef9f350d1bdf0ac46cb",
           "benchmark": "robocasa",
           "benchmark_label": "RoboCasa · Atomic",
-          "media": [],
-          "bm_status": "untested",
-          "bm_status_label": "未测试",
-          "bm_status_detail": "任务尚未执行测试。"
+          "media": [
+            {
+              "kind": "result",
+              "status": "available",
+              "outcome": "success",
+              "pair_id": "BM-885-5",
+              "slot": 5,
+              "seed": 34,
+              "replay": "pass",
+              "src": "data/videos/ex1/BM-885-5.mp4",
+              "label": "第 5 次 · 成功 · 实例 34"
+            }
+          ],
+          "bm_status": "success",
+          "bm_status_label": "成功",
+          "bm_status_detail": "实验一控制器基线，成功 2/5"
         }
       ]
     }
@@ -46356,10 +47616,22 @@
       "catalog_revision": "57cd676c21976ffb75b1590015f73070cf9865e613db8731724c3d5904897216",
       "benchmark": "libero-plus",
       "benchmark_label": "LIBERO-Plus",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-781-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-781-5.mp4",
+          "label": "第 5 次 · 成功 · 实例 34"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 5/5"
     },
     {
       "id": "libero_spatial/1911",
@@ -46392,10 +47664,22 @@
       "catalog_revision": "aad119ec45ff60ca4bd967d74517da472f2c50db3c563a928adde872cec9c4c7",
       "benchmark": "libero-plus",
       "benchmark_label": "LIBERO-Plus",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-782-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-782-5.mp4",
+          "label": "第 5 次 · 成功 · 实例 34"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 5/5"
     },
     {
       "id": "libero_spatial/1772",
@@ -46428,10 +47712,22 @@
       "catalog_revision": "dbe10321572a5136be67822fd911178bb5f391f786aadb92fb42df2eab60221a",
       "benchmark": "libero-plus",
       "benchmark_label": "LIBERO-Plus",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-783-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-783-5.mp4",
+          "label": "第 5 次 · 成功 · 实例 34"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 4/5"
     },
     {
       "id": "libero_spatial/1949",
@@ -46464,10 +47760,22 @@
       "catalog_revision": "d64c4bd2a3bf9499b420af103b0f2f3e40a8413c110a2841ffa14989debcb59c",
       "benchmark": "libero-plus",
       "benchmark_label": "LIBERO-Plus",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-784-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-784-5.mp4",
+          "label": "第 5 次 · 成功 · 实例 34"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 5/5"
     },
     {
       "id": "libero_spatial/1807",
@@ -46500,10 +47808,22 @@
       "catalog_revision": "6a8a0f1237b7a350a476d337ae18c9d57dccdab9fe5dcfbb78cb06026a25fe7f",
       "benchmark": "libero-plus",
       "benchmark_label": "LIBERO-Plus",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-785-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-785-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "libero_spatial/1999",
@@ -46536,10 +47856,22 @@
       "catalog_revision": "71203ca7fc5e2fc5524aeefec114fec3c345a937193dedf902e1df32d0d6d92c",
       "benchmark": "libero-plus",
       "benchmark_label": "LIBERO-Plus",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-786-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-786-5.mp4",
+          "label": "第 5 次 · 成功 · 实例 34"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 5/5"
     },
     {
       "id": "libero_spatial/1852",
@@ -46572,10 +47904,22 @@
       "catalog_revision": "60a6ca2a5bcee5a61b7979b039f32bb41c6319fe41e6b87d59f993e6f499ff09",
       "benchmark": "libero-plus",
       "benchmark_label": "LIBERO-Plus",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-787-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-787-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "libero_spatial/2033",
@@ -46608,10 +47952,22 @@
       "catalog_revision": "a588696bbdc2d365cfdec28edf3a49c8970c44a5c907961148ffa67634827236",
       "benchmark": "libero-plus",
       "benchmark_label": "LIBERO-Plus",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-788-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-788-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "libero_spatial/1885",
@@ -46644,10 +48000,22 @@
       "catalog_revision": "9c053d80aa5db83eef854d0e4144581f815c82c024b362ea2d2484b3901413de",
       "benchmark": "libero-plus",
       "benchmark_label": "LIBERO-Plus",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-789-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-789-5.mp4",
+          "label": "第 5 次 · 成功 · 实例 34"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 5/5"
     },
     {
       "id": "libero_spatial/2069",
@@ -46680,10 +48048,22 @@
       "catalog_revision": "c314415056663a790f292d478733dea9a6001943d360679cf858dd5148cffddd",
       "benchmark": "libero-plus",
       "benchmark_label": "LIBERO-Plus",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-790-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-790-5.mp4",
+          "label": "第 5 次 · 成功 · 实例 34"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 5/5"
     },
     {
       "id": "libero_object/1824",
@@ -46716,10 +48096,22 @@
       "catalog_revision": "e9eb17dc127d7270bf04e593b880be3fa9cca0b878e9bef29826251051e442a1",
       "benchmark": "libero-plus",
       "benchmark_label": "LIBERO-Plus",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-791-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-791-5.mp4",
+          "label": "第 5 次 · 成功 · 实例 34"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 5/5"
     },
     {
       "id": "libero_object/1991",
@@ -46752,10 +48144,22 @@
       "catalog_revision": "c7b2a74432881308e6d7720b75c91aaf79626276130dd10cd2bbe570066c314b",
       "benchmark": "libero-plus",
       "benchmark_label": "LIBERO-Plus",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-792-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-792-5.mp4",
+          "label": "第 5 次 · 成功 · 实例 34"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 5/5"
     },
     {
       "id": "libero_object/2136",
@@ -46788,10 +48192,22 @@
       "catalog_revision": "42c266bba5468af6a2b6fd547aa00bcb94272e91bf7c1e8da2956ed2f4b4fdc6",
       "benchmark": "libero-plus",
       "benchmark_label": "LIBERO-Plus",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-793-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-793-5.mp4",
+          "label": "第 5 次 · 成功 · 实例 34"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 5/5"
     },
     {
       "id": "libero_object/1863",
@@ -46824,10 +48240,22 @@
       "catalog_revision": "94c4c905aa9031cff5799373d113f8ca356f0e1b8bbbc1b5b0d164587868cdae",
       "benchmark": "libero-plus",
       "benchmark_label": "LIBERO-Plus",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-794-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-794-5.mp4",
+          "label": "第 5 次 · 成功 · 实例 34"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 5/5"
     },
     {
       "id": "libero_object/2012",
@@ -46860,10 +48288,22 @@
       "catalog_revision": "ae4dde5328bc43964f8d35d69544e942de1ae88a040235dc75e896587bf8b4d1",
       "benchmark": "libero-plus",
       "benchmark_label": "LIBERO-Plus",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-795-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-795-5.mp4",
+          "label": "第 5 次 · 成功 · 实例 34"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 5/5"
     },
     {
       "id": "libero_object/2176",
@@ -46896,10 +48336,22 @@
       "catalog_revision": "0689650f2c26e31150b413de93aa70d0499355276b09c0a12df04b15f95f20da",
       "benchmark": "libero-plus",
       "benchmark_label": "LIBERO-Plus",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-796-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-796-5.mp4",
+          "label": "第 5 次 · 成功 · 实例 34"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 5/5"
     },
     {
       "id": "libero_object/1917",
@@ -46932,10 +48384,22 @@
       "catalog_revision": "14c778b1f3c04afe99ba0439aa6641c4782f81a78da55fe18052e40efa1ce425",
       "benchmark": "libero-plus",
       "benchmark_label": "LIBERO-Plus",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-797-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-797-5.mp4",
+          "label": "第 5 次 · 成功 · 实例 34"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 5/5"
     },
     {
       "id": "libero_object/2037",
@@ -46968,10 +48432,22 @@
       "catalog_revision": "c5527f84a3bda3a6722a359ef0564961b68d48a5aaf1a91cc8c87234877b4354",
       "benchmark": "libero-plus",
       "benchmark_label": "LIBERO-Plus",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-798-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-798-5.mp4",
+          "label": "第 5 次 · 成功 · 实例 34"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 3/5"
     },
     {
       "id": "libero_object/1960",
@@ -47004,10 +48480,22 @@
       "catalog_revision": "08fe17baa9959c7714cadcfef5c8da2061cb5fd13f38b00c7de5f65c302e67c0",
       "benchmark": "libero-plus",
       "benchmark_label": "LIBERO-Plus",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-799-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-799-5.mp4",
+          "label": "第 5 次 · 成功 · 实例 34"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 5/5"
     },
     {
       "id": "libero_object/2082",
@@ -47040,10 +48528,22 @@
       "catalog_revision": "6af4fdef289eb58bc0e0d274db23d15cd72b3a5aaf9cb688ec7e450505181471",
       "benchmark": "libero-plus",
       "benchmark_label": "LIBERO-Plus",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-800-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-800-5.mp4",
+          "label": "第 5 次 · 成功 · 实例 34"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 5/5"
     },
     {
       "id": "libero_goal/1892",
@@ -47076,10 +48576,22 @@
       "catalog_revision": "fea19732c680806ed51425b3a6ab8245d866b058c28b3b23dc95a612e39c2e02",
       "benchmark": "libero-plus",
       "benchmark_label": "LIBERO-Plus",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-801-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-801-5.mp4",
+          "label": "第 5 次 · 成功 · 实例 34"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 5/5"
     },
     {
       "id": "libero_goal/2076",
@@ -47112,10 +48624,22 @@
       "catalog_revision": "8f7daf70e12c02355374eafea41fba0fe86b61e84c8789ad32bdd3bb10be1b2f",
       "benchmark": "libero-plus",
       "benchmark_label": "LIBERO-Plus",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-802-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-802-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "libero_goal/2221",
@@ -47148,10 +48672,22 @@
       "catalog_revision": "290e7648985f4485469f844f96b93ff7876e4a917af6b9000e40e4d54fcd8c37",
       "benchmark": "libero-plus",
       "benchmark_label": "LIBERO-Plus",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-803-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-803-5.mp4",
+          "label": "第 5 次 · 成功 · 实例 34"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 5/5"
     },
     {
       "id": "libero_goal/1933",
@@ -47184,10 +48720,22 @@
       "catalog_revision": "b9f7bc610f440bdb9005a485b91d3ee5a64befadbfd92aba5f2ade6f746e2006",
       "benchmark": "libero-plus",
       "benchmark_label": "LIBERO-Plus",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-804-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-804-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "libero_goal/2096",
@@ -47220,10 +48768,22 @@
       "catalog_revision": "f8a8e3e20c14ad1f1f5448ec604298816a104109ba33fe4a8889c5b4ddb2aba4",
       "benchmark": "libero-plus",
       "benchmark_label": "LIBERO-Plus",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-805-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-805-5.mp4",
+          "label": "第 5 次 · 成功 · 实例 34"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 5/5"
     },
     {
       "id": "libero_goal/1984",
@@ -47256,10 +48816,22 @@
       "catalog_revision": "966541f388e6b207bcd40d5c339d9d0bf6a473b098aa8c9dc41109241ef878ff",
       "benchmark": "libero-plus",
       "benchmark_label": "LIBERO-Plus",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-806-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-806-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "libero_goal/2128",
@@ -47292,10 +48864,22 @@
       "catalog_revision": "f71868db052f923551dc79b29f3b0e4d5bb05952521bd7f5debffe529a9625da",
       "benchmark": "libero-plus",
       "benchmark_label": "LIBERO-Plus",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-807-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-807-5.mp4",
+          "label": "第 5 次 · 成功 · 实例 34"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 5/5"
     },
     {
       "id": "libero_goal/2276",
@@ -47328,10 +48912,22 @@
       "catalog_revision": "bde2ddb12d679cd2d9eaf7bd5c9ae83f76230a70a4d73480ef43ca6dc678d488",
       "benchmark": "libero-plus",
       "benchmark_label": "LIBERO-Plus",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-808-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-808-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "libero_goal/2023",
@@ -47364,10 +48960,22 @@
       "catalog_revision": "25174c37606bd5bffc8816288a2ddcf8119129919da5c4d548b17cd8e1c21d85",
       "benchmark": "libero-plus",
       "benchmark_label": "LIBERO-Plus",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-809-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-809-5.mp4",
+          "label": "第 5 次 · 成功 · 实例 34"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 5/5"
     },
     {
       "id": "libero_goal/2209",
@@ -47400,10 +49008,22 @@
       "catalog_revision": "eae801246305abb79f33fec34c947b6933797c4b5fefe3f6a612b81d396e1b33",
       "benchmark": "libero-plus",
       "benchmark_label": "LIBERO-Plus",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-810-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-810-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "libero_10/2060",
@@ -47436,10 +49056,22 @@
       "catalog_revision": "1f89ad6044c0267d04f2b031bd813b691834436359848487f36be33103f89391",
       "benchmark": "libero-plus",
       "benchmark_label": "LIBERO-Plus",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-811-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-811-5.mp4",
+          "label": "第 5 次 · 成功 · 实例 34"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 5/5"
     },
     {
       "id": "libero_10/2097",
@@ -47472,10 +49104,22 @@
       "catalog_revision": "31ab945b0ea9f2b94e67651b1d3c82449a34f2c26a966531ef711c839608aa9d",
       "benchmark": "libero-plus",
       "benchmark_label": "LIBERO-Plus",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-812-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-812-5.mp4",
+          "label": "第 5 次 · 成功 · 实例 34"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 5/5"
     },
     {
       "id": "libero_10/1957",
@@ -47508,10 +49152,22 @@
       "catalog_revision": "ac682e7224b8a2c955738cfba88962dec3d3dd012d7a726551c485a2b712de16",
       "benchmark": "libero-plus",
       "benchmark_label": "LIBERO-Plus",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-813-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-813-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "libero_10/1974",
@@ -47544,10 +49200,22 @@
       "catalog_revision": "6ff069e6ea805d30cd12c2dc738acefa41f96dfe0efc84bd6aa7b3295d3734cb",
       "benchmark": "libero-plus",
       "benchmark_label": "LIBERO-Plus",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-814-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-814-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "libero_10/2156",
@@ -47580,10 +49248,22 @@
       "catalog_revision": "c15c3b75767e32cb2ffbe91f6b88307177cb972763f454510278e85f02b16434",
       "benchmark": "libero-plus",
       "benchmark_label": "LIBERO-Plus",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-815-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-815-5.mp4",
+          "label": "第 5 次 · 成功 · 实例 34"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 5/5"
     },
     {
       "id": "libero_10/2197",
@@ -47616,10 +49296,22 @@
       "catalog_revision": "e1f346bab30f8ee18b9d507cbf37b91695f9130f731897dd6887d2093f8d526c",
       "benchmark": "libero-plus",
       "benchmark_label": "LIBERO-Plus",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-816-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-816-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "libero_10/2189",
@@ -47652,10 +49344,22 @@
       "catalog_revision": "7650aa31789c6bd60e651f1600581fcd2c8e1d99e3a798c49e1e753178b4d142",
       "benchmark": "libero-plus",
       "benchmark_label": "LIBERO-Plus",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-817-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-817-5.mp4",
+          "label": "第 5 次 · 成功 · 实例 34"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 5/5"
     },
     {
       "id": "libero_10/2057",
@@ -47688,10 +49392,22 @@
       "catalog_revision": "a7b9347551258eacec337caa8b0aedde4789810d0d5dba559ca341e57915eff7",
       "benchmark": "libero-plus",
       "benchmark_label": "LIBERO-Plus",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-818-4",
+          "slot": 4,
+          "seed": 33,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-818-4.mp4",
+          "label": "第 4 次 · 成功 · 实例 33"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 3/5"
     },
     {
       "id": "libero_10/2039",
@@ -47724,10 +49440,22 @@
       "catalog_revision": "b057e2e1fcaf8ed573a555d75ed11f3ab234a9ae23adda49d7abbe79164825e6",
       "benchmark": "libero-plus",
       "benchmark_label": "LIBERO-Plus",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-819-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-819-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "libero_10/1988",
@@ -47760,10 +49488,22 @@
       "catalog_revision": "3ae2aca426d33e487dfac93dd8b25385c2db200bcc28e2e3051030f7e7634bdf",
       "benchmark": "libero-plus",
       "benchmark_label": "LIBERO-Plus",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-820-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-820-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "AdjustToasterOvenTemperature",
@@ -47793,10 +49533,22 @@
       "catalog_revision": "0b5000873812cbc2eabcfed9b16f3c4ce195151640f8d0f28a4b6ffb59070cd6",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-821-4",
+          "slot": 4,
+          "seed": 33,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-821-4.mp4",
+          "label": "第 4 次 · 成功 · 实例 33"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 3/5"
     },
     {
       "id": "AdjustWaterTemperature",
@@ -47826,10 +49578,22 @@
       "catalog_revision": "7852d49507ecf30d3dab8a7ec61c3d1531551a9ec8a93afeda474fb7308a1109",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-822-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-822-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "CloseBlenderLid",
@@ -47859,10 +49623,22 @@
       "catalog_revision": "12ceab69108113fd2e06e219d5d4f5f1231e9c01409fead3f9964ac0fea8a187",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-823-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-823-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "CloseCabinet",
@@ -47892,10 +49668,22 @@
       "catalog_revision": "3952ff8fb0c154f630c8c7f4075ff75f484ec098732690c3a423952173407327",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-824-1",
+          "slot": 1,
+          "seed": 30,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-824-1.mp4",
+          "label": "第 1 次 · 成功 · 实例 30"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 1/5"
     },
     {
       "id": "CloseDishwasher",
@@ -47925,10 +49713,22 @@
       "catalog_revision": "72ee754d0e4e366571f6292f52b9a25a9a6f698f94757d2027dc4856a8cc4c1d",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-825-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-825-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "CloseDrawer",
@@ -47958,10 +49758,22 @@
       "catalog_revision": "d33e5aab10014077138341ae7c37cce797bf136d2d958cbf9d70048a6912a000",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-826-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-826-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "CloseElectricKettleLid",
@@ -47991,10 +49803,22 @@
       "catalog_revision": "7eefb6c326a542d04d538cd314b914271651c90f9395f809cd5436eb3435f515",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-827-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-827-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "CloseFridge",
@@ -48024,10 +49848,22 @@
       "catalog_revision": "733568e6a709e59eb1421f42a601255ee791890f438b0776e211ea10d6b6bba4",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-828-1",
+          "slot": 1,
+          "seed": 30,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-828-1.mp4",
+          "label": "第 1 次 · 成功 · 实例 30"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 1/5"
     },
     {
       "id": "CloseFridgeDrawer",
@@ -48057,10 +49893,22 @@
       "catalog_revision": "cb4986407339807934302e45d0f74c46ed0b0191bcdb39d6d3a4f02521b2af84",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-829-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-829-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "CloseMicrowave",
@@ -48090,10 +49938,22 @@
       "catalog_revision": "00670eed41781f9b12b3f99b293c7f3b722dcc494dd80ac6beac69f9030aa6d2",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-830-1",
+          "slot": 1,
+          "seed": 30,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-830-1.mp4",
+          "label": "第 1 次 · 成功 · 实例 30"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 1/5"
     },
     {
       "id": "CloseOven",
@@ -48123,10 +49983,22 @@
       "catalog_revision": "0933c31a65a541510e9b765f4eb66731b20766e4f68a8f92e565e6803ebd1986",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-831-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-831-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "CloseStandMixerHead",
@@ -48156,10 +50028,22 @@
       "catalog_revision": "92c632bb002ac460293fc0b18742b1632347433964f5127ded8db4eb7d11b035",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-832-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-832-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "CloseToasterOvenDoor",
@@ -48189,10 +50073,22 @@
       "catalog_revision": "82c09c4aea2a6638fa41f4f6f577110d8e3190d5efabfb6a81ace4230a96ee84",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-833-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-833-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "CoffeeServeMug",
@@ -48222,10 +50118,22 @@
       "catalog_revision": "29d549b8148c529be8a72de1e0255d50d38571ab338184ac45b6b2450c15fce0",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-834-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-834-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "CoffeeSetupMug",
@@ -48255,10 +50163,22 @@
       "catalog_revision": "7004e2c57be354769f674a63fbc82ca0157a62f7f97b92b3536ad5d965ab937e",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-835-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-835-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "NavigateKitchen",
@@ -48288,10 +50208,22 @@
       "catalog_revision": "3657775fbfc9198d9b9c8daa7bb9baf2785e691a0e4239bc85abb0275ef069d3",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-836-4",
+          "slot": 4,
+          "seed": 33,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-836-4.mp4",
+          "label": "第 4 次 · 成功 · 实例 33"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 4/5"
     },
     {
       "id": "OpenBlenderLid",
@@ -48321,10 +50253,22 @@
       "catalog_revision": "ccac2547896c6beb583e3d5a73e50de9b7199afee4218dc87523a3141e27bc0a",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-837-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-837-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "OpenCabinet",
@@ -48354,10 +50298,22 @@
       "catalog_revision": "04f95a445e14035fbe7a96dd4ca38556a38bedad98904af499fd1600b45bc642",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-838-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-838-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "OpenDishwasher",
@@ -48387,10 +50343,22 @@
       "catalog_revision": "a3b4d603ab0dcbd7f3684756af7fa6c23b1158aed5827acc35db483d42d82811",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-839-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-839-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "OpenDrawer",
@@ -48420,10 +50388,22 @@
       "catalog_revision": "17ea455275ea8a508cc38a3709dbd85b89a0efe70fb54cf43a9e721dad509006",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-840-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-840-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "OpenElectricKettleLid",
@@ -48453,10 +50433,22 @@
       "catalog_revision": "34c1d414dfc47572afacf0acb29a3223c8d50142e08aba8b16d40db0c687e4c6",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-841-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-841-5.mp4",
+          "label": "第 5 次 · 成功 · 实例 34"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 2/5"
     },
     {
       "id": "OpenFridge",
@@ -48486,10 +50478,22 @@
       "catalog_revision": "93b11c2f8ae154078736053ce4467bb3a82fa95c70aa340eea7c1477b76f1da9",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-842-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-842-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "OpenFridgeDrawer",
@@ -48519,10 +50523,22 @@
       "catalog_revision": "17befd96aeed75a83ee3acdff6ac33f8dec2e83d6b87e3a47336a164c721c9f5",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-843-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-843-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "OpenMicrowave",
@@ -48552,10 +50568,22 @@
       "catalog_revision": "ba9f736dad98dd0741099cd42dac3577db3d9f8bc917bdb09c07885d78dcc5c7",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-844-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-844-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "OpenOven",
@@ -48585,10 +50613,22 @@
       "catalog_revision": "ec050672c9d9f8b2e099b264b60926b611a1df3412a184c9ceff0fdc95d033f2",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-845-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-845-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "OpenStandMixerHead",
@@ -48618,10 +50658,22 @@
       "catalog_revision": "d101bc297cd37ce7e901edae226fe63615ad5626bdf6bb9836784512d942eca2",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-846-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-846-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "OpenToasterOvenDoor",
@@ -48651,10 +50703,22 @@
       "catalog_revision": "e984206d3fae99b3d4d19c0663b152923fed3e625673cd8d11540f5b8eee2093",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-847-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-847-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "PickPlaceCabinetToCounter",
@@ -48684,10 +50748,22 @@
       "catalog_revision": "ac588c34409042dd80698a4d133d86bb615189edb0939f6bb0306cfbd492d067",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-848-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-848-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "PickPlaceCounterToBlender",
@@ -48717,10 +50793,22 @@
       "catalog_revision": "2c84cc1e8bf4afa1aa5d9f41e4414fcb53618c2c84e3ab91bb74d93509cb199e",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-849-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-849-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "PickPlaceCounterToCabinet",
@@ -48750,10 +50838,22 @@
       "catalog_revision": "a3be80803be933fd0d21c42bdcae82a121c9ae4cf481ce79594a5b16fde8d3f2",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-850-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-850-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "PickPlaceCounterToDrawer",
@@ -48783,10 +50883,22 @@
       "catalog_revision": "6866d3ade056209802a044fafcc215d834f9444829de887b06fbd6879200f7bf",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-851-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-851-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "PickPlaceCounterToMicrowave",
@@ -48816,10 +50928,22 @@
       "catalog_revision": "eaee931790aa6274ce2cde6386be7894e362fb7fdf04e46f5425b32a196eb7d7",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-852-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-852-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "PickPlaceCounterToOven",
@@ -48849,10 +50973,22 @@
       "catalog_revision": "34d5ab463de4284d0ef19fa048ac7aa6530cdb24daad6c2fcbefb612650f1d81",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-853-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-853-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "PickPlaceCounterToSink",
@@ -48882,10 +51018,22 @@
       "catalog_revision": "95dbd870bd77779dcf171dc26be425818db59de783aeab8e867f76a2aedd4a66",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-854-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-854-5.mp4",
+          "label": "第 5 次 · 成功 · 实例 34"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 2/5"
     },
     {
       "id": "PickPlaceCounterToStandMixer",
@@ -48915,10 +51063,22 @@
       "catalog_revision": "f4a0cdd13cc40a106abd50348560d900b765f12e6e9683eee4fe9d1e4e53995f",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-855-2",
+          "slot": 2,
+          "seed": 31,
+          "replay": "fail",
+          "src": "data/videos/ex1/BM-855-2.mp4",
+          "label": "第 2 次 · 成功 · 实例 31"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 1/5"
     },
     {
       "id": "PickPlaceCounterToStove",
@@ -48948,10 +51108,22 @@
       "catalog_revision": "61d3fe152fdfa83606302f9c3761cf5ab98ac1a142eabb0db37b00cbf8e49770",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-856-2",
+          "slot": 2,
+          "seed": 31,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-856-2.mp4",
+          "label": "第 2 次 · 成功 · 实例 31"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 2/5"
     },
     {
       "id": "PickPlaceCounterToToasterOven",
@@ -48981,10 +51153,22 @@
       "catalog_revision": "1600fa790ad4e8a317177663ac4631b8cc86921a448e04dcfe6f7468d6944608",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-857-1",
+          "slot": 1,
+          "seed": 30,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-857-1.mp4",
+          "label": "第 1 次 · 成功 · 实例 30"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 1/5"
     },
     {
       "id": "PickPlaceDrawerToCounter",
@@ -49014,10 +51198,22 @@
       "catalog_revision": "41d3d4c522e9a9778832eb398928b59a61acfa5ceb850ce8a273ab9872ea1239",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-858-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-858-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "PickPlaceFridgeDrawerToShelf",
@@ -49047,10 +51243,22 @@
       "catalog_revision": "8554fd184d4a00a5f53173209039be8f58eed32bb2559a0a93f8a6e132a845f9",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-859-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-859-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "PickPlaceFridgeShelfToDrawer",
@@ -49080,10 +51288,22 @@
       "catalog_revision": "458af16675d0c32965310bc688de0d41f84744e643f35843ceda098f99bb5e2d",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-860-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-860-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "PickPlaceMicrowaveToCounter",
@@ -49113,10 +51333,22 @@
       "catalog_revision": "a82b642eb12a39d8cd70854c84197844c5fa5aed918c21de04722b3f628714d2",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-861-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-861-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "PickPlaceSinkToCounter",
@@ -49146,10 +51378,22 @@
       "catalog_revision": "ac886ae67e206687eadf8dbd7bac7a27361ff9538c6774fd739945b8b712d1d8",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-862-2",
+          "slot": 2,
+          "seed": 31,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-862-2.mp4",
+          "label": "第 2 次 · 成功 · 实例 31"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 1/5"
     },
     {
       "id": "PickPlaceStoveToCounter",
@@ -49179,10 +51423,22 @@
       "catalog_revision": "8f0579dd021d4f063cc02bbcbc06450c2bc66eadcc536bbc92f0025785c4bd1c",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-863-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-863-5.mp4",
+          "label": "第 5 次 · 成功 · 实例 34"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 2/5"
     },
     {
       "id": "PickPlaceToasterOvenToCounter",
@@ -49212,10 +51468,22 @@
       "catalog_revision": "f0b4ef6b492162f7d243b82639abe8004bb9472056c9aa77be118e264dc53ae8",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-864-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-864-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "PickPlaceToasterToCounter",
@@ -49245,10 +51513,22 @@
       "catalog_revision": "7118176e9ed72c109629af751cfbe173e59921a4f8369bab1ca45065c2a9b903",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-865-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-865-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "PreheatOven",
@@ -49278,10 +51558,22 @@
       "catalog_revision": "b28576ee8d5a15bc5385c4e927c690b0123d446dedaa8ae368db2026c039bb87",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-866-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-866-5.mp4",
+          "label": "第 5 次 · 成功 · 实例 34"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 4/5"
     },
     {
       "id": "SlideDishwasherRack",
@@ -49311,10 +51603,22 @@
       "catalog_revision": "4abf213098578f6e289b45698ee3dd08d7cadc3db2033fbdd5f94944904481fd",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-867-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-867-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "SlideOvenRack",
@@ -49344,10 +51648,22 @@
       "catalog_revision": "a962389f88ee57270dc1e7e18e8572dec120433075388bfc77d4a53d8b0ab762",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-868-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-868-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "SlideToasterOvenRack",
@@ -49377,10 +51693,22 @@
       "catalog_revision": "7d3eecd22798ba22b97e76c6a8390daf2b0e03268886c425597cba6d81a2c42c",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-869-1",
+          "slot": 1,
+          "seed": 30,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-869-1.mp4",
+          "label": "第 1 次 · 成功 · 实例 30"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 1/5"
     },
     {
       "id": "StartCoffeeMachine",
@@ -49410,10 +51738,22 @@
       "catalog_revision": "87fdf6004295d4bf04f6529ec4b7264b00aa50814a8a9a2c2c9db21953619787",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-870-4",
+          "slot": 4,
+          "seed": 33,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-870-4.mp4",
+          "label": "第 4 次 · 成功 · 实例 33"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 3/5"
     },
     {
       "id": "TurnOffMicrowave",
@@ -49443,10 +51783,22 @@
       "catalog_revision": "2bc0c4434f4fa474b63ee3c19a34b1c4f8e53e09cde374f03526ea3dbae270ae",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-871-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-871-5.mp4",
+          "label": "第 5 次 · 成功 · 实例 34"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 3/5"
     },
     {
       "id": "TurnOffSinkFaucet",
@@ -49476,10 +51828,22 @@
       "catalog_revision": "94ee5aaf3b9e60d6c540bf669801e40be2cff613a0ed73a8a910bc252998723b",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-872-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-872-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "TurnOffStove",
@@ -49509,10 +51873,22 @@
       "catalog_revision": "dca2c4ad90203d5de500bbb09d966141d61992e76b306109810392448ed9c552",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-873-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-873-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "TurnOnBlender",
@@ -49542,10 +51918,22 @@
       "catalog_revision": "7a8e74502b037334094c55cb2e16fe61abc1f92f7594693efc49aba1a0d7fd5d",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-874-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-874-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "TurnOnElectricKettle",
@@ -49575,10 +51963,22 @@
       "catalog_revision": "fd885601c8111dbb1b05b19e43af61b4b9365155ff31c7b4c3e4e6f3da05dff7",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-875-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-875-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "TurnOnMicrowave",
@@ -49608,10 +52008,22 @@
       "catalog_revision": "998433086e7dce42cb182701ee69b71f9dc903ed66ab3b6577fdda760f289712",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-876-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-876-5.mp4",
+          "label": "第 5 次 · 成功 · 实例 34"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 4/5"
     },
     {
       "id": "TurnOnSinkFaucet",
@@ -49641,10 +52053,22 @@
       "catalog_revision": "c6af36bc7a1b07899072d21710e3853c9c2adee28b78a42e3e1b3b0e2b2d3066",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-877-4",
+          "slot": 4,
+          "seed": 33,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-877-4.mp4",
+          "label": "第 4 次 · 成功 · 实例 33"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 1/5"
     },
     {
       "id": "TurnOnStove",
@@ -49674,10 +52098,22 @@
       "catalog_revision": "cde5c46deea789ae645031c9fdf9ea6da88ba0c4d13d976d618e06f4644c0a9d",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-878-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-878-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "TurnOnToaster",
@@ -49707,10 +52143,22 @@
       "catalog_revision": "49b7673b25cdfc7ac72bec3d9f8321323e5c17bfa8cbec734ccfd566efe1f57b",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-879-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-879-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "TurnOnToasterOven",
@@ -49740,10 +52188,22 @@
       "catalog_revision": "82497acae0e5ff508d51688e120b2e014fdfd0bf6f60f9643707670d2e654ab7",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-880-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-880-5.mp4",
+          "label": "第 5 次 · 成功 · 实例 34"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 4/5"
     },
     {
       "id": "TurnSinkSpout",
@@ -49773,10 +52233,22 @@
       "catalog_revision": "6b334da8854ac7c362805bf17b4fa4e19381a970ee982a3bf9822116530fc186",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-881-3",
+          "slot": 3,
+          "seed": 32,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-881-3.mp4",
+          "label": "第 3 次 · 成功 · 实例 32"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 1/5"
     },
     {
       "id": "MakeIcedCoffee",
@@ -49806,10 +52278,22 @@
       "catalog_revision": "1dd43bdc0d5e6d6bb097bcff37792a9c779a65a297533bc22f5c162d8dfabd09",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-882-4",
+          "slot": 4,
+          "seed": 33,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-882-4.mp4",
+          "label": "第 4 次 · 成功 · 实例 33"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 4/5"
     },
     {
       "id": "CheesyBread",
@@ -49839,10 +52323,22 @@
       "catalog_revision": "6044d99b82e6f876f93c9477ee8582145fba355f4a3ba0a36fc141ba67c6bfa6",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "failure",
+          "pair_id": "BM-883-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "",
+          "src": "data/videos/ex1/BM-883-5.mp4",
+          "label": "第 5 次 · 失败 · 实例 34"
+        }
+      ],
+      "bm_status": "failure",
+      "bm_status_label": "失败",
+      "bm_status_detail": "实验一控制器基线，成功 0/5"
     },
     {
       "id": "LowerHeat",
@@ -49872,10 +52368,22 @@
       "catalog_revision": "cc9b0b7201dd109e8a6e4bd5868170beeab8c0c419463efa971abc3a9b9a7e9d",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-884-3",
+          "slot": 3,
+          "seed": 32,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-884-3.mp4",
+          "label": "第 3 次 · 成功 · 实例 32"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 1/5"
     },
     {
       "id": "PackDessert",
@@ -49905,10 +52413,22 @@
       "catalog_revision": "5d24ec80b4e55cfb8f37af25b8bb9e815ddbf92366461ef9f350d1bdf0ac46cb",
       "benchmark": "robocasa",
       "benchmark_label": "RoboCasa · Atomic",
-      "media": [],
-      "bm_status": "untested",
-      "bm_status_label": "未测试",
-      "bm_status_detail": "任务尚未执行测试。"
+      "media": [
+        {
+          "kind": "result",
+          "status": "available",
+          "outcome": "success",
+          "pair_id": "BM-885-5",
+          "slot": 5,
+          "seed": 34,
+          "replay": "pass",
+          "src": "data/videos/ex1/BM-885-5.mp4",
+          "label": "第 5 次 · 成功 · 实例 34"
+        }
+      ],
+      "bm_status": "success",
+      "bm_status_label": "成功",
+      "bm_status_detail": "实验一控制器基线，成功 2/5"
     }
   ],
   "results_summary": {

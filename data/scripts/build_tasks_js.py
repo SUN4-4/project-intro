@@ -643,8 +643,6 @@ def apply_ex1_videos(catalog, episodes):
     labels = {"success": "成功", "failure": "失败", "incomplete": "未完成"}
     for tasks in [catalog["tasks"], *(g["tasks"] for g in catalog["groups"])]:
         for task in tasks:
-            if task["benchmark"] == "behavior":
-                continue
             rows = groups.get(task["bm_id"])
             if not rows:
                 continue
@@ -655,6 +653,11 @@ def apply_ex1_videos(catalog, episodes):
                 raise ValueError(task["bm_id"])
             pick = max(rows, key=lambda r: (r["outcome"] == "success", int(r["slot"])))
             outcome = pick["outcome"]
+            if task["benchmark"] in {"libero-plus", "robocasa"}:
+                wins = sum(row["outcome"] == "success" for row in rows)
+                task["bm_status"] = "success" if wins else "failure"
+                task["bm_status_label"] = "成功" if wins else "失败"
+                task["bm_status_detail"] = f"实验一控制器基线，成功 {wins}/5"
             task["media"] = [dict(
                 kind="result", status="available", outcome=outcome, pair_id=pick["pair_id"],
                 slot=int(pick["slot"]), seed=int(pick["seed"]), replay=pick["replay"],

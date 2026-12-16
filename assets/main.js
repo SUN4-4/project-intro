@@ -144,6 +144,7 @@ function discoveryWins(task) {
 }
 
 const IMAGE_KIND_LABELS = {
+  reset: "仿真重置画面",
   source_image: "来源图像",
   scene_layout: "场景平面图",
   demo_thumbnail: "官方演示截图",
@@ -151,6 +152,7 @@ const IMAGE_KIND_LABELS = {
 };
 
 const IMAGE_KIND_ALT = {
+  reset: "仿真重置画面",
   scene_layout: "场景平面图",
   demo_thumbnail: "官方演示截图",
   generated_render: "生成场景渲染图",

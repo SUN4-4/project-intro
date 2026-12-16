@@ -231,18 +231,12 @@ test("runtime video URLs stay inside the staged data directory", () => {
   }
 });
 
-test("each of 333 recorded tasks shows the highest successful EX1 slot, otherwise slot five", () => {
+test("each of 438 recorded tasks shows the highest successful EX1 slot, otherwise slot five", () => {
   const records = readFileSync(localPath("data/ex1/episodes.csv"), "utf8").trim().split(/\r?\n/);
   const keys = records.shift().split(",");
   const rows = records.map(line => Object.fromEntries(line.split(",").map((v, i) => [keys[i], v])));
   const selected = new Set();
   for (const task of allTasks) {
-    if (["libero-plus", "robocasa"].includes(task.benchmark)) {
-      assert.equal(task.media.length, 0);
-      assert.equal(task.bm_status, "untested");
-      assert.ok(!rows.some(r => r.bm_id === task.bm_id));
-      continue;
-    }
     const runs = rows.filter(r => r.bm_id === task.bm_id).sort((a, b) => b.slot - a.slot);
     assert.equal(runs.length, 5);
     const last = runs.find(r => r.outcome === "success") || runs[0];
@@ -255,5 +249,5 @@ test("each of 333 recorded tasks shows the highest successful EX1 slot, otherwis
     assert.deepEqual(groups.flatMap(g => g.tasks).find(t => t.bm_id === task.bm_id).media, task.media);
     selected.add(clip.src);
   }
-  assert.equal(selected.size, 333);
+  assert.equal(selected.size, expectedTotal);
 });
