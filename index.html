@@ -10,10 +10,11 @@
     <meta name="theme-color" content="#f7f8f4" />
     <title>RoboRSI Task Observatory</title>
     <link rel="icon" href="assets/brand-mark.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="assets/styles.css?v=replays3" />
+    <link rel="stylesheet" href="assets/styles.css?v=ex1v1" />
     <script>document.documentElement.classList.add("js");</script>
     <script src="assets/tasks.js?v=0a4a87ccdcb3" defer></script>
-    <script src="assets/main.js?v=coverage1215" defer></script>
+    <script src="assets/ex1.js?v=ex1v1" defer></script>
+    <script src="assets/main.js?v=ex1v1" defer></script>
   </head>
   <body class="observatory-shell">
     <a class="skip-link" href="#main">跳到主要内容</a>
@@ -55,6 +56,7 @@
           <p class="hero__lead">从寻找物品到抓取、运送和放置，RoboRSI 将任务拆成一系列技能。执行失败时，系统会回看记录，定位出错的步骤，再改进相应的技能。</p>
           <div class="hero__actions">
             <a class="button button--primary" href="#benchmarks" data-jump="all">全部任务 ↘</a>
+            <a href="#ex1">实验一 · 839 / 2,165 ↘</a>
             <a href="#benchmarks" data-jump="success">成功录像</a>
             <a href="#benchmarks" data-jump="failure">失败录像</a>
           </div>
@@ -73,9 +75,32 @@
           <p>
             <span data-catalog-groups>—</span> 类 benchmark，
             <span data-catalog-total>—</span> 个任务。
-            <a href="native-rollouts.html#coverage">三基准 · 188 项任务首轮与复放 ↗</a>　<a href="native-rollouts.html">机器人轨迹实验与回放 ↗</a>　<a href="data/scenegen/index.html">浏览 Atlas 100 场景图册</a>。打开场景卡片查看录像与执行记录。同一任务可以同时有成功和失败录像。
+            <a href="native-rollouts.html#coverage">历史实验 · 188 项任务 ↗</a>　<a href="native-rollouts.html">机器人轨迹实验与回放 ↗</a>　<a href="data/scenegen/index.html">浏览 Atlas 100 场景图册</a>。打开场景卡片查看录像与执行记录。同一任务可以同时有成功和失败录像。
           </p>
         </div>
+
+        <section class="ex1" id="ex1" aria-labelledby="ex1-title">
+          <p class="section-code">EXPERIMENT 01　/　2026.12.16</p>
+          <h2 id="ex1-title">初始轨迹生成</h2>
+          <p>6 个基准，433 项任务，每项 5 次。修订控制器基线共成功 <strong>839 / 2,165 次（38.75%）</strong>，明确失败 1,132 次，未完成 194 次。</p>
+          <div class="ex1-table" tabindex="0" role="region" aria-label="各基准结果，可横向滚动">
+            <table>
+              <thead><tr><th>基准</th><th>成功 / 执行</th><th>成功率</th><th>覆盖 / 任务</th><th>稳定任务</th><th>未完成</th><th>回放通过</th></tr></thead>
+              <tbody>
+              <tr><th scope="row">LIBERO</th><td>368/650</td><td><span style="--rate:56.62%">56.62%</span></td><td>86/130</td><td>68</td><td>4</td><td>368</td></tr>
+              <tr><th scope="row">RoboTwin</th><td>207/250</td><td><span style="--rate:82.80%">82.80%</span></td><td>50/50</td><td>37</td><td>7</td><td>0</td></tr>
+              <tr><th scope="row">BEHAVIOR</th><td>1/500</td><td><span style="--rate:0.20%">0.20%</span></td><td>1/100</td><td>0</td><td>0</td><td>1</td></tr>
+              <tr><th scope="row">robosuite</th><td>43/55</td><td><span style="--rate:78.18%">78.18%</span></td><td>10/11</td><td>8</td><td>0</td><td>43</td></tr>
+              <tr><th scope="row">RoboDojo</th><td>18/210</td><td><span style="--rate:8.57%">8.57%</span></td><td>5/42</td><td>3</td><td>183</td><td>11</td></tr>
+              <tr><th scope="row">SceneGen</th><td>202/500</td><td><span style="--rate:40.40%">40.40%</span></td><td>43/100</td><td>38</td><td>0</td><td>202</td></tr>
+              <tr><th scope="row">全部</th><td>839/2165</td><td><span style="--rate:38.75%">38.75%</span></td><td>195/433</td><td>154</td><td>194</td><td>625</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>覆盖指至少成功 1 次，稳定指至少成功 4 次。未完成计入分母。839 条成功记录中，625 条通过动作回放，1 条未通过，213 条缺少本批次复核结论，其中包括 RoboTwin 的 207 条。</p>
+          <p>本轮使用原生专家和仿真状态控制器，未启用三重闭环。RoboDojo 与 BEHAVIOR 各有 3 项任务在控制修复后整组替换，其他记录沿用原结果。SceneGen 使用初始场景和四次微扰。这些数据不代表统一模型的独立评测成绩。</p>
+          <p><a href="data/ex1/summary.csv" download>基准汇总 CSV ↓</a>　<a href="data/ex1/episodes.csv" download>逐次结果 CSV ↓</a></p>
+        </section>
 
         <aside class="run-summary" data-run-summary data-reveal aria-label="任务执行结果">
           <strong>正在读取执行结果</strong>

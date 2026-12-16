@@ -303,3 +303,14 @@ img, video { display: block; max-width: 100%; }
   font-size: .95rem;
   letter-spacing: .08em;
 }
+
+.ex1 { margin: 2rem 0; padding: clamp(1rem,3vw,2rem); background:var(--panel); border:1px solid var(--line); border-radius:8px; scroll-margin-top:6rem; }
+.ex1 h2 { margin:.7rem 0; font-size:clamp(1.5rem,3vw,2.25rem); }
+.ex1 p:not(.section-code) { font-size:.94rem; line-height:1.75; margin-top:.65rem; }
+.ex1-table { overflow-x:auto; margin:1.2rem 0; }
+.ex1 table { width:100%; min-width:710px; border-collapse:collapse; font-size:.9rem; font-variant-numeric:tabular-nums; }
+.ex1 th,.ex1 td { padding:.8rem .5rem; text-align:right; border-bottom:1px solid var(--line); }
+.ex1 th:first-child { text-align:left; }
+.ex1 td span { display:block; padding:.25rem; background:linear-gradient(to right,#cde9de var(--rate),transparent var(--rate)); }
+.ex1 tbody tr:last-child,.ex1 a,.ex1-task { font-weight:600; color:var(--signal); }
+.ex1 a { text-decoration:underline; text-underline-offset:4px; }

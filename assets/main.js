@@ -161,20 +161,28 @@ const taskGroupElements = [];
 let activeBenchmark = "all";
 let lastDialogTrigger = null;
 
-const nativePanel = {"libero/libero_10/0": [5, 5, 0], "libero/libero_10/1": [5, 5, 0], "libero/libero_10/2": [0, 0, 0], "libero/libero_10/3": [0, 0, 0], "libero/libero_10/4": [5, 5, 0], "libero/libero_10/5": [0, 0, 0], "libero/libero_10/6": [5, 5, 0], "libero/libero_10/7": [4, 4, 0], "libero/libero_10/8": [0, 0, 0], "libero/libero_10/9": [0, 0, 0], "libero/libero_90/0": [5, 5, 0], "libero/libero_90/1": [0, 0, 0], "libero/libero_90/10": [5, 5, 0], "libero/libero_90/11": [5, 5, 0], "libero/libero_90/12": [5, 5, 0], "libero/libero_90/13": [5, 5, 0], "libero/libero_90/14": [5, 5, 0], "libero/libero_90/15": [5, 5, 0], "libero/libero_90/16": [5, 5, 0], "libero/libero_90/17": [5, 5, 0], "libero/libero_90/18": [0, 0, 0], "libero/libero_90/19": [0, 0, 0], "libero/libero_90/2": [0, 0, 0], "libero/libero_90/20": [0, 0, 0], "libero/libero_90/21": [0, 0, 0], "libero/libero_90/22": [0, 0, 0], "libero/libero_90/23": [0, 0, 0], "libero/libero_90/24": [3, 2, 0], "libero/libero_90/25": [3, 2, 0], "libero/libero_90/26": [5, 5, 0], "libero/libero_90/27": [0, 0, 0], "libero/libero_90/28": [5, 5, 0], "libero/libero_90/29": [5, 5, 0], "libero/libero_90/3": [2, 2, 0], "libero/libero_90/30": [5, 5, 0], "libero/libero_90/31": [5, 5, 0], "libero/libero_90/32": [0, 0, 0], "libero/libero_90/33": [5, 5, 0], "libero/libero_90/34": [4, 4, 0], "libero/libero_90/35": [0, 0, 0], "libero/libero_90/36": [0, 0, 0], "libero/libero_90/37": [0, 0, 0], "libero/libero_90/38": [0, 0, 0], "libero/libero_90/39": [0, 0, 0], "libero/libero_90/4": [2, 2, 0], "libero/libero_90/40": [0, 0, 0], "libero/libero_90/41": [0, 0, 0], "libero/libero_90/42": [0, 0, 0], "libero/libero_90/43": [0, 0, 0], "libero/libero_90/44": [0, 0, 0], "libero/libero_90/45": [0, 0, 0], "libero/libero_90/46": [5, 5, 0], "libero/libero_90/47": [5, 5, 0], "libero/libero_90/48": [5, 5, 0], "libero/libero_90/49": [5, 5, 0], "libero/libero_90/5": [2, 1, 0], "libero/libero_90/50": [5, 5, 0], "libero/libero_90/51": [5, 5, 0], "libero/libero_90/52": [4, 4, 0], "libero/libero_90/53": [5, 5, 0], "libero/libero_90/54": [5, 5, 0], "libero/libero_90/55": [5, 5, 0], "libero/libero_90/56": [5, 5, 0], "libero/libero_90/57": [5, 5, 0], "libero/libero_90/58": [5, 5, 0], "libero/libero_90/59": [5, 5, 0], "libero/libero_90/6": [1, 0, 0], "libero/libero_90/60": [5, 5, 0], "libero/libero_90/61": [5, 5, 0], "libero/libero_90/62": [1, 0, 0], "libero/libero_90/63": [5, 5, 0], "libero/libero_90/64": [5, 5, 0], "libero/libero_90/65": [0, 0, 0], "libero/libero_90/66": [0, 0, 0], "libero/libero_90/67": [0, 0, 0], "libero/libero_90/68": [0, 0, 0], "libero/libero_90/69": [5, 5, 0], "libero/libero_90/7": [3, 2, 0], "libero/libero_90/70": [5, 5, 0], "libero/libero_90/71": [0, 0, 0], "libero/libero_90/72": [0, 0, 0], "libero/libero_90/73": [5, 5, 0], "libero/libero_90/74": [2, 2, 0], "libero/libero_90/75": [0, 0, 0], "libero/libero_90/76": [5, 5, 0], "libero/libero_90/77": [0, 0, 0], "libero/libero_90/78": [4, 4, 0], "libero/libero_90/79": [5, 5, 0], "libero/libero_90/8": [0, 0, 0], "libero/libero_90/80": [0, 0, 0], "libero/libero_90/81": [5, 5, 0], "libero/libero_90/82": [4, 4, 0], "libero/libero_90/83": [0, 0, 0], "libero/libero_90/84": [4, 4, 0], "libero/libero_90/85": [5, 5, 0], "libero/libero_90/86": [0, 0, 0], "libero/libero_90/87": [5, 5, 0], "libero/libero_90/88": [0, 0, 0], "libero/libero_90/89": [0, 0, 0], "libero/libero_90/9": [5, 5, 0], "libero/libero_goal/0": [5, 5, 0], "libero/libero_goal/1": [1, 0, 0], "libero/libero_goal/2": [5, 5, 0], "libero/libero_goal/3": [0, 0, 0], "libero/libero_goal/4": [5, 5, 0], "libero/libero_goal/5": [0, 0, 0], "libero/libero_goal/6": [4, 4, 0], "libero/libero_goal/7": [0, 0, 0], "libero/libero_goal/8": [5, 5, 0], "libero/libero_goal/9": [0, 0, 0], "libero/libero_object/0": [5, 5, 0], "libero/libero_object/1": [4, 4, 0], "libero/libero_object/2": [5, 5, 0], "libero/libero_object/3": [5, 5, 0], "libero/libero_object/4": [5, 5, 0], "libero/libero_object/5": [5, 5, 0], "libero/libero_object/6": [5, 5, 0], "libero/libero_object/7": [2, 1, 0], "libero/libero_object/8": [5, 5, 0], "libero/libero_object/9": [5, 5, 0], "libero/libero_spatial/0": [5, 5, 0], "libero/libero_spatial/1": [4, 4, 0], "libero/libero_spatial/2": [4, 4, 0], "libero/libero_spatial/3": [5, 5, 0], "libero/libero_spatial/4": [0, 0, 0], "libero/libero_spatial/5": [5, 5, 0], "libero/libero_spatial/6": [2, 1, 0], "libero/libero_spatial/7": [0, 0, 0], "libero/libero_spatial/8": [5, 5, 0], "libero/libero_spatial/9": [5, 5, 0], "robodojo/cover_blocks": [1, 0, 3], "robodojo/deposit_coin": [0, 0, 5], "robodojo/general_pickup": [2, 2, 3], "robodojo/match_and_pick_from_conveyor": [2, 2, 3], "robodojo/press_by_number": [0, 0, 0], "robodojo/stack_blocks": [0, 0, 5], "robodojo/stack_blocks_by_language": [0, 0, 5], "robodojo/stack_bowls": [0, 0, 5], "robotwin/adjust_bottle": [5, 5, 0], "robotwin/beat_block_hammer": [5, 5, 0], "robotwin/blocks_ranking_rgb": [5, 5, 0], "robotwin/blocks_ranking_size": [5, 5, 0], "robotwin/click_alarmclock": [4, 4, 0], "robotwin/click_bell": [5, 5, 0], "robotwin/dump_bin_bigbin": [3, 3, 0], "robotwin/grab_roller": [5, 5, 0], "robotwin/handover_block": [5, 5, 0], "robotwin/handover_mic": [3, 3, 0], "robotwin/hanging_mug": [4, 4, 0], "robotwin/lift_pot": [4, 4, 0], "robotwin/move_can_pot": [4, 4, 0], "robotwin/move_pillbottle_pad": [4, 4, 0], "robotwin/move_playingcard_away": [5, 5, 0], "robotwin/move_stapler_pad": [5, 5, 0], "robotwin/open_laptop": [5, 5, 0], "robotwin/open_microwave": [5, 5, 0], "robotwin/pick_diverse_bottles": [5, 5, 0], "robotwin/pick_dual_bottles": [4, 4, 0], "robotwin/place_a2b_left": [4, 4, 0], "robotwin/place_a2b_right": [5, 5, 0], "robotwin/place_bread_basket": [5, 5, 0], "robotwin/place_bread_skillet": [4, 4, 0], "robotwin/place_burger_fries": [5, 5, 0], "robotwin/place_can_basket": [4, 4, 0], "robotwin/place_cans_plasticbox": [5, 5, 0], "robotwin/place_container_plate": [4, 4, 0], "robotwin/place_dual_shoes": [5, 5, 0], "robotwin/place_empty_cup": [5, 5, 0], "robotwin/place_fan": [5, 5, 0], "robotwin/place_mouse_pad": [5, 5, 0], "robotwin/place_object_basket": [4, 4, 0], "robotwin/place_object_scale": [5, 5, 0], "robotwin/place_object_stand": [5, 5, 0], "robotwin/place_phone_stand": [4, 4, 0], "robotwin/place_shoe": [3, 3, 0], "robotwin/press_stapler": [5, 5, 0], "robotwin/put_bottles_dustbin": [4, 4, 0], "robotwin/put_object_cabinet": [2, 2, 0], "robotwin/rotate_qrcode": [5, 5, 0], "robotwin/scan_object": [0, 0, 0], "robotwin/shake_bottle": [5, 5, 0], "robotwin/shake_bottle_horizontally": [5, 5, 0], "robotwin/stack_blocks_three": [5, 5, 0], "robotwin/stack_blocks_two": [5, 5, 0], "robotwin/stack_bowls_three": [3, 3, 0], "robotwin/stack_bowls_two": [3, 3, 0], "robotwin/stamp_seal": [3, 3, 0], "robotwin/turn_switch": [4, 4, 0]};
-
 function appendPanel(parent, task) {
-  const result = nativePanel[task.benchmark + "/" + task.id];
+  const result = window.EX1?.[task.bm_id];
   if (!result) return;
-  const [wins, verified, incomplete] = result;
-  const source = task.benchmark === "robotwin" ? "原生专家" : "真值控制器";
-  const line = appendText(parent, "p", "task-card__instruction",
-    source + " · 成功 " + wins + "/5 · 复放通过 " + verified +
-    (incomplete ? " · 未完成 " + incomplete : ""));
-  line.style.color = "#16877a";
+  const [wins, verified, incomplete, unknown, failed] = result;
+  appendText(parent, "p", "task-card__instruction ex1-task",
+    "实验一 · 成功 " + wins + "/5" +
+    (incomplete ? " · 未完成 " + incomplete : "") +
+    (verified ? " · 回放通过 " + verified : "") +
+    (failed ? " · 回放未通过 " + failed : "") +
+    (unknown ? " · 待复核 " + unknown : ""));
 }
 
 function executionPresentation(task) {
+  const result = window.EX1?.[task.bm_id];
+  if (result) {
+    const [wins, , incomplete] = result;
+    return {
+      status: wins ? "success" : incomplete === 5 ? "incomplete" : "failure",
+      label: wins >= 4 ? "稳定完成" : wins ? "部分成功" : incomplete === 5 ? "未完成" : "未成功",
+      detail: "成功 " + wins + " 次 · 明确失败 " + (5 - wins - incomplete) + " 次 · 未完成 " + incomplete + " 次",
+    };
+  }
   const wins = discoveryWins(task);
   if (wins && (!task.bm_status || task.bm_status === "untested")) {
     return {
@@ -318,7 +326,7 @@ function createTaskCard(task, dataDir) {
 
   const badge = document.createElement("span");
   badge.className = "exec-badge";
-  badge.textContent = (nativePanel[task.benchmark + "/" + task.id] ? "标准评测 · " : "") + presentation.label;
+  badge.textContent = presentation.label;
   exec.append(badge);
 
   const metrics = [];
@@ -352,7 +360,7 @@ function createTaskCard(task, dataDir) {
     exec.append(line);
   }
   appendText(exec, "span", "task-card__status-detail", presentation.detail);
-  body.append(exec);
+  if (!window.EX1?.[task.bm_id]) body.append(exec);
 
   const meta = [
     ...(task.room_labels || []),
@@ -449,7 +457,7 @@ function openTaskDialog(task, trigger = null, { updateHash = true } = {}) {
   const publicStatus = executionPresentation(task);
   const statusPanel = document.createElement("section");
   statusPanel.className = `task-dialog__status task-dialog__status--${publicStatus.status}`;
-  appendText(statusPanel, "span", "task-dialog__status-label", "BM 任务状态");
+  appendText(statusPanel, "span", "task-dialog__status-label", window.EX1?.[task.bm_id] ? "实验一 · 控制器基线" : "BM 任务状态");
   appendText(statusPanel, "strong", "", publicStatus.label);
   appendText(statusPanel, "p", "", publicStatus.detail);
   taskDialogContent.append(statusPanel);
@@ -565,6 +573,10 @@ window.addEventListener("hashchange", openTaskFromHash);
 
 function renderRunSummary() {
   if (!runSummaryRoot) return;
+  if (window.EX1) {
+    runSummaryRoot.remove();
+    return;
+  }
 
   const all = Array.isArray(window.BM_CATALOG?.tasks)
     ? window.BM_CATALOG.tasks
