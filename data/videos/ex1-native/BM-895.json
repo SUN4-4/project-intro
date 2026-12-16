@@ -1,0 +1,8 @@
+{
+  "pair_id": "BM-895",
+  "source": "f3b17d15e0aa4e62687873e6b65ee43320dd7d6d06b071ceae23bff8a6006ac3",
+  "original": "failure",
+  "replay_success": null,
+  "mode": "qpos_reconstruction",
+  "seed": 4
+}

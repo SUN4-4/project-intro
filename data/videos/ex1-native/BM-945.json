@@ -1,0 +1,8 @@
+{
+  "pair_id": "BM-945",
+  "source": "7ad0231443151c861030122316b1609584ffc928eda84125bc3b6c0d93e95369",
+  "original": "failure",
+  "replay_success": null,
+  "mode": "qpos_reconstruction",
+  "seed": 4
+}

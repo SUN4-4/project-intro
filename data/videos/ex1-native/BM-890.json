@@ -1,0 +1,8 @@
+{
+  "pair_id": "BM-890",
+  "source": "594548dacd607e798558d1e1d804b7c5061775b43754680c38e505ce0bea25bf",
+  "original": "failure",
+  "replay_success": null,
+  "mode": "qpos_reconstruction",
+  "seed": 4
+}

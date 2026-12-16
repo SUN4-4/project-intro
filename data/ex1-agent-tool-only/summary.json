@@ -1,0 +1,18 @@
+{
+  "experiment": "ex1-agent-no-loops",
+  "planned": 280,
+  "completed": 6,
+  "pending": 274,
+  "success": 0,
+  "failure": 6,
+  "incomplete": 0,
+  "infra": 0,
+  "implementation_error": 0,
+  "model": "openai-codex/gpt-6-astra",
+  "seed": 0,
+  "attempts_per_task": 1,
+  "loops_enabled": false,
+  "updated_at": 1797435325.9749243,
+  "status": "stopped_protocol_change",
+  "interrupted": 4
+}

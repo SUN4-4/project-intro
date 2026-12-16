@@ -1,0 +1,62 @@
+[
+  {
+    "bm_id": "BM-886",
+    "task": "scenegen/cap_motion/0",
+    "capability": "motion",
+    "seed": 0,
+    "outcome": "failure",
+    "tool_calls": 26,
+    "model": "openai-codex/gpt-6-astra",
+    "experiment": "ex1-agent-programs-no-loops"
+  },
+  {
+    "bm_id": "BM-887",
+    "task": "scenegen/cap_motion/1",
+    "capability": "motion",
+    "seed": 0,
+    "outcome": "failure",
+    "tool_calls": 45,
+    "model": "openai-codex/gpt-6-astra",
+    "experiment": "ex1-agent-programs-no-loops"
+  },
+  {
+    "bm_id": "BM-888",
+    "task": "scenegen/cap_motion/2",
+    "capability": "motion",
+    "seed": 0,
+    "outcome": "failure",
+    "tool_calls": 26,
+    "model": "openai-codex/gpt-6-astra",
+    "experiment": "ex1-agent-programs-no-loops"
+  },
+  {
+    "bm_id": "BM-889",
+    "task": "scenegen/cap_motion/3",
+    "capability": "motion",
+    "seed": 0,
+    "outcome": "failure",
+    "tool_calls": 44,
+    "model": "openai-codex/gpt-6-astra",
+    "experiment": "ex1-agent-programs-no-loops"
+  },
+  {
+    "bm_id": "BM-890",
+    "task": "scenegen/cap_motion/4",
+    "capability": "motion",
+    "seed": 0,
+    "outcome": "failure",
+    "tool_calls": 27,
+    "model": "openai-codex/gpt-6-astra",
+    "experiment": "ex1-agent-programs-no-loops"
+  },
+  {
+    "bm_id": "BM-891",
+    "task": "scenegen/cap_motion/5",
+    "capability": "motion",
+    "seed": 0,
+    "outcome": "failure",
+    "tool_calls": 37,
+    "model": "openai-codex/gpt-6-astra",
+    "experiment": "ex1-agent-programs-no-loops"
+  }
+]

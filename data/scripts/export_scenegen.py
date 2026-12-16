@@ -2,7 +2,7 @@
 
 Produces, for each of the five household suites (20 tasks each):
 
-- a unified-MuJoCo scene pack under ``~/.edd/mujoco/v1/tasks/scenegen/``
+- a unified-MuJoCo scene pack under ``~/.decep/mujoco/v1/tasks/scenegen/``
 - a head-camera thumbnail under ``website/data/scenegen/images/``
 - ``website/data/scenegen/tasks.json`` for the BM builder
 
@@ -10,7 +10,7 @@ Generation is fully deterministic: a suite pins a template and a base seed, so
 task ``scenegen/<suite>/<n>`` always rebuilds to the same scene, instruction
 and thumbnail:
 
-    ~/EDD/.venv/bin/python website/data/scripts/export_scenegen.py \
+    ~/DECEP/.venv/bin/python website/data/scripts/export_scenegen.py \
         --out website/data/scenegen
 
 Skip existing packs with ``--resume`` (thumbnails are only rendered when the
@@ -25,15 +25,15 @@ import sys
 import time
 from pathlib import Path
 
-from edd.environments.sim.scene_gen import TaskGenerator
-from edd.environments.sim.scene_gen.render import (
+from decep.environments.sim.scene_gen import TaskGenerator
+from decep.environments.sim.scene_gen.render import (
     goal_text,
     render_scene_demo,
     render_thumbnail_bytes,
 )
-from edd.environments.sim.scene_gen.templates import SUITES
-from edd.environments.sim.unified_mujoco.backend import UnifiedMujocoBackend
-from edd.environments.sim.unified_mujoco.catalog import pack_root
+from decep.environments.sim.scene_gen.templates import SUITES
+from decep.environments.sim.unified_mujoco.backend import UnifiedMujocoBackend
+from decep.environments.sim.unified_mujoco.catalog import pack_root
 
 
 def _tasks_for_suite(suite: str, generated: dict[str, dict]) -> list[dict]:
@@ -100,8 +100,8 @@ def main(argv: list[str] | None = None) -> int:
     existing_catalog = out_dir / "tasks.json"
     if existing_catalog.exists():
         existing = json.loads(existing_catalog.read_text())
-        if existing.get("generated_by") == "scripts/curate_eddscene.py":
-            parser.error("EDDscene has been curated; the legacy 100-task exporter cannot overwrite it")
+        if existing.get("generated_by") == "scripts/curate_decepscene.py":
+            parser.error("DECEPscene has been curated; the legacy 100-task exporter cannot overwrite it")
     images_dir = out_dir / "images"
     images_dir.mkdir(parents=True, exist_ok=True)
     root = Path(args.root).resolve()
@@ -116,7 +116,7 @@ def main(argv: list[str] | None = None) -> int:
     if "unitree_g1_d_brainco" not in robots or not objects:
         print(
             "scene-gen asset library is incomplete; run "
-            "`edd scene-gen assets --clone-menagerie --ingest-ycbv` first",
+            "`decep scene-gen assets --clone-menagerie --ingest-ycbv` first",
             file=sys.stderr,
         )
         return 2
@@ -168,7 +168,7 @@ def main(argv: list[str] | None = None) -> int:
 
     payload = {
         "benchmark": "scenegen",
-        "label": "EDDscene",
+        "label": "DECEPscene",
         "generated_by": "website/data/scripts/export_scenegen.py",
         "canonical_tasks": len(generated),
         "description": (

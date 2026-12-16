@@ -1,0 +1,8 @@
+{
+  "pair_id": "BM-943",
+  "source": "358b6541f5af12227924380163407b0cceae96d2bbba85521adfade2f93905c2",
+  "original": "failure",
+  "replay_success": null,
+  "mode": "qpos_reconstruction",
+  "seed": 4
+}

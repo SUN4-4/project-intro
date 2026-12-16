@@ -1,0 +1,8 @@
+{
+  "pair_id": "BM-980",
+  "source": "21a1329213dd8bcc5d86c5cc99a1fab3dfd7bd506adfab7a258922f215cfe350",
+  "original": "failure",
+  "replay_success": null,
+  "mode": "qpos_reconstruction",
+  "seed": 4
+}

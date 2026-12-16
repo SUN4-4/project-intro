@@ -1,8 +1,8 @@
 """Regenerate the BM catalog and website/assets/tasks.js.
 
-    ~/EDD/.venv/bin/python website/data/scripts/build_tasks_js.py
+    ~/DECEP/.venv/bin/python website/data/scripts/build_tasks_js.py
 
-BM = EDD Embodied Brain task Goal set. Every deployed benchmark task gets
+BM = DECEP Embodied Brain task Goal set. Every deployed benchmark task gets
 one stable BM id (BM-001 ...), a video placeholder, and the original task ids
 needed to resolve it back to the simulator.
 
@@ -33,7 +33,7 @@ GROUPS = (
     ("robotwin", "RoboTwin"),
     ("robosuite", "robosuite"),
     ("robodojo", "RoboDojo"),
-    ("scenegen", "EDDscene"),
+    ("scenegen", "DECEPscene"),
     ("libero-plus", "LIBERO-Plus"),
     ("robocasa", "RoboCasa · Atomic"),
 )
@@ -65,7 +65,7 @@ ROBOSUITE_FAMILIES: tuple[tuple[str, tuple[str, ...]], ...] = (
 )
 
 BM_DESCRIPTION = (
-    "EDD 需要让具身大脑完成的任务目标集合。每个任务一个 BM 编号，"
+    "DECEP 需要让具身大脑完成的任务目标集合。每个任务一个 BM 编号，"
     "成功视频、执行记录和技能后续都挂在该编号下。"
 )
 
@@ -255,7 +255,7 @@ def _catalog_results_summary(
     prior = dict(previous or {})
     prior.update(
         {
-            "generated_at": os.environ.get("EDD_GENERATED_AT")
+            "generated_at": os.environ.get("DECEP_GENERATED_AT")
             or datetime.now(timezone.utc).isoformat(),
             "scope": f"{len(tasks)} BM tasks · latest known closed-loop result per task",
             "total": len(tasks),
@@ -539,6 +539,9 @@ def _prepare_task(
     previous_by_bm = previous_by_bm or {}
     historical_by_bm = historical_by_bm or {}
     prepared = dict(task)
+    if benchmark == "scenegen" and task.get("capability"):
+        prepared["catalog_group"] = task["capability"]
+        prepared["catalog_group_label"] = task["capability_label"]
     uid = _task_uid(task, benchmark)
     prepared["bm_id"] = bm_id
     prepared["bm_seq"] = int(bm_id.removeprefix("BM-"))
@@ -547,7 +550,7 @@ def _prepare_task(
     prepared["benchmark"] = benchmark
     prepared["benchmark_label"] = benchmark_label
 
-    artifact_root = os.environ.get("EDD_SITE_ARTIFACT_DIR")
+    artifact_root = os.environ.get("DECEP_SITE_ARTIFACT_DIR")
     historical = historical_by_bm.get(bm_id) or {}
     if historical and (
         str(historical.get("benchmark") or "") != benchmark
@@ -739,7 +742,7 @@ def main() -> int:
         ).encode()
     ).hexdigest()
     catalog = {
-        "schema": "edd.bm_catalog.v2",
+        "schema": "decep.bm_catalog.v2",
         "catalog_revision": catalog_revision,
         "name": "BM",
         "description": BM_DESCRIPTION,
@@ -787,7 +790,7 @@ def _parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument("--output-root", default=None)
     parser.add_argument(
         "--artifact-root",
-        default=os.environ.get("EDD_SITE_ARTIFACT_DIR"),
+        default=os.environ.get("DECEP_SITE_ARTIFACT_DIR"),
     )
     return parser.parse_args(argv)
 

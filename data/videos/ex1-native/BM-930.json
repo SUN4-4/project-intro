@@ -1,0 +1,8 @@
+{
+  "pair_id": "BM-930",
+  "source": "50789440f87095d8c6ba8b45ef077cfe12ba9020d7d77a39a4aad464cacce31c",
+  "original": "failure",
+  "replay_success": null,
+  "mode": "qpos_reconstruction",
+  "seed": 4
+}

@@ -1,6 +1,6 @@
 """Export the BEHAVIOR-1K task catalog and official demo thumbnails.
 
-    ~/EDD/.venv/bin/python website/data/scripts/export_behavior.py
+    ~/DECEP/.venv/bin/python website/data/scripts/export_behavior.py
 
 Sources (read-only, never the simulator):
   * tasks, scenes, rooms, instructions and demo videos: the official 2026
@@ -81,7 +81,7 @@ def readable_name(task: str) -> str:
 
 def fetch_text(url: str, timeout: float = 30) -> str:
     request = urllib.request.Request(
-        url, headers={"User-Agent": "Mozilla/5.0 EDD-website-export"}
+        url, headers={"User-Agent": "Mozilla/5.0 DECEP-website-export"}
     )
     with urllib.request.urlopen(request, timeout=timeout) as response:
         return response.read().decode("utf-8", "replace")
@@ -161,7 +161,7 @@ def download_thumbnail(
             request = urllib.request.Request(
                 url,
                 headers={
-                    "User-Agent": "Mozilla/5.0 EDD-website-export",
+                    "User-Agent": "Mozilla/5.0 DECEP-website-export",
                     "Accept": "image/avif,image/webp,image/jpeg,image/*,*/*;q=0.8",
                 },
             )

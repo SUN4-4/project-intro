@@ -164,19 +164,29 @@ let activeBenchmark = "all";
 let lastDialogTrigger = null;
 
 function appendPanel(parent, task) {
+  const agent = window.EX1_AGENT?.tasks?.[task.bm_id];
+  if (agent) {
+    const label = ({success: "成功", failure: "失败", incomplete: "未完成", infra: "基础设施错误", implementation_error: "执行接口错误"})[agent.outcome] || "未完成";
+    appendText(parent, "p", "task-card__instruction ex1-task", "实验一 · Astra 原生程序 · " + label + " · 成功 " + (agent.success ?? 0) + "/" + (agent.attempts ?? 1));
+  }
   const result = window.EX1?.[task.bm_id];
   if (!result) return;
-  const [wins, verified, incomplete, unknown, failed] = result;
-  const line = appendText(parent, "p", "task-card__instruction ex1-task", "实验一 · ");
+  const [wins, , incomplete] = result;
+  const line = appendText(parent, "p", "task-card__instruction ex1-task", "实验一 · 固定控制器 · ");
   appendText(line, "span", wins === 0 ? "ex1-task__zero" : "", "成功 " + wins + "/5");
   line.append(
-    (incomplete ? " · 未完成 " + incomplete : "") +
-    (verified ? " · 回放通过 " + verified : "") +
-    (failed ? " · 回放未通过 " + failed : "") +
-    (unknown ? " · 待复核 " + unknown : ""));
+    (incomplete ? " · 未完成 " + incomplete : ""));
 }
 
 function executionPresentation(task) {
+  const agent = window.EX1_AGENT?.tasks?.[task.bm_id];
+  if (agent) {
+    return {
+      status: agent.outcome === "success" ? "success" : agent.outcome === "failure" ? "failure" : "incomplete",
+      label: agent.outcome === "success" ? "Agent 成功" : agent.outcome === "failure" ? "Agent 失败" : "Agent 未完成",
+      detail: "实验一 · Astra 编写并冻结原生程序 · 每任务五次执行，独立记录新增任务结果",
+    };
+  }
   const result = window.EX1?.[task.bm_id];
   if (result) {
     const [wins, , incomplete] = result;
@@ -669,7 +679,8 @@ function renderTaskGroups() {
       grid.className = "task-grid";
 
       tasks.forEach((task) => {
-        const card = createTaskCard(task, group.dataDir);
+        const agentMedia = window.EX1_AGENT?.tasks?.[task.bm_id]?.media;
+        const card = createTaskCard(agentMedia ? {...task, media: agentMedia} : task, group.dataDir);
         taskCards.push(card);
         grid.append(card);
       });
@@ -773,3 +784,18 @@ renderRunSummary();
 renderTaskGroups();
 applyTaskFilters();
 openTaskFromHash();
+
+function renderEx1AgentSummary(summary) {
+  const node = document.querySelector('[data-ex1-agent-summary]');
+  if (!node || !summary) return;
+  const rate = summary.completed ? (100 * summary.success / summary.completed).toFixed(2) + '%' : '—';
+  const episodes = summary.episode_counts;
+  const episodeText = episodes ? `执行次数 ${summary.completed_episodes}/${summary.planned_episodes}，成功 ${episodes.success} 次，失败 ${episodes.failure} 次，未完成 ${episodes.incomplete} 次。` : '';
+  node.textContent = episodeText + `模型：${summary.model}。已结束 ${summary.completed}/${summary.planned}，成功 ${summary.success}，明确失败 ${summary.failure}，未完成 ${summary.incomplete}，基础设施错误 ${summary.infra}，执行接口错误 ${summary.implementation_error}。解决任务比率（成功 / 已结束）${rate}；待运行 ${summary.pending}。`;
+}
+renderEx1AgentSummary(window.EX1_AGENT?.summary);
+if (location.protocol !== 'file:') {
+  setInterval(() => fetch('data/ex1-agent/summary.json', {cache: 'no-store'})
+    .then(response => response.ok ? response.json() : null)
+    .then(renderEx1AgentSummary).catch(() => {}), 30000);
+}

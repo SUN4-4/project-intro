@@ -1,0 +1,8 @@
+{
+  "pair_id": "BM-936",
+  "source": "142b6f7bab0dc316bc8244da7a0dabbf8b81cf0930224f2f7a9d161f4fcde9b7",
+  "original": "failure",
+  "replay_success": null,
+  "mode": "qpos_reconstruction",
+  "seed": 4
+}

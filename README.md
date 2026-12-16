@@ -1,8 +1,8 @@
-# EDD 展示页（Project Intro）
+# DECEP 展示页（Project Intro）
 
 > 项目里两个网页的固定称呼：**展示页**（本目录，公网 GitHub Pages）与
 > **复盘页**（本地 `analysis-site/`，故障详情分析，不上公网）。
-> 本目录已归并到 EDD 仓库的 `website/`，由 `website-subagent` 对应的网站工作流维护。
+> 本目录已归并到 DECEP 仓库的 `website/`，由 `website-subagent` 对应的网站工作流维护。
 > 预览、测试与归属说明见 [`../docs/WEBSITE.md`](../docs/WEBSITE.md)。
 
 当前目录包含 7 组共 438 项任务。每项执行五次，保留最近成功或最后一次失败的录像。历史记录保存在 `docs/paper/ex1`。
@@ -25,7 +25,7 @@ artifact 覆盖层（exec 状态、成功/失败视频、results.json），再�
 ```
 
 手动发布：`./scripts/publish-website`。发布日志在
-`~/.cache/edd/website-publish.log`。
+`~/.cache/decep/website-publish.log`。
 
 ## BM 任务目录
 
@@ -37,7 +37,7 @@ artifact 覆盖层（exec 状态、成功/失败视频、results.json），再�
 尝试次数、失败原因、视频和轨迹位于：
 
 ```text
-$EDD_ARTIFACT_DIR/website/data/
+$DECEP_ARTIFACT_DIR/website/data/
 ```
 
 发布会把外部 artifact 临时叠加到源码后再生成完整站点，因此运行 campaign

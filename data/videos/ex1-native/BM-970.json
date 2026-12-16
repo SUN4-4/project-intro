@@ -1,0 +1,8 @@
+{
+  "pair_id": "BM-970",
+  "source": "79d66641145187cee8be822953d89732163ebc79dbf37c99816ad6d1dfc99739",
+  "original": "failure",
+  "replay_success": null,
+  "mode": "qpos_reconstruction",
+  "seed": 4
+}

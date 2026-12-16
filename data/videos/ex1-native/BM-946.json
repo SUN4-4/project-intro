@@ -1,0 +1,8 @@
+{
+  "pair_id": "BM-946",
+  "source": "c69c7e32bfb8fb39895371dbd58b0d29c0ebb760297d80b334ead694a2406d6e",
+  "original": "failure",
+  "replay_success": null,
+  "mode": "qpos_reconstruction",
+  "seed": 4
+}

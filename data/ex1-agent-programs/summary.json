@@ -1,0 +1,18 @@
+{
+  "experiment": "ex1-agent-programs-no-loops",
+  "planned": 280,
+  "completed": 6,
+  "pending": 274,
+  "success": 0,
+  "failure": 6,
+  "incomplete": 0,
+  "infra": 0,
+  "implementation_error": 0,
+  "model": "openai-codex/gpt-6-astra",
+  "seed": 0,
+  "attempts_per_task": 1,
+  "loops_enabled": false,
+  "allow_controller_programs": true,
+  "observation": "geometry for manipulation; camera-only for visual reports",
+  "updated_at": 1797436589.8044763
+}

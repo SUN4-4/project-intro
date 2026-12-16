@@ -1,8 +1,8 @@
 {
   "benchmark": "scenegen",
   "canonical_tasks": 340,
-  "label": "EDDscene",
-  "generated_by": "edd scene-gen capabilities",
+  "label": "DECEPscene",
+  "generated_by": "decep scene-gen capabilities",
   "tasks": [
     {
       "benchmark": "scenegen",
@@ -25,7 +25,7 @@
       "overview": {
         "alt": "把碗放到绿色托盘中央",
         "src": "overviews/001.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -75,7 +75,7 @@
       "overview": {
         "alt": "把苹果收进蓝色收纳盒",
         "src": "overviews/002.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -124,7 +124,7 @@
       "overview": {
         "alt": "把芥末瓶放到红色托盘中央",
         "src": "overviews/003.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -173,7 +173,7 @@
       "overview": {
         "alt": "把金枪鱼罐头和番茄汤罐头收进黄色收纳盒",
         "src": "overviews/004.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -222,7 +222,7 @@
       "overview": {
         "alt": "把海绵放到绿色托盘中央",
         "src": "overviews/005.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -271,7 +271,7 @@
       "overview": {
         "alt": "把番茄汤罐头收进蓝色收纳盒",
         "src": "overviews/006.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -320,7 +320,7 @@
       "overview": {
         "alt": "把柠檬放到红色托盘中央",
         "src": "overviews/007.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -369,7 +369,7 @@
       "overview": {
         "alt": "把勺子和苹果收进黄色收纳盒",
         "src": "overviews/008.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -418,7 +418,7 @@
       "overview": {
         "alt": "把马克杯放到绿色托盘中央",
         "src": "overviews/009.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -467,7 +467,7 @@
       "overview": {
         "alt": "把橙子收进蓝色收纳盒",
         "src": "overviews/010.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -516,7 +516,7 @@
       "overview": {
         "alt": "把马克杯放到蓝色托盘中央",
         "src": "overviews/011.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -566,7 +566,7 @@
       "overview": {
         "alt": "把魔方收进红色收纳盒",
         "src": "overviews/012.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -615,7 +615,7 @@
       "overview": {
         "alt": "把苹果放到黄色托盘中央",
         "src": "overviews/013.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -664,7 +664,7 @@
       "overview": {
         "alt": "把网球和小杯收进绿色收纳盒",
         "src": "overviews/014.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -713,7 +713,7 @@
       "overview": {
         "alt": "把桃子放到蓝色托盘中央",
         "src": "overviews/015.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -762,7 +762,7 @@
       "overview": {
         "alt": "把记号笔收进红色收纳盒",
         "src": "overviews/016.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -811,7 +811,7 @@
       "overview": {
         "alt": "把碗放到黄色托盘中央",
         "src": "overviews/017.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -860,7 +860,7 @@
       "overview": {
         "alt": "把橙子和马克杯收进绿色收纳盒",
         "src": "overviews/018.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -909,7 +909,7 @@
       "overview": {
         "alt": "把小杯放到蓝色托盘中央",
         "src": "overviews/019.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -958,7 +958,7 @@
       "overview": {
         "alt": "把棒球收进红色收纳盒",
         "src": "overviews/020.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -1007,7 +1007,7 @@
       "overview": {
         "alt": "把记号笔放到红色托盘中央",
         "src": "overviews/021.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -1057,7 +1057,7 @@
       "overview": {
         "alt": "把马克杯收进黄色收纳盒",
         "src": "overviews/022.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -1106,7 +1106,7 @@
       "overview": {
         "alt": "把魔方放到绿色托盘中央",
         "src": "overviews/023.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -1155,7 +1155,7 @@
       "overview": {
         "alt": "把泡沫砖和小杯收进蓝色收纳盒",
         "src": "overviews/024.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -1204,7 +1204,7 @@
       "overview": {
         "alt": "把网球放到红色托盘中央",
         "src": "overviews/025.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -1253,7 +1253,7 @@
       "overview": {
         "alt": "把小杯收进黄色收纳盒",
         "src": "overviews/026.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -1302,7 +1302,7 @@
       "overview": {
         "alt": "把苹果放到绿色托盘中央",
         "src": "overviews/027.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -1351,7 +1351,7 @@
       "overview": {
         "alt": "把挂锁和苹果收进蓝色收纳盒",
         "src": "overviews/028.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -1400,7 +1400,7 @@
       "overview": {
         "alt": "把海绵放到红色托盘中央",
         "src": "overviews/029.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -1449,7 +1449,7 @@
       "overview": {
         "alt": "把棒球收进黄色收纳盒",
         "src": "overviews/030.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -1498,7 +1498,7 @@
       "overview": {
         "alt": "把马克杯放到黄色托盘中央",
         "src": "overviews/031.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -1548,7 +1548,7 @@
       "overview": {
         "alt": "把记号笔收进绿色收纳盒",
         "src": "overviews/032.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -1597,7 +1597,7 @@
       "overview": {
         "alt": "把挂锁放到蓝色托盘中央",
         "src": "overviews/033.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -1646,7 +1646,7 @@
       "overview": {
         "alt": "把苹果和柠檬收进红色收纳盒",
         "src": "overviews/034.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -1695,7 +1695,7 @@
       "overview": {
         "alt": "把魔方放到黄色托盘中央",
         "src": "overviews/035.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -1744,7 +1744,7 @@
       "overview": {
         "alt": "把小杯收进绿色收纳盒",
         "src": "overviews/036.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -1793,7 +1793,7 @@
       "overview": {
         "alt": "把柠檬放到蓝色托盘中央",
         "src": "overviews/037.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -1842,7 +1842,7 @@
       "overview": {
         "alt": "把梨放到黄色托盘中央",
         "src": "overviews/038.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -1891,7 +1891,7 @@
       "overview": {
         "alt": "把魔方放到绿色托盘中央",
         "src": "overviews/039.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -1941,7 +1941,7 @@
       "overview": {
         "alt": "把马克杯收进蓝色收纳盒",
         "src": "overviews/040.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -1990,7 +1990,7 @@
       "overview": {
         "alt": "把苹果放到绿色托盘中央",
         "src": "overviews/041.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -2039,7 +2039,7 @@
       "overview": {
         "alt": "把漂白剂瓶放到红色托盘中央",
         "src": "overviews/042.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -2088,7 +2088,7 @@
       "overview": {
         "alt": "把小杯收进红色收纳盒",
         "src": "overviews/043.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -2137,7 +2137,7 @@
       "overview": {
         "alt": "把挂锁放到蓝色托盘中央",
         "src": "overviews/044.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -2186,7 +2186,7 @@
       "overview": {
         "alt": "把马克杯收进红色收纳盒",
         "src": "overviews/045.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -2235,7 +2235,7 @@
       "overview": {
         "alt": "把柠檬放到红色托盘中央",
         "src": "overviews/046.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -2285,7 +2285,7 @@
       "overview": {
         "alt": "把橙子收进黄色收纳盒",
         "src": "overviews/047.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -2334,7 +2334,7 @@
       "overview": {
         "alt": "把梨放到绿色托盘中央",
         "src": "overviews/048.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -2383,7 +2383,7 @@
       "overview": {
         "alt": "把桃子收进黄色收纳盒",
         "src": "overviews/049.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -2432,7 +2432,7 @@
       "overview": {
         "alt": "把李子放到绿色托盘中央",
         "src": "overviews/050.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -2481,7 +2481,7 @@
       "overview": {
         "alt": "把马克杯放到红色托盘中央",
         "src": "overviews/051.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -2530,7 +2530,7 @@
       "overview": {
         "alt": "把马克杯放到蓝色托盘中央",
         "src": "overviews/052.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -2579,7 +2579,7 @@
       "overview": {
         "alt": "把碗放到黄色托盘中央",
         "src": "overviews/053.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -2628,7 +2628,7 @@
       "overview": {
         "alt": "把饼干盒放到红色托盘中央",
         "src": "overviews/054.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -2677,7 +2677,7 @@
       "overview": {
         "alt": "把苹果放到黄色托盘中央",
         "src": "overviews/055.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -2726,7 +2726,7 @@
       "overview": {
         "alt": "把小杯收进绿色收纳盒",
         "src": "overviews/056.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -2775,7 +2775,7 @@
       "overview": {
         "alt": "把魔方放到红色托盘中央",
         "src": "overviews/057.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -2824,7 +2824,7 @@
       "overview": {
         "alt": "把小杯收进蓝色收纳盒",
         "src": "overviews/058.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -2873,7 +2873,7 @@
       "overview": {
         "alt": "把壁球收进蓝色收纳盒",
         "src": "overviews/059.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -2922,7 +2922,7 @@
       "overview": {
         "alt": "把挂锁收进红色收纳盒",
         "src": "overviews/060.jpg",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "height": 360,
         "width": 640,
@@ -2981,7 +2981,7 @@
       "overview": {
         "src": "overviews/cap_motion_000.jpg",
         "alt": "[办公室] 到达桌面标记位姿；末端到达绿色标记，保持 0.12 秒，禁止碰撞紫色障碍。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -3023,7 +3023,7 @@
       "overview": {
         "src": "overviews/cap_motion_001.jpg",
         "alt": "[办公室] 到达桌面标记位姿；末端到达绿色标记，保持 0.12 秒，禁止碰撞紫色障碍。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -3065,7 +3065,7 @@
       "overview": {
         "src": "overviews/cap_motion_002.jpg",
         "alt": "[办公室] 到达桌面标记位姿；末端到达绿色标记，保持 0.12 秒，禁止碰撞紫色障碍。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -3107,7 +3107,7 @@
       "overview": {
         "src": "overviews/cap_motion_003.jpg",
         "alt": "[办公室] 到达桌面标记位姿；末端到达绿色标记，保持 0.12 秒，禁止碰撞紫色障碍。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -3149,7 +3149,7 @@
       "overview": {
         "src": "overviews/cap_motion_004.jpg",
         "alt": "[办公室] 到达桌面标记位姿；末端到达绿色标记，保持 0.12 秒，禁止碰撞紫色障碍。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -3191,7 +3191,7 @@
       "overview": {
         "src": "overviews/cap_motion_005.jpg",
         "alt": "[商店] 越过矮隔板到达货架前方；末端到达绿色标记，保持 0.12 秒，禁止碰撞紫色障碍。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -3233,7 +3233,7 @@
       "overview": {
         "src": "overviews/cap_motion_006.jpg",
         "alt": "[商店] 越过矮隔板到达货架前方；末端到达绿色标记，保持 0.12 秒，禁止碰撞紫色障碍。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -3275,7 +3275,7 @@
       "overview": {
         "src": "overviews/cap_motion_007.jpg",
         "alt": "[商店] 越过矮隔板到达货架前方；末端到达绿色标记，保持 0.12 秒，禁止碰撞紫色障碍。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -3317,7 +3317,7 @@
       "overview": {
         "src": "overviews/cap_motion_008.jpg",
         "alt": "[商店] 越过矮隔板到达货架前方；末端到达绿色标记，保持 0.12 秒，禁止碰撞紫色障碍。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -3359,7 +3359,7 @@
       "overview": {
         "src": "overviews/cap_motion_009.jpg",
         "alt": "[商店] 越过矮隔板到达货架前方；末端到达绿色标记，保持 0.12 秒，禁止碰撞紫色障碍。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -3401,7 +3401,7 @@
       "overview": {
         "src": "overviews/cap_motion_010.jpg",
         "alt": "[仓储] 绕过立柱到达扫描位置；末端到达绿色标记，保持 0.12 秒，禁止碰撞紫色障碍。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -3443,7 +3443,7 @@
       "overview": {
         "src": "overviews/cap_motion_011.jpg",
         "alt": "[仓储] 绕过立柱到达扫描位置；末端到达绿色标记，保持 0.12 秒，禁止碰撞紫色障碍。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -3485,7 +3485,7 @@
       "overview": {
         "src": "overviews/cap_motion_012.jpg",
         "alt": "[仓储] 绕过立柱到达扫描位置；末端到达绿色标记，保持 0.12 秒，禁止碰撞紫色障碍。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -3527,7 +3527,7 @@
       "overview": {
         "src": "overviews/cap_motion_013.jpg",
         "alt": "[仓储] 绕过立柱到达扫描位置；末端到达绿色标记，保持 0.12 秒，禁止碰撞紫色障碍。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -3569,7 +3569,7 @@
       "overview": {
         "src": "overviews/cap_motion_014.jpg",
         "alt": "[仓储] 绕过立柱到达扫描位置；末端到达绿色标记，保持 0.12 秒，禁止碰撞紫色障碍。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -3611,7 +3611,7 @@
       "overview": {
         "src": "overviews/cap_motion_015.jpg",
         "alt": "[公共服务台] 依次经过三个检视点；末端到达绿色标记，保持 0.12 秒，禁止碰撞紫色障碍。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -3653,7 +3653,7 @@
       "overview": {
         "src": "overviews/cap_motion_016.jpg",
         "alt": "[公共服务台] 依次经过三个检视点；末端到达绿色标记，保持 0.12 秒，禁止碰撞紫色障碍。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -3695,7 +3695,7 @@
       "overview": {
         "src": "overviews/cap_motion_017.jpg",
         "alt": "[公共服务台] 依次经过三个检视点；末端到达绿色标记，保持 0.12 秒，禁止碰撞紫色障碍。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -3737,7 +3737,7 @@
       "overview": {
         "src": "overviews/cap_motion_018.jpg",
         "alt": "[公共服务台] 依次经过三个检视点；末端到达绿色标记，保持 0.12 秒，禁止碰撞紫色障碍。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -3779,7 +3779,7 @@
       "overview": {
         "src": "overviews/cap_motion_019.jpg",
         "alt": "[公共服务台] 依次经过三个检视点；末端到达绿色标记，保持 0.12 秒，禁止碰撞紫色障碍。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -3821,7 +3821,7 @@
       "overview": {
         "src": "overviews/cap_motion_020.jpg",
         "alt": "[维修间] 穿过窄通道到达维修位；末端到达绿色标记，保持 0.12 秒，禁止碰撞紫色障碍。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -3863,7 +3863,7 @@
       "overview": {
         "src": "overviews/cap_motion_021.jpg",
         "alt": "[维修间] 穿过窄通道到达维修位；末端到达绿色标记，保持 0.12 秒，禁止碰撞紫色障碍。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -3905,7 +3905,7 @@
       "overview": {
         "src": "overviews/cap_motion_022.jpg",
         "alt": "[维修间] 穿过窄通道到达维修位；末端到达绿色标记，保持 0.12 秒，禁止碰撞紫色障碍。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -3947,7 +3947,7 @@
       "overview": {
         "src": "overviews/cap_motion_023.jpg",
         "alt": "[维修间] 穿过窄通道到达维修位；末端到达绿色标记，保持 0.12 秒，禁止碰撞紫色障碍。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -3989,7 +3989,7 @@
       "overview": {
         "src": "overviews/cap_motion_024.jpg",
         "alt": "[维修间] 穿过窄通道到达维修位；末端到达绿色标记，保持 0.12 秒，禁止碰撞紫色障碍。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -4031,7 +4031,7 @@
       "overview": {
         "src": "overviews/cap_motion_025.jpg",
         "alt": "[餐饮后场] 从工作区退出到安全等待位；末端到达绿色标记，保持 0.12 秒，禁止碰撞紫色障碍。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -4073,7 +4073,7 @@
       "overview": {
         "src": "overviews/cap_motion_026.jpg",
         "alt": "[餐饮后场] 从工作区退出到安全等待位；末端到达绿色标记，保持 0.12 秒，禁止碰撞紫色障碍。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -4115,7 +4115,7 @@
       "overview": {
         "src": "overviews/cap_motion_027.jpg",
         "alt": "[餐饮后场] 从工作区退出到安全等待位；末端到达绿色标记，保持 0.12 秒，禁止碰撞紫色障碍。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -4157,7 +4157,7 @@
       "overview": {
         "src": "overviews/cap_motion_028.jpg",
         "alt": "[餐饮后场] 从工作区退出到安全等待位；末端到达绿色标记，保持 0.12 秒，禁止碰撞紫色障碍。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -4199,7 +4199,7 @@
       "overview": {
         "src": "overviews/cap_motion_029.jpg",
         "alt": "[餐饮后场] 从工作区退出到安全等待位；末端到达绿色标记，保持 0.12 秒，禁止碰撞紫色障碍。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -4241,7 +4241,7 @@
       "overview": {
         "src": "overviews/cap_motion_030.jpg",
         "alt": "[打印室] 以指定朝向到达检视点；末端到达绿色标记，保持 0.12 秒，禁止碰撞紫色障碍。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -4283,7 +4283,7 @@
       "overview": {
         "src": "overviews/cap_motion_031.jpg",
         "alt": "[打印室] 以指定朝向到达检视点；末端到达绿色标记，保持 0.12 秒，禁止碰撞紫色障碍。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -4325,7 +4325,7 @@
       "overview": {
         "src": "overviews/cap_motion_032.jpg",
         "alt": "[打印室] 以指定朝向到达检视点；末端到达绿色标记，保持 0.12 秒，禁止碰撞紫色障碍。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -4367,7 +4367,7 @@
       "overview": {
         "src": "overviews/cap_motion_033.jpg",
         "alt": "[打印室] 以指定朝向到达检视点；末端到达绿色标记，保持 0.12 秒，禁止碰撞紫色障碍。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -4409,7 +4409,7 @@
       "overview": {
         "src": "overviews/cap_motion_034.jpg",
         "alt": "[打印室] 以指定朝向到达检视点；末端到达绿色标记，保持 0.12 秒，禁止碰撞紫色障碍。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -4451,7 +4451,7 @@
       "overview": {
         "src": "overviews/cap_motion_035.jpg",
         "alt": "[图书馆] 沿指定方向接近书架空位；末端到达绿色标记，保持 0.12 秒，禁止碰撞紫色障碍。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -4493,7 +4493,7 @@
       "overview": {
         "src": "overviews/cap_motion_036.jpg",
         "alt": "[图书馆] 沿指定方向接近书架空位；末端到达绿色标记，保持 0.12 秒，禁止碰撞紫色障碍。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -4535,7 +4535,7 @@
       "overview": {
         "src": "overviews/cap_motion_037.jpg",
         "alt": "[图书馆] 沿指定方向接近书架空位；末端到达绿色标记，保持 0.12 秒，禁止碰撞紫色障碍。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -4577,7 +4577,7 @@
       "overview": {
         "src": "overviews/cap_motion_038.jpg",
         "alt": "[图书馆] 沿指定方向接近书架空位；末端到达绿色标记，保持 0.12 秒，禁止碰撞紫色障碍。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -4619,7 +4619,7 @@
       "overview": {
         "src": "overviews/cap_motion_039.jpg",
         "alt": "[图书馆] 沿指定方向接近书架空位；末端到达绿色标记，保持 0.12 秒，禁止碰撞紫色障碍。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -4661,7 +4661,7 @@
       "overview": {
         "src": "overviews/cap_contact_000.jpg",
         "alt": "[物流分拣台] 沿台面把包裹推入标记区；机器人须实际接触目标，物体离开初始高度不得超过 2.5 厘米。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -4703,7 +4703,7 @@
       "overview": {
         "src": "overviews/cap_contact_001.jpg",
         "alt": "[物流分拣台] 沿台面把包裹推入标记区；机器人须实际接触目标，物体离开初始高度不得超过 2.5 厘米。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -4745,7 +4745,7 @@
       "overview": {
         "src": "overviews/cap_contact_002.jpg",
         "alt": "[物流分拣台] 沿台面把包裹推入标记区；机器人须实际接触目标，物体离开初始高度不得超过 2.5 厘米。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -4787,7 +4787,7 @@
       "overview": {
         "src": "overviews/cap_contact_003.jpg",
         "alt": "[物流分拣台] 沿台面把包裹推入标记区；机器人须实际接触目标，物体离开初始高度不得超过 2.5 厘米。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -4829,7 +4829,7 @@
       "overview": {
         "src": "overviews/cap_contact_004.jpg",
         "alt": "[物流分拣台] 沿台面把包裹推入标记区；机器人须实际接触目标，物体离开初始高度不得超过 2.5 厘米。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -4871,7 +4871,7 @@
       "overview": {
         "src": "overviews/cap_contact_005.jpg",
         "alt": "[商店柜台] 把商品侧推到标签区域；机器人须实际接触目标，物体离开初始高度不得超过 2.5 厘米。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -4913,7 +4913,7 @@
       "overview": {
         "src": "overviews/cap_contact_006.jpg",
         "alt": "[商店柜台] 把商品侧推到标签区域；机器人须实际接触目标，物体离开初始高度不得超过 2.5 厘米。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -4955,7 +4955,7 @@
       "overview": {
         "src": "overviews/cap_contact_007.jpg",
         "alt": "[商店柜台] 把商品侧推到标签区域；机器人须实际接触目标，物体离开初始高度不得超过 2.5 厘米。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -4997,7 +4997,7 @@
       "overview": {
         "src": "overviews/cap_contact_008.jpg",
         "alt": "[商店柜台] 把商品侧推到标签区域；机器人须实际接触目标，物体离开初始高度不得超过 2.5 厘米。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -5039,7 +5039,7 @@
       "overview": {
         "src": "overviews/cap_contact_009.jpg",
         "alt": "[商店柜台] 把商品侧推到标签区域；机器人须实际接触目标，物体离开初始高度不得超过 2.5 厘米。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -5081,7 +5081,7 @@
       "overview": {
         "src": "overviews/cap_contact_010.jpg",
         "alt": "[维修间] 抓住把手沿台面拉回工具盘；机器人须实际接触目标，物体离开初始高度不得超过 2.5 厘米。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -5123,7 +5123,7 @@
       "overview": {
         "src": "overviews/cap_contact_011.jpg",
         "alt": "[维修间] 抓住把手沿台面拉回工具盘；机器人须实际接触目标，物体离开初始高度不得超过 2.5 厘米。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -5165,7 +5165,7 @@
       "overview": {
         "src": "overviews/cap_contact_012.jpg",
         "alt": "[维修间] 抓住把手沿台面拉回工具盘；机器人须实际接触目标，物体离开初始高度不得超过 2.5 厘米。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -5207,7 +5207,7 @@
       "overview": {
         "src": "overviews/cap_contact_013.jpg",
         "alt": "[维修间] 抓住把手沿台面拉回工具盘；机器人须实际接触目标，物体离开初始高度不得超过 2.5 厘米。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -5249,7 +5249,7 @@
       "overview": {
         "src": "overviews/cap_contact_014.jpg",
         "alt": "[维修间] 抓住把手沿台面拉回工具盘；机器人须实际接触目标，物体离开初始高度不得超过 2.5 厘米。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -5291,7 +5291,7 @@
       "overview": {
         "src": "overviews/cap_contact_015.jpg",
         "alt": "[办公室] 将活动挡板滑到定位线；机器人须实际接触目标，物体离开初始高度不得超过 2.5 厘米。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -5333,7 +5333,7 @@
       "overview": {
         "src": "overviews/cap_contact_016.jpg",
         "alt": "[办公室] 将活动挡板滑到定位线；机器人须实际接触目标，物体离开初始高度不得超过 2.5 厘米。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -5375,7 +5375,7 @@
       "overview": {
         "src": "overviews/cap_contact_017.jpg",
         "alt": "[办公室] 将活动挡板滑到定位线；机器人须实际接触目标，物体离开初始高度不得超过 2.5 厘米。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -5417,7 +5417,7 @@
       "overview": {
         "src": "overviews/cap_contact_018.jpg",
         "alt": "[办公室] 将活动挡板滑到定位线；机器人须实际接触目标，物体离开初始高度不得超过 2.5 厘米。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -5459,7 +5459,7 @@
       "overview": {
         "src": "overviews/cap_contact_019.jpg",
         "alt": "[办公室] 将活动挡板滑到定位线；机器人须实际接触目标，物体离开初始高度不得超过 2.5 厘米。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -5501,7 +5501,7 @@
       "overview": {
         "src": "overviews/cap_contact_020.jpg",
         "alt": "[餐厅] 在桌面上将托盘转到指定方向；机器人须实际接触目标，物体离开初始高度不得超过 2.5 厘米。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -5543,7 +5543,7 @@
       "overview": {
         "src": "overviews/cap_contact_021.jpg",
         "alt": "[餐厅] 在桌面上将托盘转到指定方向；机器人须实际接触目标，物体离开初始高度不得超过 2.5 厘米。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -5585,7 +5585,7 @@
       "overview": {
         "src": "overviews/cap_contact_022.jpg",
         "alt": "[餐厅] 在桌面上将托盘转到指定方向；机器人须实际接触目标，物体离开初始高度不得超过 2.5 厘米。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -5627,7 +5627,7 @@
       "overview": {
         "src": "overviews/cap_contact_023.jpg",
         "alt": "[餐厅] 在桌面上将托盘转到指定方向；机器人须实际接触目标，物体离开初始高度不得超过 2.5 厘米。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -5669,7 +5669,7 @@
       "overview": {
         "src": "overviews/cap_contact_024.jpg",
         "alt": "[餐厅] 在桌面上将托盘转到指定方向；机器人须实际接触目标，物体离开初始高度不得超过 2.5 厘米。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -5711,7 +5711,7 @@
       "overview": {
         "src": "overviews/cap_contact_025.jpg",
         "alt": "[公共清洁台] 把散落物扫入收集区域；机器人须实际接触目标，物体离开初始高度不得超过 2.5 厘米。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -5753,7 +5753,7 @@
       "overview": {
         "src": "overviews/cap_contact_026.jpg",
         "alt": "[公共清洁台] 把散落物扫入收集区域；机器人须实际接触目标，物体离开初始高度不得超过 2.5 厘米。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -5795,7 +5795,7 @@
       "overview": {
         "src": "overviews/cap_contact_027.jpg",
         "alt": "[公共清洁台] 把散落物扫入收集区域；机器人须实际接触目标，物体离开初始高度不得超过 2.5 厘米。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -5837,7 +5837,7 @@
       "overview": {
         "src": "overviews/cap_contact_028.jpg",
         "alt": "[公共清洁台] 把散落物扫入收集区域；机器人须实际接触目标，物体离开初始高度不得超过 2.5 厘米。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -5879,7 +5879,7 @@
       "overview": {
         "src": "overviews/cap_contact_029.jpg",
         "alt": "[公共清洁台] 把散落物扫入收集区域；机器人须实际接触目标，物体离开初始高度不得超过 2.5 厘米。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -5921,7 +5921,7 @@
       "overview": {
         "src": "overviews/cap_contact_030.jpg",
         "alt": "[仓储] 沿折线路径推送包裹；机器人须实际接触目标，物体离开初始高度不得超过 2.5 厘米。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -5963,7 +5963,7 @@
       "overview": {
         "src": "overviews/cap_contact_031.jpg",
         "alt": "[仓储] 沿折线路径推送包裹；机器人须实际接触目标，物体离开初始高度不得超过 2.5 厘米。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -6005,7 +6005,7 @@
       "overview": {
         "src": "overviews/cap_contact_032.jpg",
         "alt": "[仓储] 沿折线路径推送包裹；机器人须实际接触目标，物体离开初始高度不得超过 2.5 厘米。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -6047,7 +6047,7 @@
       "overview": {
         "src": "overviews/cap_contact_033.jpg",
         "alt": "[仓储] 沿折线路径推送包裹；机器人须实际接触目标，物体离开初始高度不得超过 2.5 厘米。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -6089,7 +6089,7 @@
       "overview": {
         "src": "overviews/cap_contact_034.jpg",
         "alt": "[仓储] 沿折线路径推送包裹；机器人须实际接触目标，物体离开初始高度不得超过 2.5 厘米。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -6131,7 +6131,7 @@
       "overview": {
         "src": "overviews/cap_contact_035.jpg",
         "alt": "[活动室] 把球沿地面滚入目标区域；机器人须实际接触目标，物体离开初始高度不得超过 2.5 厘米。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -6173,7 +6173,7 @@
       "overview": {
         "src": "overviews/cap_contact_036.jpg",
         "alt": "[活动室] 把球沿地面滚入目标区域；机器人须实际接触目标，物体离开初始高度不得超过 2.5 厘米。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -6215,7 +6215,7 @@
       "overview": {
         "src": "overviews/cap_contact_037.jpg",
         "alt": "[活动室] 把球沿地面滚入目标区域；机器人须实际接触目标，物体离开初始高度不得超过 2.5 厘米。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -6257,7 +6257,7 @@
       "overview": {
         "src": "overviews/cap_contact_038.jpg",
         "alt": "[活动室] 把球沿地面滚入目标区域；机器人须实际接触目标，物体离开初始高度不得超过 2.5 厘米。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -6299,7 +6299,7 @@
       "overview": {
         "src": "overviews/cap_contact_039.jpg",
         "alt": "[活动室] 把球沿地面滚入目标区域；机器人须实际接触目标，物体离开初始高度不得超过 2.5 厘米。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -6341,7 +6341,7 @@
       "overview": {
         "src": "overviews/cap_mechanism_000.jpg",
         "alt": "[办公室] 拉开文具抽屉；将蓝色活动部件移动到关节行程的 90% 并保持。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -6383,7 +6383,7 @@
       "overview": {
         "src": "overviews/cap_mechanism_001.jpg",
         "alt": "[办公室] 拉开文具抽屉；将蓝色活动部件移动到关节行程的 90% 并保持。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -6425,7 +6425,7 @@
       "overview": {
         "src": "overviews/cap_mechanism_002.jpg",
         "alt": "[办公室] 拉开文具抽屉；将蓝色活动部件移动到关节行程的 90% 并保持。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -6467,7 +6467,7 @@
       "overview": {
         "src": "overviews/cap_mechanism_003.jpg",
         "alt": "[办公室] 拉开文具抽屉；将蓝色活动部件移动到关节行程的 90% 并保持。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -6509,7 +6509,7 @@
       "overview": {
         "src": "overviews/cap_mechanism_004.jpg",
         "alt": "[办公室] 拉开文具抽屉；将蓝色活动部件移动到关节行程的 90% 并保持。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -6551,7 +6551,7 @@
       "overview": {
         "src": "overviews/cap_mechanism_005.jpg",
         "alt": "[商店] 推回收银抽屉；将蓝色活动部件移动到关节行程的 5% 并保持。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -6593,7 +6593,7 @@
       "overview": {
         "src": "overviews/cap_mechanism_006.jpg",
         "alt": "[商店] 推回收银抽屉；将蓝色活动部件移动到关节行程的 5% 并保持。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -6635,7 +6635,7 @@
       "overview": {
         "src": "overviews/cap_mechanism_007.jpg",
         "alt": "[商店] 推回收银抽屉；将蓝色活动部件移动到关节行程的 5% 并保持。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -6677,7 +6677,7 @@
       "overview": {
         "src": "overviews/cap_mechanism_008.jpg",
         "alt": "[商店] 推回收银抽屉；将蓝色活动部件移动到关节行程的 5% 并保持。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -6719,7 +6719,7 @@
       "overview": {
         "src": "overviews/cap_mechanism_009.jpg",
         "alt": "[商店] 推回收银抽屉；将蓝色活动部件移动到关节行程的 5% 并保持。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -6761,7 +6761,7 @@
       "overview": {
         "src": "overviews/cap_mechanism_010.jpg",
         "alt": "[储物间] 打开储物柜门；将蓝色活动部件移动到关节行程的 90% 并保持。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -6803,7 +6803,7 @@
       "overview": {
         "src": "overviews/cap_mechanism_011.jpg",
         "alt": "[储物间] 打开储物柜门；将蓝色活动部件移动到关节行程的 90% 并保持。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -6845,7 +6845,7 @@
       "overview": {
         "src": "overviews/cap_mechanism_012.jpg",
         "alt": "[储物间] 打开储物柜门；将蓝色活动部件移动到关节行程的 90% 并保持。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -6887,7 +6887,7 @@
       "overview": {
         "src": "overviews/cap_mechanism_013.jpg",
         "alt": "[储物间] 打开储物柜门；将蓝色活动部件移动到关节行程的 90% 并保持。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -6929,7 +6929,7 @@
       "overview": {
         "src": "overviews/cap_mechanism_014.jpg",
         "alt": "[储物间] 打开储物柜门；将蓝色活动部件移动到关节行程的 90% 并保持。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -6971,7 +6971,7 @@
       "overview": {
         "src": "overviews/cap_mechanism_015.jpg",
         "alt": "[图书馆] 关上展示柜门；将蓝色活动部件移动到关节行程的 5% 并保持。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -7013,7 +7013,7 @@
       "overview": {
         "src": "overviews/cap_mechanism_016.jpg",
         "alt": "[图书馆] 关上展示柜门；将蓝色活动部件移动到关节行程的 5% 并保持。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -7055,7 +7055,7 @@
       "overview": {
         "src": "overviews/cap_mechanism_017.jpg",
         "alt": "[图书馆] 关上展示柜门；将蓝色活动部件移动到关节行程的 5% 并保持。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -7097,7 +7097,7 @@
       "overview": {
         "src": "overviews/cap_mechanism_018.jpg",
         "alt": "[图书馆] 关上展示柜门；将蓝色活动部件移动到关节行程的 5% 并保持。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -7139,7 +7139,7 @@
       "overview": {
         "src": "overviews/cap_mechanism_019.jpg",
         "alt": "[图书馆] 关上展示柜门；将蓝色活动部件移动到关节行程的 5% 并保持。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -7181,7 +7181,7 @@
       "overview": {
         "src": "overviews/cap_mechanism_020.jpg",
         "alt": "[公共服务台] 按下呼叫按钮；将蓝色活动部件移动到关节行程的 90% 并保持。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -7223,7 +7223,7 @@
       "overview": {
         "src": "overviews/cap_mechanism_021.jpg",
         "alt": "[公共服务台] 按下呼叫按钮；将蓝色活动部件移动到关节行程的 90% 并保持。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -7265,7 +7265,7 @@
       "overview": {
         "src": "overviews/cap_mechanism_022.jpg",
         "alt": "[公共服务台] 按下呼叫按钮；将蓝色活动部件移动到关节行程的 90% 并保持。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -7307,7 +7307,7 @@
       "overview": {
         "src": "overviews/cap_mechanism_023.jpg",
         "alt": "[公共服务台] 按下呼叫按钮；将蓝色活动部件移动到关节行程的 90% 并保持。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -7349,7 +7349,7 @@
       "overview": {
         "src": "overviews/cap_mechanism_024.jpg",
         "alt": "[公共服务台] 按下呼叫按钮；将蓝色活动部件移动到关节行程的 90% 并保持。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -7391,7 +7391,7 @@
       "overview": {
         "src": "overviews/cap_mechanism_025.jpg",
         "alt": "[维修间] 拨动台灯开关；将蓝色活动部件移动到关节行程的 90% 并保持。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -7433,7 +7433,7 @@
       "overview": {
         "src": "overviews/cap_mechanism_026.jpg",
         "alt": "[维修间] 拨动台灯开关；将蓝色活动部件移动到关节行程的 90% 并保持。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -7475,7 +7475,7 @@
       "overview": {
         "src": "overviews/cap_mechanism_027.jpg",
         "alt": "[维修间] 拨动台灯开关；将蓝色活动部件移动到关节行程的 90% 并保持。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -7517,7 +7517,7 @@
       "overview": {
         "src": "overviews/cap_mechanism_028.jpg",
         "alt": "[维修间] 拨动台灯开关；将蓝色活动部件移动到关节行程的 90% 并保持。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -7559,7 +7559,7 @@
       "overview": {
         "src": "overviews/cap_mechanism_029.jpg",
         "alt": "[维修间] 拨动台灯开关；将蓝色活动部件移动到关节行程的 90% 并保持。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -7601,7 +7601,7 @@
       "overview": {
         "src": "overviews/cap_mechanism_030.jpg",
         "alt": "[餐饮后场] 旋转设备调节旋钮到标记；将蓝色活动部件移动到关节行程的 90% 并保持。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -7643,7 +7643,7 @@
       "overview": {
         "src": "overviews/cap_mechanism_031.jpg",
         "alt": "[餐饮后场] 旋转设备调节旋钮到标记；将蓝色活动部件移动到关节行程的 90% 并保持。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -7685,7 +7685,7 @@
       "overview": {
         "src": "overviews/cap_mechanism_032.jpg",
         "alt": "[餐饮后场] 旋转设备调节旋钮到标记；将蓝色活动部件移动到关节行程的 90% 并保持。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -7727,7 +7727,7 @@
       "overview": {
         "src": "overviews/cap_mechanism_033.jpg",
         "alt": "[餐饮后场] 旋转设备调节旋钮到标记；将蓝色活动部件移动到关节行程的 90% 并保持。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -7769,7 +7769,7 @@
       "overview": {
         "src": "overviews/cap_mechanism_034.jpg",
         "alt": "[餐饮后场] 旋转设备调节旋钮到标记；将蓝色活动部件移动到关节行程的 90% 并保持。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -7811,7 +7811,7 @@
       "overview": {
         "src": "overviews/cap_mechanism_035.jpg",
         "alt": "[回收站] 抬起回收箱盖；将蓝色活动部件移动到关节行程的 90% 并保持。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -7853,7 +7853,7 @@
       "overview": {
         "src": "overviews/cap_mechanism_036.jpg",
         "alt": "[回收站] 抬起回收箱盖；将蓝色活动部件移动到关节行程的 90% 并保持。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -7895,7 +7895,7 @@
       "overview": {
         "src": "overviews/cap_mechanism_037.jpg",
         "alt": "[回收站] 抬起回收箱盖；将蓝色活动部件移动到关节行程的 90% 并保持。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -7937,7 +7937,7 @@
       "overview": {
         "src": "overviews/cap_mechanism_038.jpg",
         "alt": "[回收站] 抬起回收箱盖；将蓝色活动部件移动到关节行程的 90% 并保持。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -7979,7 +7979,7 @@
       "overview": {
         "src": "overviews/cap_mechanism_039.jpg",
         "alt": "[回收站] 抬起回收箱盖；将蓝色活动部件移动到关节行程的 90% 并保持。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -8021,7 +8021,7 @@
       "overview": {
         "src": "overviews/cap_precision_000.jpg",
         "alt": "[维修间] 把圆销插入圆孔；中心误差不超过 6 毫米、姿态误差不超过 0.1 弧度，并保持 0.2 秒。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -8063,7 +8063,7 @@
       "overview": {
         "src": "overviews/cap_precision_001.jpg",
         "alt": "[维修间] 把圆销插入圆孔；中心误差不超过 6 毫米、姿态误差不超过 0.1 弧度，并保持 0.2 秒。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -8105,7 +8105,7 @@
       "overview": {
         "src": "overviews/cap_precision_002.jpg",
         "alt": "[维修间] 把圆销插入圆孔；中心误差不超过 6 毫米、姿态误差不超过 0.1 弧度，并保持 0.2 秒。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -8147,7 +8147,7 @@
       "overview": {
         "src": "overviews/cap_precision_003.jpg",
         "alt": "[维修间] 把圆销插入圆孔；中心误差不超过 6 毫米、姿态误差不超过 0.1 弧度，并保持 0.2 秒。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -8189,7 +8189,7 @@
       "overview": {
         "src": "overviews/cap_precision_004.jpg",
         "alt": "[维修间] 把圆销插入圆孔；中心误差不超过 6 毫米、姿态误差不超过 0.1 弧度，并保持 0.2 秒。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -8231,7 +8231,7 @@
       "overview": {
         "src": "overviews/cap_precision_005.jpg",
         "alt": "[装配台] 将方形连接件对齐后插入；中心误差不超过 6 毫米、姿态误差不超过 0.1 弧度，并保持 0.2 秒。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -8273,7 +8273,7 @@
       "overview": {
         "src": "overviews/cap_precision_006.jpg",
         "alt": "[装配台] 将方形连接件对齐后插入；中心误差不超过 6 毫米、姿态误差不超过 0.1 弧度，并保持 0.2 秒。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -8315,7 +8315,7 @@
       "overview": {
         "src": "overviews/cap_precision_007.jpg",
         "alt": "[装配台] 将方形连接件对齐后插入；中心误差不超过 6 毫米、姿态误差不超过 0.1 弧度，并保持 0.2 秒。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -8357,7 +8357,7 @@
       "overview": {
         "src": "overviews/cap_precision_008.jpg",
         "alt": "[装配台] 将方形连接件对齐后插入；中心误差不超过 6 毫米、姿态误差不超过 0.1 弧度，并保持 0.2 秒。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -8399,7 +8399,7 @@
       "overview": {
         "src": "overviews/cap_precision_009.jpg",
         "alt": "[装配台] 将方形连接件对齐后插入；中心误差不超过 6 毫米、姿态误差不超过 0.1 弧度，并保持 0.2 秒。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -8441,7 +8441,7 @@
       "overview": {
         "src": "overviews/cap_precision_010.jpg",
         "alt": "[公共服务台] 把卡片插入读卡槽；中心误差不超过 6 毫米、姿态误差不超过 0.1 弧度，并保持 0.2 秒。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -8483,7 +8483,7 @@
       "overview": {
         "src": "overviews/cap_precision_011.jpg",
         "alt": "[公共服务台] 把卡片插入读卡槽；中心误差不超过 6 毫米、姿态误差不超过 0.1 弧度，并保持 0.2 秒。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -8525,7 +8525,7 @@
       "overview": {
         "src": "overviews/cap_precision_012.jpg",
         "alt": "[公共服务台] 把卡片插入读卡槽；中心误差不超过 6 毫米、姿态误差不超过 0.1 弧度，并保持 0.2 秒。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -8567,7 +8567,7 @@
       "overview": {
         "src": "overviews/cap_precision_013.jpg",
         "alt": "[公共服务台] 把卡片插入读卡槽；中心误差不超过 6 毫米、姿态误差不超过 0.1 弧度，并保持 0.2 秒。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -8609,7 +8609,7 @@
       "overview": {
         "src": "overviews/cap_precision_014.jpg",
         "alt": "[公共服务台] 把卡片插入读卡槽；中心误差不超过 6 毫米、姿态误差不超过 0.1 弧度，并保持 0.2 秒。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -8651,7 +8651,7 @@
       "overview": {
         "src": "overviews/cap_precision_015.jpg",
         "alt": "[维修间] 将工具对准底座并停靠；中心误差不超过 6 毫米、姿态误差不超过 0.1 弧度，并保持 0.2 秒。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -8693,7 +8693,7 @@
       "overview": {
         "src": "overviews/cap_precision_016.jpg",
         "alt": "[维修间] 将工具对准底座并停靠；中心误差不超过 6 毫米、姿态误差不超过 0.1 弧度，并保持 0.2 秒。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -8735,7 +8735,7 @@
       "overview": {
         "src": "overviews/cap_precision_017.jpg",
         "alt": "[维修间] 将工具对准底座并停靠；中心误差不超过 6 毫米、姿态误差不超过 0.1 弧度，并保持 0.2 秒。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -8777,7 +8777,7 @@
       "overview": {
         "src": "overviews/cap_precision_018.jpg",
         "alt": "[维修间] 将工具对准底座并停靠；中心误差不超过 6 毫米、姿态误差不超过 0.1 弧度，并保持 0.2 秒。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -8819,7 +8819,7 @@
       "overview": {
         "src": "overviews/cap_precision_019.jpg",
         "alt": "[维修间] 将工具对准底座并停靠；中心误差不超过 6 毫米、姿态误差不超过 0.1 弧度，并保持 0.2 秒。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -8861,7 +8861,7 @@
       "overview": {
         "src": "overviews/cap_precision_020.jpg",
         "alt": "[打印室] 将纸盒边缘与定位夹具对齐；中心误差不超过 6 毫米、姿态误差不超过 0.1 弧度，并保持 0.2 秒。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -8903,7 +8903,7 @@
       "overview": {
         "src": "overviews/cap_precision_021.jpg",
         "alt": "[打印室] 将纸盒边缘与定位夹具对齐；中心误差不超过 6 毫米、姿态误差不超过 0.1 弧度，并保持 0.2 秒。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -8945,7 +8945,7 @@
       "overview": {
         "src": "overviews/cap_precision_022.jpg",
         "alt": "[打印室] 将纸盒边缘与定位夹具对齐；中心误差不超过 6 毫米、姿态误差不超过 0.1 弧度，并保持 0.2 秒。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -8987,7 +8987,7 @@
       "overview": {
         "src": "overviews/cap_precision_023.jpg",
         "alt": "[打印室] 将纸盒边缘与定位夹具对齐；中心误差不超过 6 毫米、姿态误差不超过 0.1 弧度，并保持 0.2 秒。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -9029,7 +9029,7 @@
       "overview": {
         "src": "overviews/cap_precision_024.jpg",
         "alt": "[打印室] 将纸盒边缘与定位夹具对齐；中心误差不超过 6 毫米、姿态误差不超过 0.1 弧度，并保持 0.2 秒。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -9071,7 +9071,7 @@
       "overview": {
         "src": "overviews/cap_precision_025.jpg",
         "alt": "[商店] 把展品嵌入轮廓凹槽；中心误差不超过 6 毫米、姿态误差不超过 0.1 弧度，并保持 0.2 秒。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -9113,7 +9113,7 @@
       "overview": {
         "src": "overviews/cap_precision_026.jpg",
         "alt": "[商店] 把展品嵌入轮廓凹槽；中心误差不超过 6 毫米、姿态误差不超过 0.1 弧度，并保持 0.2 秒。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -9155,7 +9155,7 @@
       "overview": {
         "src": "overviews/cap_precision_027.jpg",
         "alt": "[商店] 把展品嵌入轮廓凹槽；中心误差不超过 6 毫米、姿态误差不超过 0.1 弧度，并保持 0.2 秒。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -9197,7 +9197,7 @@
       "overview": {
         "src": "overviews/cap_precision_028.jpg",
         "alt": "[商店] 把展品嵌入轮廓凹槽；中心误差不超过 6 毫米、姿态误差不超过 0.1 弧度，并保持 0.2 秒。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -9239,7 +9239,7 @@
       "overview": {
         "src": "overviews/cap_precision_029.jpg",
         "alt": "[商店] 把展品嵌入轮廓凹槽；中心误差不超过 6 毫米、姿态误差不超过 0.1 弧度，并保持 0.2 秒。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -9281,7 +9281,7 @@
       "overview": {
         "src": "overviews/cap_precision_030.jpg",
         "alt": "[餐饮后场] 将盖子对齐扣合到容器上；中心误差不超过 6 毫米、姿态误差不超过 0.1 弧度，并保持 0.2 秒。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -9323,7 +9323,7 @@
       "overview": {
         "src": "overviews/cap_precision_031.jpg",
         "alt": "[餐饮后场] 将盖子对齐扣合到容器上；中心误差不超过 6 毫米、姿态误差不超过 0.1 弧度，并保持 0.2 秒。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -9365,7 +9365,7 @@
       "overview": {
         "src": "overviews/cap_precision_032.jpg",
         "alt": "[餐饮后场] 将盖子对齐扣合到容器上；中心误差不超过 6 毫米、姿态误差不超过 0.1 弧度，并保持 0.2 秒。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -9407,7 +9407,7 @@
       "overview": {
         "src": "overviews/cap_precision_033.jpg",
         "alt": "[餐饮后场] 将盖子对齐扣合到容器上；中心误差不超过 6 毫米、姿态误差不超过 0.1 弧度，并保持 0.2 秒。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -9449,7 +9449,7 @@
       "overview": {
         "src": "overviews/cap_precision_034.jpg",
         "alt": "[餐饮后场] 将盖子对齐扣合到容器上；中心误差不超过 6 毫米、姿态误差不超过 0.1 弧度，并保持 0.2 秒。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -9491,7 +9491,7 @@
       "overview": {
         "src": "overviews/cap_precision_035.jpg",
         "alt": "[装配台] 将双孔零件同时对准两根定位销；中心误差不超过 6 毫米、姿态误差不超过 0.1 弧度，并保持 0.2 秒。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -9533,7 +9533,7 @@
       "overview": {
         "src": "overviews/cap_precision_036.jpg",
         "alt": "[装配台] 将双孔零件同时对准两根定位销；中心误差不超过 6 毫米、姿态误差不超过 0.1 弧度，并保持 0.2 秒。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -9575,7 +9575,7 @@
       "overview": {
         "src": "overviews/cap_precision_037.jpg",
         "alt": "[装配台] 将双孔零件同时对准两根定位销；中心误差不超过 6 毫米、姿态误差不超过 0.1 弧度，并保持 0.2 秒。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -9617,7 +9617,7 @@
       "overview": {
         "src": "overviews/cap_precision_038.jpg",
         "alt": "[装配台] 将双孔零件同时对准两根定位销；中心误差不超过 6 毫米、姿态误差不超过 0.1 弧度，并保持 0.2 秒。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -9659,7 +9659,7 @@
       "overview": {
         "src": "overviews/cap_precision_039.jpg",
         "alt": "[装配台] 将双孔零件同时对准两根定位销；中心误差不超过 6 毫米、姿态误差不超过 0.1 弧度，并保持 0.2 秒。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -9701,7 +9701,7 @@
       "overview": {
         "src": "overviews/cap_perception_000.jpg",
         "alt": "[商店] Identify the cylinder among the displayed objects. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -9743,7 +9743,7 @@
       "overview": {
         "src": "overviews/cap_perception_001.jpg",
         "alt": "[商店] Identify the cylinder among the displayed objects. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -9785,7 +9785,7 @@
       "overview": {
         "src": "overviews/cap_perception_002.jpg",
         "alt": "[商店] Identify the cylinder among the displayed objects. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -9827,7 +9827,7 @@
       "overview": {
         "src": "overviews/cap_perception_003.jpg",
         "alt": "[商店] Identify the cylinder among the displayed objects. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -9869,7 +9869,7 @@
       "overview": {
         "src": "overviews/cap_perception_004.jpg",
         "alt": "[商店] Identify the cylinder among the displayed objects. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -9911,7 +9911,7 @@
       "overview": {
         "src": "overviews/cap_perception_005.jpg",
         "alt": "[仓储] Report the world-frame position of the blue cylinder. Quaternion order is w,x,y,z. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -9953,7 +9953,7 @@
       "overview": {
         "src": "overviews/cap_perception_006.jpg",
         "alt": "[仓储] Report the world-frame position of the yellow sphere. Quaternion order is w,x,y,z. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -9995,7 +9995,7 @@
       "overview": {
         "src": "overviews/cap_perception_007.jpg",
         "alt": "[仓储] Report the world-frame position of the red box. Quaternion order is w,x,y,z. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -10037,7 +10037,7 @@
       "overview": {
         "src": "overviews/cap_perception_008.jpg",
         "alt": "[仓储] Report the world-frame position of the purple cylinder. Quaternion order is w,x,y,z. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -10079,7 +10079,7 @@
       "overview": {
         "src": "overviews/cap_perception_009.jpg",
         "alt": "[仓储] Report the world-frame position of the blue sphere. Quaternion order is w,x,y,z. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -10121,7 +10121,7 @@
       "overview": {
         "src": "overviews/cap_perception_010.jpg",
         "alt": "[维修间] Report the world-frame pose of the blue cylinder. Quaternion order is w,x,y,z. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -10163,7 +10163,7 @@
       "overview": {
         "src": "overviews/cap_perception_011.jpg",
         "alt": "[维修间] Report the world-frame pose of the yellow sphere. Quaternion order is w,x,y,z. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -10205,7 +10205,7 @@
       "overview": {
         "src": "overviews/cap_perception_012.jpg",
         "alt": "[维修间] Report the world-frame pose of the red box. Quaternion order is w,x,y,z. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -10247,7 +10247,7 @@
       "overview": {
         "src": "overviews/cap_perception_013.jpg",
         "alt": "[维修间] Report the world-frame pose of the purple cylinder. Quaternion order is w,x,y,z. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -10289,7 +10289,7 @@
       "overview": {
         "src": "overviews/cap_perception_014.jpg",
         "alt": "[维修间] Report the world-frame pose of the blue sphere. Quaternion order is w,x,y,z. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -10331,7 +10331,7 @@
       "overview": {
         "src": "overviews/cap_perception_015.jpg",
         "alt": "[餐厅] Count the visible boxes. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -10373,7 +10373,7 @@
       "overview": {
         "src": "overviews/cap_perception_016.jpg",
         "alt": "[餐厅] Count the visible boxes. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -10415,7 +10415,7 @@
       "overview": {
         "src": "overviews/cap_perception_017.jpg",
         "alt": "[餐厅] Count the visible boxes. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -10457,7 +10457,7 @@
       "overview": {
         "src": "overviews/cap_perception_018.jpg",
         "alt": "[餐厅] Count the visible boxes. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -10499,7 +10499,7 @@
       "overview": {
         "src": "overviews/cap_perception_019.jpg",
         "alt": "[餐厅] Count the visible boxes. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -10541,7 +10541,7 @@
       "overview": {
         "src": "overviews/cap_perception_020.jpg",
         "alt": "[办公室] Report whether the blue drawer is open or closed. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -10583,7 +10583,7 @@
       "overview": {
         "src": "overviews/cap_perception_021.jpg",
         "alt": "[办公室] Report whether the blue drawer is open or closed. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -10625,7 +10625,7 @@
       "overview": {
         "src": "overviews/cap_perception_022.jpg",
         "alt": "[办公室] Report whether the blue drawer is open or closed. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -10667,7 +10667,7 @@
       "overview": {
         "src": "overviews/cap_perception_023.jpg",
         "alt": "[办公室] Report whether the blue drawer is open or closed. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -10709,7 +10709,7 @@
       "overview": {
         "src": "overviews/cap_perception_024.jpg",
         "alt": "[办公室] Report whether the blue drawer is open or closed. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -10751,7 +10751,7 @@
       "overview": {
         "src": "overviews/cap_perception_025.jpg",
         "alt": "[图书馆] Move the wrist camera at least 8 cm to inspect behind the purple screen, then identify the sphere. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -10793,7 +10793,7 @@
       "overview": {
         "src": "overviews/cap_perception_026.jpg",
         "alt": "[图书馆] Move the wrist camera at least 8 cm to inspect behind the purple screen, then identify the sphere. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -10835,7 +10835,7 @@
       "overview": {
         "src": "overviews/cap_perception_027.jpg",
         "alt": "[图书馆] Move the wrist camera at least 8 cm to inspect behind the purple screen, then identify the sphere. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -10877,7 +10877,7 @@
       "overview": {
         "src": "overviews/cap_perception_028.jpg",
         "alt": "[图书馆] Move the wrist camera at least 8 cm to inspect behind the purple screen, then identify the sphere. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -10919,7 +10919,7 @@
       "overview": {
         "src": "overviews/cap_perception_029.jpg",
         "alt": "[图书馆] Move the wrist camera at least 8 cm to inspect behind the purple screen, then identify the sphere. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -10961,7 +10961,7 @@
       "overview": {
         "src": "overviews/cap_perception_030.jpg",
         "alt": "[物流分拣台] Identify the largest object by maximum dimension. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -11003,7 +11003,7 @@
       "overview": {
         "src": "overviews/cap_perception_031.jpg",
         "alt": "[物流分拣台] Identify the largest object by maximum dimension. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -11045,7 +11045,7 @@
       "overview": {
         "src": "overviews/cap_perception_032.jpg",
         "alt": "[物流分拣台] Identify the largest object by maximum dimension. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -11087,7 +11087,7 @@
       "overview": {
         "src": "overviews/cap_perception_033.jpg",
         "alt": "[物流分拣台] Identify the largest object by maximum dimension. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -11129,7 +11129,7 @@
       "overview": {
         "src": "overviews/cap_perception_034.jpg",
         "alt": "[物流分拣台] Identify the largest object by maximum dimension. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -11171,7 +11171,7 @@
       "overview": {
         "src": "overviews/cap_perception_035.jpg",
         "alt": "[公共服务台] The expected inventory is box, cylinder, sphere, cone. Report the missing shape. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -11213,7 +11213,7 @@
       "overview": {
         "src": "overviews/cap_perception_036.jpg",
         "alt": "[公共服务台] The expected inventory is box, cylinder, sphere, cone. Report the missing shape. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -11255,7 +11255,7 @@
       "overview": {
         "src": "overviews/cap_perception_037.jpg",
         "alt": "[公共服务台] The expected inventory is box, cylinder, sphere, cone. Report the missing shape. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -11297,7 +11297,7 @@
       "overview": {
         "src": "overviews/cap_perception_038.jpg",
         "alt": "[公共服务台] The expected inventory is box, cylinder, sphere, cone. Report the missing shape. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -11339,7 +11339,7 @@
       "overview": {
         "src": "overviews/cap_perception_039.jpg",
         "alt": "[公共服务台] The expected inventory is box, cylinder, sphere, cone. Report the missing shape. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -11381,7 +11381,7 @@
       "overview": {
         "src": "overviews/cap_understanding_000.jpg",
         "alt": "[商店] Identify the blue cylinder. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -11423,7 +11423,7 @@
       "overview": {
         "src": "overviews/cap_understanding_001.jpg",
         "alt": "[商店] Identify the yellow sphere. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -11465,7 +11465,7 @@
       "overview": {
         "src": "overviews/cap_understanding_002.jpg",
         "alt": "[商店] Identify the red box. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -11507,7 +11507,7 @@
       "overview": {
         "src": "overviews/cap_understanding_003.jpg",
         "alt": "[商店] Identify the purple cylinder. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -11549,7 +11549,7 @@
       "overview": {
         "src": "overviews/cap_understanding_004.jpg",
         "alt": "[商店] Identify the blue sphere. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -11591,7 +11591,7 @@
       "overview": {
         "src": "overviews/cap_understanding_005.jpg",
         "alt": "[办公室] Identify the object immediately left of the green sphere (world x increases to the right). Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -11633,7 +11633,7 @@
       "overview": {
         "src": "overviews/cap_understanding_006.jpg",
         "alt": "[办公室] Identify the object immediately left of the yellow sphere (world x increases to the right). Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -11675,7 +11675,7 @@
       "overview": {
         "src": "overviews/cap_understanding_007.jpg",
         "alt": "[办公室] Identify the object immediately left of the purple sphere (world x increases to the right). Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -11717,7 +11717,7 @@
       "overview": {
         "src": "overviews/cap_understanding_008.jpg",
         "alt": "[办公室] Identify the object immediately left of the red sphere (world x increases to the right). Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -11759,7 +11759,7 @@
       "overview": {
         "src": "overviews/cap_understanding_009.jpg",
         "alt": "[办公室] Identify the object immediately left of the blue sphere (world x increases to the right). Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -11801,7 +11801,7 @@
       "overview": {
         "src": "overviews/cap_understanding_010.jpg",
         "alt": "[餐厅] Identify the object between the red box and the green sphere. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -11843,7 +11843,7 @@
       "overview": {
         "src": "overviews/cap_understanding_011.jpg",
         "alt": "[餐厅] Identify the object between the blue box and the yellow sphere. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -11885,7 +11885,7 @@
       "overview": {
         "src": "overviews/cap_understanding_012.jpg",
         "alt": "[餐厅] Identify the object between the green box and the purple sphere. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -11927,7 +11927,7 @@
       "overview": {
         "src": "overviews/cap_understanding_013.jpg",
         "alt": "[餐厅] Identify the object between the yellow box and the red sphere. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -11969,7 +11969,7 @@
       "overview": {
         "src": "overviews/cap_understanding_014.jpg",
         "alt": "[餐厅] Identify the object between the purple box and the blue sphere. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -12011,7 +12011,7 @@
       "overview": {
         "src": "overviews/cap_understanding_015.jpg",
         "alt": "[公共服务台] Identify the object nearest the green marker. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -12053,7 +12053,7 @@
       "overview": {
         "src": "overviews/cap_understanding_016.jpg",
         "alt": "[公共服务台] Identify the object nearest the green marker. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -12095,7 +12095,7 @@
       "overview": {
         "src": "overviews/cap_understanding_017.jpg",
         "alt": "[公共服务台] Identify the object nearest the green marker. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -12137,7 +12137,7 @@
       "overview": {
         "src": "overviews/cap_understanding_018.jpg",
         "alt": "[公共服务台] Identify the object nearest the green marker. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -12179,7 +12179,7 @@
       "overview": {
         "src": "overviews/cap_understanding_019.jpg",
         "alt": "[公共服务台] Identify the object nearest the green marker. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -12221,7 +12221,7 @@
       "overview": {
         "src": "overviews/cap_understanding_020.jpg",
         "alt": "[维修间] Identify the box that is not red. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -12263,7 +12263,7 @@
       "overview": {
         "src": "overviews/cap_understanding_021.jpg",
         "alt": "[维修间] Identify the box that is not blue. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -12305,7 +12305,7 @@
       "overview": {
         "src": "overviews/cap_understanding_022.jpg",
         "alt": "[维修间] Identify the box that is not green. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -12347,7 +12347,7 @@
       "overview": {
         "src": "overviews/cap_understanding_023.jpg",
         "alt": "[维修间] Identify the box that is not yellow. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -12389,7 +12389,7 @@
       "overview": {
         "src": "overviews/cap_understanding_024.jpg",
         "alt": "[维修间] Identify the box that is not purple. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -12431,7 +12431,7 @@
       "overview": {
         "src": "overviews/cap_understanding_025.jpg",
         "alt": "[仓储] If the leftmost box is blue, select the leftmost box; otherwise select the rightmost box. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -12473,7 +12473,7 @@
       "overview": {
         "src": "overviews/cap_understanding_026.jpg",
         "alt": "[仓储] If the leftmost box is blue, select the leftmost box; otherwise select the rightmost box. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -12515,7 +12515,7 @@
       "overview": {
         "src": "overviews/cap_understanding_027.jpg",
         "alt": "[仓储] If the leftmost box is yellow, select the leftmost box; otherwise select the rightmost box. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -12557,7 +12557,7 @@
       "overview": {
         "src": "overviews/cap_understanding_028.jpg",
         "alt": "[仓储] If the leftmost box is yellow, select the leftmost box; otherwise select the rightmost box. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -12599,7 +12599,7 @@
       "overview": {
         "src": "overviews/cap_understanding_029.jpg",
         "alt": "[仓储] If the leftmost box is red, select the leftmost box; otherwise select the rightmost box. Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -12641,7 +12641,7 @@
       "overview": {
         "src": "overviews/cap_understanding_030.jpg",
         "alt": "[图书馆] Identify the third object from left to right (increasing world x). Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -12683,7 +12683,7 @@
       "overview": {
         "src": "overviews/cap_understanding_031.jpg",
         "alt": "[图书馆] Identify the third object from left to right (increasing world x). Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -12725,7 +12725,7 @@
       "overview": {
         "src": "overviews/cap_understanding_032.jpg",
         "alt": "[图书馆] Identify the third object from left to right (increasing world x). Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -12767,7 +12767,7 @@
       "overview": {
         "src": "overviews/cap_understanding_033.jpg",
         "alt": "[图书馆] Identify the third object from left to right (increasing world x). Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -12809,7 +12809,7 @@
       "overview": {
         "src": "overviews/cap_understanding_034.jpg",
         "alt": "[图书馆] Identify the third object from left to right (increasing world x). Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -12851,7 +12851,7 @@
       "overview": {
         "src": "overviews/cap_understanding_035.jpg",
         "alt": "[活动室] Identify the object two positions to the right of the red box (increasing world x). Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -12893,7 +12893,7 @@
       "overview": {
         "src": "overviews/cap_understanding_036.jpg",
         "alt": "[活动室] Identify the object two positions to the right of the blue box (increasing world x). Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -12935,7 +12935,7 @@
       "overview": {
         "src": "overviews/cap_understanding_037.jpg",
         "alt": "[活动室] Identify the object two positions to the right of the green box (increasing world x). Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -12977,7 +12977,7 @@
       "overview": {
         "src": "overviews/cap_understanding_038.jpg",
         "alt": "[活动室] Identify the object two positions to the right of the yellow box (increasing world x). Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -13019,7 +13019,7 @@
       "overview": {
         "src": "overviews/cap_understanding_039.jpg",
         "alt": "[活动室] Identify the object two positions to the right of the purple box (increasing world x). Consider only the four tabletop test objects; ignore background furnishings. Submit a report with kind and value; object labels from left to right are item_a, item_b, item_c, item_d.",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -13061,7 +13061,7 @@
       "overview": {
         "src": "overviews/cap_multistep_000.jpg",
         "alt": "[办公室] 先打开抽屉再取出文具；严格按指令顺序执行，后续不可逆动作提前完成会使本次任务失败。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -13103,7 +13103,7 @@
       "overview": {
         "src": "overviews/cap_multistep_001.jpg",
         "alt": "[办公室] 先打开抽屉再取出文具；严格按指令顺序执行，后续不可逆动作提前完成会使本次任务失败。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -13145,7 +13145,7 @@
       "overview": {
         "src": "overviews/cap_multistep_002.jpg",
         "alt": "[办公室] 先打开抽屉再取出文具；严格按指令顺序执行，后续不可逆动作提前完成会使本次任务失败。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -13187,7 +13187,7 @@
       "overview": {
         "src": "overviews/cap_multistep_003.jpg",
         "alt": "[办公室] 先打开抽屉再取出文具；严格按指令顺序执行，后续不可逆动作提前完成会使本次任务失败。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -13229,7 +13229,7 @@
       "overview": {
         "src": "overviews/cap_multistep_004.jpg",
         "alt": "[办公室] 先打开抽屉再取出文具；严格按指令顺序执行，后续不可逆动作提前完成会使本次任务失败。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -13271,7 +13271,7 @@
       "overview": {
         "src": "overviews/cap_multistep_005.jpg",
         "alt": "[维修间] 先移开障碍再到达维修点；严格按指令顺序执行，后续不可逆动作提前完成会使本次任务失败。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -13313,7 +13313,7 @@
       "overview": {
         "src": "overviews/cap_multistep_006.jpg",
         "alt": "[维修间] 先移开障碍再到达维修点；严格按指令顺序执行，后续不可逆动作提前完成会使本次任务失败。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -13355,7 +13355,7 @@
       "overview": {
         "src": "overviews/cap_multistep_007.jpg",
         "alt": "[维修间] 先移开障碍再到达维修点；严格按指令顺序执行，后续不可逆动作提前完成会使本次任务失败。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -13397,7 +13397,7 @@
       "overview": {
         "src": "overviews/cap_multistep_008.jpg",
         "alt": "[维修间] 先移开障碍再到达维修点；严格按指令顺序执行，后续不可逆动作提前完成会使本次任务失败。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -13439,7 +13439,7 @@
       "overview": {
         "src": "overviews/cap_multistep_009.jpg",
         "alt": "[维修间] 先移开障碍再到达维修点；严格按指令顺序执行，后续不可逆动作提前完成会使本次任务失败。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -13481,7 +13481,7 @@
       "overview": {
         "src": "overviews/cap_multistep_010.jpg",
         "alt": "[商店] 取出商品后关闭柜门；严格按指令顺序执行，后续不可逆动作提前完成会使本次任务失败。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -13523,7 +13523,7 @@
       "overview": {
         "src": "overviews/cap_multistep_011.jpg",
         "alt": "[商店] 取出商品后关闭柜门；严格按指令顺序执行，后续不可逆动作提前完成会使本次任务失败。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -13565,7 +13565,7 @@
       "overview": {
         "src": "overviews/cap_multistep_012.jpg",
         "alt": "[商店] 取出商品后关闭柜门；严格按指令顺序执行，后续不可逆动作提前完成会使本次任务失败。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -13607,7 +13607,7 @@
       "overview": {
         "src": "overviews/cap_multistep_013.jpg",
         "alt": "[商店] 取出商品后关闭柜门；严格按指令顺序执行，后续不可逆动作提前完成会使本次任务失败。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -13649,7 +13649,7 @@
       "overview": {
         "src": "overviews/cap_multistep_014.jpg",
         "alt": "[商店] 取出商品后关闭柜门；严格按指令顺序执行，后续不可逆动作提前完成会使本次任务失败。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -13691,7 +13691,7 @@
       "overview": {
         "src": "overviews/cap_multistep_015.jpg",
         "alt": "[装配台] 先对齐零件再沿轴向插入；严格按指令顺序执行，后续不可逆动作提前完成会使本次任务失败。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -13733,7 +13733,7 @@
       "overview": {
         "src": "overviews/cap_multistep_016.jpg",
         "alt": "[装配台] 先对齐零件再沿轴向插入；严格按指令顺序执行，后续不可逆动作提前完成会使本次任务失败。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -13775,7 +13775,7 @@
       "overview": {
         "src": "overviews/cap_multistep_017.jpg",
         "alt": "[装配台] 先对齐零件再沿轴向插入；严格按指令顺序执行，后续不可逆动作提前完成会使本次任务失败。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -13817,7 +13817,7 @@
       "overview": {
         "src": "overviews/cap_multistep_018.jpg",
         "alt": "[装配台] 先对齐零件再沿轴向插入；严格按指令顺序执行，后续不可逆动作提前完成会使本次任务失败。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -13859,7 +13859,7 @@
       "overview": {
         "src": "overviews/cap_multistep_019.jpg",
         "alt": "[装配台] 先对齐零件再沿轴向插入；严格按指令顺序执行，后续不可逆动作提前完成会使本次任务失败。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -13901,7 +13901,7 @@
       "overview": {
         "src": "overviews/cap_multistep_020.jpg",
         "alt": "[物流分拣台] Report the red parcel identity (item), then move it to the green marker.；严格按指令顺序执行，后续不可逆动作提前完成会使本次任务失败。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -13943,7 +13943,7 @@
       "overview": {
         "src": "overviews/cap_multistep_021.jpg",
         "alt": "[物流分拣台] Report the red parcel identity (item), then move it to the green marker.；严格按指令顺序执行，后续不可逆动作提前完成会使本次任务失败。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -13985,7 +13985,7 @@
       "overview": {
         "src": "overviews/cap_multistep_022.jpg",
         "alt": "[物流分拣台] Report the red parcel identity (item), then move it to the green marker.；严格按指令顺序执行，后续不可逆动作提前完成会使本次任务失败。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -14027,7 +14027,7 @@
       "overview": {
         "src": "overviews/cap_multistep_023.jpg",
         "alt": "[物流分拣台] Report the red parcel identity (item), then move it to the green marker.；严格按指令顺序执行，后续不可逆动作提前完成会使本次任务失败。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -14069,7 +14069,7 @@
       "overview": {
         "src": "overviews/cap_multistep_024.jpg",
         "alt": "[物流分拣台] Report the red parcel identity (item), then move it to the green marker.；严格按指令顺序执行，后续不可逆动作提前完成会使本次任务失败。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -14111,7 +14111,7 @@
       "overview": {
         "src": "overviews/cap_multistep_025.jpg",
         "alt": "[公共服务台] 先按按钮解锁再打开柜门；严格按指令顺序执行，后续不可逆动作提前完成会使本次任务失败。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -14153,7 +14153,7 @@
       "overview": {
         "src": "overviews/cap_multistep_026.jpg",
         "alt": "[公共服务台] 先按按钮解锁再打开柜门；严格按指令顺序执行，后续不可逆动作提前完成会使本次任务失败。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -14195,7 +14195,7 @@
       "overview": {
         "src": "overviews/cap_multistep_027.jpg",
         "alt": "[公共服务台] 先按按钮解锁再打开柜门；严格按指令顺序执行，后续不可逆动作提前完成会使本次任务失败。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -14237,7 +14237,7 @@
       "overview": {
         "src": "overviews/cap_multistep_028.jpg",
         "alt": "[公共服务台] 先按按钮解锁再打开柜门；严格按指令顺序执行，后续不可逆动作提前完成会使本次任务失败。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -14279,7 +14279,7 @@
       "overview": {
         "src": "overviews/cap_multistep_029.jpg",
         "alt": "[公共服务台] 先按按钮解锁再打开柜门；严格按指令顺序执行，后续不可逆动作提前完成会使本次任务失败。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -14321,7 +14321,7 @@
       "overview": {
         "src": "overviews/cap_multistep_030.jpg",
         "alt": "[餐厅] 先递送托盘再将机构复位；严格按指令顺序执行，后续不可逆动作提前完成会使本次任务失败。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -14363,7 +14363,7 @@
       "overview": {
         "src": "overviews/cap_multistep_031.jpg",
         "alt": "[餐厅] 先递送托盘再将机构复位；严格按指令顺序执行，后续不可逆动作提前完成会使本次任务失败。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -14405,7 +14405,7 @@
       "overview": {
         "src": "overviews/cap_multistep_032.jpg",
         "alt": "[餐厅] 先递送托盘再将机构复位；严格按指令顺序执行，后续不可逆动作提前完成会使本次任务失败。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -14447,7 +14447,7 @@
       "overview": {
         "src": "overviews/cap_multistep_033.jpg",
         "alt": "[餐厅] 先递送托盘再将机构复位；严格按指令顺序执行，后续不可逆动作提前完成会使本次任务失败。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -14489,7 +14489,7 @@
       "overview": {
         "src": "overviews/cap_multistep_034.jpg",
         "alt": "[餐厅] 先递送托盘再将机构复位；严格按指令顺序执行，后续不可逆动作提前完成会使本次任务失败。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -14531,7 +14531,7 @@
       "overview": {
         "src": "overviews/cap_multistep_035.jpg",
         "alt": "[图书馆] 按顺序到达检查点并将物品送回；严格按指令顺序执行，后续不可逆动作提前完成会使本次任务失败。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -14573,7 +14573,7 @@
       "overview": {
         "src": "overviews/cap_multistep_036.jpg",
         "alt": "[图书馆] 按顺序到达检查点并将物品送回；严格按指令顺序执行，后续不可逆动作提前完成会使本次任务失败。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -14615,7 +14615,7 @@
       "overview": {
         "src": "overviews/cap_multistep_037.jpg",
         "alt": "[图书馆] 按顺序到达检查点并将物品送回；严格按指令顺序执行，后续不可逆动作提前完成会使本次任务失败。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -14657,7 +14657,7 @@
       "overview": {
         "src": "overviews/cap_multistep_038.jpg",
         "alt": "[图书馆] 按顺序到达检查点并将物品送回；严格按指令顺序执行，后续不可逆动作提前完成会使本次任务失败。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,
@@ -14699,7 +14699,7 @@
       "overview": {
         "src": "overviews/cap_multistep_039.jpg",
         "alt": "[图书馆] 按顺序到达检查点并将物品送回；严格按指令顺序执行，后续不可逆动作提前完成会使本次任务失败。",
-        "camera_profile": "edd_overview_v1",
+        "camera_profile": "decep_overview_v1",
         "fallback": false,
         "width": 640,
         "height": 360,

@@ -5,25 +5,26 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="EDD 机器人任务观测站：浏览跨七类 benchmark 的任务定义、第三视角场景、执行状态与轨迹证据。"
+      content="DECEP 机器人任务观测站：浏览跨七类 benchmark 的任务定义、第三视角场景、执行状态与轨迹证据。"
     />
     <meta name="theme-color" content="#f7f8f4" />
-    <title>EDD — embodied data distillation</title>
+    <title>DECEP — Distilling Embodied Capabilities through Environment-Side Practice</title>
     <link rel="icon" href="assets/brand-mark.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="assets/styles.css?v=e743b4fa6047" />
     <script>document.documentElement.classList.add("js");</script>
-    <script src="assets/tasks.js?v=017ebbeb0ca8" defer></script>
+    <script src="assets/tasks.js?v=54da415b8732" defer></script>
     <script src="assets/ex1.js?v=2dbd5388193c" defer></script>
-    <script src="assets/main.js?v=8785160ee827" defer></script>
+    <script src="assets/ex1-agent.js" defer></script>
+    <script src="assets/main.js?v=983e81e1adb1" defer></script>
   </head>
   <body class="observatory-shell">
     <a class="skip-link" href="#main">跳到主要内容</a>
 
     <header class="site-header" data-header>
-      <a class="brand" href="#top" aria-label="EDD 任务观测站首页">
+      <a class="brand" href="#top" aria-label="DECEP 任务观测站首页">
         <span class="brand__signal" aria-hidden="true"><i></i><i></i><i></i></span>
         <span>
-          <strong class="brand__name">EDD</strong>
+          <strong class="brand__name">DECEP</strong>
           <small>TASK OBSERVATORY</small>
         </span>
       </a>
@@ -51,10 +52,10 @@
       <section class="hero hero--observatory" id="top" aria-labelledby="hero-title">
         <div class="hero__content">
           <p class="section-code">ROBOT LEARNING　/　01</p>
-          <h1 id="hero-title">EDD</h1>
-          <p class="hero__lead">embodied data distillation</p>
+          <h1 id="hero-title">DECEP</h1>
+          <p class="hero__lead">Distilling Embodied Capabilities through Environment-Side Practice</p>
           <h2>机器人如何从尝试中学习？</h2>
-          <p class="hero__lead">从寻找物品到抓取、运送和放置，EDD 将任务拆成一系列技能。执行失败时，系统会回看记录，定位出错的步骤，再改进相应的技能。</p>
+          <p class="hero__lead">从寻找物品到抓取、运送和放置，DECEP 将任务拆成一系列技能。执行失败时，系统会回看记录，定位出错的步骤，再改进相应的技能。</p>
           <div class="hero__actions">
             <a class="button button--primary" href="#benchmarks" data-jump="all">全部任务 ↘</a>
             <a href="#ex1">实验一 · 1,017 / 2,190 ↘</a>
@@ -76,32 +77,42 @@
           <p>
             <span data-catalog-groups>—</span> 类 benchmark，
             <span data-catalog-total>—</span> 个任务。
-            <a href="native-rollouts.html#coverage">历史实验 · 188 项任务 ↗</a>　<a href="native-rollouts.html">机器人轨迹实验与回放 ↗</a>　<a href="data/scenegen/index.html">浏览 EDDscene 场景图册</a>。打开场景卡片查看录像与执行记录。同一任务可以同时有成功和失败录像。
+            <a href="native-rollouts.html#coverage">历史实验 · 188 项任务 ↗</a>　<a href="native-rollouts.html">机器人轨迹实验与回放 ↗</a>　<a href="data/scenegen/index.html">浏览 DECEPscene 场景图册</a>。打开场景卡片查看录像与执行记录。同一任务可以同时有成功和失败录像。
           </p>
         </div>
 
         <section class="ex1" id="ex1" aria-labelledby="ex1-title">
           <p class="section-code">EXPERIMENT 01　/　2026.12.16</p>
-          <h2 id="ex1-title">初始轨迹生成</h2>
+          <h2 id="ex1-title">初始轨迹生成 · 固定控制器历史基线</h2>
           <p>已评测 7 组，438 项任务，每项 5 次。修订控制器基线共成功 <strong>1,017 / 2,190 次（46.44%）</strong>，明确失败 979 次，未完成 194 次。</p>
           <div class="ex1-table" tabindex="0" role="region" aria-label="各基准结果，可横向滚动">
             <table>
-              <thead><tr><th>基准</th><th>成功 / 执行</th><th>成功率</th><th>覆盖 / 任务</th><th>稳定任务</th><th>未完成</th><th>回放通过</th></tr></thead>
+              <thead><tr><th>基准</th><th>成功 / 执行</th><th>成功率</th><th>解决任务比率</th><th>未完成</th></tr></thead>
               <tbody>
-              <tr><th scope="row">LIBERO</th><td>368/650</td><td><span style="--rate:56.62%">56.62%</span></td><td>86/130</td><td>68</td><td>4</td><td>368</td></tr>
-              <tr><th scope="row">LIBERO-Plus</th><td>130/200</td><td><span style="--rate:65.00%">65.00%</span></td><td>27/40</td><td>25</td><td>0</td><td>130</td></tr>
-              <tr><th scope="row">RoboTwin</th><td>207/250</td><td><span style="--rate:82.80%">82.80%</span></td><td>50/50</td><td>37</td><td>7</td><td>0</td></tr>
-              <tr><th scope="row">robosuite</th><td>43/55</td><td><span style="--rate:78.18%">78.18%</span></td><td>10/11</td><td>8</td><td>0</td><td>43</td></tr>
-              <tr><th scope="row">RoboDojo</th><td>18/210</td><td><span style="--rate:8.57%">8.57%</span></td><td>5/42</td><td>3</td><td>183</td><td>11</td></tr>
-              <tr><th scope="row">RoboCasa</th><td>49/325</td><td><span style="--rate:15.08%">15.08%</span></td><td>23/65</td><td>5</td><td>0</td><td>47</td></tr>
-              <tr><th scope="row">SceneGen</th><td>202/500</td><td><span style="--rate:40.40%">40.40%</span></td><td>43/100</td><td>38</td><td>0</td><td>202</td></tr>
-              <tr><th scope="row">全部</th><td>1017/2190</td><td><span style="--rate:46.44%">46.44%</span></td><td>244/438</td><td>184</td><td>194</td><td>801</td></tr>
+              <tr><th scope="row">LIBERO</th><td>368/650</td><td><span style="--rate:56.62%">56.62%</span></td><td>86/130（66.15%）</td><td>4</td></tr>
+              <tr><th scope="row">LIBERO-Plus</th><td>130/200</td><td><span style="--rate:65.00%">65.00%</span></td><td>27/40（67.50%）</td><td>0</td></tr>
+              <tr><th scope="row">RoboTwin</th><td>207/250</td><td><span style="--rate:82.80%">82.80%</span></td><td>50/50（100.00%）</td><td>7</td></tr>
+              <tr><th scope="row">robosuite</th><td>43/55</td><td><span style="--rate:78.18%">78.18%</span></td><td>10/11（90.91%）</td><td>0</td></tr>
+              <tr><th scope="row">RoboDojo</th><td>18/210</td><td><span style="--rate:8.57%">8.57%</span></td><td>5/42（11.90%）</td><td>183</td></tr>
+              <tr><th scope="row">RoboCasa</th><td>49/325</td><td><span style="--rate:15.08%">15.08%</span></td><td>23/65（35.38%）</td><td>0</td></tr>
+              <tr><th scope="row">SceneGen</th><td>202/500</td><td><span style="--rate:40.40%">40.40%</span></td><td>43/100（43.00%）</td><td>0</td></tr>
+              <tr><th scope="row">全部</th><td>1017/2190</td><td><span style="--rate:46.44%">46.44%</span></td><td>244/438（55.71%）</td><td>194</td></tr>
               </tbody>
             </table>
           </div>
-          <p>覆盖指至少成功 1 次，稳定指至少成功 4 次。未完成计入分母。1,017 条成功记录中，801 条通过动作回放，3 条未通过，213 条缺少本批次复核结论，其中包括 RoboTwin 的 207 条。</p>
+          <p>解决任务比率指至少成功 1 次的任务数占已评测任务数的比例。未完成计入执行次数分母。</p>
           <p>本轮使用原生专家和仿真状态控制器，未启用三重闭环。RoboDojo 有 3 项任务在控制修复后整组替换，其他记录沿用原结果。SceneGen 使用初始场景和四次微扰。这些数据不代表统一模型的独立评测成绩。</p>
           <p><a href="data/ex1/summary.csv" download>基准汇总 CSV ↓</a>　<a href="data/ex1/episodes.csv" download>逐次结果 CSV ↓</a></p>
+        </section>
+
+        <section class="ex1" id="ex1-agent" aria-labelledby="ex1-agent-title">
+          <p class="section-code">EXPERIMENT 01 / AGENT</p>
+          <h2 id="ex1-agent-title">新增 DECEPscene · Astra 原生控制程序</h2>
+          <p>沿用旧实验一工作方式：Astra/Agent 先编写、调试原生控制程序，冻结后每任务独立执行 5 次，共 280 项、1,400 次。执行期间不逐步调用模型，不启用三重闭环。</p>
+          <p>使用旧版 G1D mobile 原生驱动与仿真状态。报告类答案由 Astra 在开发阶段根据场景状态推断，不读取验收答案；这是状态控制器基线，不是纯视觉成绩。有可移动物体的任务沿用初态加四次 8 毫米平面微扰；无可移动物体的任务独立重置五次。</p>
+          <p>开发试跑、此前在线 Agent 两批试跑及本轮正式评测分别存档；不择优合并。成功由仿真终局判据确认，保留动作序列和逐次结果。</p>
+          <p data-ex1-agent-summary>正在读取 Agent 批次进度。</p>
+          <p><a href="data/ex1-agent/summary.json" download>Agent 汇总 JSON ↓</a>　<a href="data/ex1-agent/episodes.json" download>Agent 逐任务结果 JSON ↓</a></p>
         </section>
 
         <aside class="run-summary" data-run-summary data-reveal aria-label="任务执行结果">
@@ -126,7 +137,7 @@
               <button class="task-filter" type="button" data-benchmark-filter="robocasa" aria-pressed="false">RoboCasa <span data-filter-count="robocasa">0</span></button>
               <button class="task-filter" type="button" data-benchmark-filter="robosuite" aria-pressed="false">robosuite <span data-filter-count="robosuite">0</span></button>
               <button class="task-filter" type="button" data-benchmark-filter="robodojo" aria-pressed="false">RoboDojo <span data-filter-count="robodojo">0</span></button>
-              <button class="task-filter" type="button" data-benchmark-filter="scenegen" aria-pressed="false">EDDscene <span data-filter-count="scenegen">0</span></button>
+              <button class="task-filter" type="button" data-benchmark-filter="scenegen" aria-pressed="false">DECEPscene <span data-filter-count="scenegen">0</span></button>
             </div>
             <div class="task-search">
               <label class="visually-hidden" for="task-search-input">搜索任务</label>
@@ -150,7 +161,7 @@
     </dialog>
 
     <footer class="site-footer">
-      <div><strong>EDD</strong><span>ROBOT TASK OBSERVATORY</span></div>
+      <div><strong>DECEP</strong><span>ROBOT TASK OBSERVATORY</span></div>
       <p>© <span data-current-year>2026</span> / APACHE-2.0</p>
       <a href="#top">RETURN TO TOP ↑</a>
     </footer>

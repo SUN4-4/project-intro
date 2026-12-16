@@ -1,0 +1,8 @@
+{
+  "pair_id": "BM-894",
+  "source": "3d4a74ba406a6f000c8a5c1e02a08adec7e996586d71ab71b4a0205718f43411",
+  "original": "failure",
+  "replay_success": null,
+  "mode": "qpos_reconstruction",
+  "seed": 4
+}

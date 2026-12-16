@@ -1,0 +1,26 @@
+{
+  "experiment": "ex1-astra-native-controller",
+  "model": "openai-codex/gpt-6-astra",
+  "method": "Astra authors controller offline; frozen native evaluation",
+  "planned": 280,
+  "completed": 100,
+  "pending": 180,
+  "success": 43,
+  "failure": 57,
+  "incomplete": 0,
+  "infra": 0,
+  "implementation_error": 0,
+  "attempts_per_task": 5,
+  "planned_episodes": 1400,
+  "completed_episodes": 504,
+  "episode_counts": {
+    "success": 186,
+    "failure": 318,
+    "incomplete": 0,
+    "infra": 0
+  },
+  "observation": "privileged simulator state",
+  "robot": "g1d_mobile_v1",
+  "loops_enabled": false,
+  "updated_at": 1797439464.4626687
+}

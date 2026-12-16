@@ -1,0 +1,8 @@
+{
+  "pair_id": "BM-960",
+  "source": "d455d019b0eb96f58f0812d18fe2e2e3db370aed8f041921adb9e8dfb8f68b00",
+  "original": "failure",
+  "replay_success": null,
+  "mode": "qpos_reconstruction",
+  "seed": 4
+}

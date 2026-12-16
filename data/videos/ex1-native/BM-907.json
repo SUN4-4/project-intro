@@ -1,0 +1,8 @@
+{
+  "pair_id": "BM-907",
+  "source": "6b99a4c2a50ed7c287dbbe0e00a7cd8018949cf85cc844fd965a51941eabe936",
+  "original": "failure",
+  "replay_success": null,
+  "mode": "qpos_reconstruction",
+  "seed": 4
+}

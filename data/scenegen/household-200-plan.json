@@ -1637,9 +1637,9 @@
       ]
     }
   ],
-  "name": "EDD Household SceneGen 200",
+  "name": "DECEP Household SceneGen 200",
   "plan_sha256": "309c586fc5a0961cebc5189f6e7189ec28ee350c041a8145c65f5c5f6293a60f",
-  "schema": "edd.scenegen.household_plan.v1",
+  "schema": "decep.scenegen.household_plan.v1",
   "tasks": [
     {
       "family": "cleaning",
@@ -1682,7 +1682,7 @@
         "rationale": "Household 家庭清洁 coverage for tabletop clutter reset, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A kitchen countertop has become cluttered after food preparation. The robot must restore a clear working surface while routing each household item to its storage target. This 家庭清洁 scene is set in a 厨房 and uses can, bowl. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the can into the left storage bin",
@@ -1742,7 +1742,7 @@
         "rationale": "Household 家庭清洁 coverage for tabletop clutter reset, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A kitchen countertop has become cluttered after food preparation. The robot must restore a clear working surface while routing each household item to its storage target. This 家庭清洁 scene is set in a 厨房 and uses mug, cloth. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the mug on the counter",
@@ -1806,7 +1806,7 @@
         "rationale": "Household 家庭清洁 coverage for tabletop clutter reset, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A kitchen countertop has become cluttered after food preparation. The robot must restore a clear working surface while routing each household item to its storage target. This 家庭清洁 scene is set in a 厨房 and uses box, cutlery. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the box into the left storage bin",
@@ -1870,7 +1870,7 @@
         "rationale": "Household 家庭清洁 coverage for tabletop clutter reset, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A kitchen countertop has become cluttered after food preparation. The robot must restore a clear working surface while routing each household item to its storage target. This 家庭清洁 scene is set in a 厨房 and uses bottle, plate. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the bottle into the basket",
@@ -1930,7 +1930,7 @@
         "rationale": "Household 家庭清洁 coverage for tabletop clutter reset, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A kitchen countertop has become cluttered after food preparation. The robot must restore a clear working surface while routing each household item to its storage target. This 家庭清洁 scene is set in a 厨房 and uses marker, block. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the marker on the counter",
@@ -1994,7 +1994,7 @@
         "rationale": "Household 家庭清洁 coverage for cloth and surface recovery, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A dining table needs to be returned to a clean, ready-to-use state. A cloth and nearby household objects are moved between the table, tray, shelf and bin. This 家庭清洁 scene is set in a 餐厅 and uses cloth, mug. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the cloth on the serving tray",
@@ -2054,7 +2054,7 @@
         "rationale": "Household 家庭清洁 coverage for cloth and surface recovery, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A dining table needs to be returned to a clean, ready-to-use state. A cloth and nearby household objects are moved between the table, tray, shelf and bin. This 家庭清洁 scene is set in a 餐厅 and uses cloth, mug. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the cloth on the serving tray",
@@ -2118,7 +2118,7 @@
         "rationale": "Household 家庭清洁 coverage for cloth and surface recovery, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A dining table needs to be returned to a clean, ready-to-use state. A cloth and nearby household objects are moved between the table, tray, shelf and bin. This 家庭清洁 scene is set in a 餐厅 and uses cloth, bowl. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the cloth on the wall shelf",
@@ -2178,7 +2178,7 @@
         "rationale": "Household 家庭清洁 coverage for cloth and surface recovery, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A dining table needs to be returned to a clean, ready-to-use state. A cloth and nearby household objects are moved between the table, tray, shelf and bin. This 家庭清洁 scene is set in a 餐厅 and uses cloth, cutlery. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the cloth on the table",
@@ -2242,7 +2242,7 @@
         "rationale": "Household 家庭清洁 coverage for cloth and surface recovery, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A dining table needs to be returned to a clean, ready-to-use state. A cloth and nearby household objects are moved between the table, tray, shelf and bin. This 家庭清洁 scene is set in a 餐厅 and uses cloth, box. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the cloth into the storage bin",
@@ -2306,7 +2306,7 @@
         "rationale": "Household 家庭清洁 coverage for household waste sorting, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A small recycling station sits beside a kitchen work surface. Mixed household items must be separated into left and right storage bins. This 家庭清洁 scene is set in a 厨房 and uses bottle, can. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the bottle into the left storage bin",
@@ -2370,7 +2370,7 @@
         "rationale": "Household 家庭清洁 coverage for household waste sorting, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A small recycling station sits beside a kitchen work surface. Mixed household items must be separated into left and right storage bins. This 家庭清洁 scene is set in a 厨房 and uses box, can. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the box into the left storage bin",
@@ -2434,7 +2434,7 @@
         "rationale": "Household 家庭清洁 coverage for household waste sorting, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A small recycling station sits beside a kitchen work surface. Mixed household items must be separated into left and right storage bins. This 家庭清洁 scene is set in a 厨房 and uses bottle, ball. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the bottle into the left storage bin",
@@ -2498,7 +2498,7 @@
         "rationale": "Household 家庭清洁 coverage for household waste sorting, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A small recycling station sits beside a kitchen work surface. Mixed household items must be separated into left and right storage bins. This 家庭清洁 scene is set in a 厨房 and uses mug, can. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the mug into the left storage bin",
@@ -2562,7 +2562,7 @@
         "rationale": "Household 家庭清洁 coverage for household waste sorting, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A small recycling station sits beside a kitchen work surface. Mixed household items must be separated into left and right storage bins. This 家庭清洁 scene is set in a 厨房 and uses plate, bottle. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the plate into the left storage bin",
@@ -2635,7 +2635,7 @@
         "rationale": "Household 家庭清洁 coverage for whole room reset, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A living-room table contains clutter from daily use. The robot tidies several items across a bin, basket, shelf and tray to restore the room. This 家庭清洁 scene is set in a 客厅 and uses can, bowl, cloth. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the can into the storage bin",
@@ -2710,7 +2710,7 @@
         "rationale": "Household 家庭清洁 coverage for whole room reset, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A living-room table contains clutter from daily use. The robot tidies several items across a bin, basket, shelf and tray to restore the room. This 家庭清洁 scene is set in a 客厅 and uses mug, box, marker. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the mug into the basket",
@@ -2789,7 +2789,7 @@
         "rationale": "Household 家庭清洁 coverage for whole room reset, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A living-room table contains clutter from daily use. The robot tidies several items across a bin, basket, shelf and tray to restore the room. This 家庭清洁 scene is set in a 客厅 and uses bottle, plate, marker. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the bottle into the storage bin",
@@ -2868,7 +2868,7 @@
         "rationale": "Household 家庭清洁 coverage for whole room reset, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A living-room table contains clutter from daily use. The robot tidies several items across a bin, basket, shelf and tray to restore the room. This 家庭清洁 scene is set in a 客厅 and uses can, block, cutlery. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the can into the basket",
@@ -2943,7 +2943,7 @@
         "rationale": "Household 家庭清洁 coverage for whole room reset, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A living-room table contains clutter from daily use. The robot tidies several items across a bin, basket, shelf and tray to restore the room. This 家庭清洁 scene is set in a 客厅 and uses ball, mug, cloth. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the ball into the storage bin",
@@ -3013,7 +3013,7 @@
         "rationale": "Household 厨房烹饪准备 coverage for ingredient staging, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A kitchen counter is being prepared for cooking. Ingredients and pantry items are staged into baskets, bins, trays and shelves. This 厨房烹饪准备 scene is set in a 厨房 and uses fruit, can. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the fruit into the basket",
@@ -3073,7 +3073,7 @@
         "rationale": "Household 厨房烹饪准备 coverage for ingredient staging, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A kitchen counter is being prepared for cooking. Ingredients and pantry items are staged into baskets, bins, trays and shelves. This 厨房烹饪准备 scene is set in a 厨房 and uses fruit, bowl. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the fruit into the storage bin",
@@ -3133,7 +3133,7 @@
         "rationale": "Household 厨房烹饪准备 coverage for ingredient staging, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A kitchen counter is being prepared for cooking. Ingredients and pantry items are staged into baskets, bins, trays and shelves. This 厨房烹饪准备 scene is set in a 厨房 and uses box, fruit. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the box into the basket",
@@ -3197,7 +3197,7 @@
         "rationale": "Household 厨房烹饪准备 coverage for ingredient staging, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A kitchen counter is being prepared for cooking. Ingredients and pantry items are staged into baskets, bins, trays and shelves. This 厨房烹饪准备 scene is set in a 厨房 and uses bottle, fruit. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the bottle into the storage bin",
@@ -3261,7 +3261,7 @@
         "rationale": "Household 厨房烹饪准备 coverage for ingredient staging, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A kitchen counter is being prepared for cooking. Ingredients and pantry items are staged into baskets, bins, trays and shelves. This 厨房烹饪准备 scene is set in a 厨房 and uses can, fruit. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the can into the basket",
@@ -3321,7 +3321,7 @@
         "rationale": "Household 厨房烹饪准备 coverage for cookware setup, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Cookware and tableware are staged around a compact cooking workspace. The robot arranges each item on the counter, tray, shelf or basket. This 厨房烹饪准备 scene is set in a 厨房 and uses cookware, plate. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the cookware on the counter",
@@ -3381,7 +3381,7 @@
         "rationale": "Household 厨房烹饪准备 coverage for cookware setup, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Cookware and tableware are staged around a compact cooking workspace. The robot arranges each item on the counter, tray, shelf or basket. This 厨房烹饪准备 scene is set in a 厨房 and uses cookware, cutlery. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the cookware on the serving tray",
@@ -3441,7 +3441,7 @@
         "rationale": "Household 厨房烹饪准备 coverage for cookware setup, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Cookware and tableware are staged around a compact cooking workspace. The robot arranges each item on the counter, tray, shelf or basket. This 厨房烹饪准备 scene is set in a 厨房 and uses bowl, cookware. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the bowl on the counter",
@@ -3501,7 +3501,7 @@
         "rationale": "Household 厨房烹饪准备 coverage for cookware setup, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Cookware and tableware are staged around a compact cooking workspace. The robot arranges each item on the counter, tray, shelf or basket. This 厨房烹饪准备 scene is set in a 厨房 and uses plate, cookware. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the plate on the serving tray",
@@ -3565,7 +3565,7 @@
         "rationale": "Household 厨房烹饪准备 coverage for cookware setup, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Cookware and tableware are staged around a compact cooking workspace. The robot arranges each item on the counter, tray, shelf or basket. This 厨房烹饪准备 scene is set in a 厨房 and uses cutlery, cookware. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the cutlery into the basket",
@@ -3625,7 +3625,7 @@
         "rationale": "Household 厨房烹饪准备 coverage for pantry to counter, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Pantry containers need to be brought forward for cooking. The robot moves boxes, cans and bottles between the counter, tray and shelf. This 厨房烹饪准备 scene is set in a 厨房 and uses can, bottle. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the can on the counter",
@@ -3685,7 +3685,7 @@
         "rationale": "Household 厨房烹饪准备 coverage for pantry to counter, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Pantry containers need to be brought forward for cooking. The robot moves boxes, cans and bottles between the counter, tray and shelf. This 厨房烹饪准备 scene is set in a 厨房 and uses box, can. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the box on the counter",
@@ -3749,7 +3749,7 @@
         "rationale": "Household 厨房烹饪准备 coverage for pantry to counter, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Pantry containers need to be brought forward for cooking. The robot moves boxes, cans and bottles between the counter, tray and shelf. This 厨房烹饪准备 scene is set in a 厨房 and uses bottle, box. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the bottle on the serving tray",
@@ -3809,7 +3809,7 @@
         "rationale": "Household 厨房烹饪准备 coverage for pantry to counter, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Pantry containers need to be brought forward for cooking. The robot moves boxes, cans and bottles between the counter, tray and shelf. This 厨房烹饪准备 scene is set in a 厨房 and uses can, bottle. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the can on the counter",
@@ -3873,7 +3873,7 @@
         "rationale": "Household 厨房烹饪准备 coverage for pantry to counter, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Pantry containers need to be brought forward for cooking. The robot moves boxes, cans and bottles between the counter, tray and shelf. This 厨房烹饪准备 scene is set in a 厨房 and uses box, can. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the box on the serving tray",
@@ -3933,7 +3933,7 @@
         "rationale": "Household 厨房烹饪准备 coverage for meal component staging, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Prepared meal components wait on a counter before serving. The robot places bowls, cookware and ingredients onto a serving tray and adjacent shelf. This 厨房烹饪准备 scene is set in a 厨房 and uses bowl, cookware. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the bowl on the serving tray",
@@ -3993,7 +3993,7 @@
         "rationale": "Household 厨房烹饪准备 coverage for meal component staging, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Prepared meal components wait on a counter before serving. The robot places bowls, cookware and ingredients onto a serving tray and adjacent shelf. This 厨房烹饪准备 scene is set in a 厨房 and uses fruit, cutlery. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the fruit on the serving tray",
@@ -4057,7 +4057,7 @@
         "rationale": "Household 厨房烹饪准备 coverage for meal component staging, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Prepared meal components wait on a counter before serving. The robot places bowls, cookware and ingredients onto a serving tray and adjacent shelf. This 厨房烹饪准备 scene is set in a 厨房 and uses plate, can. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the plate on the serving tray",
@@ -4121,7 +4121,7 @@
         "rationale": "Household 厨房烹饪准备 coverage for meal component staging, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Prepared meal components wait on a counter before serving. The robot places bowls, cookware and ingredients onto a serving tray and adjacent shelf. This 厨房烹饪准备 scene is set in a 厨房 and uses cookware, bottle. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the cookware on the serving tray",
@@ -4185,7 +4185,7 @@
         "rationale": "Household 厨房烹饪准备 coverage for meal component staging, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Prepared meal components wait on a counter before serving. The robot places bowls, cookware and ingredients onto a serving tray and adjacent shelf. This 厨房烹饪准备 scene is set in a 厨房 and uses bowl, fruit. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the bowl on the serving tray",
@@ -4249,7 +4249,7 @@
         "rationale": "Household 食品准备与分装 coverage for produce sorting, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A produce-preparation station contains fruit and small kitchen items. The robot sorts ingredients into a basket, bin, tray or table zone. This 食品准备与分装 scene is set in a 厨房 and uses fruit. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the fruit into the basket",
@@ -4309,7 +4309,7 @@
         "rationale": "Household 食品准备与分装 coverage for produce sorting, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A produce-preparation station contains fruit and small kitchen items. The robot sorts ingredients into a basket, bin, tray or table zone. This 食品准备与分装 scene is set in a 厨房 and uses fruit. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the fruit on the serving tray",
@@ -4373,7 +4373,7 @@
         "rationale": "Household 食品准备与分装 coverage for produce sorting, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A produce-preparation station contains fruit and small kitchen items. The robot sorts ingredients into a basket, bin, tray or table zone. This 食品准备与分装 scene is set in a 厨房 and uses fruit, block. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the fruit into the basket",
@@ -4433,7 +4433,7 @@
         "rationale": "Household 食品准备与分装 coverage for produce sorting, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A produce-preparation station contains fruit and small kitchen items. The robot sorts ingredients into a basket, bin, tray or table zone. This 食品准备与分装 scene is set in a 厨房 and uses fruit, can. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the fruit on the counter",
@@ -4497,7 +4497,7 @@
         "rationale": "Household 食品准备与分装 coverage for produce sorting, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A produce-preparation station contains fruit and small kitchen items. The robot sorts ingredients into a basket, bin, tray or table zone. This 食品准备与分装 scene is set in a 厨房 and uses fruit, box. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the fruit on the serving tray",
@@ -4557,7 +4557,7 @@
         "rationale": "Household 食品准备与分装 coverage for mixing bowl setup, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A mixing station is assembled from bowls, cookware and ingredients. The robot stages each component on the counter, tray, shelf or basket. This 食品准备与分装 scene is set in a 厨房 and uses bowl, fruit. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the bowl on the counter",
@@ -4617,7 +4617,7 @@
         "rationale": "Household 食品准备与分装 coverage for mixing bowl setup, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A mixing station is assembled from bowls, cookware and ingredients. The robot stages each component on the counter, tray, shelf or basket. This 食品准备与分装 scene is set in a 厨房 and uses bowl, cutlery. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the bowl on the serving tray",
@@ -4677,7 +4677,7 @@
         "rationale": "Household 食品准备与分装 coverage for mixing bowl setup, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A mixing station is assembled from bowls, cookware and ingredients. The robot stages each component on the counter, tray, shelf or basket. This 食品准备与分装 scene is set in a 厨房 and uses cookware, fruit. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the cookware on the counter",
@@ -4737,7 +4737,7 @@
         "rationale": "Household 食品准备与分装 coverage for mixing bowl setup, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A mixing station is assembled from bowls, cookware and ingredients. The robot stages each component on the counter, tray, shelf or basket. This 食品准备与分装 scene is set in a 厨房 and uses bowl, box. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the bowl on the counter",
@@ -4797,7 +4797,7 @@
         "rationale": "Household 食品准备与分装 coverage for mixing bowl setup, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A mixing station is assembled from bowls, cookware and ingredients. The robot stages each component on the counter, tray, shelf or basket. This 食品准备与分装 scene is set in a 厨房 and uses cookware, bottle. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the cookware on the serving tray",
@@ -4857,7 +4857,7 @@
         "rationale": "Household 食品准备与分装 coverage for ingredient tray preparation, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Ingredient portions are being organized for a recipe. The robot lays out fruit, tableware and pantry items on a tray and counter. This 食品准备与分装 scene is set in a 厨房 and uses fruit, bowl. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the fruit on the serving tray",
@@ -4917,7 +4917,7 @@
         "rationale": "Household 食品准备与分装 coverage for ingredient tray preparation, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Ingredient portions are being organized for a recipe. The robot lays out fruit, tableware and pantry items on a tray and counter. This 食品准备与分装 scene is set in a 厨房 and uses can, cutlery. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the can on the serving tray",
@@ -4977,7 +4977,7 @@
         "rationale": "Household 食品准备与分装 coverage for ingredient tray preparation, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Ingredient portions are being organized for a recipe. The robot lays out fruit, tableware and pantry items on a tray and counter. This 食品准备与分装 scene is set in a 厨房 and uses bottle, plate. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the bottle on the serving tray",
@@ -5041,7 +5041,7 @@
         "rationale": "Household 食品准备与分装 coverage for ingredient tray preparation, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Ingredient portions are being organized for a recipe. The robot lays out fruit, tableware and pantry items on a tray and counter. This 食品准备与分装 scene is set in a 厨房 and uses fruit, box. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the fruit on the serving tray",
@@ -5105,7 +5105,7 @@
         "rationale": "Household 食品准备与分装 coverage for ingredient tray preparation, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Ingredient portions are being organized for a recipe. The robot lays out fruit, tableware and pantry items on a tray and counter. This 食品准备与分装 scene is set in a 厨房 and uses can, bowl. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the can on the serving tray",
@@ -5169,7 +5169,7 @@
         "rationale": "Household 食品准备与分装 coverage for leftover packing, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "After food preparation, leftovers and reusable containers need to be packed away. The robot fills a basket or carton and clears nearby items. This 食品准备与分装 scene is set in a 厨房 and uses bowl, can. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the bowl into the basket",
@@ -5233,7 +5233,7 @@
         "rationale": "Household 食品准备与分装 coverage for leftover packing, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "After food preparation, leftovers and reusable containers need to be packed away. The robot fills a basket or carton and clears nearby items. This 食品准备与分装 scene is set in a 厨房 and uses fruit, box. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the fruit into the basket",
@@ -5293,7 +5293,7 @@
         "rationale": "Household 食品准备与分装 coverage for leftover packing, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "After food preparation, leftovers and reusable containers need to be packed away. The robot fills a basket or carton and clears nearby items. This 食品准备与分装 scene is set in a 厨房 and uses cookware, cutlery. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the cookware into the storage carton",
@@ -5357,7 +5357,7 @@
         "rationale": "Household 食品准备与分装 coverage for leftover packing, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "After food preparation, leftovers and reusable containers need to be packed away. The robot fills a basket or carton and clears nearby items. This 食品准备与分装 scene is set in a 厨房 and uses plate, bottle. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the plate into the basket",
@@ -5417,7 +5417,7 @@
         "rationale": "Household 食品准备与分装 coverage for leftover packing, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "After food preparation, leftovers and reusable containers need to be packed away. The robot fills a basket or carton and clears nearby items. This 食品准备与分装 scene is set in a 厨房 and uses fruit, bowl. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the fruit into the storage carton",
@@ -5477,7 +5477,7 @@
         "rationale": "Household 餐饮服务与餐桌布置 coverage for tray service, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A simple meal is being assembled for tray service. The robot moves plates, bowls and drinkware onto a serving tray and side surface. This 餐饮服务与餐桌布置 scene is set in a 餐厅 and uses plate, bowl. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the plate on the serving tray",
@@ -5537,7 +5537,7 @@
         "rationale": "Household 餐饮服务与餐桌布置 coverage for tray service, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A simple meal is being assembled for tray service. The robot moves plates, bowls and drinkware onto a serving tray and side surface. This 餐饮服务与餐桌布置 scene is set in a 餐厅 and uses mug, plate. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the mug on the serving tray",
@@ -5597,7 +5597,7 @@
         "rationale": "Household 餐饮服务与餐桌布置 coverage for tray service, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A simple meal is being assembled for tray service. The robot moves plates, bowls and drinkware onto a serving tray and side surface. This 餐饮服务与餐桌布置 scene is set in a 餐厅 and uses bowl, cutlery. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the bowl on the serving tray",
@@ -5657,7 +5657,7 @@
         "rationale": "Household 餐饮服务与餐桌布置 coverage for tray service, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A simple meal is being assembled for tray service. The robot moves plates, bowls and drinkware onto a serving tray and side surface. This 餐饮服务与餐桌布置 scene is set in a 餐厅 and uses pitcher, plate. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the pitcher on the serving tray",
@@ -5717,7 +5717,7 @@
         "rationale": "Household 餐饮服务与餐桌布置 coverage for tray service, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A simple meal is being assembled for tray service. The robot moves plates, bowls and drinkware onto a serving tray and side surface. This 餐饮服务与餐桌布置 scene is set in a 餐厅 and uses mug, can. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the mug on the serving tray",
@@ -5773,7 +5773,7 @@
         "rationale": "Household 餐饮服务与餐桌布置 coverage for table setting, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A dining table is being set for a household meal. The robot arranges plates, cutlery, mugs and bowls in usable tabletop positions. This 餐饮服务与餐桌布置 scene is set in a 餐厅 and uses plate, cutlery. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the plate on the table",
@@ -5829,7 +5829,7 @@
         "rationale": "Household 餐饮服务与餐桌布置 coverage for table setting, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A dining table is being set for a household meal. The robot arranges plates, cutlery, mugs and bowls in usable tabletop positions. This 餐饮服务与餐桌布置 scene is set in a 餐厅 and uses mug, bowl. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the mug on the table",
@@ -5889,7 +5889,7 @@
         "rationale": "Household 餐饮服务与餐桌布置 coverage for table setting, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A dining table is being set for a household meal. The robot arranges plates, cutlery, mugs and bowls in usable tabletop positions. This 餐饮服务与餐桌布置 scene is set in a 餐厅 and uses plate, mug. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the plate on the table",
@@ -5949,7 +5949,7 @@
         "rationale": "Household 餐饮服务与餐桌布置 coverage for table setting, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A dining table is being set for a household meal. The robot arranges plates, cutlery, mugs and bowls in usable tabletop positions. This 餐饮服务与餐桌布置 scene is set in a 餐厅 and uses cutlery, bowl. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the cutlery on the serving tray",
@@ -6009,7 +6009,7 @@
         "rationale": "Household 餐饮服务与餐桌布置 coverage for table setting, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A dining table is being set for a household meal. The robot arranges plates, cutlery, mugs and bowls in usable tabletop positions. This 餐饮服务与餐桌布置 scene is set in a 餐厅 and uses plate, pitcher. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the plate on the serving tray",
@@ -6069,7 +6069,7 @@
         "rationale": "Household 餐饮服务与餐桌布置 coverage for buffet shelf replenishment, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A compact buffet line uses a tabletop and wall shelf. The robot moves serving dishes and pantry items into their preparation positions. This 餐饮服务与餐桌布置 scene is set in a 餐厅 and uses bowl, plate. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the bowl on the wall shelf",
@@ -6133,7 +6133,7 @@
         "rationale": "Household 餐饮服务与餐桌布置 coverage for buffet shelf replenishment, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A compact buffet line uses a tabletop and wall shelf. The robot moves serving dishes and pantry items into their preparation positions. This 餐饮服务与餐桌布置 scene is set in a 餐厅 and uses can, bowl. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the can on the wall shelf",
@@ -6193,7 +6193,7 @@
         "rationale": "Household 餐饮服务与餐桌布置 coverage for buffet shelf replenishment, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A compact buffet line uses a tabletop and wall shelf. The robot moves serving dishes and pantry items into their preparation positions. This 餐饮服务与餐桌布置 scene is set in a 餐厅 and uses pitcher, mug. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the pitcher on the wall shelf",
@@ -6257,7 +6257,7 @@
         "rationale": "Household 餐饮服务与餐桌布置 coverage for buffet shelf replenishment, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A compact buffet line uses a tabletop and wall shelf. The robot moves serving dishes and pantry items into their preparation positions. This 餐饮服务与餐桌布置 scene is set in a 餐厅 and uses plate, cutlery. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the plate on the wall shelf",
@@ -6317,7 +6317,7 @@
         "rationale": "Household 餐饮服务与餐桌布置 coverage for buffet shelf replenishment, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A compact buffet line uses a tabletop and wall shelf. The robot moves serving dishes and pantry items into their preparation positions. This 餐饮服务与餐桌布置 scene is set in a 餐厅 and uses box, bowl. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the box on the wall shelf",
@@ -6377,7 +6377,7 @@
         "rationale": "Household 餐饮服务与餐桌布置 coverage for beverage station, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A beverage station needs glasses, a pitcher and packaged drinks. The robot stages drinkware on a tray, table and shelf. This 餐饮服务与餐桌布置 scene is set in a 餐厅 and uses pitcher, mug. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the pitcher on the serving tray",
@@ -6441,7 +6441,7 @@
         "rationale": "Household 餐饮服务与餐桌布置 coverage for beverage station, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A beverage station needs glasses, a pitcher and packaged drinks. The robot stages drinkware on a tray, table and shelf. This 餐饮服务与餐桌布置 scene is set in a 餐厅 and uses bottle, mug. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the bottle on the wall shelf",
@@ -6501,7 +6501,7 @@
         "rationale": "Household 餐饮服务与餐桌布置 coverage for beverage station, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A beverage station needs glasses, a pitcher and packaged drinks. The robot stages drinkware on a tray, table and shelf. This 餐饮服务与餐桌布置 scene is set in a 餐厅 and uses can, pitcher. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the can on the table",
@@ -6561,7 +6561,7 @@
         "rationale": "Household 餐饮服务与餐桌布置 coverage for beverage station, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A beverage station needs glasses, a pitcher and packaged drinks. The robot stages drinkware on a tray, table and shelf. This 餐饮服务与餐桌布置 scene is set in a 餐厅 and uses mug, bottle. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the mug on the table",
@@ -6621,7 +6621,7 @@
         "rationale": "Household 餐饮服务与餐桌布置 coverage for beverage station, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A beverage station needs glasses, a pitcher and packaged drinks. The robot stages drinkware on a tray, table and shelf. This 餐饮服务与餐桌布置 scene is set in a 餐厅 and uses pitcher, can. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the pitcher on the table",
@@ -6685,7 +6685,7 @@
         "rationale": "Household 家庭收纳与整理 coverage for pantry sorting, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A pantry restock is being organized on a counter. Cans, bottles and boxes are routed into bins and shelf zones. This 家庭收纳与整理 scene is set in a 厨房 and uses can, bottle. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the can into the left storage bin",
@@ -6749,7 +6749,7 @@
         "rationale": "Household 家庭收纳与整理 coverage for pantry sorting, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A pantry restock is being organized on a counter. Cans, bottles and boxes are routed into bins and shelf zones. This 家庭收纳与整理 scene is set in a 厨房 and uses box, can. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the box on the wall shelf",
@@ -6813,7 +6813,7 @@
         "rationale": "Household 家庭收纳与整理 coverage for pantry sorting, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A pantry restock is being organized on a counter. Cans, bottles and boxes are routed into bins and shelf zones. This 家庭收纳与整理 scene is set in a 厨房 and uses bottle, box. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the bottle on the wall shelf",
@@ -6877,7 +6877,7 @@
         "rationale": "Household 家庭收纳与整理 coverage for pantry sorting, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A pantry restock is being organized on a counter. Cans, bottles and boxes are routed into bins and shelf zones. This 家庭收纳与整理 scene is set in a 厨房 and uses can, box. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the can into the basket",
@@ -6941,7 +6941,7 @@
         "rationale": "Household 家庭收纳与整理 coverage for pantry sorting, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A pantry restock is being organized on a counter. Cans, bottles and boxes are routed into bins and shelf zones. This 家庭收纳与整理 scene is set in a 厨房 and uses bottle, can. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the bottle into the left storage bin",
@@ -7001,7 +7001,7 @@
         "rationale": "Household 家庭收纳与整理 coverage for shelf rotation, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A household shelf is being refreshed. The robot moves tableware, boxes and markers between the table and shelf. This 家庭收纳与整理 scene is set in a 客厅 and uses plate, box. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the plate on the wall shelf",
@@ -7061,7 +7061,7 @@
         "rationale": "Household 家庭收纳与整理 coverage for shelf rotation, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A household shelf is being refreshed. The robot moves tableware, boxes and markers between the table and shelf. This 家庭收纳与整理 scene is set in a 客厅 and uses mug, marker. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the mug on the wall shelf",
@@ -7121,7 +7121,7 @@
         "rationale": "Household 家庭收纳与整理 coverage for shelf rotation, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A household shelf is being refreshed. The robot moves tableware, boxes and markers between the table and shelf. This 家庭收纳与整理 scene is set in a 客厅 and uses bowl, can. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the bowl on the wall shelf",
@@ -7181,7 +7181,7 @@
         "rationale": "Household 家庭收纳与整理 coverage for shelf rotation, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A household shelf is being refreshed. The robot moves tableware, boxes and markers between the table and shelf. This 家庭收纳与整理 scene is set in a 客厅 and uses pitcher, cutlery. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the pitcher on the wall shelf",
@@ -7241,7 +7241,7 @@
         "rationale": "Household 家庭收纳与整理 coverage for shelf rotation, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A household shelf is being refreshed. The robot moves tableware, boxes and markers between the table and shelf. This 家庭收纳与整理 scene is set in a 客厅 and uses box, mug. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the box on the wall shelf",
@@ -7305,7 +7305,7 @@
         "rationale": "Household 家庭收纳与整理 coverage for carton packing, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A storage carton is being filled for household rotation. The robot packs selected items and moves remaining objects to adjacent storage. This 家庭收纳与整理 scene is set in a 家务间 and uses bowl, mug. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the bowl into the storage carton",
@@ -7369,7 +7369,7 @@
         "rationale": "Household 家庭收纳与整理 coverage for carton packing, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A storage carton is being filled for household rotation. The robot packs selected items and moves remaining objects to adjacent storage. This 家庭收纳与整理 scene is set in a 家务间 and uses box, can. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the box into the storage carton",
@@ -7433,7 +7433,7 @@
         "rationale": "Household 家庭收纳与整理 coverage for carton packing, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A storage carton is being filled for household rotation. The robot packs selected items and moves remaining objects to adjacent storage. This 家庭收纳与整理 scene is set in a 家务间 and uses plate, cloth. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the plate into the storage carton",
@@ -7493,7 +7493,7 @@
         "rationale": "Household 家庭收纳与整理 coverage for carton packing, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A storage carton is being filled for household rotation. The robot packs selected items and moves remaining objects to adjacent storage. This 家庭收纳与整理 scene is set in a 家务间 and uses tool, bottle. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the tool into the storage carton",
@@ -7557,7 +7557,7 @@
         "rationale": "Household 家庭收纳与整理 coverage for carton packing, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A storage carton is being filled for household rotation. The robot packs selected items and moves remaining objects to adjacent storage. This 家庭收纳与整理 scene is set in a 家务间 and uses cookware, cutlery. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the cookware into the storage carton",
@@ -7621,7 +7621,7 @@
         "rationale": "Household 家庭收纳与整理 coverage for utility bin sorting, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Household utility supplies are mixed together. The robot separates them into two bins or a basket and tray. This 家庭收纳与整理 scene is set in a 家务间 and uses tool, marker. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the tool into the left storage bin",
@@ -7685,7 +7685,7 @@
         "rationale": "Household 家庭收纳与整理 coverage for utility bin sorting, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Household utility supplies are mixed together. The robot separates them into two bins or a basket and tray. This 家庭收纳与整理 scene is set in a 家务间 and uses marker, cloth. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the marker into the left storage bin",
@@ -7749,7 +7749,7 @@
         "rationale": "Household 家庭收纳与整理 coverage for utility bin sorting, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Household utility supplies are mixed together. The robot separates them into two bins or a basket and tray. This 家庭收纳与整理 scene is set in a 家务间 and uses block, marker. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the block into the left storage bin",
@@ -7813,7 +7813,7 @@
         "rationale": "Household 家庭收纳与整理 coverage for utility bin sorting, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Household utility supplies are mixed together. The robot separates them into two bins or a basket and tray. This 家庭收纳与整理 scene is set in a 家务间 and uses box, tool. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the box into the basket",
@@ -7877,7 +7877,7 @@
         "rationale": "Household 家庭收纳与整理 coverage for utility bin sorting, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Household utility supplies are mixed together. The robot separates them into two bins or a basket and tray. This 家庭收纳与整理 scene is set in a 家务间 and uses cutlery, marker. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the cutlery into the left storage bin",
@@ -7941,7 +7941,7 @@
         "rationale": "Household 洗衣与织物整理 coverage for cloth sorting, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A laundry folding table holds several household cloths. The robot separates them into a basket, tray or storage bin. This 洗衣与织物整理 scene is set in a 洗衣房 and uses cloth. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the cloth into the basket",
@@ -8001,7 +8001,7 @@
         "rationale": "Household 洗衣与织物整理 coverage for cloth sorting, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A laundry folding table holds several household cloths. The robot separates them into a basket, tray or storage bin. This 洗衣与织物整理 scene is set in a 洗衣房 and uses cloth. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the cloth on the serving tray",
@@ -8065,7 +8065,7 @@
         "rationale": "Household 洗衣与织物整理 coverage for cloth sorting, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A laundry folding table holds several household cloths. The robot separates them into a basket, tray or storage bin. This 洗衣与织物整理 scene is set in a 洗衣房 and uses cloth. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the cloth into the basket",
@@ -8125,7 +8125,7 @@
         "rationale": "Household 洗衣与织物整理 coverage for cloth sorting, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A laundry folding table holds several household cloths. The robot separates them into a basket, tray or storage bin. This 洗衣与织物整理 scene is set in a 洗衣房 and uses cloth. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the cloth on the table",
@@ -8189,7 +8189,7 @@
         "rationale": "Household 洗衣与织物整理 coverage for cloth sorting, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A laundry folding table holds several household cloths. The robot separates them into a basket, tray or storage bin. This 洗衣与织物整理 scene is set in a 洗衣房 and uses cloth. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the cloth into the storage bin",
@@ -8253,7 +8253,7 @@
         "rationale": "Household 洗衣与织物整理 coverage for linen shelf staging, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A linen shelf is being replenished. Folded household cloths are moved from a table to the shelf and a nearby tray. This 洗衣与织物整理 scene is set in a 卧室 and uses cloth. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the cloth on the wall shelf",
@@ -8313,7 +8313,7 @@
         "rationale": "Household 洗衣与织物整理 coverage for linen shelf staging, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A linen shelf is being replenished. Folded household cloths are moved from a table to the shelf and a nearby tray. This 洗衣与织物整理 scene is set in a 卧室 and uses cloth. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the cloth on the wall shelf",
@@ -8377,7 +8377,7 @@
         "rationale": "Household 洗衣与织物整理 coverage for linen shelf staging, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A linen shelf is being replenished. Folded household cloths are moved from a table to the shelf and a nearby tray. This 洗衣与织物整理 scene is set in a 卧室 and uses cloth. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the cloth on the serving tray",
@@ -8437,7 +8437,7 @@
         "rationale": "Household 洗衣与织物整理 coverage for linen shelf staging, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A linen shelf is being replenished. Folded household cloths are moved from a table to the shelf and a nearby tray. This 洗衣与织物整理 scene is set in a 卧室 and uses cloth, mug. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the cloth on the wall shelf",
@@ -8501,7 +8501,7 @@
         "rationale": "Household 洗衣与织物整理 coverage for linen shelf staging, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A linen shelf is being replenished. Folded household cloths are moved from a table to the shelf and a nearby tray. This 洗衣与织物整理 scene is set in a 卧室 and uses cloth, box. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the cloth on the wall shelf",
@@ -8565,7 +8565,7 @@
         "rationale": "Household 洗衣与织物整理 coverage for laundry kit staging, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Laundry supplies and household cloths share a preparation table. The robot assembles the usable items into a basket and shelf. This 洗衣与织物整理 scene is set in a 洗衣房 and uses cloth, box. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the cloth into the basket",
@@ -8625,7 +8625,7 @@
         "rationale": "Household 洗衣与织物整理 coverage for laundry kit staging, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Laundry supplies and household cloths share a preparation table. The robot assembles the usable items into a basket and shelf. This 洗衣与织物整理 scene is set in a 洗衣房 and uses cloth, box. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the cloth into the basket",
@@ -8689,7 +8689,7 @@
         "rationale": "Household 洗衣与织物整理 coverage for laundry kit staging, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Laundry supplies and household cloths share a preparation table. The robot assembles the usable items into a basket and shelf. This 洗衣与织物整理 scene is set in a 洗衣房 and uses bottle, cloth. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the bottle into the basket",
@@ -8749,7 +8749,7 @@
         "rationale": "Household 洗衣与织物整理 coverage for laundry kit staging, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Laundry supplies and household cloths share a preparation table. The robot assembles the usable items into a basket and shelf. This 洗衣与织物整理 scene is set in a 洗衣房 and uses box, cloth. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the box into the basket",
@@ -8813,7 +8813,7 @@
         "rationale": "Household 洗衣与织物整理 coverage for laundry kit staging, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Laundry supplies and household cloths share a preparation table. The robot assembles the usable items into a basket and shelf. This 洗衣与织物整理 scene is set in a 洗衣房 and uses bottle, cloth. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the bottle on the serving tray",
@@ -8877,7 +8877,7 @@
         "rationale": "Household 洗衣与织物整理 coverage for hamper staging, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A laundry hamper and sorting tray wait beside a table. The robot moves cloths and small laundry accessories into their staging targets. This 洗衣与织物整理 scene is set in a 洗衣房 and uses cloth, bottle. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the cloth into the basket",
@@ -8941,7 +8941,7 @@
         "rationale": "Household 洗衣与织物整理 coverage for hamper staging, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A laundry hamper and sorting tray wait beside a table. The robot moves cloths and small laundry accessories into their staging targets. This 洗衣与织物整理 scene is set in a 洗衣房 and uses cloth. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the cloth into the basket",
@@ -9005,7 +9005,7 @@
         "rationale": "Household 洗衣与织物整理 coverage for hamper staging, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A laundry hamper and sorting tray wait beside a table. The robot moves cloths and small laundry accessories into their staging targets. This 洗衣与织物整理 scene is set in a 洗衣房 and uses cloth, can. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the cloth on the serving tray",
@@ -9065,7 +9065,7 @@
         "rationale": "Household 洗衣与织物整理 coverage for hamper staging, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A laundry hamper and sorting tray wait beside a table. The robot moves cloths and small laundry accessories into their staging targets. This 洗衣与织物整理 scene is set in a 洗衣房 and uses cloth, can. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the cloth into the basket",
@@ -9129,7 +9129,7 @@
         "rationale": "Household 洗衣与织物整理 coverage for hamper staging, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A laundry hamper and sorting tray wait beside a table. The robot moves cloths and small laundry accessories into their staging targets. This 洗衣与织物整理 scene is set in a 洗衣房 and uses cloth. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the cloth on the wall shelf",
@@ -9193,7 +9193,7 @@
         "rationale": "Household 家庭维修与维护 coverage for repair bench reset, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A household repair bench has tools and spare supplies scattered across it. The robot clears the surface into shelves, bins and trays. This 家庭维修与维护 scene is set in a 家务间 and uses tool, cloth. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the tool on the wall shelf",
@@ -9257,7 +9257,7 @@
         "rationale": "Household 家庭维修与维护 coverage for repair bench reset, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A household repair bench has tools and spare supplies scattered across it. The robot clears the surface into shelves, bins and trays. This 家庭维修与维护 scene is set in a 家务间 and uses tool, can. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the tool on the serving tray",
@@ -9317,7 +9317,7 @@
         "rationale": "Household 家庭维修与维护 coverage for repair bench reset, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A household repair bench has tools and spare supplies scattered across it. The robot clears the surface into shelves, bins and trays. This 家庭维修与维护 scene is set in a 家务间 and uses cutlery, tool. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the cutlery on the wall shelf",
@@ -9381,7 +9381,7 @@
         "rationale": "Household 家庭维修与维护 coverage for repair bench reset, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A household repair bench has tools and spare supplies scattered across it. The robot clears the surface into shelves, bins and trays. This 家庭维修与维护 scene is set in a 家务间 and uses cloth, bottle. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the cloth on the wall shelf",
@@ -9445,7 +9445,7 @@
         "rationale": "Household 家庭维修与维护 coverage for repair bench reset, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A household repair bench has tools and spare supplies scattered across it. The robot clears the surface into shelves, bins and trays. This 家庭维修与维护 scene is set in a 家务间 and uses tool, box. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the tool on the wall shelf",
@@ -9509,7 +9509,7 @@
         "rationale": "Household 家庭维修与维护 coverage for parts sorting, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Small repair parts and tools need to be separated. The robot routes them into left and right bins or a tray. This 家庭维修与维护 scene is set in a 家务间 and uses tool, block. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the tool into the left storage bin",
@@ -9573,7 +9573,7 @@
         "rationale": "Household 家庭维修与维护 coverage for parts sorting, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Small repair parts and tools need to be separated. The robot routes them into left and right bins or a tray. This 家庭维修与维护 scene is set in a 家务间 and uses marker, block. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the marker into the left storage bin",
@@ -9637,7 +9637,7 @@
         "rationale": "Household 家庭维修与维护 coverage for parts sorting, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Small repair parts and tools need to be separated. The robot routes them into left and right bins or a tray. This 家庭维修与维护 scene is set in a 家务间 and uses tool, cutlery. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the tool into the left storage bin",
@@ -9701,7 +9701,7 @@
         "rationale": "Household 家庭维修与维护 coverage for parts sorting, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Small repair parts and tools need to be separated. The robot routes them into left and right bins or a tray. This 家庭维修与维护 scene is set in a 家务间 and uses block, tool. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the block into the left storage bin",
@@ -9765,7 +9765,7 @@
         "rationale": "Household 家庭维修与维护 coverage for parts sorting, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Small repair parts and tools need to be separated. The robot routes them into left and right bins or a tray. This 家庭维修与维护 scene is set in a 家务间 and uses can, marker. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the can into the left storage bin",
@@ -9829,7 +9829,7 @@
         "rationale": "Household 家庭维修与维护 coverage for repair kit packing, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A portable repair kit is being packed in a carton. The robot adds tools, cloth and supplies, then stages leftover items. This 家庭维修与维护 scene is set in a 家务间 and uses tool, cloth. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the tool into the storage carton",
@@ -9893,7 +9893,7 @@
         "rationale": "Household 家庭维修与维护 coverage for repair kit packing, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A portable repair kit is being packed in a carton. The robot adds tools, cloth and supplies, then stages leftover items. This 家庭维修与维护 scene is set in a 家务间 and uses cloth, tool. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the cloth into the storage carton",
@@ -9957,7 +9957,7 @@
         "rationale": "Household 家庭维修与维护 coverage for repair kit packing, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A portable repair kit is being packed in a carton. The robot adds tools, cloth and supplies, then stages leftover items. This 家庭维修与维护 scene is set in a 家务间 and uses can, cutlery. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the can into the storage carton",
@@ -10017,7 +10017,7 @@
         "rationale": "Household 家庭维修与维护 coverage for repair kit packing, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A portable repair kit is being packed in a carton. The robot adds tools, cloth and supplies, then stages leftover items. This 家庭维修与维护 scene is set in a 家务间 and uses box, tool. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the box into the storage carton",
@@ -10081,7 +10081,7 @@
         "rationale": "Household 家庭维修与维护 coverage for repair kit packing, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A portable repair kit is being packed in a carton. The robot adds tools, cloth and supplies, then stages leftover items. This 家庭维修与维护 scene is set in a 家务间 and uses bottle, cloth. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the bottle into the storage carton",
@@ -10141,7 +10141,7 @@
         "rationale": "Household 家庭维修与维护 coverage for hardware staging, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Repair hardware is staged for a maintenance task. The robot arranges tools, blocks and boxes onto a tray and shelf. This 家庭维修与维护 scene is set in a 家务间 and uses tool, block. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the tool on the serving tray",
@@ -10205,7 +10205,7 @@
         "rationale": "Household 家庭维修与维护 coverage for hardware staging, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Repair hardware is staged for a maintenance task. The robot arranges tools, blocks and boxes onto a tray and shelf. This 家庭维修与维护 scene is set in a 家务间 and uses box, tool. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the box on the wall shelf",
@@ -10269,7 +10269,7 @@
         "rationale": "Household 家庭维修与维护 coverage for hardware staging, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Repair hardware is staged for a maintenance task. The robot arranges tools, blocks and boxes onto a tray and shelf. This 家庭维修与维护 scene is set in a 家务间 and uses block, cutlery. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the block on the serving tray",
@@ -10329,7 +10329,7 @@
         "rationale": "Household 家庭维修与维护 coverage for hardware staging, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Repair hardware is staged for a maintenance task. The robot arranges tools, blocks and boxes onto a tray and shelf. This 家庭维修与维护 scene is set in a 家务间 and uses can, tool. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the can on the wall shelf",
@@ -10393,7 +10393,7 @@
         "rationale": "Household 家庭维修与维护 coverage for hardware staging, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Repair hardware is staged for a maintenance task. The robot arranges tools, blocks and boxes onto a tray and shelf. This 家庭维修与维护 scene is set in a 家务间 and uses cloth, box. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the cloth on the serving tray",
@@ -10457,7 +10457,7 @@
         "rationale": "Household 个人护理用品整理 coverage for vanity supply tidy, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A bathroom vanity area contains bottles, cups and small storage items. The robot organizes them onto a tray and shelf. This 个人护理用品整理 scene is set in a 卫生间 and uses bottle, mug. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the bottle on the serving tray",
@@ -10521,7 +10521,7 @@
         "rationale": "Household 个人护理用品整理 coverage for vanity supply tidy, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A bathroom vanity area contains bottles, cups and small storage items. The robot organizes them onto a tray and shelf. This 个人护理用品整理 scene is set in a 卫生间 and uses box, bottle. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the box on the serving tray",
@@ -10585,7 +10585,7 @@
         "rationale": "Household 个人护理用品整理 coverage for vanity supply tidy, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A bathroom vanity area contains bottles, cups and small storage items. The robot organizes them onto a tray and shelf. This 个人护理用品整理 scene is set in a 卫生间 and uses mug, can. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the mug on the serving tray",
@@ -10645,7 +10645,7 @@
         "rationale": "Household 个人护理用品整理 coverage for vanity supply tidy, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A bathroom vanity area contains bottles, cups and small storage items. The robot organizes them onto a tray and shelf. This 个人护理用品整理 scene is set in a 卫生间 and uses bottle, box. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the bottle on the table",
@@ -10709,7 +10709,7 @@
         "rationale": "Household 个人护理用品整理 coverage for vanity supply tidy, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A bathroom vanity area contains bottles, cups and small storage items. The robot organizes them onto a tray and shelf. This 个人护理用品整理 scene is set in a 卫生间 and uses marker, mug. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the marker on the wall shelf",
@@ -10773,7 +10773,7 @@
         "rationale": "Household 个人护理用品整理 coverage for care caddy loading, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A portable care caddy is being loaded for household use. The robot puts bottles, cloth and a mug into the caddy or a staging tray. This 个人护理用品整理 scene is set in a 卫生间 and uses bottle, cloth. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the bottle into the basket",
@@ -10837,7 +10837,7 @@
         "rationale": "Household 个人护理用品整理 coverage for care caddy loading, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A portable care caddy is being loaded for household use. The robot puts bottles, cloth and a mug into the caddy or a staging tray. This 个人护理用品整理 scene is set in a 卫生间 and uses mug, bottle. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the mug into the basket",
@@ -10901,7 +10901,7 @@
         "rationale": "Household 个人护理用品整理 coverage for care caddy loading, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A portable care caddy is being loaded for household use. The robot puts bottles, cloth and a mug into the caddy or a staging tray. This 个人护理用品整理 scene is set in a 卫生间 and uses cloth, box. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the cloth into the basket",
@@ -10961,7 +10961,7 @@
         "rationale": "Household 个人护理用品整理 coverage for care caddy loading, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A portable care caddy is being loaded for household use. The robot puts bottles, cloth and a mug into the caddy or a staging tray. This 个人护理用品整理 scene is set in a 卫生间 and uses bottle, mug. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the bottle into the basket",
@@ -11025,7 +11025,7 @@
         "rationale": "Household 个人护理用品整理 coverage for care caddy loading, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A portable care caddy is being loaded for household use. The robot puts bottles, cloth and a mug into the caddy or a staging tray. This 个人护理用品整理 scene is set in a 卫生间 and uses can, cloth. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the can into the basket",
@@ -11089,7 +11089,7 @@
         "rationale": "Household 个人护理用品整理 coverage for wellness shelf setup, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Wellness supplies are being placed on a bedroom shelf. The robot moves bottles, cans and fruit from the table to storage targets. This 个人护理用品整理 scene is set in a 卧室 and uses bottle, can. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the bottle on the wall shelf",
@@ -11153,7 +11153,7 @@
         "rationale": "Household 个人护理用品整理 coverage for wellness shelf setup, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Wellness supplies are being placed on a bedroom shelf. The robot moves bottles, cans and fruit from the table to storage targets. This 个人护理用品整理 scene is set in a 卧室 and uses can, fruit. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the can on the wall shelf",
@@ -11213,7 +11213,7 @@
         "rationale": "Household 个人护理用品整理 coverage for wellness shelf setup, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Wellness supplies are being placed on a bedroom shelf. The robot moves bottles, cans and fruit from the table to storage targets. This 个人护理用品整理 scene is set in a 卧室 and uses fruit, bottle. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the fruit on the wall shelf",
@@ -11277,7 +11277,7 @@
         "rationale": "Household 个人护理用品整理 coverage for wellness shelf setup, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Wellness supplies are being placed on a bedroom shelf. The robot moves bottles, cans and fruit from the table to storage targets. This 个人护理用品整理 scene is set in a 卧室 and uses box, bottle. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the box on the wall shelf",
@@ -11337,7 +11337,7 @@
         "rationale": "Household 个人护理用品整理 coverage for wellness shelf setup, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Wellness supplies are being placed on a bedroom shelf. The robot moves bottles, cans and fruit from the table to storage targets. This 个人护理用品整理 scene is set in a 卧室 and uses mug, fruit. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the mug on the wall shelf",
@@ -11401,7 +11401,7 @@
         "rationale": "Household 个人护理用品整理 coverage for grooming kit setup, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A compact grooming kit is spread around a bathroom table. The robot packs tools and cloth and stages drinkware. This 个人护理用品整理 scene is set in a 卫生间 and uses tool, bottle. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the tool into the storage carton",
@@ -11465,7 +11465,7 @@
         "rationale": "Household 个人护理用品整理 coverage for grooming kit setup, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A compact grooming kit is spread around a bathroom table. The robot packs tools and cloth and stages drinkware. This 个人护理用品整理 scene is set in a 卫生间 and uses cloth, mug. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the cloth into the storage carton",
@@ -11529,7 +11529,7 @@
         "rationale": "Household 个人护理用品整理 coverage for grooming kit setup, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A compact grooming kit is spread around a bathroom table. The robot packs tools and cloth and stages drinkware. This 个人护理用品整理 scene is set in a 卫生间 and uses mug, tool. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the mug into the storage carton",
@@ -11593,7 +11593,7 @@
         "rationale": "Household 个人护理用品整理 coverage for grooming kit setup, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A compact grooming kit is spread around a bathroom table. The robot packs tools and cloth and stages drinkware. This 个人护理用品整理 scene is set in a 卫生间 and uses bottle, tool. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the bottle on the wall shelf",
@@ -11657,7 +11657,7 @@
         "rationale": "Household 个人护理用品整理 coverage for grooming kit setup, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A compact grooming kit is spread around a bathroom table. The robot packs tools and cloth and stages drinkware. This 个人护理用品整理 scene is set in a 卫生间 and uses can, cloth. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the can on the serving tray",
@@ -11721,7 +11721,7 @@
         "rationale": "Household 家庭娱乐与休闲 coverage for game night reset, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A game-night table needs to be reset. The robot collects blocks, markers and small play items into a carton, bin and tray. This 家庭娱乐与休闲 scene is set in a 客厅 and uses block, marker. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the block into the storage carton",
@@ -11785,7 +11785,7 @@
         "rationale": "Household 家庭娱乐与休闲 coverage for game night reset, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A game-night table needs to be reset. The robot collects blocks, markers and small play items into a carton, bin and tray. This 家庭娱乐与休闲 scene is set in a 客厅 and uses marker, block. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the marker on the serving tray",
@@ -11849,7 +11849,7 @@
         "rationale": "Household 家庭娱乐与休闲 coverage for game night reset, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A game-night table needs to be reset. The robot collects blocks, markers and small play items into a carton, bin and tray. This 家庭娱乐与休闲 scene is set in a 客厅 and uses marker, block. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the marker into the storage carton",
@@ -11909,7 +11909,7 @@
         "rationale": "Household 家庭娱乐与休闲 coverage for game night reset, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A game-night table needs to be reset. The robot collects blocks, markers and small play items into a carton, bin and tray. This 家庭娱乐与休闲 scene is set in a 客厅 and uses marker, block. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the marker into the storage bin",
@@ -11973,7 +11973,7 @@
         "rationale": "Household 家庭娱乐与休闲 coverage for game night reset, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A game-night table needs to be reset. The robot collects blocks, markers and small play items into a carton, bin and tray. This 家庭娱乐与休闲 scene is set in a 客厅 and uses block, box. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the block into the storage bin",
@@ -12037,7 +12037,7 @@
         "rationale": "Household 家庭娱乐与休闲 coverage for craft station tidy, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A craft station contains markers, tools and cloth. The robot sorts the materials into bins and a tray. This 家庭娱乐与休闲 scene is set in a 手工娱乐室 and uses marker, tool. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the marker into the left storage bin",
@@ -12101,7 +12101,7 @@
         "rationale": "Household 家庭娱乐与休闲 coverage for craft station tidy, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A craft station contains markers, tools and cloth. The robot sorts the materials into bins and a tray. This 家庭娱乐与休闲 scene is set in a 手工娱乐室 and uses cloth, marker. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the cloth into the basket",
@@ -12165,7 +12165,7 @@
         "rationale": "Household 家庭娱乐与休闲 coverage for craft station tidy, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A craft station contains markers, tools and cloth. The robot sorts the materials into bins and a tray. This 家庭娱乐与休闲 scene is set in a 手工娱乐室 and uses tool, bottle. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the tool into the left storage bin",
@@ -12229,7 +12229,7 @@
         "rationale": "Household 家庭娱乐与休闲 coverage for craft station tidy, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A craft station contains markers, tools and cloth. The robot sorts the materials into bins and a tray. This 家庭娱乐与休闲 scene is set in a 手工娱乐室 and uses marker, tool. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the marker into the basket",
@@ -12293,7 +12293,7 @@
         "rationale": "Household 家庭娱乐与休闲 coverage for craft station tidy, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A craft station contains markers, tools and cloth. The robot sorts the materials into bins and a tray. This 家庭娱乐与休闲 scene is set in a 手工娱乐室 and uses cloth, marker. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the cloth on the serving tray",
@@ -12357,7 +12357,7 @@
         "rationale": "Household 家庭娱乐与休闲 coverage for media shelf organizing, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A media shelf is being organized. The robot places storage boxes, drinkware and markers on the shelf and table. This 家庭娱乐与休闲 scene is set in a 客厅 and uses box, mug. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the box on the wall shelf",
@@ -12421,7 +12421,7 @@
         "rationale": "Household 家庭娱乐与休闲 coverage for media shelf organizing, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A media shelf is being organized. The robot places storage boxes, drinkware and markers on the shelf and table. This 家庭娱乐与休闲 scene is set in a 客厅 and uses marker, box. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the marker on the wall shelf",
@@ -12481,7 +12481,7 @@
         "rationale": "Household 家庭娱乐与休闲 coverage for media shelf organizing, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A media shelf is being organized. The robot places storage boxes, drinkware and markers on the shelf and table. This 家庭娱乐与休闲 scene is set in a 客厅 and uses mug, can. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the mug on the wall shelf",
@@ -12545,7 +12545,7 @@
         "rationale": "Household 家庭娱乐与休闲 coverage for media shelf organizing, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A media shelf is being organized. The robot places storage boxes, drinkware and markers on the shelf and table. This 家庭娱乐与休闲 scene is set in a 客厅 and uses block, marker. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the block on the wall shelf",
@@ -12605,7 +12605,7 @@
         "rationale": "Household 家庭娱乐与休闲 coverage for media shelf organizing, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A media shelf is being organized. The robot places storage boxes, drinkware and markers on the shelf and table. This 家庭娱乐与休闲 scene is set in a 客厅 and uses box, mug. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the box on the table",
@@ -12669,7 +12669,7 @@
         "rationale": "Household 家庭娱乐与休闲 coverage for toy collection, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Household play items are scattered across a low table. The robot collects blocks and small toys into a basket and bin. This 家庭娱乐与休闲 scene is set in a 客厅 and uses ball, block. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the ball into the basket",
@@ -12733,7 +12733,7 @@
         "rationale": "Household 家庭娱乐与休闲 coverage for toy collection, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Household play items are scattered across a low table. The robot collects blocks and small toys into a basket and bin. This 家庭娱乐与休闲 scene is set in a 客厅 and uses block, ball. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the block into the basket",
@@ -12797,7 +12797,7 @@
         "rationale": "Household 家庭娱乐与休闲 coverage for toy collection, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Household play items are scattered across a low table. The robot collects blocks and small toys into a basket and bin. This 家庭娱乐与休闲 scene is set in a 客厅 and uses fruit, marker. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the fruit into the basket",
@@ -12861,7 +12861,7 @@
         "rationale": "Household 家庭娱乐与休闲 coverage for toy collection, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Household play items are scattered across a low table. The robot collects blocks and small toys into a basket and bin. This 家庭娱乐与休闲 scene is set in a 客厅 and uses fruit, block. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the fruit on the serving tray",
@@ -12925,7 +12925,7 @@
         "rationale": "Household 家庭娱乐与休闲 coverage for toy collection, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Household play items are scattered across a low table. The robot collects blocks and small toys into a basket and bin. This 家庭娱乐与休闲 scene is set in a 客厅 and uses block, ball. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the block on the wall shelf",
@@ -12985,7 +12985,7 @@
         "rationale": "Household 家庭园艺与植物护理 coverage for plant care station, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A compact indoor plant-care station holds watering and maintenance supplies. The robot stages them on a table, tray and shelf. This 家庭园艺与植物护理 scene is set in a 园艺角 and uses pitcher, bottle. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the pitcher on the table",
@@ -13045,7 +13045,7 @@
         "rationale": "Household 家庭园艺与植物护理 coverage for plant care station, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A compact indoor plant-care station holds watering and maintenance supplies. The robot stages them on a table, tray and shelf. This 家庭园艺与植物护理 scene is set in a 园艺角 and uses tool, pitcher. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the tool on the serving tray",
@@ -13109,7 +13109,7 @@
         "rationale": "Household 家庭园艺与植物护理 coverage for plant care station, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A compact indoor plant-care station holds watering and maintenance supplies. The robot stages them on a table, tray and shelf. This 家庭园艺与植物护理 scene is set in a 园艺角 and uses bottle, tool. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the bottle on the serving tray",
@@ -13169,7 +13169,7 @@
         "rationale": "Household 家庭园艺与植物护理 coverage for plant care station, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A compact indoor plant-care station holds watering and maintenance supplies. The robot stages them on a table, tray and shelf. This 家庭园艺与植物护理 scene is set in a 园艺角 and uses pitcher, cloth. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the pitcher on the wall shelf",
@@ -13233,7 +13233,7 @@
         "rationale": "Household 家庭园艺与植物护理 coverage for plant care station, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "A compact indoor plant-care station holds watering and maintenance supplies. The robot stages them on a table, tray and shelf. This 家庭园艺与植物护理 scene is set in a 园艺角 and uses can, pitcher. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the can on the serving tray",
@@ -13293,7 +13293,7 @@
         "rationale": "Household 家庭园艺与植物护理 coverage for potting preparation, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Potting supplies and household containers are arranged for an indoor plant task. The robot stages bowls, cookware and produce-safe items. This 家庭园艺与植物护理 scene is set in a 园艺角 and uses bowl, cookware. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the bowl on the table",
@@ -13357,7 +13357,7 @@
         "rationale": "Household 家庭园艺与植物护理 coverage for potting preparation, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Potting supplies and household containers are arranged for an indoor plant task. The robot stages bowls, cookware and produce-safe items. This 家庭园艺与植物护理 scene is set in a 园艺角 and uses fruit, bowl. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the fruit on the serving tray",
@@ -13417,7 +13417,7 @@
         "rationale": "Household 家庭园艺与植物护理 coverage for potting preparation, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Potting supplies and household containers are arranged for an indoor plant task. The robot stages bowls, cookware and produce-safe items. This 家庭园艺与植物护理 scene is set in a 园艺角 and uses cookware, tool. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the cookware on the table",
@@ -13477,7 +13477,7 @@
         "rationale": "Household 家庭园艺与植物护理 coverage for potting preparation, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Potting supplies and household containers are arranged for an indoor plant task. The robot stages bowls, cookware and produce-safe items. This 家庭园艺与植物护理 scene is set in a 园艺角 and uses bowl, cloth. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the bowl on the serving tray",
@@ -13537,7 +13537,7 @@
         "rationale": "Household 家庭园艺与植物护理 coverage for potting preparation, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Potting supplies and household containers are arranged for an indoor plant task. The robot stages bowls, cookware and produce-safe items. This 家庭园艺与植物护理 scene is set in a 园艺角 and uses tool, fruit. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the tool on the table",
@@ -13601,7 +13601,7 @@
         "rationale": "Household 家庭园艺与植物护理 coverage for garden tool sorting, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Garden tools and cleanup supplies are mixed on a work table. The robot separates them into two bins and a tray. This 家庭园艺与植物护理 scene is set in a 园艺角 and uses tool, cloth. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the tool into the left storage bin",
@@ -13665,7 +13665,7 @@
         "rationale": "Household 家庭园艺与植物护理 coverage for garden tool sorting, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Garden tools and cleanup supplies are mixed on a work table. The robot separates them into two bins and a tray. This 家庭园艺与植物护理 scene is set in a 园艺角 and uses bottle, tool. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the bottle into the left storage bin",
@@ -13729,7 +13729,7 @@
         "rationale": "Household 家庭园艺与植物护理 coverage for garden tool sorting, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Garden tools and cleanup supplies are mixed on a work table. The robot separates them into two bins and a tray. This 家庭园艺与植物护理 scene is set in a 园艺角 and uses tool, cloth. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the tool on the serving tray",
@@ -13793,7 +13793,7 @@
         "rationale": "Household 家庭园艺与植物护理 coverage for garden tool sorting, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Garden tools and cleanup supplies are mixed on a work table. The robot separates them into two bins and a tray. This 家庭园艺与植物护理 scene is set in a 园艺角 and uses can, tool. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the can into the left storage bin",
@@ -13857,7 +13857,7 @@
         "rationale": "Household 家庭园艺与植物护理 coverage for garden tool sorting, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Garden tools and cleanup supplies are mixed on a work table. The robot separates them into two bins and a tray. This 家庭园艺与植物护理 scene is set in a 园艺角 and uses cloth, bottle. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "place the cloth on the serving tray",
@@ -13921,7 +13921,7 @@
         "rationale": "Household 家庭园艺与植物护理 coverage for garden supply packing, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Seasonal garden supplies are being packed into a storage carton. The robot packs selected items and shelves the rest. This 家庭园艺与植物护理 scene is set in a 园艺角 and uses box, tool. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the box into the storage carton",
@@ -13985,7 +13985,7 @@
         "rationale": "Household 家庭园艺与植物护理 coverage for garden supply packing, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Seasonal garden supplies are being packed into a storage carton. The robot packs selected items and shelves the rest. This 家庭园艺与植物护理 scene is set in a 园艺角 and uses can, pitcher. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the can into the storage carton",
@@ -14049,7 +14049,7 @@
         "rationale": "Household 家庭园艺与植物护理 coverage for garden supply packing, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Seasonal garden supplies are being packed into a storage carton. The robot packs selected items and shelves the rest. This 家庭园艺与植物护理 scene is set in a 园艺角 and uses tool, cloth. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the tool into the storage carton",
@@ -14113,7 +14113,7 @@
         "rationale": "Household 家庭园艺与植物护理 coverage for garden supply packing, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Seasonal garden supplies are being packed into a storage carton. The robot packs selected items and shelves the rest. This 家庭园艺与植物护理 scene is set in a 园艺角 and uses bottle, tool. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the bottle into the storage carton",
@@ -14177,7 +14177,7 @@
         "rationale": "Household 家庭园艺与植物护理 coverage for garden supply packing, with deterministic object and fixture roles suitable for independent scene validation.",
         "robot": "unitree_g1_d_brainco",
         "scene_description": "Seasonal garden supplies are being packed into a storage carton. The robot packs selected items and shelves the rest. This 家庭园艺与植物护理 scene is set in a 园艺角 and uses cloth, can. The fixed initial arrangement and goal predicates are reproducible from the scene seed and stable asset registry.",
-        "schema": "edd.scenario.v1",
+        "schema": "decep.scenario.v1",
         "task_goals": [
           {
             "goal_text": "put the cloth into the storage carton",

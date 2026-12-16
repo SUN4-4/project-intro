@@ -56,8 +56,8 @@ test("navigation and progressive reveal behavior are initialized", () => {
   assert.match(js, /updateActiveNavigation/);
 });
 
-test("site introduces EDD and reports the BM campaign", () => {
-  assert.match(html, /EDD/);
+test("site introduces DECEP and reports the BM campaign", () => {
+  assert.match(html, /DECEP/);
   assert.match(html, /data-catalog-total/);
   assert.match(html, /data-run-summary/);
   assert.match(js, /renderRunSummary/);

@@ -12,6 +12,17 @@ SPEC.loader.exec_module(build)
 
 
 class CatalogIdentityTest(unittest.TestCase):
+    def test_scenegen_groups_by_capability_without_changing_identity(self):
+        task = {
+            "id": "scenegen/kitchen/0", "suite": "kitchen", "suite_label": "厨房",
+            "capability": "grasp_place", "capability_label": "抓取与放置类",
+        }
+        prepared = build._prepare_task(task, "scenegen", "DECEPscene", "BM-334", {})
+        self.assertEqual(prepared["catalog_group"], "grasp_place")
+        self.assertEqual(prepared["catalog_group_label"], "抓取与放置类")
+        self.assertEqual(prepared["suite"], "kitchen")
+        self.assertEqual(prepared["task_uid"], build._task_uid(task, "scenegen"))
+
     def test_source_ids_take_precedence_over_stale_runtime_catalog(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

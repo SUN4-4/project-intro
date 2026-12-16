@@ -1,11 +1,11 @@
 """Render one initial-state head-camera frame per RoboDojo task.
 
-The renderer runs in the EDD environment and asks the ``robodojo`` backend
+The renderer runs in the DECEP environment and asks the ``robodojo`` backend
 to spawn the Isaac Sim service for each canonical task. It saves the first
 frame returned by ``reset(seed=0)`` before any robot motion, matching the
 LIBERO / RoboTwin / robosuite thumbnails.
 
-    ~/EDD/.venv/bin/python website/data/scripts/render_robodojo.py \
+    ~/DECEP/.venv/bin/python website/data/scripts/render_robodojo.py \
         --out website/data/robodojo
 
 Use ``--only task_a,task_b`` to retry a subset and ``--limit N`` for a smoke
@@ -44,12 +44,12 @@ def main() -> int:
     catalog = json.loads((out / "tasks.json").read_text(encoding="utf-8"))
     wanted = set(args.only.split(",")) if args.only else None
 
-    os.environ["EDD_ROBODOJO_HTTP_TIMEOUT"] = str(args.reset_timeout)
-    os.environ["EDD_ROBODOJO_STARTUP_TIMEOUT"] = str(args.startup_timeout)
+    os.environ["DECEP_ROBODOJO_HTTP_TIMEOUT"] = str(args.reset_timeout)
+    os.environ["DECEP_ROBODOJO_STARTUP_TIMEOUT"] = str(args.startup_timeout)
     sys.path.insert(0, str(REPO_ROOT))
     import cv2
 
-    from edd.environments.agent_loop import get_backend
+    from decep.environments.agent_loop import get_backend
 
     backend = get_backend("robodojo")
     ok, reason = backend.available()

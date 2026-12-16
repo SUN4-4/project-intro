@@ -94,7 +94,7 @@ test("MuJoCo-backed tasks use the shared third-person overview profile", () => {
     assert.equal(task.overview.fallback, false, `${task.id}: unexpected fallback`);
     assert.equal(task.overview.view, "third_person", `${task.id}: overview view`);
     assert.equal(task.overview.state, "settled_initial", `${task.id}: overview state`);
-    assert.equal(task.overview.camera_profile, "edd_overview_v1", `${task.id}: profile`);
+    assert.equal(task.overview.camera_profile, "decep_overview_v1", `${task.id}: profile`);
     assert.equal(task.overview.width, 640, `${task.id}: overview width`);
     assert.equal(task.overview.height, 360, `${task.id}: overview height`);
   }
@@ -175,7 +175,7 @@ test("scenegen tasks retain goals and use one selected execution video", () => {
       assert.equal(task.media[0].kind, "result");
     }
     const group = groups.find((item) => item.benchmark === "scenegen");
-    assert.equal(group.label, "EDDscene");
+    assert.equal(group.label, "DECEPscene");
   }
 });
 
@@ -190,7 +190,7 @@ test("household SceneGen 200 is grouped into forty concrete scene types", () => 
   assert.equal(new Set(plan.tasks.map((task) => task.scene_type)).size, 40);
 });
 
-test("EDDscene retains sixty scenes with stable BM evidence identities", () => {
+test("DECEPscene retains sixty scenes with stable BM evidence identities", () => {
   const atlas = allTasks.filter(t => t.benchmark === "scenegen" && t.atlas);
   assert.equal(atlas.length, 60);
   assert.deepEqual(atlas.map(t => t.atlas.number), Array.from({length: 60}, (_, i) => i + 1));
@@ -213,7 +213,7 @@ test("EDDscene retains sixty scenes with stable BM evidence identities", () => {
 
 test("generated JSON catalog matches the browser catalog", () => {
   const json = JSON.parse(readFileSync(localPath("data/bm/tasks.json"), "utf8"));
-  assert.equal(json.schema, "edd.bm_catalog.v2");
+  assert.equal(json.schema, "decep.bm_catalog.v2");
   assert.equal(json.catalog_revision, catalog.catalog_revision);
   assert.equal(json.total, catalog.total);
   assert.deepEqual(
@@ -265,7 +265,7 @@ test("recorded tasks keep EX1 evidence and new capability tasks remain untested"
 });
 
 
-test("EDDscene capability catalog has seven validated forty-task modules under canonical BM IDs", () => {
+test("DECEPscene capability catalog has seven validated forty-task modules under canonical BM IDs", () => {
   const scenes=allTasks.filter(t=>t.benchmark==="scenegen");
   assert.equal(scenes.length,340);
   for(const category of ["motion","contact","mechanism","precision","perception","understanding","multistep"]){

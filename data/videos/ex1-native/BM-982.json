@@ -1,0 +1,8 @@
+{
+  "pair_id": "BM-982",
+  "source": "e808ba6005b46b3dcc2726547a7e23cd923e95ff6e8a4980e46426a0a1a06682",
+  "original": "failure",
+  "replay_success": null,
+  "mode": "qpos_reconstruction",
+  "seed": 4
+}

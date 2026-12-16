@@ -1,0 +1,8 @@
+{
+  "pair_id": "BM-957",
+  "source": "49cda33ca978242d75456aae4ad154e631a506f18bac963124b132734c182aed",
+  "original": "failure",
+  "replay_success": null,
+  "mode": "qpos_reconstruction",
+  "seed": 4
+}
