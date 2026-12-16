@@ -91,7 +91,7 @@ test("benchmark section renders catalog counts and task details dynamically", ()
   assert.match(js, /#task=/);
   assert.match(js, /player.controls = true/);
   assert.match(js, /player.playsInline = true/);
-  for (const type of ["success", "failure", "scene"]) {
+  for (const type of ["success", "failure", "incomplete"]) {
     assert.ok(html.includes(`data-recording="${type}"`));
   }
   assert.doesNotMatch(js, /task-card__video-player/);
@@ -103,4 +103,22 @@ test("task status UI exposes only success, failure and untested", () => {
   assert.match(js, /失败/);
   assert.match(js, /成功/);
   assert.doesNotMatch(js, /候选成功|基础设施异常|状态未知/);
+});
+
+test("EX1 highlights only evaluated zero-win scores on cards and in the dialog", async () => {
+  const { runInNewContext } = await import("node:vm");
+  const panel = js.slice(js.indexOf("function appendPanel("), js.indexOf("function executionPresentation("));
+  const EX1 = { lost: [0, 0, 0], incomplete: [0, 0, 5], won: [1, 1, 0] };
+  for (const bm_id of ["lost", "incomplete", "won", "pending"]) {
+    const spans = [];
+    const appendText = (_, tag, cls, text) => {
+      if (tag === "span") spans.push([cls, text]);
+      return { append() {} };
+    };
+    runInNewContext(panel + "\nappendPanel({}, {bm_id})", { window: { EX1 }, appendText, bm_id });
+    if (bm_id === "pending") assert.deepEqual(spans, []);
+    else if (bm_id === "won") assert.deepEqual(spans, [["", "成功 1/5"]]);
+    else assert.deepEqual(spans, [["ex1-task__zero", "成功 0/5"]]);
+  }
+  assert.match(css, /\.ex1-task__zero\s*\{\s*color:\s*var\(--red\)/);
 });

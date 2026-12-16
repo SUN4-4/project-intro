@@ -5,11 +5,7 @@
 > 本目录已归并到 EDD 仓库的 `website/`，由 `website-subagent` 对应的网站工作流维护。
 > 预览、测试与归属说明见 [`../docs/WEBSITE.md`](../docs/WEBSITE.md)。
 
-EDD 的项目介绍页：5 个 benchmark 的 333 个 BM 任务目录与最新执行状态。
-统一结果中 LIBERO 为 56/130（43.1%）成功，RoboTwin 为 9/50 成功
-（2026-11-23 首轮 + 11-24 失败重跑，成功为模型声明、按软成功标记），
-53 个 robosuite / RoboDojo 任务待完成当前闭环评测，
-100 个 BEHAVIOR-1K 任务因后端启动失败被阻塞。
+当前目录包含 7 组共 438 项任务。实验一保留 333 项，每项一个录像。新增的 40 个 LIBERO-Plus 布局变体和 65 个 RoboCasa365 原子任务展示重置画面，暂未评测。历史记录保存在 `docs/paper/ex1`。
 
 RoboTwin 结果通过 `scripts/merge_robotwin_results.py` 合并进发布用的
 artifact 覆盖层（exec 状态、成功/失败视频、results.json），再随
@@ -33,8 +29,8 @@ artifact 覆盖层（exec 状态、成功/失败视频、results.json），再�
 
 ## BM 任务目录
 
-333 个 BM 任务由 `data/scripts/build_tasks_js.py` 统一生成。编号按
-`LIBERO → RoboTwin → BEHAVIOR-1K → robosuite → RoboDojo` 顺序连续分配，写入
+438 个 BM 任务由 `data/scripts/build_tasks_js.py` 统一生成。
+既有任务保留原编号，新任务追加分配，写入
 `data/bm/tasks.json`，并同步生成 `assets/tasks.js`。
 
 源码目录只保存任务定义；`build_tasks_js.py` 的源构建不会写入执行状态。执行状态、
@@ -77,12 +73,14 @@ node --test tests/*.test.mjs
 │   ├── styles.css
 │   └── tasks.js
 ├── data/
-│   ├── bm/tasks.json        # 333 个 BM 任务的统一编号目录
+│   ├── bm/tasks.json        # 438 个 BM 任务的统一编号目录
 │   ├── libero/
 │   ├── robotwin/
 │   ├── robodojo/            # RoboDojo 42 个标准任务 + 缩略图
 │   ├── robosuite/
-│   ├── behavior/
+│   ├── libero-plus/
+│   ├── robocasa/
+│   ├── scenegen/
 │   └── scripts/
 ├── tests/
 │   ├── site.test.mjs

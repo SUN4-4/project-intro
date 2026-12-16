@@ -14,6 +14,7 @@ is also written to data/bm/tasks.json for non-browser tooling.
 from __future__ import annotations
 
 import argparse
+import csv
 import hashlib
 import json
 import os
@@ -30,10 +31,11 @@ ARTIFACT_ROOT: Path | None = None
 GROUPS = (
     ("libero", "LIBERO"),
     ("robotwin", "RoboTwin"),
-    ("behavior", "BEHAVIOR-1K"),
     ("robosuite", "robosuite"),
     ("robodojo", "RoboDojo"),
     ("scenegen", "自生成 · SceneGen"),
+    ("libero-plus", "LIBERO-Plus"),
+    ("robocasa", "RoboCasa · Atomic"),
 )
 
 # robosuite registers 19 environments, but eight are object/layout variants of
@@ -284,7 +286,7 @@ def _versioned_asset_references() -> None:
     if not index_path.is_file():
         return
     html = index_path.read_text(encoding="utf-8")
-    for asset in ("tasks.js", "main.js"):
+    for asset in ("tasks.js", "main.js", "styles.css", "ex1.js"):
         path = SOURCE_ROOT / "assets" / asset
         if not path.is_file():
             continue
@@ -632,6 +634,35 @@ def _prepare_task(
     return prepared
 
 
+def apply_ex1_videos(catalog, episodes):
+    """Select by attempt order, irrespective of file mtime or replay verdict."""
+    groups = {}
+    with episodes.open(encoding="utf-8") as handle:
+        for row in csv.DictReader(handle):
+            groups.setdefault(row["bm_id"], []).append(row)
+    labels = {"success": "成功", "failure": "失败", "incomplete": "未完成"}
+    for tasks in [catalog["tasks"], *(g["tasks"] for g in catalog["groups"])]:
+        for task in tasks:
+            if task["benchmark"] == "behavior":
+                continue
+            rows = groups.get(task["bm_id"])
+            if not rows:
+                continue
+            if (len(rows) != 5 or {r["slot"] for r in rows} != set("12345")
+                    or any(r["task"] != task["id"] or r["benchmark"] != task["benchmark"]
+                           or r["pair_id"] != task["bm_id"] + "-" + r["slot"]
+                           or r["outcome"] not in labels for r in rows)):
+                raise ValueError(task["bm_id"])
+            pick = max(rows, key=lambda r: (r["outcome"] == "success", int(r["slot"])))
+            outcome = pick["outcome"]
+            task["media"] = [dict(
+                kind="result", status="available", outcome=outcome, pair_id=pick["pair_id"],
+                slot=int(pick["slot"]), seed=int(pick["seed"]), replay=pick["replay"],
+                src=f"data/videos/ex1/{pick['pair_id']}.mp4",
+                label=f"第 {pick['slot']} 次 · {labels[outcome]} · 实例 {pick['seed']}",
+            )]
+
+
 def main() -> int:
     groups: list[dict] = []
     flat_tasks: list[dict] = []
@@ -715,6 +746,9 @@ def main() -> int:
             _previous_results_summary(),
         )
 
+    episodes = SOURCE_ROOT / "data/ex1/episodes.csv"
+    if episodes.is_file():
+        apply_ex1_videos(catalog, episodes)
     catalog_path = OUTPUT_ROOT / "data" / "bm" / "tasks.json"
     catalog_path.parent.mkdir(parents=True, exist_ok=True)
     catalog_path.write_text(

@@ -5,16 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="EDD 机器人任务观测站：浏览跨六类 benchmark 的任务定义、第三视角场景、执行状态与轨迹证据。"
+      content="EDD 机器人任务观测站：浏览跨七类 benchmark 的任务定义、第三视角场景、执行状态与轨迹证据。"
     />
     <meta name="theme-color" content="#f7f8f4" />
     <title>EDD — embodied data distillation</title>
     <link rel="icon" href="assets/brand-mark.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="assets/styles.css?v=oneclip1" />
+    <link rel="stylesheet" href="assets/styles.css?v=e743b4fa6047" />
     <script>document.documentElement.classList.add("js");</script>
-    <script src="assets/tasks.js?v=4ee1cc8e720c" defer></script>
-    <script src="assets/ex1.js?v=ex1v1" defer></script>
-    <script src="assets/main.js?v=oneclip1" defer></script>
+    <script src="assets/tasks.js?v=7587361687c9" defer></script>
+    <script src="assets/ex1.js?v=acca887b9140" defer></script>
+    <script src="assets/main.js?v=a1f9d722c606" defer></script>
   </head>
   <body class="observatory-shell">
     <a class="skip-link" href="#main">跳到主要内容</a>
@@ -57,7 +57,7 @@
           <p class="hero__lead">从寻找物品到抓取、运送和放置，EDD 将任务拆成一系列技能。执行失败时，系统会回看记录，定位出错的步骤，再改进相应的技能。</p>
           <div class="hero__actions">
             <a class="button button--primary" href="#benchmarks" data-jump="all">全部任务 ↘</a>
-            <a href="#ex1">实验一 · 839 / 2,165 ↘</a>
+            <a href="#ex1">实验一 · 838 / 1,665 ↘</a>
             <a href="#benchmarks" data-jump="success">成功录像</a>
             <a href="#benchmarks" data-jump="failure">失败录像</a>
           </div>
@@ -83,23 +83,22 @@
         <section class="ex1" id="ex1" aria-labelledby="ex1-title">
           <p class="section-code">EXPERIMENT 01　/　2026.12.16</p>
           <h2 id="ex1-title">初始轨迹生成</h2>
-          <p>6 个基准，433 项任务，每项 5 次。修订控制器基线共成功 <strong>839 / 2,165 次（38.75%）</strong>，明确失败 1,132 次，未完成 194 次。</p>
+          <p>已评测 5 个基准，333 项任务，每项 5 次。修订控制器基线共成功 <strong>838 / 1,665 次（50.33%）</strong>，明确失败 633 次，未完成 194 次。</p>
           <div class="ex1-table" tabindex="0" role="region" aria-label="各基准结果，可横向滚动">
             <table>
               <thead><tr><th>基准</th><th>成功 / 执行</th><th>成功率</th><th>覆盖 / 任务</th><th>稳定任务</th><th>未完成</th><th>回放通过</th></tr></thead>
               <tbody>
               <tr><th scope="row">LIBERO</th><td>368/650</td><td><span style="--rate:56.62%">56.62%</span></td><td>86/130</td><td>68</td><td>4</td><td>368</td></tr>
               <tr><th scope="row">RoboTwin</th><td>207/250</td><td><span style="--rate:82.80%">82.80%</span></td><td>50/50</td><td>37</td><td>7</td><td>0</td></tr>
-              <tr><th scope="row">BEHAVIOR</th><td>1/500</td><td><span style="--rate:0.20%">0.20%</span></td><td>1/100</td><td>0</td><td>0</td><td>1</td></tr>
               <tr><th scope="row">robosuite</th><td>43/55</td><td><span style="--rate:78.18%">78.18%</span></td><td>10/11</td><td>8</td><td>0</td><td>43</td></tr>
               <tr><th scope="row">RoboDojo</th><td>18/210</td><td><span style="--rate:8.57%">8.57%</span></td><td>5/42</td><td>3</td><td>183</td><td>11</td></tr>
               <tr><th scope="row">SceneGen</th><td>202/500</td><td><span style="--rate:40.40%">40.40%</span></td><td>43/100</td><td>38</td><td>0</td><td>202</td></tr>
-              <tr><th scope="row">全部</th><td>839/2165</td><td><span style="--rate:38.75%">38.75%</span></td><td>195/433</td><td>154</td><td>194</td><td>625</td></tr>
+              <tr><th scope="row">全部</th><td>838/1665</td><td><span style="--rate:50.33%">50.33%</span></td><td>194/333</td><td>154</td><td>194</td><td>624</td></tr>
               </tbody>
             </table>
           </div>
-          <p>覆盖指至少成功 1 次，稳定指至少成功 4 次。未完成计入分母。839 条成功记录中，625 条通过动作回放，1 条未通过，213 条缺少本批次复核结论，其中包括 RoboTwin 的 207 条。</p>
-          <p>本轮使用原生专家和仿真状态控制器，未启用三重闭环。RoboDojo 与 BEHAVIOR 各有 3 项任务在控制修复后整组替换，其他记录沿用原结果。SceneGen 使用初始场景和四次微扰。这些数据不代表统一模型的独立评测成绩。</p>
+          <p>覆盖指至少成功 1 次，稳定指至少成功 4 次。未完成计入分母。838 条成功记录中，624 条通过动作回放，1 条未通过，213 条缺少本批次复核结论，其中包括 RoboTwin 的 207 条。</p>
+          <p>本轮使用原生专家和仿真状态控制器，未启用三重闭环。RoboDojo 有 3 项任务在控制修复后整组替换，其他记录沿用原结果。SceneGen 使用初始场景和四次微扰。这些数据不代表统一模型的独立评测成绩。</p>
           <p><a href="data/ex1/summary.csv" download>基准汇总 CSV ↓</a>　<a href="data/ex1/episodes.csv" download>逐次结果 CSV ↓</a></p>
         </section>
 
@@ -108,7 +107,7 @@
           <p>从 catalog 汇总谓词、失败、基础设施状态与迭代信息。</p>
         </aside>
 
-        <p class="replay-note">五个基准共 333 项任务，每项一段录像。优先展示最近一次成功，五次均未成功时展示第 5 次。失败与未完成分开标注。录像按实验记录重建。BEHAVIOR 保留官方演示链接。</p>
+        <p class="replay-note">五个基准共 333 项任务，每项一段录像。优先展示最近一次成功，五次均未成功时展示第 5 次。失败与未完成分开标注。录像按实验记录重建。新增 LIBERO-Plus 40 项和 RoboCasa 65 项仅展示初始画面，暂未计入实验一。</p>
         <div class="task-toolbar" data-reveal>
           <div class="recordings" role="group" aria-label="按录像类型筛选">
             <button class="task-filter" data-recording="all">全部任务</button>
@@ -121,7 +120,8 @@
               <button class="task-filter is-active" type="button" data-benchmark-filter="all" aria-pressed="true">全部 <span data-filter-count="all">0</span></button>
               <button class="task-filter" type="button" data-benchmark-filter="libero" aria-pressed="false">LIBERO <span data-filter-count="libero">0</span></button>
               <button class="task-filter" type="button" data-benchmark-filter="robotwin" aria-pressed="false">RoboTwin <span data-filter-count="robotwin">0</span></button>
-              <button class="task-filter" type="button" data-benchmark-filter="behavior" aria-pressed="false">BEHAVIOR <span data-filter-count="behavior">0</span></button>
+              <button class="task-filter" type="button" data-benchmark-filter="libero-plus" aria-pressed="false">LIBERO-Plus <span data-filter-count="libero-plus">0</span></button>
+              <button class="task-filter" type="button" data-benchmark-filter="robocasa" aria-pressed="false">RoboCasa <span data-filter-count="robocasa">0</span></button>
               <button class="task-filter" type="button" data-benchmark-filter="robosuite" aria-pressed="false">robosuite <span data-filter-count="robosuite">0</span></button>
               <button class="task-filter" type="button" data-benchmark-filter="robodojo" aria-pressed="false">RoboDojo <span data-filter-count="robodojo">0</span></button>
               <button class="task-filter" type="button" data-benchmark-filter="scenegen" aria-pressed="false">SceneGen <span data-filter-count="scenegen">0</span></button>

@@ -1,0 +1,1107 @@
+[
+  {
+    "id": "AdjustToasterOvenTemperature",
+    "name": "AdjustToasterOvenTemperature",
+    "instruction": "{Increase/Decrease} the toaster oven temperature.",
+    "suite": "atomic",
+    "family": "Toaster Oven",
+    "image": "images/AdjustToasterOvenTemperature.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "AdjustWaterTemperature",
+    "name": "AdjustWaterTemperature",
+    "instruction": "The water running in the sink is {hot/cold}. Adjust the faucet handle to run the water {cold/hot}. Make sure to keep the water on.",
+    "suite": "atomic",
+    "family": "Sink",
+    "image": "images/AdjustWaterTemperature.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "CloseBlenderLid",
+    "name": "CloseBlenderLid",
+    "instruction": "Close the lid blender by securely placing the lid on top.",
+    "suite": "atomic",
+    "family": "Blender",
+    "image": "images/CloseBlenderLid.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "CloseCabinet",
+    "name": "CloseCabinet",
+    "instruction": "Close the cabinet door(s).",
+    "suite": "atomic",
+    "family": "Doors",
+    "image": "images/CloseCabinet.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "CloseDishwasher",
+    "name": "CloseDishwasher",
+    "instruction": "Close the dishwasher door.",
+    "suite": "atomic",
+    "family": "Doors",
+    "image": "images/CloseDishwasher.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "CloseDrawer",
+    "name": "CloseDrawer",
+    "instruction": "Close the {left/right} drawer.",
+    "suite": "atomic",
+    "family": "Drawer",
+    "image": "images/CloseDrawer.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "CloseElectricKettleLid",
+    "name": "CloseElectricKettleLid",
+    "instruction": "Close the lid of the electric kettle.",
+    "suite": "atomic",
+    "family": "Electric Kettle",
+    "image": "images/CloseElectricKettleLid.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "CloseFridge",
+    "name": "CloseFridge",
+    "instruction": "Close the fridge door(s).",
+    "suite": "atomic",
+    "family": "Doors",
+    "image": "images/CloseFridge.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "CloseFridgeDrawer",
+    "name": "CloseFridgeDrawer",
+    "instruction": "Fully close the fridge drawer.",
+    "suite": "atomic",
+    "family": "Drawer",
+    "image": "images/CloseFridgeDrawer.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "CloseMicrowave",
+    "name": "CloseMicrowave",
+    "instruction": "Close the microwave door.",
+    "suite": "atomic",
+    "family": "Doors",
+    "image": "images/CloseMicrowave.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "CloseOven",
+    "name": "CloseOven",
+    "instruction": "Close the oven door.",
+    "suite": "atomic",
+    "family": "Doors",
+    "image": "images/CloseOven.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "CloseStandMixerHead",
+    "name": "CloseStandMixerHead",
+    "instruction": "Close the stand mixer head.",
+    "suite": "atomic",
+    "family": "Stand Mixer",
+    "image": "images/CloseStandMixerHead.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "CloseToasterOvenDoor",
+    "name": "CloseToasterOvenDoor",
+    "instruction": "Close the toaster oven door.",
+    "suite": "atomic",
+    "family": "Doors",
+    "image": "images/CloseToasterOvenDoor.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "CoffeeServeMug",
+    "name": "CoffeeServeMug",
+    "instruction": "Pick the mug from under the coffee machine dispenser and place it on the counter.",
+    "suite": "atomic",
+    "family": "Coffee Machine",
+    "image": "images/CoffeeServeMug.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "CoffeeSetupMug",
+    "name": "CoffeeSetupMug",
+    "instruction": "Pick the mug from the counter and place it under the coffee machine dispenser.",
+    "suite": "atomic",
+    "family": "Coffee Machine",
+    "image": "images/CoffeeSetupMug.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "NavigateKitchen",
+    "name": "NavigateKitchen",
+    "instruction": "Navigate to the [kitchen location].",
+    "suite": "atomic",
+    "family": "Navigation",
+    "image": "images/NavigateKitchen.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "OpenBlenderLid",
+    "name": "OpenBlenderLid",
+    "instruction": "Open the blender by taking off the lid and placing it on the counter.",
+    "suite": "atomic",
+    "family": "Blender",
+    "image": "images/OpenBlenderLid.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "OpenCabinet",
+    "name": "OpenCabinet",
+    "instruction": "Open the cabinet door(s).",
+    "suite": "atomic",
+    "family": "Doors",
+    "image": "images/OpenCabinet.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "OpenDishwasher",
+    "name": "OpenDishwasher",
+    "instruction": "Open the dishwasher door.",
+    "suite": "atomic",
+    "family": "Doors",
+    "image": "images/OpenDishwasher.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "OpenDrawer",
+    "name": "OpenDrawer",
+    "instruction": "Open the {left/right} drawer.",
+    "suite": "atomic",
+    "family": "Drawer",
+    "image": "images/OpenDrawer.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "OpenElectricKettleLid",
+    "name": "OpenElectricKettleLid",
+    "instruction": "Press the button to open the lid of the electric kettle.",
+    "suite": "atomic",
+    "family": "Electric Kettle",
+    "image": "images/OpenElectricKettleLid.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "OpenFridge",
+    "name": "OpenFridge",
+    "instruction": "Open the fridge door(s).",
+    "suite": "atomic",
+    "family": "Doors",
+    "image": "images/OpenFridge.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "OpenFridgeDrawer",
+    "name": "OpenFridgeDrawer",
+    "instruction": "Fully open the fridge drawer.",
+    "suite": "atomic",
+    "family": "Drawer",
+    "image": "images/OpenFridgeDrawer.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "OpenMicrowave",
+    "name": "OpenMicrowave",
+    "instruction": "Open the microwave door.",
+    "suite": "atomic",
+    "family": "Doors",
+    "image": "images/OpenMicrowave.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "OpenOven",
+    "name": "OpenOven",
+    "instruction": "Open the oven door.",
+    "suite": "atomic",
+    "family": "Doors",
+    "image": "images/OpenOven.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "OpenStandMixerHead",
+    "name": "OpenStandMixerHead",
+    "instruction": "Open the stand mixer head.",
+    "suite": "atomic",
+    "family": "Stand Mixer",
+    "image": "images/OpenStandMixerHead.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "OpenToasterOvenDoor",
+    "name": "OpenToasterOvenDoor",
+    "instruction": "Open the toaster oven door.",
+    "suite": "atomic",
+    "family": "Doors",
+    "image": "images/OpenToasterOvenDoor.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "PickPlaceCabinetToCounter",
+    "name": "PickPlaceCabinetToCounter",
+    "instruction": "Pick the item from the cabinet and place it on the counter.",
+    "suite": "atomic",
+    "family": "Pick and Place",
+    "image": "images/PickPlaceCabinetToCounter.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "PickPlaceCounterToBlender",
+    "name": "PickPlaceCounterToBlender",
+    "instruction": "Pick the item from the counter and place it in the blender.",
+    "suite": "atomic",
+    "family": "Pick and Place",
+    "image": "images/PickPlaceCounterToBlender.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "PickPlaceCounterToCabinet",
+    "name": "PickPlaceCounterToCabinet",
+    "instruction": "Pick the item from the counter and place it in the cabinet.",
+    "suite": "atomic",
+    "family": "Pick and Place",
+    "image": "images/PickPlaceCounterToCabinet.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "PickPlaceCounterToDrawer",
+    "name": "PickPlaceCounterToDrawer",
+    "instruction": "Pick the item from the counter and place it in the drawer.",
+    "suite": "atomic",
+    "family": "Pick and Place",
+    "image": "images/PickPlaceCounterToDrawer.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "PickPlaceCounterToMicrowave",
+    "name": "PickPlaceCounterToMicrowave",
+    "instruction": "Pick the item from the counter and place it in the microwave.",
+    "suite": "atomic",
+    "family": "Pick and Place",
+    "image": "images/PickPlaceCounterToMicrowave.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "PickPlaceCounterToOven",
+    "name": "PickPlaceCounterToOven",
+    "instruction": "Place the item on the {bottom/top} rack of the oven.",
+    "suite": "atomic",
+    "family": "Pick and Place",
+    "image": "images/PickPlaceCounterToOven.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "PickPlaceCounterToSink",
+    "name": "PickPlaceCounterToSink",
+    "instruction": "Pick the item from the counter and place it in the sink.",
+    "suite": "atomic",
+    "family": "Pick and Place",
+    "image": "images/PickPlaceCounterToSink.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "PickPlaceCounterToStandMixer",
+    "name": "PickPlaceCounterToStandMixer",
+    "instruction": "Place the item in the stand mixer bowl.",
+    "suite": "atomic",
+    "family": "Pick and Place",
+    "image": "images/PickPlaceCounterToStandMixer.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "PickPlaceCounterToStove",
+    "name": "PickPlaceCounterToStove",
+    "instruction": "Pick the item from the plate and place it in the pan.",
+    "suite": "atomic",
+    "family": "Pick and Place",
+    "image": "images/PickPlaceCounterToStove.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "PickPlaceCounterToToasterOven",
+    "name": "PickPlaceCounterToToasterOven",
+    "instruction": "Place the item on the rack of the toaster oven.",
+    "suite": "atomic",
+    "family": "Pick and Place",
+    "image": "images/PickPlaceCounterToToasterOven.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "PickPlaceDrawerToCounter",
+    "name": "PickPlaceDrawerToCounter",
+    "instruction": "Pick the item from the drawer and place it on the counter.",
+    "suite": "atomic",
+    "family": "Pick and Place",
+    "image": "images/PickPlaceDrawerToCounter.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "PickPlaceFridgeDrawerToShelf",
+    "name": "PickPlaceFridgeDrawerToShelf",
+    "instruction": "Pick the item from the fridge drawer and place it on a fridge shelf.",
+    "suite": "atomic",
+    "family": "Pick and Place",
+    "image": "images/PickPlaceFridgeDrawerToShelf.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "PickPlaceFridgeShelfToDrawer",
+    "name": "PickPlaceFridgeShelfToDrawer",
+    "instruction": "Pick the item from the fridge shelf and place it in the fridge drawer.",
+    "suite": "atomic",
+    "family": "Pick and Place",
+    "image": "images/PickPlaceFridgeShelfToDrawer.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "PickPlaceMicrowaveToCounter",
+    "name": "PickPlaceMicrowaveToCounter",
+    "instruction": "Pick the item from the microwave and place it on container located on the counter.",
+    "suite": "atomic",
+    "family": "Pick and Place",
+    "image": "images/PickPlaceMicrowaveToCounter.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "PickPlaceSinkToCounter",
+    "name": "PickPlaceSinkToCounter",
+    "instruction": "Pick the item from the sink and place it on the container located on the counter.",
+    "suite": "atomic",
+    "family": "Pick and Place",
+    "image": "images/PickPlaceSinkToCounter.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "PickPlaceStoveToCounter",
+    "name": "PickPlaceStoveToCounter",
+    "instruction": "Pick the item from the pan and place it in the container.",
+    "suite": "atomic",
+    "family": "Pick and Place",
+    "image": "images/PickPlaceStoveToCounter.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "PickPlaceToasterOvenToCounter",
+    "name": "PickPlaceToasterOvenToCounter",
+    "instruction": "Pick the item from the toaster oven and place it on the plate on the counter.",
+    "suite": "atomic",
+    "family": "Pick and Place",
+    "image": "images/PickPlaceToasterOvenToCounter.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "PickPlaceToasterToCounter",
+    "name": "PickPlaceToasterToCounter",
+    "instruction": "Place the toasted item on a plate.",
+    "suite": "atomic",
+    "family": "Pick and Place",
+    "image": "images/PickPlaceToasterToCounter.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "PreheatOven",
+    "name": "PreheatOven",
+    "instruction": "Preheat the oven by turning the temperature knob.",
+    "suite": "atomic",
+    "family": "Oven",
+    "image": "images/PreheatOven.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "SlideDishwasherRack",
+    "name": "SlideDishwasherRack",
+    "instruction": "Fully slide the top dishwasher rack {in/out}.",
+    "suite": "atomic",
+    "family": "Drawer",
+    "image": "images/SlideDishwasherRack.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "SlideOvenRack",
+    "name": "SlideOvenRack",
+    "instruction": "Fully slide the oven rack {in/out}.",
+    "suite": "atomic",
+    "family": "Oven",
+    "image": "images/SlideOvenRack.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "SlideToasterOvenRack",
+    "name": "SlideToasterOvenRack",
+    "instruction": "Fully slide the toaster oven tray {in/out}.",
+    "suite": "atomic",
+    "family": "Toaster Oven",
+    "image": "images/SlideToasterOvenRack.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "StartCoffeeMachine",
+    "name": "StartCoffeeMachine",
+    "instruction": "Press the button on the coffee machine to serve coffee.",
+    "suite": "atomic",
+    "family": "Coffee Machine",
+    "image": "images/StartCoffeeMachine.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "TurnOffMicrowave",
+    "name": "TurnOffMicrowave",
+    "instruction": "Press the stop button on the microwave.",
+    "suite": "atomic",
+    "family": "Microwave",
+    "image": "images/TurnOffMicrowave.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "TurnOffSinkFaucet",
+    "name": "TurnOffSinkFaucet",
+    "instruction": "Turn off the sink faucet.",
+    "suite": "atomic",
+    "family": "Sink",
+    "image": "images/TurnOffSinkFaucet.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "TurnOffStove",
+    "name": "TurnOffStove",
+    "instruction": "Turn off the [burner location] burner of the stove.",
+    "suite": "atomic",
+    "family": "Stove",
+    "image": "images/TurnOffStove.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "TurnOnBlender",
+    "name": "TurnOnBlender",
+    "instruction": "Turn on the blender by pressing the power button.",
+    "suite": "atomic",
+    "family": "Blender",
+    "image": "images/TurnOnBlender.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "TurnOnElectricKettle",
+    "name": "TurnOnElectricKettle",
+    "instruction": "Press down the lever to turn on the electric kettle.",
+    "suite": "atomic",
+    "family": "Electric Kettle",
+    "image": "images/TurnOnElectricKettle.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "TurnOnMicrowave",
+    "name": "TurnOnMicrowave",
+    "instruction": "Press the start button on the microwave.",
+    "suite": "atomic",
+    "family": "Microwave",
+    "image": "images/TurnOnMicrowave.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "TurnOnSinkFaucet",
+    "name": "TurnOnSinkFaucet",
+    "instruction": "Turn on the sink faucet.",
+    "suite": "atomic",
+    "family": "Sink",
+    "image": "images/TurnOnSinkFaucet.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "TurnOnStove",
+    "name": "TurnOnStove",
+    "instruction": "Turn on the [burner location] burner of the stove.",
+    "suite": "atomic",
+    "family": "Stove",
+    "image": "images/TurnOnStove.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "TurnOnToaster",
+    "name": "TurnOnToaster",
+    "instruction": "Push down the lever of the toaster to turn it on.",
+    "suite": "atomic",
+    "family": "Toaster",
+    "image": "images/TurnOnToaster.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "TurnOnToasterOven",
+    "name": "TurnOnToasterOven",
+    "instruction": "Turn on the toaster oven by setting the timer.",
+    "suite": "atomic",
+    "family": "Toaster Oven",
+    "image": "images/TurnOnToasterOven.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "TurnSinkSpout",
+    "name": "TurnSinkSpout",
+    "instruction": "Turn the sink spout to the {left/right}.",
+    "suite": "atomic",
+    "family": "Sink",
+    "image": "images/TurnSinkSpout.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "MakeIcedCoffee",
+    "name": "MakeIcedCoffee",
+    "instruction": "Pick up an ice cube and place it in the glass of coffee.",
+    "suite": "atomic",
+    "family": "Pick and Place",
+    "image": "images/MakeIcedCoffee.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "CheesyBread",
+    "name": "CheesyBread",
+    "instruction": "Pick up the wedge of cheese and place it on the slice of bread to prepare a simple cheese on bread dish.",
+    "suite": "atomic",
+    "family": "Pick and Place",
+    "image": "images/CheesyBread.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "LowerHeat",
+    "name": "LowerHeat",
+    "instruction": "Lower the heat of the kettle.",
+    "suite": "atomic",
+    "family": "Stove",
+    "image": "images/LowerHeat.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  },
+  {
+    "id": "PackDessert",
+    "name": "PackDessert",
+    "instruction": "Add the [dessert] to the tupperware that contains the [food].",
+    "suite": "atomic",
+    "family": "Pick and Place",
+    "image": "images/PackDessert.jpg",
+    "seed": 0,
+    "image_kind": "reset",
+    "overview": {
+      "view": "robot_camera",
+      "state": "reset",
+      "camera_profile": "robot0_agentview_left",
+      "provenance": "simulator_reset",
+      "fallback": true
+    }
+  }
+]

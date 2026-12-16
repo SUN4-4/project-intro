@@ -165,8 +165,9 @@ function appendPanel(parent, task) {
   const result = window.EX1?.[task.bm_id];
   if (!result) return;
   const [wins, verified, incomplete, unknown, failed] = result;
-  appendText(parent, "p", "task-card__instruction ex1-task",
-    "实验一 · 成功 " + wins + "/5" +
+  const line = appendText(parent, "p", "task-card__instruction ex1-task", "实验一 · ");
+  appendText(line, "span", wins === 0 ? "ex1-task__zero" : "", "成功 " + wins + "/5");
+  line.append(
     (incomplete ? " · 未完成 " + incomplete : "") +
     (verified ? " · 回放通过 " + verified : "") +
     (failed ? " · 回放未通过 " + failed : "") +
@@ -369,7 +370,7 @@ function createTaskCard(task, dataDir) {
   const actions = document.createElement("div");
   actions.className = "task-card__actions";
   appendText(actions, "span", "task-card__media-count", task.media[0]?.label || "");
-  const detail = appendText(actions, "button", "task-card__detail", task.benchmark === "behavior" ? "查看详情" : "观看回放");
+  const detail = appendText(actions, "button", "task-card__detail", task.media.length ? "观看回放" : "查看详情");
   detail.type = "button";
   detail.dataset.taskDetail = task.task_uid;
   detail.setAttribute("aria-haspopup", "dialog");
@@ -400,7 +401,6 @@ const tasksByUid = new Map(allCatalogTasks.map((task) => [task.task_uid, task]))
 
 function evidenceValue(task, axis) {
   if (axis === "执行结果") return executionPresentation(task).label;
-  if (task.benchmark === "behavior" && axis === "产物") return "官方演示";
   if (axis === "验证") {
     return ({ pass: "回放通过", fail: "回放未通过", unknown: "待复核" })[task.media[0]?.replay] || "不适用";
   }

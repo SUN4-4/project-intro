@@ -13,7 +13,8 @@ const allTasks = catalog.tasks;
 const expectedCounts = {
   libero: 130,
   robotwin: 50,
-  behavior: 100,
+  "libero-plus": 40,
+  robocasa: 65,
   robosuite: 11,
   robodojo: 42,
   scenegen: JSON.parse(readFileSync(new URL("../data/scenegen/tasks.json", import.meta.url))).tasks.length,
@@ -146,23 +147,17 @@ test("robosuite keeps 11 task families and records merged variants", () => {
   ]);
 });
 
-test("BEHAVIOR tasks use official demo thumbnails and readable labels", () => {
-  const behavior = allTasks.filter((task) => task.benchmark === "behavior");
-  assert.equal(behavior.length, 100);
-  for (const task of behavior) {
-    assert.equal(task.image_kind, "demo_thumbnail");
-    assert.equal(task.overview.fallback, true);
-    assert.equal(task.overview.original_image_kind, "demo_thumbnail");
-    assert.ok(task.suite_label, `${task.id}: suite label missing`);
-    assert.ok(task.display_name, `${task.id}: display name missing`);
-    assert.ok(task.instruction?.endsWith("."), `${task.id}: instruction missing`);
-    assert.ok(task.goal_raw?.includes("(:goal"), `${task.id}: raw goal missing`);
-    assert.ok(task.goal_summary, `${task.id}: goal summary missing`);
-    assert.ok(task.demo_video_url, `${task.id}: demo video missing`);
+test("active additions use fixed layout variants and atomic kitchen tasks", () => {
+  assert.ok(!allTasks.some(t => t.benchmark === "behavior"));
+  const plus = allTasks.filter(t => t.benchmark === "libero-plus");
+  assert.equal(new Set(plus.map(t => t.base_task)).size, 40);
+  for (const suite of ["libero_spatial", "libero_object", "libero_goal", "libero_10"]) {
+    assert.equal(plus.filter(t => t.suite === suite && t.category === "Objects Layout").length, 10);
   }
+  assert.equal(allTasks.filter(t => t.benchmark === "robocasa" && t.suite === "atomic").length, 65);
 });
 
-test("scenegen tasks carry generated-render assets, goals and demo videos", () => {
+test("scenegen tasks retain goals and use one selected execution video", () => {
   const scenegen = allTasks.filter((task) => task.benchmark === "scenegen");
   assert.equal(scenegen.length, expectedCounts.scenegen);
   for (const task of scenegen) {
@@ -172,16 +167,9 @@ test("scenegen tasks carry generated-render assets, goals and demo videos", () =
     assert.ok(task.instruction?.trim(), `${task.id}: instruction missing`);
     assert.ok(task.goal_raw, `${task.id}: goal_raw missing`);
     assert.ok(task.goal_summary, `${task.id}: goal_summary missing`);
-    assert.ok(
-      task.media.some((item) => item.kind === "scene_demo"),
-      `${task.id}: scene demo video missing`,
-    );
+    assert.equal(task.media.length, 1);
+    assert.equal(task.media[0].kind, "result");
     const group = groups.find((item) => item.benchmark === "scenegen");
-    const videoPath = localPath(task.scene_demo_video_url);
-    assert.ok(
-      existsSync(videoPath),
-      `${task.id}: missing video ${task.scene_demo_video_url}`,
-    );
     assert.equal(group.label, "自生成 · SceneGen");
   }
 });
@@ -241,4 +229,31 @@ test("runtime video URLs stay inside the staged data directory", () => {
       assert.doesNotMatch(task[field], /\.\./, `${task.bm_id}: ${field}`);
     }
   }
+});
+
+test("each of 333 recorded tasks shows the highest successful EX1 slot, otherwise slot five", () => {
+  const records = readFileSync(localPath("data/ex1/episodes.csv"), "utf8").trim().split(/\r?\n/);
+  const keys = records.shift().split(",");
+  const rows = records.map(line => Object.fromEntries(line.split(",").map((v, i) => [keys[i], v])));
+  const selected = new Set();
+  for (const task of allTasks) {
+    if (["libero-plus", "robocasa"].includes(task.benchmark)) {
+      assert.equal(task.media.length, 0);
+      assert.equal(task.bm_status, "untested");
+      assert.ok(!rows.some(r => r.bm_id === task.bm_id));
+      continue;
+    }
+    const runs = rows.filter(r => r.bm_id === task.bm_id).sort((a, b) => b.slot - a.slot);
+    assert.equal(runs.length, 5);
+    const last = runs.find(r => r.outcome === "success") || runs[0];
+    assert.equal(task.media.length, 1);
+    const [clip] = task.media;
+    assert.equal(clip.pair_id, last.pair_id);
+    assert.equal(clip.outcome, last.outcome);
+    assert.equal(clip.seed, Number(last.seed));
+    assert.equal(clip.src, 'data/videos/ex1/' + last.pair_id + '.mp4');
+    assert.deepEqual(groups.flatMap(g => g.tasks).find(t => t.bm_id === task.bm_id).media, task.media);
+    selected.add(clip.src);
+  }
+  assert.equal(selected.size, 333);
 });
