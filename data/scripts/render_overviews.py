@@ -6,14 +6,14 @@ import argparse
 import json
 from pathlib import Path
 
-from roborsi.environments.sim.scene_gen.render import (
+from edd.environments.sim.scene_gen.render import (
     OVERVIEW_CAMERA_PROFILE,
     OVERVIEW_HEIGHT,
     OVERVIEW_WIDTH,
     render_thumbnail_bytes,
 )
-from roborsi.environments.sim.unified_mujoco.backend import UnifiedMujocoBackend
-from roborsi.environments.sim.unified_mujoco.catalog import load_index
+from edd.environments.sim.unified_mujoco.backend import UnifiedMujocoBackend
+from edd.environments.sim.unified_mujoco.catalog import load_index
 
 WEB_ROOT = Path(__file__).resolve().parents[2]
 

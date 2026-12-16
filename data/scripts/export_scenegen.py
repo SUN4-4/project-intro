@@ -2,7 +2,7 @@
 
 Produces, for each of the five household suites (20 tasks each):
 
-- a unified-MuJoCo scene pack under ``~/.roborsi/mujoco/v1/tasks/scenegen/``
+- a unified-MuJoCo scene pack under ``~/.edd/mujoco/v1/tasks/scenegen/``
 - a head-camera thumbnail under ``website/data/scenegen/images/``
 - ``website/data/scenegen/tasks.json`` for the BM builder
 
@@ -10,7 +10,7 @@ Generation is fully deterministic: a suite pins a template and a base seed, so
 task ``scenegen/<suite>/<n>`` always rebuilds to the same scene, instruction
 and thumbnail:
 
-    ~/RoboRSI/.venv/bin/python website/data/scripts/export_scenegen.py \
+    ~/EDD/.venv/bin/python website/data/scripts/export_scenegen.py \
         --out website/data/scenegen
 
 Skip existing packs with ``--resume`` (thumbnails are only rendered when the
@@ -25,15 +25,15 @@ import sys
 import time
 from pathlib import Path
 
-from roborsi.environments.sim.scene_gen import TaskGenerator
-from roborsi.environments.sim.scene_gen.render import (
+from edd.environments.sim.scene_gen import TaskGenerator
+from edd.environments.sim.scene_gen.render import (
     goal_text,
     render_scene_demo,
     render_thumbnail_bytes,
 )
-from roborsi.environments.sim.scene_gen.templates import SUITES
-from roborsi.environments.sim.unified_mujoco.backend import UnifiedMujocoBackend
-from roborsi.environments.sim.unified_mujoco.catalog import pack_root
+from edd.environments.sim.scene_gen.templates import SUITES
+from edd.environments.sim.unified_mujoco.backend import UnifiedMujocoBackend
+from edd.environments.sim.unified_mujoco.catalog import pack_root
 
 
 def _tasks_for_suite(suite: str, generated: dict[str, dict]) -> list[dict]:
@@ -111,7 +111,7 @@ def main(argv: list[str] | None = None) -> int:
     if "unitree_g1_d_brainco" not in robots or not objects:
         print(
             "scene-gen asset library is incomplete; run "
-            "`roborsi scene-gen assets --clone-menagerie --ingest-ycbv` first",
+            "`edd scene-gen assets --clone-menagerie --ingest-ycbv` first",
             file=sys.stderr,
         )
         return 2

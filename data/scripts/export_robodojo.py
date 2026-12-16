@@ -8,7 +8,7 @@ variants, matching how robosuite families are merged.
 Instructions come from each task module's ``gen_instruction`` template, parsed
 statically so this script does not need Isaac Sim:
 
-    ~/RoboRSI/.venv/bin/python website/data/scripts/export_robodojo.py \
+    ~/EDD/.venv/bin/python website/data/scripts/export_robodojo.py \
         --out website/data/robodojo
 
 Writes ``tasks.json`` and leaves the renderer to fill ``images/<task>.jpg``.

@@ -1,11 +1,11 @@
-# RoboRSI 展示页（Project Intro）
+# EDD 展示页（Project Intro）
 
 > 项目里两个网页的固定称呼：**展示页**（本目录，公网 GitHub Pages）与
 > **复盘页**（本地 `analysis-site/`，故障详情分析，不上公网）。
-> 本目录已归并到 RoboRSI 仓库的 `website/`，由 `website-subagent` 对应的网站工作流维护。
+> 本目录已归并到 EDD 仓库的 `website/`，由 `website-subagent` 对应的网站工作流维护。
 > 预览、测试与归属说明见 [`../docs/WEBSITE.md`](../docs/WEBSITE.md)。
 
-RoboRSI 的项目介绍页：5 个 benchmark 的 333 个 BM 任务目录与最新执行状态。
+EDD 的项目介绍页：5 个 benchmark 的 333 个 BM 任务目录与最新执行状态。
 统一结果中 LIBERO 为 56/130（43.1%）成功，RoboTwin 为 9/50 成功
 （2026-11-23 首轮 + 11-24 失败重跑，成功为模型声明、按软成功标记），
 53 个 robosuite / RoboDojo 任务待完成当前闭环评测，
@@ -29,7 +29,7 @@ artifact 覆盖层（exec 状态、成功/失败视频、results.json），再�
 ```
 
 手动发布：`./scripts/publish-website`。发布日志在
-`~/.cache/roborsi/website-publish.log`。
+`~/.cache/edd/website-publish.log`。
 
 ## BM 任务目录
 
@@ -41,7 +41,7 @@ artifact 覆盖层（exec 状态、成功/失败视频、results.json），再�
 尝试次数、失败原因、视频和轨迹位于：
 
 ```text
-$ROBORSI_ARTIFACT_DIR/website/data/
+$EDD_ARTIFACT_DIR/website/data/
 ```
 
 发布会把外部 artifact 临时叠加到源码后再生成完整站点，因此运行 campaign

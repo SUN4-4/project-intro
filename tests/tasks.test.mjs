@@ -93,7 +93,7 @@ test("MuJoCo-backed tasks use the shared third-person overview profile", () => {
     assert.equal(task.overview.fallback, false, `${task.id}: unexpected fallback`);
     assert.equal(task.overview.view, "third_person", `${task.id}: overview view`);
     assert.equal(task.overview.state, "settled_initial", `${task.id}: overview state`);
-    assert.equal(task.overview.camera_profile, "roborsi_overview_v1", `${task.id}: profile`);
+    assert.equal(task.overview.camera_profile, "edd_overview_v1", `${task.id}: profile`);
     assert.equal(task.overview.width, 640, `${task.id}: overview width`);
     assert.equal(task.overview.height, 360, `${task.id}: overview height`);
   }
@@ -219,7 +219,7 @@ test("Atlas replaces retired scenes with ten rooms and paired native cameras", (
 
 test("generated JSON catalog matches the browser catalog", () => {
   const json = JSON.parse(readFileSync(localPath("data/bm/tasks.json"), "utf8"));
-  assert.equal(json.schema, "roborsi.bm_catalog.v2");
+  assert.equal(json.schema, "edd.bm_catalog.v2");
   assert.equal(json.catalog_revision, catalog.catalog_revision);
   assert.equal(json.total, catalog.total);
   assert.deepEqual(
