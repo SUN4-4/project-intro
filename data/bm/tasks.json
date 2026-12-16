@@ -1,6 +1,6 @@
 {
   "schema": "roborsi.bm_catalog.v2",
-  "catalog_revision": "28adf47cbff62ebbec34bb3b4097567889f0c812352dcfa81301ab7f60703f96",
+  "catalog_revision": "2ac890036132cb71922f76e347429edad7cbaeee38a6f8799c719be24d007806",
   "name": "BM",
   "description": "RoboRSI 需要让具身大脑完成的任务目标集合。每个任务一个 BM 编号，成功视频、执行记录和技能后续都挂在该编号下。",
   "total": 433,
@@ -21393,7 +21393,7 @@
           "suite_label": "厨房",
           "index": 0,
           "name": "atlas_kitchen_0",
-          "display_name": "厨房 · 海盐｜把碗放到绿色托盘中央",
+          "display_name": "把碗放到绿色托盘中央",
           "instruction": "Put the bowl at the center of the green tray.",
           "image": "images/001-native.jpg",
           "image_kind": "generated_render",
@@ -21436,7 +21436,7 @@
           "bm_id": "BM-681",
           "bm_seq": 681,
           "task_uid": "task-b0a35b24d3ca0588a588",
-          "catalog_revision": "fd83fe52746f6674af948bb86b423438425025a99008e4985b22d5340f202aeb",
+          "catalog_revision": "c048ef384dadbcbf4d49f0232d3da6070cffae0af4428cb41e10a31a2241dfd3",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -21462,7 +21462,7 @@
           "suite_label": "厨房",
           "index": 1,
           "name": "atlas_kitchen_1",
-          "display_name": "厨房 · 胡桃｜把苹果收进蓝色收纳盒",
+          "display_name": "把苹果收进蓝色收纳盒",
           "instruction": "Put the apple inside the blue bin.",
           "image": "images/002-native.jpg",
           "image_kind": "generated_render",
@@ -21504,7 +21504,7 @@
           "bm_id": "BM-682",
           "bm_seq": 682,
           "task_uid": "task-7e3ec6bdc4fa23375a80",
-          "catalog_revision": "1e1311de7ad9939239d6ff317294b5ff6858faa007945bd803e5fa415a3a29b4",
+          "catalog_revision": "a54521781eb6aa8d92075538eacc20d166990d0cb19a461063c83d8d5412bf85",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -21530,7 +21530,7 @@
           "suite_label": "厨房",
           "index": 2,
           "name": "atlas_kitchen_2",
-          "display_name": "厨房 · 石青｜把芥末瓶放到红色托盘中央",
+          "display_name": "把芥末瓶放到红色托盘中央",
           "instruction": "Put the mustard bottle at the center of the red tray.",
           "image": "images/003-native.jpg",
           "image_kind": "generated_render",
@@ -21572,7 +21572,7 @@
           "bm_id": "BM-683",
           "bm_seq": 683,
           "task_uid": "task-08b04b1817f60e7d0034",
-          "catalog_revision": "d8a208d6391ce9023701d3f858d99284879ad32c2ad5f2722f20632d119dd9a3",
+          "catalog_revision": "a8d1ea191220b6db69015a052a640d636c2396af7d9667f9fba8d3437e47da7e",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -21598,7 +21598,7 @@
           "suite_label": "厨房",
           "index": 3,
           "name": "atlas_kitchen_3",
-          "display_name": "厨房 · 鼠尾草｜把金枪鱼罐头和番茄汤罐头收进黄色收纳盒",
+          "display_name": "把金枪鱼罐头和番茄汤罐头收进黄色收纳盒",
           "instruction": "Put the tuna fish can and the tomato soup can inside the yellow bin.",
           "image": "images/004-native.jpg",
           "image_kind": "generated_render",
@@ -21640,7 +21640,7 @@
           "bm_id": "BM-684",
           "bm_seq": 684,
           "task_uid": "task-b8da5cf166107edf04dc",
-          "catalog_revision": "26c6d3b8ce4f5eff84dfb417fa8bd845311411907324e25d008c1c990b932aee",
+          "catalog_revision": "7408546e43263ddd0bc3c8f7b660680cd43e1bfe6a99dca4f2a257a91d720ee1",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -21666,7 +21666,7 @@
           "suite_label": "厨房",
           "index": 4,
           "name": "atlas_kitchen_4",
-          "display_name": "厨房 · 蜂蜜｜把海绵放到绿色托盘中央",
+          "display_name": "把海绵放到绿色托盘中央",
           "instruction": "Put the sponge at the center of the green tray.",
           "image": "images/005-native.jpg",
           "image_kind": "generated_render",
@@ -21708,7 +21708,7 @@
           "bm_id": "BM-685",
           "bm_seq": 685,
           "task_uid": "task-ea9a8b5a180c91aba43c",
-          "catalog_revision": "7e7c0c5faf44400388f3d5c4fec3d5e96b0bb6a88a0f4d95e25b992f01c8af25",
+          "catalog_revision": "a945620c67001aaab322ae88e63834f2f5ae155c47fbfebf1c7daec655a6ea98",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -21734,7 +21734,7 @@
           "suite_label": "厨房",
           "index": 5,
           "name": "atlas_kitchen_5",
-          "display_name": "厨房 · 莓果｜把番茄汤罐头收进蓝色收纳盒",
+          "display_name": "把番茄汤罐头收进蓝色收纳盒",
           "instruction": "Put the tomato soup can inside the blue bin.",
           "image": "images/006-native.jpg",
           "image_kind": "generated_render",
@@ -21776,7 +21776,7 @@
           "bm_id": "BM-686",
           "bm_seq": 686,
           "task_uid": "task-e8d4d7eb92854e26780e",
-          "catalog_revision": "6da9c0192d0bc3d87b047bdf8fa52374f6235f6a20caa7f40230c33946193e2b",
+          "catalog_revision": "b5685b4164371dcd6069b8657d34aa529b1dc75a808de514abfdbc0709c2f401",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -21802,7 +21802,7 @@
           "suite_label": "厨房",
           "index": 6,
           "name": "atlas_kitchen_6",
-          "display_name": "厨房 · 雾蓝｜把柠檬放到红色托盘中央",
+          "display_name": "把柠檬放到红色托盘中央",
           "instruction": "Put the lemon at the center of the red tray.",
           "image": "images/007-native.jpg",
           "image_kind": "generated_render",
@@ -21844,7 +21844,7 @@
           "bm_id": "BM-687",
           "bm_seq": 687,
           "task_uid": "task-84e5ef0707b9f393efed",
-          "catalog_revision": "43ba183ebb3f8f861b23fc08f02cab17e78a885beca7d3d10dc27e76f32409d9",
+          "catalog_revision": "f4df5a33064bb984f3019c84acdcea46642055db42915f1bc69ac25f9801e0cd",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -21870,7 +21870,7 @@
           "suite_label": "厨房",
           "index": 7,
           "name": "atlas_kitchen_7",
-          "display_name": "厨房 · 橄榄｜把勺子和苹果收进黄色收纳盒",
+          "display_name": "把勺子和苹果收进黄色收纳盒",
           "instruction": "Put the spoon and the apple inside the yellow bin.",
           "image": "images/008-native.jpg",
           "image_kind": "generated_render",
@@ -21912,7 +21912,7 @@
           "bm_id": "BM-688",
           "bm_seq": 688,
           "task_uid": "task-f0d866da02aed9f80b5e",
-          "catalog_revision": "19664cd992fd34e53f069876bcfdc8852c011b29ce58cf1b99da7e9b8a76fda8",
+          "catalog_revision": "620af8f5c85c9ca81abd5a2d8492e694f97ca9b20d4c2a6e970a68bf70ae29ee",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -21938,7 +21938,7 @@
           "suite_label": "厨房",
           "index": 8,
           "name": "atlas_kitchen_8",
-          "display_name": "厨房 · 陶土｜把马克杯放到绿色托盘中央",
+          "display_name": "把马克杯放到绿色托盘中央",
           "instruction": "Put the mug at the center of the green tray.",
           "image": "images/009-native.jpg",
           "image_kind": "generated_render",
@@ -21980,7 +21980,7 @@
           "bm_id": "BM-689",
           "bm_seq": 689,
           "task_uid": "task-0e1945e2eb80c3c5cd07",
-          "catalog_revision": "cfa1e07b9fe43bad37f933b7d5432746415b1df6685337c225d5538a5279e1f2",
+          "catalog_revision": "7fe404f781569d72743d434f44d5d06bce5cba780f18137157d012b705c225c5",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -22006,7 +22006,7 @@
           "suite_label": "厨房",
           "index": 9,
           "name": "atlas_kitchen_9",
-          "display_name": "厨房 · 月白｜把橙子收进蓝色收纳盒",
+          "display_name": "把橙子收进蓝色收纳盒",
           "instruction": "Put the orange inside the blue bin.",
           "image": "images/010-native.jpg",
           "image_kind": "generated_render",
@@ -22048,7 +22048,7 @@
           "bm_id": "BM-690",
           "bm_seq": 690,
           "task_uid": "task-b0aa6730057cb66c984b",
-          "catalog_revision": "caeded841d2b278194b24baf205108cbde603fce9703edad19bd0e3355b1e510",
+          "catalog_revision": "b1b8ec562a1bb1764d4113f7f1d2f5b2cd2329526fc51e59bde2b62721455216",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -22074,7 +22074,7 @@
           "suite_label": "客厅",
           "index": 0,
           "name": "atlas_lounge_0",
-          "display_name": "客厅 · 鼠尾草｜把马克杯放到蓝色托盘中央",
+          "display_name": "把马克杯放到蓝色托盘中央",
           "instruction": "Put the mug at the center of the blue tray.",
           "image": "images/011-native.jpg",
           "image_kind": "generated_render",
@@ -22117,7 +22117,7 @@
           "bm_id": "BM-691",
           "bm_seq": 691,
           "task_uid": "task-a53a484f74d770d401d4",
-          "catalog_revision": "9f5f6b08f7363ff54bc321f7ec0ca7736f3bdb6b66a86ac601f1304233022760",
+          "catalog_revision": "3452c0d158dc267f01befa296e0cf1b68a8719c264512ad608832d30a7878622",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -22143,7 +22143,7 @@
           "suite_label": "客厅",
           "index": 1,
           "name": "atlas_lounge_1",
-          "display_name": "客厅 · 蜂蜜｜把魔方收进红色收纳盒",
+          "display_name": "把魔方收进红色收纳盒",
           "instruction": "Put the rubiks cube inside the red bin.",
           "image": "images/012-native.jpg",
           "image_kind": "generated_render",
@@ -22185,7 +22185,7 @@
           "bm_id": "BM-692",
           "bm_seq": 692,
           "task_uid": "task-0642f460f595d732f35b",
-          "catalog_revision": "c1115cd8ff2bb52e80c89c18fc25fc0d7713ba58661bad7fe630e15eb0ff1e7b",
+          "catalog_revision": "28d45851af40fa670ec18cd7b36a32b276b224ae81e94254707f1dc573751a71",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -22211,7 +22211,7 @@
           "suite_label": "客厅",
           "index": 2,
           "name": "atlas_lounge_2",
-          "display_name": "客厅 · 莓果｜把苹果放到黄色托盘中央",
+          "display_name": "把苹果放到黄色托盘中央",
           "instruction": "Put the apple at the center of the yellow tray.",
           "image": "images/013-native.jpg",
           "image_kind": "generated_render",
@@ -22253,7 +22253,7 @@
           "bm_id": "BM-693",
           "bm_seq": 693,
           "task_uid": "task-c7ca4268ec6485f62eb8",
-          "catalog_revision": "1d6bd00d94717ded4f8085946253cdc4ec062d3f21363cf689241240f30a05dd",
+          "catalog_revision": "199c7990a7bba2f2758ace289c3f57f85dd18aef7dceb874533b3c2d5508ae7e",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -22279,7 +22279,7 @@
           "suite_label": "客厅",
           "index": 3,
           "name": "atlas_lounge_3",
-          "display_name": "客厅 · 雾蓝｜把网球和小杯收进绿色收纳盒",
+          "display_name": "把网球和小杯收进绿色收纳盒",
           "instruction": "Put the tennis ball and the cups inside the green bin.",
           "image": "images/014-native.jpg",
           "image_kind": "generated_render",
@@ -22321,7 +22321,7 @@
           "bm_id": "BM-694",
           "bm_seq": 694,
           "task_uid": "task-ecf18636123cd9c18d47",
-          "catalog_revision": "a01f1a2158bcad27eba3d96ab892b031fc9859cb85cfb01139dc279bb68bc6e5",
+          "catalog_revision": "e7204a2cb32afa1d1bd8167c07441bf600b6edc47af5fd31da4bd77ce3f30c89",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -22347,7 +22347,7 @@
           "suite_label": "客厅",
           "index": 4,
           "name": "atlas_lounge_4",
-          "display_name": "客厅 · 橄榄｜把桃子放到蓝色托盘中央",
+          "display_name": "把桃子放到蓝色托盘中央",
           "instruction": "Put the peach at the center of the blue tray.",
           "image": "images/015-native.jpg",
           "image_kind": "generated_render",
@@ -22389,7 +22389,7 @@
           "bm_id": "BM-695",
           "bm_seq": 695,
           "task_uid": "task-b20001d2f07ff797e9c9",
-          "catalog_revision": "24c2356dfb14191823d04404ac34ac60948b6e509c70da5fec0c50a35948b3c6",
+          "catalog_revision": "a692b2a11d133712ea8ae7eab6e73a257cc28f4df5038a867bb06bd7cbd536b8",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -22415,7 +22415,7 @@
           "suite_label": "客厅",
           "index": 5,
           "name": "atlas_lounge_5",
-          "display_name": "客厅 · 陶土｜把记号笔收进红色收纳盒",
+          "display_name": "把记号笔收进红色收纳盒",
           "instruction": "Put the large marker inside the red bin.",
           "image": "images/016-native.jpg",
           "image_kind": "generated_render",
@@ -22457,7 +22457,7 @@
           "bm_id": "BM-696",
           "bm_seq": 696,
           "task_uid": "task-f5d677bc40b9cca1af7e",
-          "catalog_revision": "8c737ec3f0789eae47f5758fd2a6326b0c916b3cc0ec54d5bfa76966e287dccf",
+          "catalog_revision": "90f3b619933c467c844f2165083650221dd37e71254eda5d575ef573b80e3ebe",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -22483,7 +22483,7 @@
           "suite_label": "客厅",
           "index": 6,
           "name": "atlas_lounge_6",
-          "display_name": "客厅 · 月白｜把碗放到黄色托盘中央",
+          "display_name": "把碗放到黄色托盘中央",
           "instruction": "Put the bowl at the center of the yellow tray.",
           "image": "images/017-native.jpg",
           "image_kind": "generated_render",
@@ -22525,7 +22525,7 @@
           "bm_id": "BM-697",
           "bm_seq": 697,
           "task_uid": "task-97991cccb478f1651073",
-          "catalog_revision": "9f4e8cc55d62314e32903ffcaf4fd3e3e4ce2ff266c8a5769efbc1990e3f19a4",
+          "catalog_revision": "1c80ca0d53b2422301b9197ef743f8dc73838d0de48ed763490e3ac764a080a9",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -22551,7 +22551,7 @@
           "suite_label": "客厅",
           "index": 7,
           "name": "atlas_lounge_7",
-          "display_name": "客厅 · 海盐｜把橙子和马克杯收进绿色收纳盒",
+          "display_name": "把橙子和马克杯收进绿色收纳盒",
           "instruction": "Put the orange and the mug inside the green bin.",
           "image": "images/018-native.jpg",
           "image_kind": "generated_render",
@@ -22593,7 +22593,7 @@
           "bm_id": "BM-698",
           "bm_seq": 698,
           "task_uid": "task-347b6860a201fd7775fc",
-          "catalog_revision": "d1c4e3bf690bbd0107a23c4b113b79fdc9195b44fafe19fbc17c31832f0bca5c",
+          "catalog_revision": "d2447440aad43e3872b9700d0d7c59aaae0cf89e9ed1a8d09116e986e823eaba",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -22619,7 +22619,7 @@
           "suite_label": "客厅",
           "index": 8,
           "name": "atlas_lounge_8",
-          "display_name": "客厅 · 胡桃｜把小杯放到蓝色托盘中央",
+          "display_name": "把小杯放到蓝色托盘中央",
           "instruction": "Put the cups at the center of the blue tray.",
           "image": "images/019-native.jpg",
           "image_kind": "generated_render",
@@ -22661,7 +22661,7 @@
           "bm_id": "BM-699",
           "bm_seq": 699,
           "task_uid": "task-4f63592aa414bf1b7d0d",
-          "catalog_revision": "491d69cc78eb482826e164ffb044fb4f6b839a6c443e633dda27526bd8724313",
+          "catalog_revision": "c68c7f895697a66d001078b55e8bfe9f620577fe682ea602349fe6c551cd1040",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -22687,7 +22687,7 @@
           "suite_label": "客厅",
           "index": 9,
           "name": "atlas_lounge_9",
-          "display_name": "客厅 · 石青｜把棒球收进红色收纳盒",
+          "display_name": "把棒球收进红色收纳盒",
           "instruction": "Put the baseball inside the red bin.",
           "image": "images/020-native.jpg",
           "image_kind": "generated_render",
@@ -22729,7 +22729,7 @@
           "bm_id": "BM-700",
           "bm_seq": 700,
           "task_uid": "task-463eade3eff5c87cf2b3",
-          "catalog_revision": "e18da3f9f906a094fb121b86cc7c0f924564be0d502e2e85146a00046a532e1d",
+          "catalog_revision": "c19e75e1a86d3fbc220fa96b384a45bc7229c46ec65510592641fecbd6a68f92",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -22755,7 +22755,7 @@
           "suite_label": "卧室",
           "index": 0,
           "name": "atlas_bedroom_0",
-          "display_name": "卧室 · 雾蓝｜把记号笔放到红色托盘中央",
+          "display_name": "把记号笔放到红色托盘中央",
           "instruction": "Put the large marker at the center of the red tray.",
           "image": "images/021-native.jpg",
           "image_kind": "generated_render",
@@ -22798,7 +22798,7 @@
           "bm_id": "BM-701",
           "bm_seq": 701,
           "task_uid": "task-24d519a593093a8766a7",
-          "catalog_revision": "6c05aa243adf1f8700d84ee588980832063687858378cb0547a85f93e4d0a248",
+          "catalog_revision": "58a52157bd2106ea6178928a1a98048a2a0947762806591fe895186440eb101f",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -22824,7 +22824,7 @@
           "suite_label": "卧室",
           "index": 1,
           "name": "atlas_bedroom_1",
-          "display_name": "卧室 · 橄榄｜把马克杯收进黄色收纳盒",
+          "display_name": "把马克杯收进黄色收纳盒",
           "instruction": "Put the mug inside the yellow bin.",
           "image": "images/022-native.jpg",
           "image_kind": "generated_render",
@@ -22866,7 +22866,7 @@
           "bm_id": "BM-702",
           "bm_seq": 702,
           "task_uid": "task-c410ba357b641a80e622",
-          "catalog_revision": "d52ea964c846983f11a34863ac42640e472d3bdfc8e6a675a6510f998d8d00ad",
+          "catalog_revision": "a689e6b07f41b828fba5f27e3e8b511c7829c1dcbdf0ed44291a53f8a5e203af",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -22892,7 +22892,7 @@
           "suite_label": "卧室",
           "index": 2,
           "name": "atlas_bedroom_2",
-          "display_name": "卧室 · 陶土｜把魔方放到绿色托盘中央",
+          "display_name": "把魔方放到绿色托盘中央",
           "instruction": "Put the rubiks cube at the center of the green tray.",
           "image": "images/023-native.jpg",
           "image_kind": "generated_render",
@@ -22934,7 +22934,7 @@
           "bm_id": "BM-703",
           "bm_seq": 703,
           "task_uid": "task-2e3f3226b4d28c9ca5e0",
-          "catalog_revision": "66296234400fbc413f6c6d420a3eb6f29500258940c82f8dc91c209713ec07f3",
+          "catalog_revision": "23ebe851a6f88dbb3f123a5b25104079b7c24282f1b13e9378bd14407ac54aa8",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -22960,7 +22960,7 @@
           "suite_label": "卧室",
           "index": 3,
           "name": "atlas_bedroom_3",
-          "display_name": "卧室 · 月白｜把泡沫砖和小杯收进蓝色收纳盒",
+          "display_name": "把泡沫砖和小杯收进蓝色收纳盒",
           "instruction": "Put the foam brick and the cups inside the blue bin.",
           "image": "images/024-native.jpg",
           "image_kind": "generated_render",
@@ -23002,7 +23002,7 @@
           "bm_id": "BM-704",
           "bm_seq": 704,
           "task_uid": "task-4c7f497ab4eefdb8b04f",
-          "catalog_revision": "d3961a2b04e29a08db22dd42dfe2c0cc9c62cfa41cf230d9a76d78de55bfaf11",
+          "catalog_revision": "070586a7a60db5f65d2ee0e6120cb4a2c0df009e3f9842f8b1103b7258876a4d",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -23028,7 +23028,7 @@
           "suite_label": "卧室",
           "index": 4,
           "name": "atlas_bedroom_4",
-          "display_name": "卧室 · 海盐｜把网球放到红色托盘中央",
+          "display_name": "把网球放到红色托盘中央",
           "instruction": "Put the tennis ball at the center of the red tray.",
           "image": "images/025-native.jpg",
           "image_kind": "generated_render",
@@ -23070,7 +23070,7 @@
           "bm_id": "BM-705",
           "bm_seq": 705,
           "task_uid": "task-81ac89b9882cd9dfbb5b",
-          "catalog_revision": "d811f8f6738dd0f2e1db3a0e546de78927dab119ad02c176feeea8d07d994363",
+          "catalog_revision": "869f06f2d565393bbf6990f5a65d8d2dcc306e944ab01e5021a0c199d2a5ef4f",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -23096,7 +23096,7 @@
           "suite_label": "卧室",
           "index": 5,
           "name": "atlas_bedroom_5",
-          "display_name": "卧室 · 胡桃｜把小杯收进黄色收纳盒",
+          "display_name": "把小杯收进黄色收纳盒",
           "instruction": "Put the cups inside the yellow bin.",
           "image": "images/026-native.jpg",
           "image_kind": "generated_render",
@@ -23138,7 +23138,7 @@
           "bm_id": "BM-706",
           "bm_seq": 706,
           "task_uid": "task-0467f34039d2b179898e",
-          "catalog_revision": "802354b73fade3a6088b86afc6b25cb345aacd0846c12b9385ff6e8dde02ce7c",
+          "catalog_revision": "8b7ebc0e6d10ddbc608ba4bdcfc1c6ffa03b0b5e71705a9ed7787cbd520c3b83",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -23164,7 +23164,7 @@
           "suite_label": "卧室",
           "index": 6,
           "name": "atlas_bedroom_6",
-          "display_name": "卧室 · 石青｜把苹果放到绿色托盘中央",
+          "display_name": "把苹果放到绿色托盘中央",
           "instruction": "Put the apple at the center of the green tray.",
           "image": "images/027-native.jpg",
           "image_kind": "generated_render",
@@ -23206,7 +23206,7 @@
           "bm_id": "BM-707",
           "bm_seq": 707,
           "task_uid": "task-3fab21cccad32abac81a",
-          "catalog_revision": "6c62b759b58de829d6291abbc1dae6018123890ee711fe92800de7358cdd700d",
+          "catalog_revision": "44c5e5def0c2f5e66757bac7ca0ef3b06d4d128d2546e08bbaa3a0f65cb935d9",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -23232,7 +23232,7 @@
           "suite_label": "卧室",
           "index": 7,
           "name": "atlas_bedroom_7",
-          "display_name": "卧室 · 鼠尾草｜把挂锁和苹果收进蓝色收纳盒",
+          "display_name": "把挂锁和苹果收进蓝色收纳盒",
           "instruction": "Put the padlock and the apple inside the blue bin.",
           "image": "images/028-native.jpg",
           "image_kind": "generated_render",
@@ -23274,7 +23274,7 @@
           "bm_id": "BM-708",
           "bm_seq": 708,
           "task_uid": "task-73528e837263492b93d0",
-          "catalog_revision": "e0b8e2fc13b84949d928534002af861358f492824b16ff96a9b90920d433ea43",
+          "catalog_revision": "f93effb145558f9c6d85b9015fd6ca1135cdfd9df9227ee953a0148fc63ccfcc",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -23300,7 +23300,7 @@
           "suite_label": "卧室",
           "index": 8,
           "name": "atlas_bedroom_8",
-          "display_name": "卧室 · 蜂蜜｜把海绵放到红色托盘中央",
+          "display_name": "把海绵放到红色托盘中央",
           "instruction": "Put the sponge at the center of the red tray.",
           "image": "images/029-native.jpg",
           "image_kind": "generated_render",
@@ -23342,7 +23342,7 @@
           "bm_id": "BM-709",
           "bm_seq": 709,
           "task_uid": "task-d5dec09570d3263d015e",
-          "catalog_revision": "3f9870d2e4a113addb565e7abc92e39f8de03adc72b5de78a76db6ba8ab23e2d",
+          "catalog_revision": "c3d4000da6d90fa0e2b17dcfc025a1a69a631dccb67d3468fa52025920ee463a",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -23368,7 +23368,7 @@
           "suite_label": "卧室",
           "index": 9,
           "name": "atlas_bedroom_9",
-          "display_name": "卧室 · 莓果｜把棒球收进黄色收纳盒",
+          "display_name": "把棒球收进黄色收纳盒",
           "instruction": "Put the baseball inside the yellow bin.",
           "image": "images/030-native.jpg",
           "image_kind": "generated_render",
@@ -23410,7 +23410,7 @@
           "bm_id": "BM-710",
           "bm_seq": 710,
           "task_uid": "task-9bbb471ae587ce6747c3",
-          "catalog_revision": "02216cdae0a4453ed10ffdcebb3ef988e36c08e4904bc9f44199543b4c367f3b",
+          "catalog_revision": "86edf368a3588d0c34da7a4d2c07fe35ed4b26215c55ac7b82ee6c5db05ff82b",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -23436,7 +23436,7 @@
           "suite_label": "书房",
           "index": 0,
           "name": "atlas_library_0",
-          "display_name": "书房 · 月白｜把马克杯放到黄色托盘中央",
+          "display_name": "把马克杯放到黄色托盘中央",
           "instruction": "Put the mug at the center of the yellow tray.",
           "image": "images/031-native.jpg",
           "image_kind": "generated_render",
@@ -23479,7 +23479,7 @@
           "bm_id": "BM-711",
           "bm_seq": 711,
           "task_uid": "task-9f3ec1abd2a20d19f6cc",
-          "catalog_revision": "099153fafd6f0da3f79a6647f3f811fe9c9d31dedaa89db5950c3059fa729b09",
+          "catalog_revision": "1c05ccac32a01145f254aaef42e3eb579a5f5387f13b21a7d8e63cde84b4b409",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -23505,7 +23505,7 @@
           "suite_label": "书房",
           "index": 1,
           "name": "atlas_library_1",
-          "display_name": "书房 · 海盐｜把记号笔收进绿色收纳盒",
+          "display_name": "把记号笔收进绿色收纳盒",
           "instruction": "Put the large marker inside the green bin.",
           "image": "images/032-native.jpg",
           "image_kind": "generated_render",
@@ -23547,7 +23547,7 @@
           "bm_id": "BM-712",
           "bm_seq": 712,
           "task_uid": "task-c4f53ee7fa29f97927a4",
-          "catalog_revision": "431caab85ee86993e34c950c5b104ece75e33e8fdee1da64a236d3d422120516",
+          "catalog_revision": "0a0b3e2e0b4a52608eb148ff7dde32fc5cf62230b84c0a3def4f15d552c86476",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -23573,7 +23573,7 @@
           "suite_label": "书房",
           "index": 2,
           "name": "atlas_library_2",
-          "display_name": "书房 · 胡桃｜把挂锁放到蓝色托盘中央",
+          "display_name": "把挂锁放到蓝色托盘中央",
           "instruction": "Put the padlock at the center of the blue tray.",
           "image": "images/033-native.jpg",
           "image_kind": "generated_render",
@@ -23615,7 +23615,7 @@
           "bm_id": "BM-713",
           "bm_seq": 713,
           "task_uid": "task-e522acd92d23b4f213d0",
-          "catalog_revision": "f6c45956c6aa5d40240e0c1d3030e95f901c26cc462128a1be78535e89d438e8",
+          "catalog_revision": "2acfd9dde8091fa559b0501a00aab136d5c36b4955467383165ea869887f4026",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -23641,7 +23641,7 @@
           "suite_label": "书房",
           "index": 3,
           "name": "atlas_library_3",
-          "display_name": "书房 · 石青｜把苹果和柠檬收进红色收纳盒",
+          "display_name": "把苹果和柠檬收进红色收纳盒",
           "instruction": "Put the apple and the lemon inside the red bin.",
           "image": "images/034-native.jpg",
           "image_kind": "generated_render",
@@ -23683,7 +23683,7 @@
           "bm_id": "BM-714",
           "bm_seq": 714,
           "task_uid": "task-3677e2458bd6a5e8819f",
-          "catalog_revision": "3dd687b9c5246715846ddb0f28182141ae9e827c9f1b3dc3a05f0e3c13d2bfbf",
+          "catalog_revision": "c14bf4a16d0272438693d857f529a5e8382ab62f73c7987536693be383460e02",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -23709,7 +23709,7 @@
           "suite_label": "书房",
           "index": 4,
           "name": "atlas_library_4",
-          "display_name": "书房 · 鼠尾草｜把魔方放到黄色托盘中央",
+          "display_name": "把魔方放到黄色托盘中央",
           "instruction": "Put the rubiks cube at the center of the yellow tray.",
           "image": "images/035-native.jpg",
           "image_kind": "generated_render",
@@ -23751,7 +23751,7 @@
           "bm_id": "BM-715",
           "bm_seq": 715,
           "task_uid": "task-d82e563fb3e357045f60",
-          "catalog_revision": "03c0eee0add9618b646ddebdc53fcdbb3b0bfd7708f1b2a1bf0ea45309fea366",
+          "catalog_revision": "ec2af004148fe3463b478cba7e770472e617f423dc40aa206f2fa7d08df7ba88",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -23777,7 +23777,7 @@
           "suite_label": "书房",
           "index": 5,
           "name": "atlas_library_5",
-          "display_name": "书房 · 蜂蜜｜把小杯收进绿色收纳盒",
+          "display_name": "把小杯收进绿色收纳盒",
           "instruction": "Put the cups inside the green bin.",
           "image": "images/036-native.jpg",
           "image_kind": "generated_render",
@@ -23819,7 +23819,7 @@
           "bm_id": "BM-716",
           "bm_seq": 716,
           "task_uid": "task-d2a59cacdff5cfcd6f6f",
-          "catalog_revision": "31ce989e9b90c7ab141fea705bd55ffbc401b334d2cbabf1b71310592a53dc21",
+          "catalog_revision": "8df5b90248de97b1c16e20ad70d5e8a790628f9cae91ea2bc7c61b32a864c26a",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -23845,7 +23845,7 @@
           "suite_label": "书房",
           "index": 6,
           "name": "atlas_library_6",
-          "display_name": "书房 · 莓果｜把柠檬放到蓝色托盘中央",
+          "display_name": "把柠檬放到蓝色托盘中央",
           "instruction": "Put the lemon at the center of the blue tray.",
           "image": "images/037-native.jpg",
           "image_kind": "generated_render",
@@ -23887,7 +23887,7 @@
           "bm_id": "BM-717",
           "bm_seq": 717,
           "task_uid": "task-c812489ad0203e7f14d3",
-          "catalog_revision": "147b9bcaf564ad181af92e87fa8c632e1a476b5d2bc5935f9e885090335c22bd",
+          "catalog_revision": "825437faef32d417918b83f627c1a663462f690fc10a66d287a4d185467145f3",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -23913,7 +23913,7 @@
           "suite_label": "书房",
           "index": 7,
           "name": "atlas_library_7",
-          "display_name": "书房 · 雾蓝｜把泡沫砖和柠檬收进红色收纳盒",
+          "display_name": "把泡沫砖和柠檬收进红色收纳盒",
           "instruction": "Put the foam brick and the lemon inside the red bin.",
           "image": "images/038-native.jpg",
           "image_kind": "generated_render",
@@ -23955,7 +23955,7 @@
           "bm_id": "BM-718",
           "bm_seq": 718,
           "task_uid": "task-37cefbbe69d7321b0ceb",
-          "catalog_revision": "7d65e85d3a0fbef78d28b35680e56468275b7eac62e7b3b2c44afc1ff40b61bb",
+          "catalog_revision": "99af17c44272088f997970f6016907c292111366201aa882538ae07e5b71a96d",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -23981,7 +23981,7 @@
           "suite_label": "书房",
           "index": 8,
           "name": "atlas_library_8",
-          "display_name": "书房 · 橄榄｜把梨放到黄色托盘中央",
+          "display_name": "把梨放到黄色托盘中央",
           "instruction": "Put the pear at the center of the yellow tray.",
           "image": "images/039-native.jpg",
           "image_kind": "generated_render",
@@ -24023,7 +24023,7 @@
           "bm_id": "BM-719",
           "bm_seq": 719,
           "task_uid": "task-b3068e544ded83d6552b",
-          "catalog_revision": "6622936e3b9426e4967a64b157ecf9947665e7a3e443be9a22169c6babd1e9ef",
+          "catalog_revision": "0c9729ec0e1a2600dbffeb04bcfaa6e9fbb5155b80d76cbbe80ae1b55b861d43",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -24049,7 +24049,7 @@
           "suite_label": "书房",
           "index": 9,
           "name": "atlas_library_9",
-          "display_name": "书房 · 陶土｜把棒球收进绿色收纳盒",
+          "display_name": "把棒球收进绿色收纳盒",
           "instruction": "Put the baseball inside the green bin.",
           "image": "images/040-native.jpg",
           "image_kind": "generated_render",
@@ -24091,7 +24091,7 @@
           "bm_id": "BM-720",
           "bm_seq": 720,
           "task_uid": "task-77ad34988824d86dc311",
-          "catalog_revision": "c0deb41327833d8c0643c21b0197cf456c401db00bbfc1d341e4ad4ffb8cd5a3",
+          "catalog_revision": "7cc85843cb9de493cd3c90aaf43670705d55fd2e164ad9a6ddf9dbcf39757ab1",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -24117,7 +24117,7 @@
           "suite_label": "音乐室",
           "index": 0,
           "name": "atlas_music_0",
-          "display_name": "音乐室 · 石青｜把魔方放到绿色托盘中央",
+          "display_name": "把魔方放到绿色托盘中央",
           "instruction": "Put the rubiks cube at the center of the green tray.",
           "image": "images/041-native.jpg",
           "image_kind": "generated_render",
@@ -24160,7 +24160,7 @@
           "bm_id": "BM-721",
           "bm_seq": 721,
           "task_uid": "task-2551b4219efc558c4dce",
-          "catalog_revision": "f1893ea37b917249355bffb48a8d34ad7e75bf7ce9809eb4fb1699773ca3ac25",
+          "catalog_revision": "da7f64923b02f2766c9f9211e49e18e10e3fb04a2b4a04a6738de3d0e59fce43",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -24186,7 +24186,7 @@
           "suite_label": "音乐室",
           "index": 1,
           "name": "atlas_music_1",
-          "display_name": "音乐室 · 鼠尾草｜把马克杯收进蓝色收纳盒",
+          "display_name": "把马克杯收进蓝色收纳盒",
           "instruction": "Put the mug inside the blue bin.",
           "image": "images/042-native.jpg",
           "image_kind": "generated_render",
@@ -24228,7 +24228,7 @@
           "bm_id": "BM-722",
           "bm_seq": 722,
           "task_uid": "task-eb8050864a862c131242",
-          "catalog_revision": "6391971a61c28e45a47e3f7c6d05932c89e09841888dd5ae270ce742a286736b",
+          "catalog_revision": "28a3548ff244fbdc5e6b683bcec21b97d9e0e15d23f23b0402958391942360ce",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -24254,7 +24254,7 @@
           "suite_label": "音乐室",
           "index": 2,
           "name": "atlas_music_2",
-          "display_name": "音乐室 · 蜂蜜｜把记号笔放到红色托盘中央",
+          "display_name": "把记号笔放到红色托盘中央",
           "instruction": "Put the large marker at the center of the red tray.",
           "image": "images/043-native.jpg",
           "image_kind": "generated_render",
@@ -24296,7 +24296,7 @@
           "bm_id": "BM-723",
           "bm_seq": 723,
           "task_uid": "task-38b36b72ecb1aafe0104",
-          "catalog_revision": "f0ae797c2a574ceb4edfa0bb3d23b1ffccff581974334c8aeb087a217dae5e03",
+          "catalog_revision": "c034b38c726164b248d9fa28ea612b84e9bacc334d8b3f7383833180fdbaebfd",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -24322,7 +24322,7 @@
           "suite_label": "音乐室",
           "index": 3,
           "name": "atlas_music_3",
-          "display_name": "音乐室 · 莓果｜把桃子和网球收进黄色收纳盒",
+          "display_name": "把桃子和网球收进黄色收纳盒",
           "instruction": "Put the peach and the tennis ball inside the yellow bin.",
           "image": "images/044-native.jpg",
           "image_kind": "generated_render",
@@ -24364,7 +24364,7 @@
           "bm_id": "BM-724",
           "bm_seq": 724,
           "task_uid": "task-db9c2e7f3f8b29125c9d",
-          "catalog_revision": "f2b05d051a0e6e3b3ec788e21bf05d38021bbfcf8b1494e7375b2d0757d5f3b6",
+          "catalog_revision": "b56c7f1bc4c8c1aae267adad94c6847d5f5963489abb85dfcec84e6dfa2fa3dc",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -24390,7 +24390,7 @@
           "suite_label": "音乐室",
           "index": 4,
           "name": "atlas_music_4",
-          "display_name": "音乐室 · 雾蓝｜把苹果放到绿色托盘中央",
+          "display_name": "把苹果放到绿色托盘中央",
           "instruction": "Put the apple at the center of the green tray.",
           "image": "images/045-native.jpg",
           "image_kind": "generated_render",
@@ -24432,7 +24432,7 @@
           "bm_id": "BM-725",
           "bm_seq": 725,
           "task_uid": "task-e24cc325fe3720376385",
-          "catalog_revision": "2dffb03262f7e3cc0282a56a94cfc48b8302ea9d84950ade2ffe88a9bb6b9c4d",
+          "catalog_revision": "4cabfd2d1124767de2aa6b198fc1d4854d6ae95f886903ad329bd3320cc5a036",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -24458,7 +24458,7 @@
           "suite_label": "音乐室",
           "index": 5,
           "name": "atlas_music_5",
-          "display_name": "音乐室 · 橄榄｜把网球收进蓝色收纳盒",
+          "display_name": "把网球收进蓝色收纳盒",
           "instruction": "Put the tennis ball inside the blue bin.",
           "image": "images/046-native.jpg",
           "image_kind": "generated_render",
@@ -24500,7 +24500,7 @@
           "bm_id": "BM-726",
           "bm_seq": 726,
           "task_uid": "task-5a8cf7e50b84d338f37a",
-          "catalog_revision": "f063a5de7516c44910707c9088f101a022ba282033c3097655f2a81629aa41ca",
+          "catalog_revision": "c2118a936e916daf7ed00a47e4d376abcea074f47032f37331502c4bdc4f2adb",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -24526,7 +24526,7 @@
           "suite_label": "音乐室",
           "index": 6,
           "name": "atlas_music_6",
-          "display_name": "音乐室 · 陶土｜把小杯放到红色托盘中央",
+          "display_name": "把小杯放到红色托盘中央",
           "instruction": "Put the cups at the center of the red tray.",
           "image": "images/047-native.jpg",
           "image_kind": "generated_render",
@@ -24568,7 +24568,7 @@
           "bm_id": "BM-727",
           "bm_seq": 727,
           "task_uid": "task-b9de11bbe161ccefc765",
-          "catalog_revision": "96c9217a11b1a0322d3cd3d5835402d9da176c1dc2e0e7710d993ac212eb3d7d",
+          "catalog_revision": "c7cce604d18c471a3a942cb02ad28a8bddfbbe67d9b9c6a7ed373c370078cf0d",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -24594,7 +24594,7 @@
           "suite_label": "音乐室",
           "index": 7,
           "name": "atlas_music_7",
-          "display_name": "音乐室 · 月白｜把橙子和小杯收进黄色收纳盒",
+          "display_name": "把橙子和小杯收进黄色收纳盒",
           "instruction": "Put the orange and the cups inside the yellow bin.",
           "image": "images/048-native.jpg",
           "image_kind": "generated_render",
@@ -24636,7 +24636,7 @@
           "bm_id": "BM-728",
           "bm_seq": 728,
           "task_uid": "task-83647456ec0d621f70e2",
-          "catalog_revision": "7a051aa03899c88b7a70dacd464e9f30e6b3f30208077aec6b068230c9a827d2",
+          "catalog_revision": "15077773705e033bc66eb1d07170eb7ab9dc88570ac3201acb5c74fefcbc5e0e",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -24662,7 +24662,7 @@
           "suite_label": "音乐室",
           "index": 8,
           "name": "atlas_music_8",
-          "display_name": "音乐室 · 海盐｜把棒球放到绿色托盘中央",
+          "display_name": "把棒球放到绿色托盘中央",
           "instruction": "Put the baseball at the center of the green tray.",
           "image": "images/049-native.jpg",
           "image_kind": "generated_render",
@@ -24704,7 +24704,7 @@
           "bm_id": "BM-729",
           "bm_seq": 729,
           "task_uid": "task-7cfc58f054f7fd34b522",
-          "catalog_revision": "42558e22cd71f18c4bf9e83d3825f34ea126a7e530d535e7a79007a56ae18538",
+          "catalog_revision": "204da2d6da5d729425f0fd0744eac59b5abe1bf5eaf902f072d76540e5ae3dbd",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -24730,7 +24730,7 @@
           "suite_label": "音乐室",
           "index": 9,
           "name": "atlas_music_9",
-          "display_name": "音乐室 · 胡桃｜把泡沫砖收进蓝色收纳盒",
+          "display_name": "把泡沫砖收进蓝色收纳盒",
           "instruction": "Put the foam brick inside the blue bin.",
           "image": "images/050-native.jpg",
           "image_kind": "generated_render",
@@ -24772,7 +24772,7 @@
           "bm_id": "BM-730",
           "bm_seq": 730,
           "task_uid": "task-4c2b25b857ad6f59ad24",
-          "catalog_revision": "1e025d9b046f8f9c2bda9bc9d248de174add67b9fcd1debeda25e8e83b3cecd9",
+          "catalog_revision": "77f03d146ec7b670e6ab68b5bb5a42ab8b3ee41e6cc5a9f55f941c0016f4f2e2",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -24798,7 +24798,7 @@
           "suite_label": "洗衣房",
           "index": 0,
           "name": "atlas_laundry_0",
-          "display_name": "洗衣房 · 莓果｜把海绵放到蓝色托盘中央",
+          "display_name": "把海绵放到蓝色托盘中央",
           "instruction": "Put the sponge at the center of the blue tray.",
           "image": "images/051-native.jpg",
           "image_kind": "generated_render",
@@ -24841,7 +24841,7 @@
           "bm_id": "BM-731",
           "bm_seq": 731,
           "task_uid": "task-1199c934f6753e08110c",
-          "catalog_revision": "478ef979a7ab7c44a519685f5741d83d2c424445e83df689e7ed8cf26e6137e1",
+          "catalog_revision": "c749bb0ba23cb99c7d6b08b34ff7cd67245c86183fd14a38b6e5d364cce019ba",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -24867,7 +24867,7 @@
           "suite_label": "洗衣房",
           "index": 1,
           "name": "atlas_laundry_1",
-          "display_name": "洗衣房 · 雾蓝｜把漂白剂瓶放到红色托盘中央",
+          "display_name": "把漂白剂瓶放到红色托盘中央",
           "instruction": "Put the bleach cleanser at the center of the red tray.",
           "image": "images/052-native.jpg",
           "image_kind": "generated_render",
@@ -24909,7 +24909,7 @@
           "bm_id": "BM-732",
           "bm_seq": 732,
           "task_uid": "task-1ca947903b066c578b38",
-          "catalog_revision": "71a495cb15d65be2fdbe06986dba8d521fe7cd7d60e1219cc09151dc0da30f1a",
+          "catalog_revision": "81d27e7aea9e66e083f62926f2615717aa7355f685d5fd26af6075dc94508e27",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -24935,7 +24935,7 @@
           "suite_label": "洗衣房",
           "index": 2,
           "name": "atlas_laundry_2",
-          "display_name": "洗衣房 · 橄榄｜把中号夹放到黄色托盘中央",
+          "display_name": "把中号夹放到黄色托盘中央",
           "instruction": "Put the medium clamp at the center of the yellow tray.",
           "image": "images/053-native.jpg",
           "image_kind": "generated_render",
@@ -24977,7 +24977,7 @@
           "bm_id": "BM-733",
           "bm_seq": 733,
           "task_uid": "task-293c8a3c994f82125700",
-          "catalog_revision": "9d6907d3c2c23a94091930ca8350063e7748f4587436c3135dbdbb73b508f3b0",
+          "catalog_revision": "bcf57e2b95a41ac67519e1b59f9145b3dfd7f5320ade4dda1210980c0736e148",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -25003,7 +25003,7 @@
           "suite_label": "洗衣房",
           "index": 3,
           "name": "atlas_laundry_3",
-          "display_name": "洗衣房 · 陶土｜把玻璃清洁剂瓶放到绿色托盘中央",
+          "display_name": "把玻璃清洁剂瓶放到绿色托盘中央",
           "instruction": "Put the windex bottle at the center of the green tray.",
           "image": "images/054-native.jpg",
           "image_kind": "generated_render",
@@ -25045,7 +25045,7 @@
           "bm_id": "BM-734",
           "bm_seq": 734,
           "task_uid": "task-06ecab5c8547cfb2296e",
-          "catalog_revision": "7b305530f58fa89540159dd18f52da6ee5247bfc2b706565e6b73d726d283603",
+          "catalog_revision": "6c15f959b2211c52975169dafc881a69a4530aec9c2aa667d754b964b3e70873",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -25071,7 +25071,7 @@
           "suite_label": "洗衣房",
           "index": 4,
           "name": "atlas_laundry_4",
-          "display_name": "洗衣房 · 月白｜把泡沫砖放到蓝色托盘中央",
+          "display_name": "把泡沫砖放到蓝色托盘中央",
           "instruction": "Put the foam brick at the center of the blue tray.",
           "image": "images/055-native.jpg",
           "image_kind": "generated_render",
@@ -25113,7 +25113,7 @@
           "bm_id": "BM-735",
           "bm_seq": 735,
           "task_uid": "task-be1d76ee4d30fe427984",
-          "catalog_revision": "778693e61c22e2cd3b4df9322553083d7ae99d18b5b07210ae0067d2c1d38782",
+          "catalog_revision": "a8b920b5b7bac901820548ad443a99587897ab45bbc8abde38b52477c032511e",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -25139,7 +25139,7 @@
           "suite_label": "洗衣房",
           "index": 5,
           "name": "atlas_laundry_5",
-          "display_name": "洗衣房 · 海盐｜把小杯收进红色收纳盒",
+          "display_name": "把小杯收进红色收纳盒",
           "instruction": "Put the cups inside the red bin.",
           "image": "images/056-native.jpg",
           "image_kind": "generated_render",
@@ -25181,7 +25181,7 @@
           "bm_id": "BM-736",
           "bm_seq": 736,
           "task_uid": "task-27efecbe618c263e11d6",
-          "catalog_revision": "d2690606f6274fd33c58578b05675ff29cc493c631ed5d70aea3736260333aa8",
+          "catalog_revision": "8d20c8f07f7130cc58c6d1f454f22d7b2d83c153890b8f3215aa70efa5010330",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -25207,7 +25207,7 @@
           "suite_label": "洗衣房",
           "index": 6,
           "name": "atlas_laundry_6",
-          "display_name": "洗衣房 · 胡桃｜把大号夹放到黄色托盘中央",
+          "display_name": "把大号夹放到黄色托盘中央",
           "instruction": "Put the large clamp at the center of the yellow tray.",
           "image": "images/057-native.jpg",
           "image_kind": "generated_render",
@@ -25249,7 +25249,7 @@
           "bm_id": "BM-737",
           "bm_seq": 737,
           "task_uid": "task-55620d8564fff381de3a",
-          "catalog_revision": "10c8babe5e50db329f00be21923ec33e49c2c73a027ccf577c39ecf8e9f0c283",
+          "catalog_revision": "7e5edc5f5e296da523741fc8976576bb3e5021f70150fb8211a18b56d4a96e20",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -25275,7 +25275,7 @@
           "suite_label": "洗衣房",
           "index": 7,
           "name": "atlas_laundry_7",
-          "display_name": "洗衣房 · 石青｜把记号笔和挂锁收进绿色收纳盒",
+          "display_name": "把记号笔和挂锁收进绿色收纳盒",
           "instruction": "Put the large marker and the padlock inside the green bin.",
           "image": "images/058-native.jpg",
           "image_kind": "generated_render",
@@ -25317,7 +25317,7 @@
           "bm_id": "BM-738",
           "bm_seq": 738,
           "task_uid": "task-13940ecde228f80f56b5",
-          "catalog_revision": "47b406158c2d72580a8319cfcbfa514910f4221a7097847e74ff6dac592a4766",
+          "catalog_revision": "4851a63dca6918ea7d241c39b487fcd2aa782f30fe8b7648981d421bb2befb93",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -25343,7 +25343,7 @@
           "suite_label": "洗衣房",
           "index": 8,
           "name": "atlas_laundry_8",
-          "display_name": "洗衣房 · 鼠尾草｜把挂锁放到蓝色托盘中央",
+          "display_name": "把挂锁放到蓝色托盘中央",
           "instruction": "Put the padlock at the center of the blue tray.",
           "image": "images/059-native.jpg",
           "image_kind": "generated_render",
@@ -25385,7 +25385,7 @@
           "bm_id": "BM-739",
           "bm_seq": 739,
           "task_uid": "task-88f7ec525707724bc72f",
-          "catalog_revision": "f9f5aec7060f82865f33c9607e57983785d72f907bac1bbae1e672eb12bb3466",
+          "catalog_revision": "504272483e780ea60abd599a6437edd508c4aa93ddc1ccc63818ecb227ea0b54",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -25411,7 +25411,7 @@
           "suite_label": "洗衣房",
           "index": 9,
           "name": "atlas_laundry_9",
-          "display_name": "洗衣房 · 蜂蜜｜把马克杯收进红色收纳盒",
+          "display_name": "把马克杯收进红色收纳盒",
           "instruction": "Put the mug inside the red bin.",
           "image": "images/060-native.jpg",
           "image_kind": "generated_render",
@@ -25453,7 +25453,7 @@
           "bm_id": "BM-740",
           "bm_seq": 740,
           "task_uid": "task-3d9ef43deb078ec528e3",
-          "catalog_revision": "ea66addaa0eee3490cfcebaadb7a9b5350e7c78b8949557380bfc8acd8db1da1",
+          "catalog_revision": "c7b416e63341a9e60e0dcbf71abf83a7f3efde3774c87df49ef7f5f18ad1d852",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -25479,7 +25479,7 @@
           "suite_label": "花房",
           "index": 0,
           "name": "atlas_garden_0",
-          "display_name": "花房 · 陶土｜把柠檬放到红色托盘中央",
+          "display_name": "把柠檬放到红色托盘中央",
           "instruction": "Put the lemon at the center of the red tray.",
           "image": "images/061-native.jpg",
           "image_kind": "generated_render",
@@ -25522,7 +25522,7 @@
           "bm_id": "BM-741",
           "bm_seq": 741,
           "task_uid": "task-0d9a1ca9c632ab851d19",
-          "catalog_revision": "48196fd4678ad20f55f8fecaded8354259b07d0dd2df4b8f51895448c1691869",
+          "catalog_revision": "1f8eb27c3f2896c4ca66ab18dd5d7fc42f0b43aeebab8055efc4f22ac7b1bd59",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -25548,7 +25548,7 @@
           "suite_label": "花房",
           "index": 1,
           "name": "atlas_garden_1",
-          "display_name": "花房 · 月白｜把橙子收进黄色收纳盒",
+          "display_name": "把橙子收进黄色收纳盒",
           "instruction": "Put the orange inside the yellow bin.",
           "image": "images/062-native.jpg",
           "image_kind": "generated_render",
@@ -25590,7 +25590,7 @@
           "bm_id": "BM-742",
           "bm_seq": 742,
           "task_uid": "task-db1aace6d798f4c81744",
-          "catalog_revision": "035e6da9ab690307b4407652f26121bce6f98cdd8813018026f7940ee3467659",
+          "catalog_revision": "5cf2c363534b87d2dbec2653735c24ca92ecf7200e3f20c921bd435c0e4d80fe",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -25616,7 +25616,7 @@
           "suite_label": "花房",
           "index": 2,
           "name": "atlas_garden_2",
-          "display_name": "花房 · 海盐｜把梨放到绿色托盘中央",
+          "display_name": "把梨放到绿色托盘中央",
           "instruction": "Put the pear at the center of the green tray.",
           "image": "images/063-native.jpg",
           "image_kind": "generated_render",
@@ -25658,7 +25658,7 @@
           "bm_id": "BM-743",
           "bm_seq": 743,
           "task_uid": "task-109d0f69e35994c27415",
-          "catalog_revision": "8cba1405928104122634c77d5cb7b5c0387a127d7665eb7918339085095c38a5",
+          "catalog_revision": "04bd2555ceea631721727b144497a2968cf336b50d8b6628e689186ccc3b5214",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -25684,7 +25684,7 @@
           "suite_label": "花房",
           "index": 3,
           "name": "atlas_garden_3",
-          "display_name": "花房 · 胡桃｜把苹果和桃子收进蓝色收纳盒",
+          "display_name": "把苹果和桃子收进蓝色收纳盒",
           "instruction": "Put the apple and the peach inside the blue bin.",
           "image": "images/064-native.jpg",
           "image_kind": "generated_render",
@@ -25726,7 +25726,7 @@
           "bm_id": "BM-744",
           "bm_seq": 744,
           "task_uid": "task-5c9b61b924211cb1624e",
-          "catalog_revision": "5df221d8a9223a1393dfc4ac47e56614398eadf8610d66d44a0a9dd30ae47e5c",
+          "catalog_revision": "741df63fbf982c0639ad9f55f217a9a21e5ccaa50bf23e89fb6be61c10113b27",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -25752,7 +25752,7 @@
           "suite_label": "花房",
           "index": 4,
           "name": "atlas_garden_4",
-          "display_name": "花房 · 石青｜把海绵放到红色托盘中央",
+          "display_name": "把海绵放到红色托盘中央",
           "instruction": "Put the sponge at the center of the red tray.",
           "image": "images/065-native.jpg",
           "image_kind": "generated_render",
@@ -25794,7 +25794,7 @@
           "bm_id": "BM-745",
           "bm_seq": 745,
           "task_uid": "task-754713274c3cc5cb9613",
-          "catalog_revision": "1976b2b56cfc093b21d9dc78a9d5b470d87383a804683758ad1f5d4775ce7260",
+          "catalog_revision": "fbbd985c76dadcfcd51372f11a751c40f35b9c5f2c5b924d44f0830da56c4c57",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -25820,7 +25820,7 @@
           "suite_label": "花房",
           "index": 5,
           "name": "atlas_garden_5",
-          "display_name": "花房 · 鼠尾草｜把桃子收进黄色收纳盒",
+          "display_name": "把桃子收进黄色收纳盒",
           "instruction": "Put the peach inside the yellow bin.",
           "image": "images/066-native.jpg",
           "image_kind": "generated_render",
@@ -25862,7 +25862,7 @@
           "bm_id": "BM-746",
           "bm_seq": 746,
           "task_uid": "task-81a3f6d400affbb1cfdf",
-          "catalog_revision": "c8e87496e00b4d9350799300b2e15ee6ed5e3fd2432f35c5c8e691c0f9466baf",
+          "catalog_revision": "7d748cb6fd4e72826eea235b1e2717a20cc021cf4479a8e559086cb494a5d378",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -25888,7 +25888,7 @@
           "suite_label": "花房",
           "index": 6,
           "name": "atlas_garden_6",
-          "display_name": "花房 · 蜂蜜｜把李子放到绿色托盘中央",
+          "display_name": "把李子放到绿色托盘中央",
           "instruction": "Put the plum at the center of the green tray.",
           "image": "images/067-native.jpg",
           "image_kind": "generated_render",
@@ -25930,7 +25930,7 @@
           "bm_id": "BM-747",
           "bm_seq": 747,
           "task_uid": "task-caf04b7fe39ddb0b8717",
-          "catalog_revision": "aaca04e6b2119af07b62b84fe66e0ecd2dbd0d79f9f608afe03cb105da5c3ae3",
+          "catalog_revision": "e07e148cabc1b6f4d068ff3a5db9da7505a4b12280401f8033086c13f1a30b9c",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -25956,7 +25956,7 @@
           "suite_label": "花房",
           "index": 7,
           "name": "atlas_garden_7",
-          "display_name": "花房 · 莓果｜把小杯和草莓收进蓝色收纳盒",
+          "display_name": "把小杯和草莓收进蓝色收纳盒",
           "instruction": "Put the cups and the strawberry inside the blue bin.",
           "image": "images/068-native.jpg",
           "image_kind": "generated_render",
@@ -25998,7 +25998,7 @@
           "bm_id": "BM-748",
           "bm_seq": 748,
           "task_uid": "task-2cfcbd83a994a1363913",
-          "catalog_revision": "f509a7c4b280c0d7eea0943d7d65f5accc6c7984497385753a7d6065a00da7e3",
+          "catalog_revision": "d8343f5cb7b08d1238149b40cbcb18f8f51e5977d139a5fb1b9824e9cb5552fd",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -26024,7 +26024,7 @@
           "suite_label": "花房",
           "index": 8,
           "name": "atlas_garden_8",
-          "display_name": "花房 · 雾蓝｜把马克杯放到红色托盘中央",
+          "display_name": "把马克杯放到红色托盘中央",
           "instruction": "Put the mug at the center of the red tray.",
           "image": "images/069-native.jpg",
           "image_kind": "generated_render",
@@ -26066,7 +26066,7 @@
           "bm_id": "BM-749",
           "bm_seq": 749,
           "task_uid": "task-6ee063b1192a18943ef6",
-          "catalog_revision": "74c038558afd4793d470a79fd6757c6bd4c6cc271de9856c9e712ab1c78f6712",
+          "catalog_revision": "bc60dd41f609936f9973eb14bb8beb948b8b1d29a5b88dc4b4cf52e5bd09bdb0",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -26092,7 +26092,7 @@
           "suite_label": "花房",
           "index": 9,
           "name": "atlas_garden_9",
-          "display_name": "花房 · 橄榄｜把草莓收进黄色收纳盒",
+          "display_name": "把草莓收进黄色收纳盒",
           "instruction": "Put the strawberry inside the yellow bin.",
           "image": "images/070-native.jpg",
           "image_kind": "generated_render",
@@ -26134,7 +26134,7 @@
           "bm_id": "BM-750",
           "bm_seq": 750,
           "task_uid": "task-10472dd972c459b1fc1e",
-          "catalog_revision": "eca8fc2029d508beb63d8c150dd49185d15914620d8dc2ec2ccff99982bc662c",
+          "catalog_revision": "c6e9028c01d445faae121c7d6bf2266a676ae3b37e959479ff9e8c3675a38ae4",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -26160,7 +26160,7 @@
           "suite_label": "咖啡馆",
           "index": 0,
           "name": "atlas_cafe_0",
-          "display_name": "咖啡馆 · 胡桃｜把咖啡罐放到黄色托盘中央",
+          "display_name": "把咖啡罐放到黄色托盘中央",
           "instruction": "Put the master chef can at the center of the yellow tray.",
           "image": "images/071-native.jpg",
           "image_kind": "generated_render",
@@ -26203,7 +26203,7 @@
           "bm_id": "BM-751",
           "bm_seq": 751,
           "task_uid": "task-7ba18db45ff404994bda",
-          "catalog_revision": "ddb3ee4c0d28589cf195d366380864e244300342b998fa5da8dabc20307713d9",
+          "catalog_revision": "7f3130b83f0b4e935177f07c1b3af0091fa5c252f196b626f7083843272e86c3",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -26229,7 +26229,7 @@
           "suite_label": "咖啡馆",
           "index": 1,
           "name": "atlas_cafe_1",
-          "display_name": "咖啡馆 · 石青｜把勺子收进绿色收纳盒",
+          "display_name": "把勺子收进绿色收纳盒",
           "instruction": "Put the spoon inside the green bin.",
           "image": "images/072-native.jpg",
           "image_kind": "generated_render",
@@ -26271,7 +26271,7 @@
           "bm_id": "BM-752",
           "bm_seq": 752,
           "task_uid": "task-9419c70a118b14245ce3",
-          "catalog_revision": "26ea700523d246e517e6ff48d298359ada54f61ccfef0d9ce75766a20b594e2f",
+          "catalog_revision": "162b6b9084d860120fd84cfdf47f0d856d07bd1841dbd7ca2fa628c342a89e99",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -26297,7 +26297,7 @@
           "suite_label": "咖啡馆",
           "index": 2,
           "name": "atlas_cafe_2",
-          "display_name": "咖啡馆 · 鼠尾草｜把马克杯放到蓝色托盘中央",
+          "display_name": "把马克杯放到蓝色托盘中央",
           "instruction": "Put the mug at the center of the blue tray.",
           "image": "images/073-native.jpg",
           "image_kind": "generated_render",
@@ -26339,7 +26339,7 @@
           "bm_id": "BM-753",
           "bm_seq": 753,
           "task_uid": "task-77eaea8ca8ba018adf2f",
-          "catalog_revision": "84d12493ecbdd83e2ac289a89fa469d888cdbbfe5f5ee9346eb0318feb39c7fe",
+          "catalog_revision": "775e0039ade1d8342a010d5cd2c24fdd691a3f5a056b67ac1ad8ece2b1c55f25",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -26365,7 +26365,7 @@
           "suite_label": "咖啡馆",
           "index": 3,
           "name": "atlas_cafe_3",
-          "display_name": "咖啡馆 · 蜂蜜｜把布丁盒和苹果收进红色收纳盒",
+          "display_name": "把布丁盒和苹果收进红色收纳盒",
           "instruction": "Put the pudding box and the apple inside the red bin.",
           "image": "images/074-native.jpg",
           "image_kind": "generated_render",
@@ -26407,7 +26407,7 @@
           "bm_id": "BM-754",
           "bm_seq": 754,
           "task_uid": "task-aaf08e6834425f88e647",
-          "catalog_revision": "f85c487da0778914919cc9aaf0adc32868280ea8c1c9f76cff83864c6ca86cad",
+          "catalog_revision": "b691d8ef8dc44eea33b860547dad0adc6f4b812693663546c1e13aebaec97df2",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -26433,7 +26433,7 @@
           "suite_label": "咖啡馆",
           "index": 4,
           "name": "atlas_cafe_4",
-          "display_name": "咖啡馆 · 莓果｜把碗放到黄色托盘中央",
+          "display_name": "把碗放到黄色托盘中央",
           "instruction": "Put the bowl at the center of the yellow tray.",
           "image": "images/075-native.jpg",
           "image_kind": "generated_render",
@@ -26475,7 +26475,7 @@
           "bm_id": "BM-755",
           "bm_seq": 755,
           "task_uid": "task-442b00ffd25e844061ca",
-          "catalog_revision": "81095cf286a16461b0f1a8fd9b5c1a20fba13af4dab2e6bcfe99ad0ab3ee2b3f",
+          "catalog_revision": "ef30d0d5817c1a3df39253db889f7ff9995be15e77c208ff06d470645c0b9dae",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -26501,7 +26501,7 @@
           "suite_label": "咖啡馆",
           "index": 5,
           "name": "atlas_cafe_5",
-          "display_name": "咖啡馆 · 雾蓝｜把明胶盒收进绿色收纳盒",
+          "display_name": "把明胶盒收进绿色收纳盒",
           "instruction": "Put the gelatin box inside the green bin.",
           "image": "images/076-native.jpg",
           "image_kind": "generated_render",
@@ -26543,7 +26543,7 @@
           "bm_id": "BM-756",
           "bm_seq": 756,
           "task_uid": "task-84032618905c974f2a83",
-          "catalog_revision": "89cf3d3efca97a6d5e6f767ae9263a15ac63fbf456bbf0cb51b4a806de0befce",
+          "catalog_revision": "d48e5043a734a96b8e9ce72cf3685dbbb5a494df563ac384b6f46c2d50f92bec",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -26569,7 +26569,7 @@
           "suite_label": "咖啡馆",
           "index": 6,
           "name": "atlas_cafe_6",
-          "display_name": "咖啡馆 · 橄榄｜把糖盒放到蓝色托盘中央",
+          "display_name": "把糖盒放到蓝色托盘中央",
           "instruction": "Put the sugar box at the center of the blue tray.",
           "image": "images/077-native.jpg",
           "image_kind": "generated_render",
@@ -26611,7 +26611,7 @@
           "bm_id": "BM-757",
           "bm_seq": 757,
           "task_uid": "task-cf151d9a5bf7f2a49b6d",
-          "catalog_revision": "15bbc1caebac6370afebe90248efa1c94ee7b0f2db70e57ddcc38636bb0f644d",
+          "catalog_revision": "4036a6f497027d4b9d9c8c6d28696b8906de7f230ac2440371272ad40fb8982c",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -26637,7 +26637,7 @@
           "suite_label": "咖啡馆",
           "index": 7,
           "name": "atlas_cafe_7",
-          "display_name": "咖啡馆 · 陶土｜把饼干盒放到红色托盘中央",
+          "display_name": "把饼干盒放到红色托盘中央",
           "instruction": "Put the cracker box at the center of the red tray.",
           "image": "images/078-native.jpg",
           "image_kind": "generated_render",
@@ -26679,7 +26679,7 @@
           "bm_id": "BM-758",
           "bm_seq": 758,
           "task_uid": "task-30d2a4f124bafc609cb8",
-          "catalog_revision": "c760baee588423d819353b490c0a451c9292afdb785688ad229310861083d0ba",
+          "catalog_revision": "4eda74bcc5e361cfd06d40b3edba665d8624be28c7354a50e359a80041ff1f0a",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -26705,7 +26705,7 @@
           "suite_label": "咖啡馆",
           "index": 8,
           "name": "atlas_cafe_8",
-          "display_name": "咖啡馆 · 月白｜把苹果放到黄色托盘中央",
+          "display_name": "把苹果放到黄色托盘中央",
           "instruction": "Put the apple at the center of the yellow tray.",
           "image": "images/079-native.jpg",
           "image_kind": "generated_render",
@@ -26747,7 +26747,7 @@
           "bm_id": "BM-759",
           "bm_seq": 759,
           "task_uid": "task-3c239128457cdc80742b",
-          "catalog_revision": "f816abc458a04c45b6d3ce2a181c3cf9c4cb30989717ecf77eac28a6c24caf2a",
+          "catalog_revision": "cbf9db33d471adc7eb8a0c8307488c340ad5eb5377422f082d4a86c892886c54",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -26773,7 +26773,7 @@
           "suite_label": "咖啡馆",
           "index": 9,
           "name": "atlas_cafe_9",
-          "display_name": "咖啡馆 · 海盐｜把小杯收进绿色收纳盒",
+          "display_name": "把小杯收进绿色收纳盒",
           "instruction": "Put the cups inside the green bin.",
           "image": "images/080-native.jpg",
           "image_kind": "generated_render",
@@ -26815,7 +26815,7 @@
           "bm_id": "BM-760",
           "bm_seq": 760,
           "task_uid": "task-c7d0ab2ba22b28c5b673",
-          "catalog_revision": "39566af272adfd71a0e1fc8888d39c16ad6e56c29286949c2f2203de4ab58c12",
+          "catalog_revision": "0358ebe03fd527708ebca58c083c6f846933c0b07e301934f0541590b8aa2b9e",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -26841,7 +26841,7 @@
           "suite_label": "游戏室",
           "index": 0,
           "name": "atlas_playroom_0",
-          "display_name": "游戏室 · 蜂蜜｜把棒球放到绿色托盘中央",
+          "display_name": "把棒球放到绿色托盘中央",
           "instruction": "Put the baseball at the center of the green tray.",
           "image": "images/081-native.jpg",
           "image_kind": "generated_render",
@@ -26884,7 +26884,7 @@
           "bm_id": "BM-761",
           "bm_seq": 761,
           "task_uid": "task-1390ed0fe830b1ab989d",
-          "catalog_revision": "d846f49e5988955771048f1fd6fb1dcb16e103d50f60e44f071fcb6e119f5179",
+          "catalog_revision": "07686dfadeb6ec0ed149dfd62aead9f6ba0832db90eec25166af7807cfd724b2",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -26910,7 +26910,7 @@
           "suite_label": "游戏室",
           "index": 1,
           "name": "atlas_playroom_1",
-          "display_name": "游戏室 · 莓果｜把泡沫砖收进蓝色收纳盒",
+          "display_name": "把泡沫砖收进蓝色收纳盒",
           "instruction": "Put the foam brick inside the blue bin.",
           "image": "images/082-native.jpg",
           "image_kind": "generated_render",
@@ -26952,7 +26952,7 @@
           "bm_id": "BM-762",
           "bm_seq": 762,
           "task_uid": "task-51efc2772db9de231d30",
-          "catalog_revision": "f75c9f4444095e77ca947d99324881be1bdc7ec734b77ca0bf3e5eacf3cccbf3",
+          "catalog_revision": "c5fad69fcaefb3f2e9e9069de7c35b3c8f8d187f89445ad6593c2b2048358e04",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -26978,7 +26978,7 @@
           "suite_label": "游戏室",
           "index": 2,
           "name": "atlas_playroom_2",
-          "display_name": "游戏室 · 雾蓝｜把魔方放到红色托盘中央",
+          "display_name": "把魔方放到红色托盘中央",
           "instruction": "Put the rubiks cube at the center of the red tray.",
           "image": "images/083-native.jpg",
           "image_kind": "generated_render",
@@ -27020,7 +27020,7 @@
           "bm_id": "BM-763",
           "bm_seq": 763,
           "task_uid": "task-c332d783ce43e05baf7a",
-          "catalog_revision": "1d48d64f26144f17e323424809a0067abe6ba87d422099accb2f36e6d42db32d",
+          "catalog_revision": "8e26f525f61597a48ca87964ce33e93425b0d4327ca7c583d893c622d7de1b02",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -27046,7 +27046,7 @@
           "suite_label": "游戏室",
           "index": 3,
           "name": "atlas_playroom_3",
-          "display_name": "游戏室 · 橄榄｜把网球和积木收进黄色收纳盒",
+          "display_name": "把网球和积木收进黄色收纳盒",
           "instruction": "Put the tennis ball and the lego duplo inside the yellow bin.",
           "image": "images/084-native.jpg",
           "image_kind": "generated_render",
@@ -27088,7 +27088,7 @@
           "bm_id": "BM-764",
           "bm_seq": 764,
           "task_uid": "task-8fc35b10f21b77eada00",
-          "catalog_revision": "8f8fe41652b4fb9fb8b7e94e9310edefbbafaafe7b5e07ff0120e473bbfd0f46",
+          "catalog_revision": "9fa4711a284c640f68b5f5914e672517e00a7850613bc520fba2c2f1c624b069",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -27114,7 +27114,7 @@
           "suite_label": "游戏室",
           "index": 4,
           "name": "atlas_playroom_4",
-          "display_name": "游戏室 · 陶土｜把小足球放到绿色托盘中央",
+          "display_name": "把小足球放到绿色托盘中央",
           "instruction": "Put the mini soccer ball at the center of the green tray.",
           "image": "images/085-native.jpg",
           "image_kind": "generated_render",
@@ -27156,7 +27156,7 @@
           "bm_id": "BM-765",
           "bm_seq": 765,
           "task_uid": "task-be5be642941e5853acd0",
-          "catalog_revision": "11ab6660b6acf247d90710cab7605e4f96b963c19845fb23f7df83227c0efc06",
+          "catalog_revision": "38c46f9bf3ccbdee0744503272fd9d0962f161f04dc907343bb53dbe6331a3c4",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -27182,7 +27182,7 @@
           "suite_label": "游戏室",
           "index": 5,
           "name": "atlas_playroom_5",
-          "display_name": "游戏室 · 月白｜把小杯收进蓝色收纳盒",
+          "display_name": "把小杯收进蓝色收纳盒",
           "instruction": "Put the cups inside the blue bin.",
           "image": "images/086-native.jpg",
           "image_kind": "generated_render",
@@ -27224,7 +27224,7 @@
           "bm_id": "BM-766",
           "bm_seq": 766,
           "task_uid": "task-4e4c804261a032a0d32f",
-          "catalog_revision": "cd7f5b32ed500d7ba7e1df5436c98795a716cc92188da07f5858f0afcf82a07a",
+          "catalog_revision": "4f33e0129db9a332f3597537c445b7c87b836993212e1e390683cebad79bb743",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -27250,7 +27250,7 @@
           "suite_label": "游戏室",
           "index": 6,
           "name": "atlas_playroom_6",
-          "display_name": "游戏室 · 海盐｜把积木放到红色托盘中央",
+          "display_name": "把积木放到红色托盘中央",
           "instruction": "Put the lego duplo at the center of the red tray.",
           "image": "images/087-native.jpg",
           "image_kind": "generated_render",
@@ -27292,7 +27292,7 @@
           "bm_id": "BM-767",
           "bm_seq": 767,
           "task_uid": "task-fc4c5f1896816fc0e1db",
-          "catalog_revision": "5094c447faecfe701597bd6c74b8ac1ce0c4d3e9ffee092845e6907a51d0ed20",
+          "catalog_revision": "22d62129c76b62536e29752ddd439d8bce0ccfccd69f492012ef2ea1d48ca4cd",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -27318,7 +27318,7 @@
           "suite_label": "游戏室",
           "index": 7,
           "name": "atlas_playroom_7",
-          "display_name": "游戏室 · 胡桃｜把高尔夫球和网球收进黄色收纳盒",
+          "display_name": "把高尔夫球和网球收进黄色收纳盒",
           "instruction": "Put the golf ball and the tennis ball inside the yellow bin.",
           "image": "images/088-native.jpg",
           "image_kind": "generated_render",
@@ -27360,7 +27360,7 @@
           "bm_id": "BM-768",
           "bm_seq": 768,
           "task_uid": "task-c036747691a745793677",
-          "catalog_revision": "f681228c7a5fb95b8cba756a29123d0156b97de6e6d71c9d1416688a6a46006a",
+          "catalog_revision": "5b2bbdcabf427deb1737c5df15feaf41799d07c77c6dbccb727669b372e2ea7e",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -27386,7 +27386,7 @@
           "suite_label": "游戏室",
           "index": 8,
           "name": "atlas_playroom_8",
-          "display_name": "游戏室 · 石青｜把垒球放到绿色托盘中央",
+          "display_name": "把垒球放到绿色托盘中央",
           "instruction": "Put the softball at the center of the green tray.",
           "image": "images/089-native.jpg",
           "image_kind": "generated_render",
@@ -27428,7 +27428,7 @@
           "bm_id": "BM-769",
           "bm_seq": 769,
           "task_uid": "task-fcf45d7607f5175d1b98",
-          "catalog_revision": "f8c14e044751b41d1da0e8f2e3a1a67b0f7b55312b93159861f7625f1501f209",
+          "catalog_revision": "8056570259e2c47fee0525865737e0b6a8cb0be93ecddb68c1c8d8c9b13267a5",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -27454,7 +27454,7 @@
           "suite_label": "游戏室",
           "index": 9,
           "name": "atlas_playroom_9",
-          "display_name": "游戏室 · 鼠尾草｜把壁球收进蓝色收纳盒",
+          "display_name": "把壁球收进蓝色收纳盒",
           "instruction": "Put the racquetball inside the blue bin.",
           "image": "images/090-native.jpg",
           "image_kind": "generated_render",
@@ -27496,7 +27496,7 @@
           "bm_id": "BM-770",
           "bm_seq": 770,
           "task_uid": "task-70d7de940bcb70aaeee9",
-          "catalog_revision": "573284df458da854e589f5577b1bf4dd2a4d6dda4118be3d46cf567900853225",
+          "catalog_revision": "ff10c179712ef1736d569ebbfadf611da6f88621b59d0b2c536ebe19cb209297",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -27522,7 +27522,7 @@
           "suite_label": "工作间",
           "index": 0,
           "name": "atlas_workshop_0",
-          "display_name": "工作间 · 橄榄｜把中号夹放到蓝色托盘中央",
+          "display_name": "把中号夹放到蓝色托盘中央",
           "instruction": "Put the medium clamp at the center of the blue tray.",
           "image": "images/091-native.jpg",
           "image_kind": "generated_render",
@@ -27565,7 +27565,7 @@
           "bm_id": "BM-771",
           "bm_seq": 771,
           "task_uid": "task-948194f09c04909b8368",
-          "catalog_revision": "5bf3d087122b90f0f569a3892e4f11c3f33e1e83ea8bed08b6c8ce45002805f1",
+          "catalog_revision": "e8ff8771d53cd419836709404199f6eb57f27aba3acac528bafccb7b5ad5c978",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -27591,7 +27591,7 @@
           "suite_label": "工作间",
           "index": 1,
           "name": "atlas_workshop_1",
-          "display_name": "工作间 · 陶土｜把挂锁收进红色收纳盒",
+          "display_name": "把挂锁收进红色收纳盒",
           "instruction": "Put the padlock inside the red bin.",
           "image": "images/092-native.jpg",
           "image_kind": "generated_render",
@@ -27633,7 +27633,7 @@
           "bm_id": "BM-772",
           "bm_seq": 772,
           "task_uid": "task-b276bbf9c1f04fa48ae5",
-          "catalog_revision": "7d3a313fb180d2187060c5d7b19b4a6a7d02b10e679460f960173ac312db71cb",
+          "catalog_revision": "642c3f18cff1a0ce532215cddaffdfaddd3df2335e9208f731338f927e42cbfc",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -27659,7 +27659,7 @@
           "suite_label": "工作间",
           "index": 2,
           "name": "atlas_workshop_2",
-          "display_name": "工作间 · 月白｜把记号笔放到黄色托盘中央",
+          "display_name": "把记号笔放到黄色托盘中央",
           "instruction": "Put the large marker at the center of the yellow tray.",
           "image": "images/093-native.jpg",
           "image_kind": "generated_render",
@@ -27701,7 +27701,7 @@
           "bm_id": "BM-773",
           "bm_seq": 773,
           "task_uid": "task-106f93a39083979904e4",
-          "catalog_revision": "f5d014b61ab7970eae6f6a0ee6d32f1d0ad76d3fd164fcb6065f24a7f76fb31c",
+          "catalog_revision": "924078effb9f45628e1ea3b1758b1b4200a9cd41e13275cd1b41d86cba67f602",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -27727,7 +27727,7 @@
           "suite_label": "工作间",
           "index": 3,
           "name": "atlas_workshop_3",
-          "display_name": "工作间 · 海盐｜把一字螺丝刀和挂锁收进绿色收纳盒",
+          "display_name": "把一字螺丝刀和挂锁收进绿色收纳盒",
           "instruction": "Put the flat screwdriver and the padlock inside the green bin.",
           "image": "images/094-native.jpg",
           "image_kind": "generated_render",
@@ -27769,7 +27769,7 @@
           "bm_id": "BM-774",
           "bm_seq": 774,
           "task_uid": "task-88ebb0a9d90e421143cd",
-          "catalog_revision": "95ac35faa2cc3733f7eb4155d46aa6e33093e610d84b9f6237bc21de8f5b5d63",
+          "catalog_revision": "d5f1e708dc0b7fa4ba5b19bb09816c7fbd36d5f925d6b9759613544ddffd330c",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -27795,7 +27795,7 @@
           "suite_label": "工作间",
           "index": 4,
           "name": "atlas_workshop_4",
-          "display_name": "工作间 · 胡桃｜把海绵放到蓝色托盘中央",
+          "display_name": "把海绵放到蓝色托盘中央",
           "instruction": "Put the sponge at the center of the blue tray.",
           "image": "images/095-native.jpg",
           "image_kind": "generated_render",
@@ -27837,7 +27837,7 @@
           "bm_id": "BM-775",
           "bm_seq": 775,
           "task_uid": "task-140c92fd71c7487f9dc3",
-          "catalog_revision": "af37ecde61b608b2e8c2208574ec276e2c7da9b0170abe416869fcccdd7594af",
+          "catalog_revision": "ca0e49e326332949b32c2e24dab1f66f37e75efeebbcbbb64d4bcf11fb6b2a8b",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -27863,7 +27863,7 @@
           "suite_label": "工作间",
           "index": 5,
           "name": "atlas_workshop_5",
-          "display_name": "工作间 · 石青｜把活动扳手收进红色收纳盒",
+          "display_name": "把活动扳手收进红色收纳盒",
           "instruction": "Put the adjustable wrench inside the red bin.",
           "image": "images/096-native.jpg",
           "image_kind": "generated_render",
@@ -27905,7 +27905,7 @@
           "bm_id": "BM-776",
           "bm_seq": 776,
           "task_uid": "task-eabb7cb16a9f37b16e55",
-          "catalog_revision": "29ade7963ea919b907bda8eb13aee6b6d9edc32ca2af7c423193e4d4d829803b",
+          "catalog_revision": "a14e2a1f93a8c8ed8f88fc163097acfdeb46fcd0a6b453e76ca5a3fdd6f97146",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -27931,7 +27931,7 @@
           "suite_label": "工作间",
           "index": 6,
           "name": "atlas_workshop_6",
-          "display_name": "工作间 · 鼠尾草｜把十字螺丝刀放到黄色托盘中央",
+          "display_name": "把十字螺丝刀放到黄色托盘中央",
           "instruction": "Put the phillips screwdriver at the center of the yellow tray.",
           "image": "images/097-native.jpg",
           "image_kind": "generated_render",
@@ -27973,7 +27973,7 @@
           "bm_id": "BM-777",
           "bm_seq": 777,
           "task_uid": "task-adcb0f136afba6667d65",
-          "catalog_revision": "adbfa85d43018a9274786ebaada000d9229bf951c640a4cc36cf3f52030170a9",
+          "catalog_revision": "12697972eb19ca12c7b024f1a6311bf11be3a0faacc60a25daaa4580c8b7028b",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -27999,7 +27999,7 @@
           "suite_label": "工作间",
           "index": 7,
           "name": "atlas_workshop_7",
-          "display_name": "工作间 · 蜂蜜｜把大号夹和记号笔收进绿色收纳盒",
+          "display_name": "把大号夹和记号笔收进绿色收纳盒",
           "instruction": "Put the large clamp and the large marker inside the green bin.",
           "image": "images/098-native.jpg",
           "image_kind": "generated_render",
@@ -28041,7 +28041,7 @@
           "bm_id": "BM-778",
           "bm_seq": 778,
           "task_uid": "task-9b6027635fbc45d8bfe7",
-          "catalog_revision": "72f25967235cba31ab400adfc5c3c7454fc03be4faaec8af38a56115d450d771",
+          "catalog_revision": "5ac34ddbcbbc4d55e3fafb15acc99a45505fc37fd4845d4191e37d81c93a4997",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -28067,7 +28067,7 @@
           "suite_label": "工作间",
           "index": 8,
           "name": "atlas_workshop_8",
-          "display_name": "工作间 · 莓果｜把电钻放到蓝色托盘中央",
+          "display_name": "把电钻放到蓝色托盘中央",
           "instruction": "Put the power drill at the center of the blue tray.",
           "image": "images/099-native.jpg",
           "image_kind": "generated_render",
@@ -28109,7 +28109,7 @@
           "bm_id": "BM-779",
           "bm_seq": 779,
           "task_uid": "task-47eef06cf5d5963f529f",
-          "catalog_revision": "cd00d893e815c1c9d6d54377145f64a62719cee20379d47ed23b09599f61c13d",
+          "catalog_revision": "5235f8dcf6a7b6a698a2f7f198e8a7820473b242bc9530994b3a602ec5223398",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -28135,7 +28135,7 @@
           "suite_label": "工作间",
           "index": 9,
           "name": "atlas_workshop_9",
-          "display_name": "工作间 · 雾蓝｜把泡沫砖收进红色收纳盒",
+          "display_name": "把泡沫砖收进红色收纳盒",
           "instruction": "Put the foam brick inside the red bin.",
           "image": "images/100-native.jpg",
           "image_kind": "generated_render",
@@ -28177,7 +28177,7 @@
           "bm_id": "BM-780",
           "bm_seq": 780,
           "task_uid": "task-8e591959027f5e5d38af",
-          "catalog_revision": "fad70669e129521eb584a5af09213d81df8a1f14ac5bb8950af07b1d949c59df",
+          "catalog_revision": "05ebc1547e852e5d37e3437d115d23bb974c45e1d9d50ad0cfae014085272bee",
           "benchmark_label": "自生成 · SceneGen",
           "media": [
             {
@@ -49536,7 +49536,7 @@
       "suite_label": "厨房",
       "index": 0,
       "name": "atlas_kitchen_0",
-      "display_name": "厨房 · 海盐｜把碗放到绿色托盘中央",
+      "display_name": "把碗放到绿色托盘中央",
       "instruction": "Put the bowl at the center of the green tray.",
       "image": "images/001-native.jpg",
       "image_kind": "generated_render",
@@ -49579,7 +49579,7 @@
       "bm_id": "BM-681",
       "bm_seq": 681,
       "task_uid": "task-b0a35b24d3ca0588a588",
-      "catalog_revision": "fd83fe52746f6674af948bb86b423438425025a99008e4985b22d5340f202aeb",
+      "catalog_revision": "c048ef384dadbcbf4d49f0232d3da6070cffae0af4428cb41e10a31a2241dfd3",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -49605,7 +49605,7 @@
       "suite_label": "厨房",
       "index": 1,
       "name": "atlas_kitchen_1",
-      "display_name": "厨房 · 胡桃｜把苹果收进蓝色收纳盒",
+      "display_name": "把苹果收进蓝色收纳盒",
       "instruction": "Put the apple inside the blue bin.",
       "image": "images/002-native.jpg",
       "image_kind": "generated_render",
@@ -49647,7 +49647,7 @@
       "bm_id": "BM-682",
       "bm_seq": 682,
       "task_uid": "task-7e3ec6bdc4fa23375a80",
-      "catalog_revision": "1e1311de7ad9939239d6ff317294b5ff6858faa007945bd803e5fa415a3a29b4",
+      "catalog_revision": "a54521781eb6aa8d92075538eacc20d166990d0cb19a461063c83d8d5412bf85",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -49673,7 +49673,7 @@
       "suite_label": "厨房",
       "index": 2,
       "name": "atlas_kitchen_2",
-      "display_name": "厨房 · 石青｜把芥末瓶放到红色托盘中央",
+      "display_name": "把芥末瓶放到红色托盘中央",
       "instruction": "Put the mustard bottle at the center of the red tray.",
       "image": "images/003-native.jpg",
       "image_kind": "generated_render",
@@ -49715,7 +49715,7 @@
       "bm_id": "BM-683",
       "bm_seq": 683,
       "task_uid": "task-08b04b1817f60e7d0034",
-      "catalog_revision": "d8a208d6391ce9023701d3f858d99284879ad32c2ad5f2722f20632d119dd9a3",
+      "catalog_revision": "a8d1ea191220b6db69015a052a640d636c2396af7d9667f9fba8d3437e47da7e",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -49741,7 +49741,7 @@
       "suite_label": "厨房",
       "index": 3,
       "name": "atlas_kitchen_3",
-      "display_name": "厨房 · 鼠尾草｜把金枪鱼罐头和番茄汤罐头收进黄色收纳盒",
+      "display_name": "把金枪鱼罐头和番茄汤罐头收进黄色收纳盒",
       "instruction": "Put the tuna fish can and the tomato soup can inside the yellow bin.",
       "image": "images/004-native.jpg",
       "image_kind": "generated_render",
@@ -49783,7 +49783,7 @@
       "bm_id": "BM-684",
       "bm_seq": 684,
       "task_uid": "task-b8da5cf166107edf04dc",
-      "catalog_revision": "26c6d3b8ce4f5eff84dfb417fa8bd845311411907324e25d008c1c990b932aee",
+      "catalog_revision": "7408546e43263ddd0bc3c8f7b660680cd43e1bfe6a99dca4f2a257a91d720ee1",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -49809,7 +49809,7 @@
       "suite_label": "厨房",
       "index": 4,
       "name": "atlas_kitchen_4",
-      "display_name": "厨房 · 蜂蜜｜把海绵放到绿色托盘中央",
+      "display_name": "把海绵放到绿色托盘中央",
       "instruction": "Put the sponge at the center of the green tray.",
       "image": "images/005-native.jpg",
       "image_kind": "generated_render",
@@ -49851,7 +49851,7 @@
       "bm_id": "BM-685",
       "bm_seq": 685,
       "task_uid": "task-ea9a8b5a180c91aba43c",
-      "catalog_revision": "7e7c0c5faf44400388f3d5c4fec3d5e96b0bb6a88a0f4d95e25b992f01c8af25",
+      "catalog_revision": "a945620c67001aaab322ae88e63834f2f5ae155c47fbfebf1c7daec655a6ea98",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -49877,7 +49877,7 @@
       "suite_label": "厨房",
       "index": 5,
       "name": "atlas_kitchen_5",
-      "display_name": "厨房 · 莓果｜把番茄汤罐头收进蓝色收纳盒",
+      "display_name": "把番茄汤罐头收进蓝色收纳盒",
       "instruction": "Put the tomato soup can inside the blue bin.",
       "image": "images/006-native.jpg",
       "image_kind": "generated_render",
@@ -49919,7 +49919,7 @@
       "bm_id": "BM-686",
       "bm_seq": 686,
       "task_uid": "task-e8d4d7eb92854e26780e",
-      "catalog_revision": "6da9c0192d0bc3d87b047bdf8fa52374f6235f6a20caa7f40230c33946193e2b",
+      "catalog_revision": "b5685b4164371dcd6069b8657d34aa529b1dc75a808de514abfdbc0709c2f401",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -49945,7 +49945,7 @@
       "suite_label": "厨房",
       "index": 6,
       "name": "atlas_kitchen_6",
-      "display_name": "厨房 · 雾蓝｜把柠檬放到红色托盘中央",
+      "display_name": "把柠檬放到红色托盘中央",
       "instruction": "Put the lemon at the center of the red tray.",
       "image": "images/007-native.jpg",
       "image_kind": "generated_render",
@@ -49987,7 +49987,7 @@
       "bm_id": "BM-687",
       "bm_seq": 687,
       "task_uid": "task-84e5ef0707b9f393efed",
-      "catalog_revision": "43ba183ebb3f8f861b23fc08f02cab17e78a885beca7d3d10dc27e76f32409d9",
+      "catalog_revision": "f4df5a33064bb984f3019c84acdcea46642055db42915f1bc69ac25f9801e0cd",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -50013,7 +50013,7 @@
       "suite_label": "厨房",
       "index": 7,
       "name": "atlas_kitchen_7",
-      "display_name": "厨房 · 橄榄｜把勺子和苹果收进黄色收纳盒",
+      "display_name": "把勺子和苹果收进黄色收纳盒",
       "instruction": "Put the spoon and the apple inside the yellow bin.",
       "image": "images/008-native.jpg",
       "image_kind": "generated_render",
@@ -50055,7 +50055,7 @@
       "bm_id": "BM-688",
       "bm_seq": 688,
       "task_uid": "task-f0d866da02aed9f80b5e",
-      "catalog_revision": "19664cd992fd34e53f069876bcfdc8852c011b29ce58cf1b99da7e9b8a76fda8",
+      "catalog_revision": "620af8f5c85c9ca81abd5a2d8492e694f97ca9b20d4c2a6e970a68bf70ae29ee",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -50081,7 +50081,7 @@
       "suite_label": "厨房",
       "index": 8,
       "name": "atlas_kitchen_8",
-      "display_name": "厨房 · 陶土｜把马克杯放到绿色托盘中央",
+      "display_name": "把马克杯放到绿色托盘中央",
       "instruction": "Put the mug at the center of the green tray.",
       "image": "images/009-native.jpg",
       "image_kind": "generated_render",
@@ -50123,7 +50123,7 @@
       "bm_id": "BM-689",
       "bm_seq": 689,
       "task_uid": "task-0e1945e2eb80c3c5cd07",
-      "catalog_revision": "cfa1e07b9fe43bad37f933b7d5432746415b1df6685337c225d5538a5279e1f2",
+      "catalog_revision": "7fe404f781569d72743d434f44d5d06bce5cba780f18137157d012b705c225c5",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -50149,7 +50149,7 @@
       "suite_label": "厨房",
       "index": 9,
       "name": "atlas_kitchen_9",
-      "display_name": "厨房 · 月白｜把橙子收进蓝色收纳盒",
+      "display_name": "把橙子收进蓝色收纳盒",
       "instruction": "Put the orange inside the blue bin.",
       "image": "images/010-native.jpg",
       "image_kind": "generated_render",
@@ -50191,7 +50191,7 @@
       "bm_id": "BM-690",
       "bm_seq": 690,
       "task_uid": "task-b0aa6730057cb66c984b",
-      "catalog_revision": "caeded841d2b278194b24baf205108cbde603fce9703edad19bd0e3355b1e510",
+      "catalog_revision": "b1b8ec562a1bb1764d4113f7f1d2f5b2cd2329526fc51e59bde2b62721455216",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -50217,7 +50217,7 @@
       "suite_label": "客厅",
       "index": 0,
       "name": "atlas_lounge_0",
-      "display_name": "客厅 · 鼠尾草｜把马克杯放到蓝色托盘中央",
+      "display_name": "把马克杯放到蓝色托盘中央",
       "instruction": "Put the mug at the center of the blue tray.",
       "image": "images/011-native.jpg",
       "image_kind": "generated_render",
@@ -50260,7 +50260,7 @@
       "bm_id": "BM-691",
       "bm_seq": 691,
       "task_uid": "task-a53a484f74d770d401d4",
-      "catalog_revision": "9f5f6b08f7363ff54bc321f7ec0ca7736f3bdb6b66a86ac601f1304233022760",
+      "catalog_revision": "3452c0d158dc267f01befa296e0cf1b68a8719c264512ad608832d30a7878622",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -50286,7 +50286,7 @@
       "suite_label": "客厅",
       "index": 1,
       "name": "atlas_lounge_1",
-      "display_name": "客厅 · 蜂蜜｜把魔方收进红色收纳盒",
+      "display_name": "把魔方收进红色收纳盒",
       "instruction": "Put the rubiks cube inside the red bin.",
       "image": "images/012-native.jpg",
       "image_kind": "generated_render",
@@ -50328,7 +50328,7 @@
       "bm_id": "BM-692",
       "bm_seq": 692,
       "task_uid": "task-0642f460f595d732f35b",
-      "catalog_revision": "c1115cd8ff2bb52e80c89c18fc25fc0d7713ba58661bad7fe630e15eb0ff1e7b",
+      "catalog_revision": "28d45851af40fa670ec18cd7b36a32b276b224ae81e94254707f1dc573751a71",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -50354,7 +50354,7 @@
       "suite_label": "客厅",
       "index": 2,
       "name": "atlas_lounge_2",
-      "display_name": "客厅 · 莓果｜把苹果放到黄色托盘中央",
+      "display_name": "把苹果放到黄色托盘中央",
       "instruction": "Put the apple at the center of the yellow tray.",
       "image": "images/013-native.jpg",
       "image_kind": "generated_render",
@@ -50396,7 +50396,7 @@
       "bm_id": "BM-693",
       "bm_seq": 693,
       "task_uid": "task-c7ca4268ec6485f62eb8",
-      "catalog_revision": "1d6bd00d94717ded4f8085946253cdc4ec062d3f21363cf689241240f30a05dd",
+      "catalog_revision": "199c7990a7bba2f2758ace289c3f57f85dd18aef7dceb874533b3c2d5508ae7e",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -50422,7 +50422,7 @@
       "suite_label": "客厅",
       "index": 3,
       "name": "atlas_lounge_3",
-      "display_name": "客厅 · 雾蓝｜把网球和小杯收进绿色收纳盒",
+      "display_name": "把网球和小杯收进绿色收纳盒",
       "instruction": "Put the tennis ball and the cups inside the green bin.",
       "image": "images/014-native.jpg",
       "image_kind": "generated_render",
@@ -50464,7 +50464,7 @@
       "bm_id": "BM-694",
       "bm_seq": 694,
       "task_uid": "task-ecf18636123cd9c18d47",
-      "catalog_revision": "a01f1a2158bcad27eba3d96ab892b031fc9859cb85cfb01139dc279bb68bc6e5",
+      "catalog_revision": "e7204a2cb32afa1d1bd8167c07441bf600b6edc47af5fd31da4bd77ce3f30c89",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -50490,7 +50490,7 @@
       "suite_label": "客厅",
       "index": 4,
       "name": "atlas_lounge_4",
-      "display_name": "客厅 · 橄榄｜把桃子放到蓝色托盘中央",
+      "display_name": "把桃子放到蓝色托盘中央",
       "instruction": "Put the peach at the center of the blue tray.",
       "image": "images/015-native.jpg",
       "image_kind": "generated_render",
@@ -50532,7 +50532,7 @@
       "bm_id": "BM-695",
       "bm_seq": 695,
       "task_uid": "task-b20001d2f07ff797e9c9",
-      "catalog_revision": "24c2356dfb14191823d04404ac34ac60948b6e509c70da5fec0c50a35948b3c6",
+      "catalog_revision": "a692b2a11d133712ea8ae7eab6e73a257cc28f4df5038a867bb06bd7cbd536b8",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -50558,7 +50558,7 @@
       "suite_label": "客厅",
       "index": 5,
       "name": "atlas_lounge_5",
-      "display_name": "客厅 · 陶土｜把记号笔收进红色收纳盒",
+      "display_name": "把记号笔收进红色收纳盒",
       "instruction": "Put the large marker inside the red bin.",
       "image": "images/016-native.jpg",
       "image_kind": "generated_render",
@@ -50600,7 +50600,7 @@
       "bm_id": "BM-696",
       "bm_seq": 696,
       "task_uid": "task-f5d677bc40b9cca1af7e",
-      "catalog_revision": "8c737ec3f0789eae47f5758fd2a6326b0c916b3cc0ec54d5bfa76966e287dccf",
+      "catalog_revision": "90f3b619933c467c844f2165083650221dd37e71254eda5d575ef573b80e3ebe",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -50626,7 +50626,7 @@
       "suite_label": "客厅",
       "index": 6,
       "name": "atlas_lounge_6",
-      "display_name": "客厅 · 月白｜把碗放到黄色托盘中央",
+      "display_name": "把碗放到黄色托盘中央",
       "instruction": "Put the bowl at the center of the yellow tray.",
       "image": "images/017-native.jpg",
       "image_kind": "generated_render",
@@ -50668,7 +50668,7 @@
       "bm_id": "BM-697",
       "bm_seq": 697,
       "task_uid": "task-97991cccb478f1651073",
-      "catalog_revision": "9f4e8cc55d62314e32903ffcaf4fd3e3e4ce2ff266c8a5769efbc1990e3f19a4",
+      "catalog_revision": "1c80ca0d53b2422301b9197ef743f8dc73838d0de48ed763490e3ac764a080a9",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -50694,7 +50694,7 @@
       "suite_label": "客厅",
       "index": 7,
       "name": "atlas_lounge_7",
-      "display_name": "客厅 · 海盐｜把橙子和马克杯收进绿色收纳盒",
+      "display_name": "把橙子和马克杯收进绿色收纳盒",
       "instruction": "Put the orange and the mug inside the green bin.",
       "image": "images/018-native.jpg",
       "image_kind": "generated_render",
@@ -50736,7 +50736,7 @@
       "bm_id": "BM-698",
       "bm_seq": 698,
       "task_uid": "task-347b6860a201fd7775fc",
-      "catalog_revision": "d1c4e3bf690bbd0107a23c4b113b79fdc9195b44fafe19fbc17c31832f0bca5c",
+      "catalog_revision": "d2447440aad43e3872b9700d0d7c59aaae0cf89e9ed1a8d09116e986e823eaba",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -50762,7 +50762,7 @@
       "suite_label": "客厅",
       "index": 8,
       "name": "atlas_lounge_8",
-      "display_name": "客厅 · 胡桃｜把小杯放到蓝色托盘中央",
+      "display_name": "把小杯放到蓝色托盘中央",
       "instruction": "Put the cups at the center of the blue tray.",
       "image": "images/019-native.jpg",
       "image_kind": "generated_render",
@@ -50804,7 +50804,7 @@
       "bm_id": "BM-699",
       "bm_seq": 699,
       "task_uid": "task-4f63592aa414bf1b7d0d",
-      "catalog_revision": "491d69cc78eb482826e164ffb044fb4f6b839a6c443e633dda27526bd8724313",
+      "catalog_revision": "c68c7f895697a66d001078b55e8bfe9f620577fe682ea602349fe6c551cd1040",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -50830,7 +50830,7 @@
       "suite_label": "客厅",
       "index": 9,
       "name": "atlas_lounge_9",
-      "display_name": "客厅 · 石青｜把棒球收进红色收纳盒",
+      "display_name": "把棒球收进红色收纳盒",
       "instruction": "Put the baseball inside the red bin.",
       "image": "images/020-native.jpg",
       "image_kind": "generated_render",
@@ -50872,7 +50872,7 @@
       "bm_id": "BM-700",
       "bm_seq": 700,
       "task_uid": "task-463eade3eff5c87cf2b3",
-      "catalog_revision": "e18da3f9f906a094fb121b86cc7c0f924564be0d502e2e85146a00046a532e1d",
+      "catalog_revision": "c19e75e1a86d3fbc220fa96b384a45bc7229c46ec65510592641fecbd6a68f92",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -50898,7 +50898,7 @@
       "suite_label": "卧室",
       "index": 0,
       "name": "atlas_bedroom_0",
-      "display_name": "卧室 · 雾蓝｜把记号笔放到红色托盘中央",
+      "display_name": "把记号笔放到红色托盘中央",
       "instruction": "Put the large marker at the center of the red tray.",
       "image": "images/021-native.jpg",
       "image_kind": "generated_render",
@@ -50941,7 +50941,7 @@
       "bm_id": "BM-701",
       "bm_seq": 701,
       "task_uid": "task-24d519a593093a8766a7",
-      "catalog_revision": "6c05aa243adf1f8700d84ee588980832063687858378cb0547a85f93e4d0a248",
+      "catalog_revision": "58a52157bd2106ea6178928a1a98048a2a0947762806591fe895186440eb101f",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -50967,7 +50967,7 @@
       "suite_label": "卧室",
       "index": 1,
       "name": "atlas_bedroom_1",
-      "display_name": "卧室 · 橄榄｜把马克杯收进黄色收纳盒",
+      "display_name": "把马克杯收进黄色收纳盒",
       "instruction": "Put the mug inside the yellow bin.",
       "image": "images/022-native.jpg",
       "image_kind": "generated_render",
@@ -51009,7 +51009,7 @@
       "bm_id": "BM-702",
       "bm_seq": 702,
       "task_uid": "task-c410ba357b641a80e622",
-      "catalog_revision": "d52ea964c846983f11a34863ac42640e472d3bdfc8e6a675a6510f998d8d00ad",
+      "catalog_revision": "a689e6b07f41b828fba5f27e3e8b511c7829c1dcbdf0ed44291a53f8a5e203af",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -51035,7 +51035,7 @@
       "suite_label": "卧室",
       "index": 2,
       "name": "atlas_bedroom_2",
-      "display_name": "卧室 · 陶土｜把魔方放到绿色托盘中央",
+      "display_name": "把魔方放到绿色托盘中央",
       "instruction": "Put the rubiks cube at the center of the green tray.",
       "image": "images/023-native.jpg",
       "image_kind": "generated_render",
@@ -51077,7 +51077,7 @@
       "bm_id": "BM-703",
       "bm_seq": 703,
       "task_uid": "task-2e3f3226b4d28c9ca5e0",
-      "catalog_revision": "66296234400fbc413f6c6d420a3eb6f29500258940c82f8dc91c209713ec07f3",
+      "catalog_revision": "23ebe851a6f88dbb3f123a5b25104079b7c24282f1b13e9378bd14407ac54aa8",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -51103,7 +51103,7 @@
       "suite_label": "卧室",
       "index": 3,
       "name": "atlas_bedroom_3",
-      "display_name": "卧室 · 月白｜把泡沫砖和小杯收进蓝色收纳盒",
+      "display_name": "把泡沫砖和小杯收进蓝色收纳盒",
       "instruction": "Put the foam brick and the cups inside the blue bin.",
       "image": "images/024-native.jpg",
       "image_kind": "generated_render",
@@ -51145,7 +51145,7 @@
       "bm_id": "BM-704",
       "bm_seq": 704,
       "task_uid": "task-4c7f497ab4eefdb8b04f",
-      "catalog_revision": "d3961a2b04e29a08db22dd42dfe2c0cc9c62cfa41cf230d9a76d78de55bfaf11",
+      "catalog_revision": "070586a7a60db5f65d2ee0e6120cb4a2c0df009e3f9842f8b1103b7258876a4d",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -51171,7 +51171,7 @@
       "suite_label": "卧室",
       "index": 4,
       "name": "atlas_bedroom_4",
-      "display_name": "卧室 · 海盐｜把网球放到红色托盘中央",
+      "display_name": "把网球放到红色托盘中央",
       "instruction": "Put the tennis ball at the center of the red tray.",
       "image": "images/025-native.jpg",
       "image_kind": "generated_render",
@@ -51213,7 +51213,7 @@
       "bm_id": "BM-705",
       "bm_seq": 705,
       "task_uid": "task-81ac89b9882cd9dfbb5b",
-      "catalog_revision": "d811f8f6738dd0f2e1db3a0e546de78927dab119ad02c176feeea8d07d994363",
+      "catalog_revision": "869f06f2d565393bbf6990f5a65d8d2dcc306e944ab01e5021a0c199d2a5ef4f",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -51239,7 +51239,7 @@
       "suite_label": "卧室",
       "index": 5,
       "name": "atlas_bedroom_5",
-      "display_name": "卧室 · 胡桃｜把小杯收进黄色收纳盒",
+      "display_name": "把小杯收进黄色收纳盒",
       "instruction": "Put the cups inside the yellow bin.",
       "image": "images/026-native.jpg",
       "image_kind": "generated_render",
@@ -51281,7 +51281,7 @@
       "bm_id": "BM-706",
       "bm_seq": 706,
       "task_uid": "task-0467f34039d2b179898e",
-      "catalog_revision": "802354b73fade3a6088b86afc6b25cb345aacd0846c12b9385ff6e8dde02ce7c",
+      "catalog_revision": "8b7ebc0e6d10ddbc608ba4bdcfc1c6ffa03b0b5e71705a9ed7787cbd520c3b83",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -51307,7 +51307,7 @@
       "suite_label": "卧室",
       "index": 6,
       "name": "atlas_bedroom_6",
-      "display_name": "卧室 · 石青｜把苹果放到绿色托盘中央",
+      "display_name": "把苹果放到绿色托盘中央",
       "instruction": "Put the apple at the center of the green tray.",
       "image": "images/027-native.jpg",
       "image_kind": "generated_render",
@@ -51349,7 +51349,7 @@
       "bm_id": "BM-707",
       "bm_seq": 707,
       "task_uid": "task-3fab21cccad32abac81a",
-      "catalog_revision": "6c62b759b58de829d6291abbc1dae6018123890ee711fe92800de7358cdd700d",
+      "catalog_revision": "44c5e5def0c2f5e66757bac7ca0ef3b06d4d128d2546e08bbaa3a0f65cb935d9",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -51375,7 +51375,7 @@
       "suite_label": "卧室",
       "index": 7,
       "name": "atlas_bedroom_7",
-      "display_name": "卧室 · 鼠尾草｜把挂锁和苹果收进蓝色收纳盒",
+      "display_name": "把挂锁和苹果收进蓝色收纳盒",
       "instruction": "Put the padlock and the apple inside the blue bin.",
       "image": "images/028-native.jpg",
       "image_kind": "generated_render",
@@ -51417,7 +51417,7 @@
       "bm_id": "BM-708",
       "bm_seq": 708,
       "task_uid": "task-73528e837263492b93d0",
-      "catalog_revision": "e0b8e2fc13b84949d928534002af861358f492824b16ff96a9b90920d433ea43",
+      "catalog_revision": "f93effb145558f9c6d85b9015fd6ca1135cdfd9df9227ee953a0148fc63ccfcc",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -51443,7 +51443,7 @@
       "suite_label": "卧室",
       "index": 8,
       "name": "atlas_bedroom_8",
-      "display_name": "卧室 · 蜂蜜｜把海绵放到红色托盘中央",
+      "display_name": "把海绵放到红色托盘中央",
       "instruction": "Put the sponge at the center of the red tray.",
       "image": "images/029-native.jpg",
       "image_kind": "generated_render",
@@ -51485,7 +51485,7 @@
       "bm_id": "BM-709",
       "bm_seq": 709,
       "task_uid": "task-d5dec09570d3263d015e",
-      "catalog_revision": "3f9870d2e4a113addb565e7abc92e39f8de03adc72b5de78a76db6ba8ab23e2d",
+      "catalog_revision": "c3d4000da6d90fa0e2b17dcfc025a1a69a631dccb67d3468fa52025920ee463a",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -51511,7 +51511,7 @@
       "suite_label": "卧室",
       "index": 9,
       "name": "atlas_bedroom_9",
-      "display_name": "卧室 · 莓果｜把棒球收进黄色收纳盒",
+      "display_name": "把棒球收进黄色收纳盒",
       "instruction": "Put the baseball inside the yellow bin.",
       "image": "images/030-native.jpg",
       "image_kind": "generated_render",
@@ -51553,7 +51553,7 @@
       "bm_id": "BM-710",
       "bm_seq": 710,
       "task_uid": "task-9bbb471ae587ce6747c3",
-      "catalog_revision": "02216cdae0a4453ed10ffdcebb3ef988e36c08e4904bc9f44199543b4c367f3b",
+      "catalog_revision": "86edf368a3588d0c34da7a4d2c07fe35ed4b26215c55ac7b82ee6c5db05ff82b",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -51579,7 +51579,7 @@
       "suite_label": "书房",
       "index": 0,
       "name": "atlas_library_0",
-      "display_name": "书房 · 月白｜把马克杯放到黄色托盘中央",
+      "display_name": "把马克杯放到黄色托盘中央",
       "instruction": "Put the mug at the center of the yellow tray.",
       "image": "images/031-native.jpg",
       "image_kind": "generated_render",
@@ -51622,7 +51622,7 @@
       "bm_id": "BM-711",
       "bm_seq": 711,
       "task_uid": "task-9f3ec1abd2a20d19f6cc",
-      "catalog_revision": "099153fafd6f0da3f79a6647f3f811fe9c9d31dedaa89db5950c3059fa729b09",
+      "catalog_revision": "1c05ccac32a01145f254aaef42e3eb579a5f5387f13b21a7d8e63cde84b4b409",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -51648,7 +51648,7 @@
       "suite_label": "书房",
       "index": 1,
       "name": "atlas_library_1",
-      "display_name": "书房 · 海盐｜把记号笔收进绿色收纳盒",
+      "display_name": "把记号笔收进绿色收纳盒",
       "instruction": "Put the large marker inside the green bin.",
       "image": "images/032-native.jpg",
       "image_kind": "generated_render",
@@ -51690,7 +51690,7 @@
       "bm_id": "BM-712",
       "bm_seq": 712,
       "task_uid": "task-c4f53ee7fa29f97927a4",
-      "catalog_revision": "431caab85ee86993e34c950c5b104ece75e33e8fdee1da64a236d3d422120516",
+      "catalog_revision": "0a0b3e2e0b4a52608eb148ff7dde32fc5cf62230b84c0a3def4f15d552c86476",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -51716,7 +51716,7 @@
       "suite_label": "书房",
       "index": 2,
       "name": "atlas_library_2",
-      "display_name": "书房 · 胡桃｜把挂锁放到蓝色托盘中央",
+      "display_name": "把挂锁放到蓝色托盘中央",
       "instruction": "Put the padlock at the center of the blue tray.",
       "image": "images/033-native.jpg",
       "image_kind": "generated_render",
@@ -51758,7 +51758,7 @@
       "bm_id": "BM-713",
       "bm_seq": 713,
       "task_uid": "task-e522acd92d23b4f213d0",
-      "catalog_revision": "f6c45956c6aa5d40240e0c1d3030e95f901c26cc462128a1be78535e89d438e8",
+      "catalog_revision": "2acfd9dde8091fa559b0501a00aab136d5c36b4955467383165ea869887f4026",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -51784,7 +51784,7 @@
       "suite_label": "书房",
       "index": 3,
       "name": "atlas_library_3",
-      "display_name": "书房 · 石青｜把苹果和柠檬收进红色收纳盒",
+      "display_name": "把苹果和柠檬收进红色收纳盒",
       "instruction": "Put the apple and the lemon inside the red bin.",
       "image": "images/034-native.jpg",
       "image_kind": "generated_render",
@@ -51826,7 +51826,7 @@
       "bm_id": "BM-714",
       "bm_seq": 714,
       "task_uid": "task-3677e2458bd6a5e8819f",
-      "catalog_revision": "3dd687b9c5246715846ddb0f28182141ae9e827c9f1b3dc3a05f0e3c13d2bfbf",
+      "catalog_revision": "c14bf4a16d0272438693d857f529a5e8382ab62f73c7987536693be383460e02",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -51852,7 +51852,7 @@
       "suite_label": "书房",
       "index": 4,
       "name": "atlas_library_4",
-      "display_name": "书房 · 鼠尾草｜把魔方放到黄色托盘中央",
+      "display_name": "把魔方放到黄色托盘中央",
       "instruction": "Put the rubiks cube at the center of the yellow tray.",
       "image": "images/035-native.jpg",
       "image_kind": "generated_render",
@@ -51894,7 +51894,7 @@
       "bm_id": "BM-715",
       "bm_seq": 715,
       "task_uid": "task-d82e563fb3e357045f60",
-      "catalog_revision": "03c0eee0add9618b646ddebdc53fcdbb3b0bfd7708f1b2a1bf0ea45309fea366",
+      "catalog_revision": "ec2af004148fe3463b478cba7e770472e617f423dc40aa206f2fa7d08df7ba88",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -51920,7 +51920,7 @@
       "suite_label": "书房",
       "index": 5,
       "name": "atlas_library_5",
-      "display_name": "书房 · 蜂蜜｜把小杯收进绿色收纳盒",
+      "display_name": "把小杯收进绿色收纳盒",
       "instruction": "Put the cups inside the green bin.",
       "image": "images/036-native.jpg",
       "image_kind": "generated_render",
@@ -51962,7 +51962,7 @@
       "bm_id": "BM-716",
       "bm_seq": 716,
       "task_uid": "task-d2a59cacdff5cfcd6f6f",
-      "catalog_revision": "31ce989e9b90c7ab141fea705bd55ffbc401b334d2cbabf1b71310592a53dc21",
+      "catalog_revision": "8df5b90248de97b1c16e20ad70d5e8a790628f9cae91ea2bc7c61b32a864c26a",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -51988,7 +51988,7 @@
       "suite_label": "书房",
       "index": 6,
       "name": "atlas_library_6",
-      "display_name": "书房 · 莓果｜把柠檬放到蓝色托盘中央",
+      "display_name": "把柠檬放到蓝色托盘中央",
       "instruction": "Put the lemon at the center of the blue tray.",
       "image": "images/037-native.jpg",
       "image_kind": "generated_render",
@@ -52030,7 +52030,7 @@
       "bm_id": "BM-717",
       "bm_seq": 717,
       "task_uid": "task-c812489ad0203e7f14d3",
-      "catalog_revision": "147b9bcaf564ad181af92e87fa8c632e1a476b5d2bc5935f9e885090335c22bd",
+      "catalog_revision": "825437faef32d417918b83f627c1a663462f690fc10a66d287a4d185467145f3",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -52056,7 +52056,7 @@
       "suite_label": "书房",
       "index": 7,
       "name": "atlas_library_7",
-      "display_name": "书房 · 雾蓝｜把泡沫砖和柠檬收进红色收纳盒",
+      "display_name": "把泡沫砖和柠檬收进红色收纳盒",
       "instruction": "Put the foam brick and the lemon inside the red bin.",
       "image": "images/038-native.jpg",
       "image_kind": "generated_render",
@@ -52098,7 +52098,7 @@
       "bm_id": "BM-718",
       "bm_seq": 718,
       "task_uid": "task-37cefbbe69d7321b0ceb",
-      "catalog_revision": "7d65e85d3a0fbef78d28b35680e56468275b7eac62e7b3b2c44afc1ff40b61bb",
+      "catalog_revision": "99af17c44272088f997970f6016907c292111366201aa882538ae07e5b71a96d",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -52124,7 +52124,7 @@
       "suite_label": "书房",
       "index": 8,
       "name": "atlas_library_8",
-      "display_name": "书房 · 橄榄｜把梨放到黄色托盘中央",
+      "display_name": "把梨放到黄色托盘中央",
       "instruction": "Put the pear at the center of the yellow tray.",
       "image": "images/039-native.jpg",
       "image_kind": "generated_render",
@@ -52166,7 +52166,7 @@
       "bm_id": "BM-719",
       "bm_seq": 719,
       "task_uid": "task-b3068e544ded83d6552b",
-      "catalog_revision": "6622936e3b9426e4967a64b157ecf9947665e7a3e443be9a22169c6babd1e9ef",
+      "catalog_revision": "0c9729ec0e1a2600dbffeb04bcfaa6e9fbb5155b80d76cbbe80ae1b55b861d43",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -52192,7 +52192,7 @@
       "suite_label": "书房",
       "index": 9,
       "name": "atlas_library_9",
-      "display_name": "书房 · 陶土｜把棒球收进绿色收纳盒",
+      "display_name": "把棒球收进绿色收纳盒",
       "instruction": "Put the baseball inside the green bin.",
       "image": "images/040-native.jpg",
       "image_kind": "generated_render",
@@ -52234,7 +52234,7 @@
       "bm_id": "BM-720",
       "bm_seq": 720,
       "task_uid": "task-77ad34988824d86dc311",
-      "catalog_revision": "c0deb41327833d8c0643c21b0197cf456c401db00bbfc1d341e4ad4ffb8cd5a3",
+      "catalog_revision": "7cc85843cb9de493cd3c90aaf43670705d55fd2e164ad9a6ddf9dbcf39757ab1",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -52260,7 +52260,7 @@
       "suite_label": "音乐室",
       "index": 0,
       "name": "atlas_music_0",
-      "display_name": "音乐室 · 石青｜把魔方放到绿色托盘中央",
+      "display_name": "把魔方放到绿色托盘中央",
       "instruction": "Put the rubiks cube at the center of the green tray.",
       "image": "images/041-native.jpg",
       "image_kind": "generated_render",
@@ -52303,7 +52303,7 @@
       "bm_id": "BM-721",
       "bm_seq": 721,
       "task_uid": "task-2551b4219efc558c4dce",
-      "catalog_revision": "f1893ea37b917249355bffb48a8d34ad7e75bf7ce9809eb4fb1699773ca3ac25",
+      "catalog_revision": "da7f64923b02f2766c9f9211e49e18e10e3fb04a2b4a04a6738de3d0e59fce43",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -52329,7 +52329,7 @@
       "suite_label": "音乐室",
       "index": 1,
       "name": "atlas_music_1",
-      "display_name": "音乐室 · 鼠尾草｜把马克杯收进蓝色收纳盒",
+      "display_name": "把马克杯收进蓝色收纳盒",
       "instruction": "Put the mug inside the blue bin.",
       "image": "images/042-native.jpg",
       "image_kind": "generated_render",
@@ -52371,7 +52371,7 @@
       "bm_id": "BM-722",
       "bm_seq": 722,
       "task_uid": "task-eb8050864a862c131242",
-      "catalog_revision": "6391971a61c28e45a47e3f7c6d05932c89e09841888dd5ae270ce742a286736b",
+      "catalog_revision": "28a3548ff244fbdc5e6b683bcec21b97d9e0e15d23f23b0402958391942360ce",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -52397,7 +52397,7 @@
       "suite_label": "音乐室",
       "index": 2,
       "name": "atlas_music_2",
-      "display_name": "音乐室 · 蜂蜜｜把记号笔放到红色托盘中央",
+      "display_name": "把记号笔放到红色托盘中央",
       "instruction": "Put the large marker at the center of the red tray.",
       "image": "images/043-native.jpg",
       "image_kind": "generated_render",
@@ -52439,7 +52439,7 @@
       "bm_id": "BM-723",
       "bm_seq": 723,
       "task_uid": "task-38b36b72ecb1aafe0104",
-      "catalog_revision": "f0ae797c2a574ceb4edfa0bb3d23b1ffccff581974334c8aeb087a217dae5e03",
+      "catalog_revision": "c034b38c726164b248d9fa28ea612b84e9bacc334d8b3f7383833180fdbaebfd",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -52465,7 +52465,7 @@
       "suite_label": "音乐室",
       "index": 3,
       "name": "atlas_music_3",
-      "display_name": "音乐室 · 莓果｜把桃子和网球收进黄色收纳盒",
+      "display_name": "把桃子和网球收进黄色收纳盒",
       "instruction": "Put the peach and the tennis ball inside the yellow bin.",
       "image": "images/044-native.jpg",
       "image_kind": "generated_render",
@@ -52507,7 +52507,7 @@
       "bm_id": "BM-724",
       "bm_seq": 724,
       "task_uid": "task-db9c2e7f3f8b29125c9d",
-      "catalog_revision": "f2b05d051a0e6e3b3ec788e21bf05d38021bbfcf8b1494e7375b2d0757d5f3b6",
+      "catalog_revision": "b56c7f1bc4c8c1aae267adad94c6847d5f5963489abb85dfcec84e6dfa2fa3dc",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -52533,7 +52533,7 @@
       "suite_label": "音乐室",
       "index": 4,
       "name": "atlas_music_4",
-      "display_name": "音乐室 · 雾蓝｜把苹果放到绿色托盘中央",
+      "display_name": "把苹果放到绿色托盘中央",
       "instruction": "Put the apple at the center of the green tray.",
       "image": "images/045-native.jpg",
       "image_kind": "generated_render",
@@ -52575,7 +52575,7 @@
       "bm_id": "BM-725",
       "bm_seq": 725,
       "task_uid": "task-e24cc325fe3720376385",
-      "catalog_revision": "2dffb03262f7e3cc0282a56a94cfc48b8302ea9d84950ade2ffe88a9bb6b9c4d",
+      "catalog_revision": "4cabfd2d1124767de2aa6b198fc1d4854d6ae95f886903ad329bd3320cc5a036",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -52601,7 +52601,7 @@
       "suite_label": "音乐室",
       "index": 5,
       "name": "atlas_music_5",
-      "display_name": "音乐室 · 橄榄｜把网球收进蓝色收纳盒",
+      "display_name": "把网球收进蓝色收纳盒",
       "instruction": "Put the tennis ball inside the blue bin.",
       "image": "images/046-native.jpg",
       "image_kind": "generated_render",
@@ -52643,7 +52643,7 @@
       "bm_id": "BM-726",
       "bm_seq": 726,
       "task_uid": "task-5a8cf7e50b84d338f37a",
-      "catalog_revision": "f063a5de7516c44910707c9088f101a022ba282033c3097655f2a81629aa41ca",
+      "catalog_revision": "c2118a936e916daf7ed00a47e4d376abcea074f47032f37331502c4bdc4f2adb",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -52669,7 +52669,7 @@
       "suite_label": "音乐室",
       "index": 6,
       "name": "atlas_music_6",
-      "display_name": "音乐室 · 陶土｜把小杯放到红色托盘中央",
+      "display_name": "把小杯放到红色托盘中央",
       "instruction": "Put the cups at the center of the red tray.",
       "image": "images/047-native.jpg",
       "image_kind": "generated_render",
@@ -52711,7 +52711,7 @@
       "bm_id": "BM-727",
       "bm_seq": 727,
       "task_uid": "task-b9de11bbe161ccefc765",
-      "catalog_revision": "96c9217a11b1a0322d3cd3d5835402d9da176c1dc2e0e7710d993ac212eb3d7d",
+      "catalog_revision": "c7cce604d18c471a3a942cb02ad28a8bddfbbe67d9b9c6a7ed373c370078cf0d",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -52737,7 +52737,7 @@
       "suite_label": "音乐室",
       "index": 7,
       "name": "atlas_music_7",
-      "display_name": "音乐室 · 月白｜把橙子和小杯收进黄色收纳盒",
+      "display_name": "把橙子和小杯收进黄色收纳盒",
       "instruction": "Put the orange and the cups inside the yellow bin.",
       "image": "images/048-native.jpg",
       "image_kind": "generated_render",
@@ -52779,7 +52779,7 @@
       "bm_id": "BM-728",
       "bm_seq": 728,
       "task_uid": "task-83647456ec0d621f70e2",
-      "catalog_revision": "7a051aa03899c88b7a70dacd464e9f30e6b3f30208077aec6b068230c9a827d2",
+      "catalog_revision": "15077773705e033bc66eb1d07170eb7ab9dc88570ac3201acb5c74fefcbc5e0e",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -52805,7 +52805,7 @@
       "suite_label": "音乐室",
       "index": 8,
       "name": "atlas_music_8",
-      "display_name": "音乐室 · 海盐｜把棒球放到绿色托盘中央",
+      "display_name": "把棒球放到绿色托盘中央",
       "instruction": "Put the baseball at the center of the green tray.",
       "image": "images/049-native.jpg",
       "image_kind": "generated_render",
@@ -52847,7 +52847,7 @@
       "bm_id": "BM-729",
       "bm_seq": 729,
       "task_uid": "task-7cfc58f054f7fd34b522",
-      "catalog_revision": "42558e22cd71f18c4bf9e83d3825f34ea126a7e530d535e7a79007a56ae18538",
+      "catalog_revision": "204da2d6da5d729425f0fd0744eac59b5abe1bf5eaf902f072d76540e5ae3dbd",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -52873,7 +52873,7 @@
       "suite_label": "音乐室",
       "index": 9,
       "name": "atlas_music_9",
-      "display_name": "音乐室 · 胡桃｜把泡沫砖收进蓝色收纳盒",
+      "display_name": "把泡沫砖收进蓝色收纳盒",
       "instruction": "Put the foam brick inside the blue bin.",
       "image": "images/050-native.jpg",
       "image_kind": "generated_render",
@@ -52915,7 +52915,7 @@
       "bm_id": "BM-730",
       "bm_seq": 730,
       "task_uid": "task-4c2b25b857ad6f59ad24",
-      "catalog_revision": "1e025d9b046f8f9c2bda9bc9d248de174add67b9fcd1debeda25e8e83b3cecd9",
+      "catalog_revision": "77f03d146ec7b670e6ab68b5bb5a42ab8b3ee41e6cc5a9f55f941c0016f4f2e2",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -52941,7 +52941,7 @@
       "suite_label": "洗衣房",
       "index": 0,
       "name": "atlas_laundry_0",
-      "display_name": "洗衣房 · 莓果｜把海绵放到蓝色托盘中央",
+      "display_name": "把海绵放到蓝色托盘中央",
       "instruction": "Put the sponge at the center of the blue tray.",
       "image": "images/051-native.jpg",
       "image_kind": "generated_render",
@@ -52984,7 +52984,7 @@
       "bm_id": "BM-731",
       "bm_seq": 731,
       "task_uid": "task-1199c934f6753e08110c",
-      "catalog_revision": "478ef979a7ab7c44a519685f5741d83d2c424445e83df689e7ed8cf26e6137e1",
+      "catalog_revision": "c749bb0ba23cb99c7d6b08b34ff7cd67245c86183fd14a38b6e5d364cce019ba",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -53010,7 +53010,7 @@
       "suite_label": "洗衣房",
       "index": 1,
       "name": "atlas_laundry_1",
-      "display_name": "洗衣房 · 雾蓝｜把漂白剂瓶放到红色托盘中央",
+      "display_name": "把漂白剂瓶放到红色托盘中央",
       "instruction": "Put the bleach cleanser at the center of the red tray.",
       "image": "images/052-native.jpg",
       "image_kind": "generated_render",
@@ -53052,7 +53052,7 @@
       "bm_id": "BM-732",
       "bm_seq": 732,
       "task_uid": "task-1ca947903b066c578b38",
-      "catalog_revision": "71a495cb15d65be2fdbe06986dba8d521fe7cd7d60e1219cc09151dc0da30f1a",
+      "catalog_revision": "81d27e7aea9e66e083f62926f2615717aa7355f685d5fd26af6075dc94508e27",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -53078,7 +53078,7 @@
       "suite_label": "洗衣房",
       "index": 2,
       "name": "atlas_laundry_2",
-      "display_name": "洗衣房 · 橄榄｜把中号夹放到黄色托盘中央",
+      "display_name": "把中号夹放到黄色托盘中央",
       "instruction": "Put the medium clamp at the center of the yellow tray.",
       "image": "images/053-native.jpg",
       "image_kind": "generated_render",
@@ -53120,7 +53120,7 @@
       "bm_id": "BM-733",
       "bm_seq": 733,
       "task_uid": "task-293c8a3c994f82125700",
-      "catalog_revision": "9d6907d3c2c23a94091930ca8350063e7748f4587436c3135dbdbb73b508f3b0",
+      "catalog_revision": "bcf57e2b95a41ac67519e1b59f9145b3dfd7f5320ade4dda1210980c0736e148",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -53146,7 +53146,7 @@
       "suite_label": "洗衣房",
       "index": 3,
       "name": "atlas_laundry_3",
-      "display_name": "洗衣房 · 陶土｜把玻璃清洁剂瓶放到绿色托盘中央",
+      "display_name": "把玻璃清洁剂瓶放到绿色托盘中央",
       "instruction": "Put the windex bottle at the center of the green tray.",
       "image": "images/054-native.jpg",
       "image_kind": "generated_render",
@@ -53188,7 +53188,7 @@
       "bm_id": "BM-734",
       "bm_seq": 734,
       "task_uid": "task-06ecab5c8547cfb2296e",
-      "catalog_revision": "7b305530f58fa89540159dd18f52da6ee5247bfc2b706565e6b73d726d283603",
+      "catalog_revision": "6c15f959b2211c52975169dafc881a69a4530aec9c2aa667d754b964b3e70873",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -53214,7 +53214,7 @@
       "suite_label": "洗衣房",
       "index": 4,
       "name": "atlas_laundry_4",
-      "display_name": "洗衣房 · 月白｜把泡沫砖放到蓝色托盘中央",
+      "display_name": "把泡沫砖放到蓝色托盘中央",
       "instruction": "Put the foam brick at the center of the blue tray.",
       "image": "images/055-native.jpg",
       "image_kind": "generated_render",
@@ -53256,7 +53256,7 @@
       "bm_id": "BM-735",
       "bm_seq": 735,
       "task_uid": "task-be1d76ee4d30fe427984",
-      "catalog_revision": "778693e61c22e2cd3b4df9322553083d7ae99d18b5b07210ae0067d2c1d38782",
+      "catalog_revision": "a8b920b5b7bac901820548ad443a99587897ab45bbc8abde38b52477c032511e",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -53282,7 +53282,7 @@
       "suite_label": "洗衣房",
       "index": 5,
       "name": "atlas_laundry_5",
-      "display_name": "洗衣房 · 海盐｜把小杯收进红色收纳盒",
+      "display_name": "把小杯收进红色收纳盒",
       "instruction": "Put the cups inside the red bin.",
       "image": "images/056-native.jpg",
       "image_kind": "generated_render",
@@ -53324,7 +53324,7 @@
       "bm_id": "BM-736",
       "bm_seq": 736,
       "task_uid": "task-27efecbe618c263e11d6",
-      "catalog_revision": "d2690606f6274fd33c58578b05675ff29cc493c631ed5d70aea3736260333aa8",
+      "catalog_revision": "8d20c8f07f7130cc58c6d1f454f22d7b2d83c153890b8f3215aa70efa5010330",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -53350,7 +53350,7 @@
       "suite_label": "洗衣房",
       "index": 6,
       "name": "atlas_laundry_6",
-      "display_name": "洗衣房 · 胡桃｜把大号夹放到黄色托盘中央",
+      "display_name": "把大号夹放到黄色托盘中央",
       "instruction": "Put the large clamp at the center of the yellow tray.",
       "image": "images/057-native.jpg",
       "image_kind": "generated_render",
@@ -53392,7 +53392,7 @@
       "bm_id": "BM-737",
       "bm_seq": 737,
       "task_uid": "task-55620d8564fff381de3a",
-      "catalog_revision": "10c8babe5e50db329f00be21923ec33e49c2c73a027ccf577c39ecf8e9f0c283",
+      "catalog_revision": "7e5edc5f5e296da523741fc8976576bb3e5021f70150fb8211a18b56d4a96e20",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -53418,7 +53418,7 @@
       "suite_label": "洗衣房",
       "index": 7,
       "name": "atlas_laundry_7",
-      "display_name": "洗衣房 · 石青｜把记号笔和挂锁收进绿色收纳盒",
+      "display_name": "把记号笔和挂锁收进绿色收纳盒",
       "instruction": "Put the large marker and the padlock inside the green bin.",
       "image": "images/058-native.jpg",
       "image_kind": "generated_render",
@@ -53460,7 +53460,7 @@
       "bm_id": "BM-738",
       "bm_seq": 738,
       "task_uid": "task-13940ecde228f80f56b5",
-      "catalog_revision": "47b406158c2d72580a8319cfcbfa514910f4221a7097847e74ff6dac592a4766",
+      "catalog_revision": "4851a63dca6918ea7d241c39b487fcd2aa782f30fe8b7648981d421bb2befb93",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -53486,7 +53486,7 @@
       "suite_label": "洗衣房",
       "index": 8,
       "name": "atlas_laundry_8",
-      "display_name": "洗衣房 · 鼠尾草｜把挂锁放到蓝色托盘中央",
+      "display_name": "把挂锁放到蓝色托盘中央",
       "instruction": "Put the padlock at the center of the blue tray.",
       "image": "images/059-native.jpg",
       "image_kind": "generated_render",
@@ -53528,7 +53528,7 @@
       "bm_id": "BM-739",
       "bm_seq": 739,
       "task_uid": "task-88f7ec525707724bc72f",
-      "catalog_revision": "f9f5aec7060f82865f33c9607e57983785d72f907bac1bbae1e672eb12bb3466",
+      "catalog_revision": "504272483e780ea60abd599a6437edd508c4aa93ddc1ccc63818ecb227ea0b54",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -53554,7 +53554,7 @@
       "suite_label": "洗衣房",
       "index": 9,
       "name": "atlas_laundry_9",
-      "display_name": "洗衣房 · 蜂蜜｜把马克杯收进红色收纳盒",
+      "display_name": "把马克杯收进红色收纳盒",
       "instruction": "Put the mug inside the red bin.",
       "image": "images/060-native.jpg",
       "image_kind": "generated_render",
@@ -53596,7 +53596,7 @@
       "bm_id": "BM-740",
       "bm_seq": 740,
       "task_uid": "task-3d9ef43deb078ec528e3",
-      "catalog_revision": "ea66addaa0eee3490cfcebaadb7a9b5350e7c78b8949557380bfc8acd8db1da1",
+      "catalog_revision": "c7b416e63341a9e60e0dcbf71abf83a7f3efde3774c87df49ef7f5f18ad1d852",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -53622,7 +53622,7 @@
       "suite_label": "花房",
       "index": 0,
       "name": "atlas_garden_0",
-      "display_name": "花房 · 陶土｜把柠檬放到红色托盘中央",
+      "display_name": "把柠檬放到红色托盘中央",
       "instruction": "Put the lemon at the center of the red tray.",
       "image": "images/061-native.jpg",
       "image_kind": "generated_render",
@@ -53665,7 +53665,7 @@
       "bm_id": "BM-741",
       "bm_seq": 741,
       "task_uid": "task-0d9a1ca9c632ab851d19",
-      "catalog_revision": "48196fd4678ad20f55f8fecaded8354259b07d0dd2df4b8f51895448c1691869",
+      "catalog_revision": "1f8eb27c3f2896c4ca66ab18dd5d7fc42f0b43aeebab8055efc4f22ac7b1bd59",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -53691,7 +53691,7 @@
       "suite_label": "花房",
       "index": 1,
       "name": "atlas_garden_1",
-      "display_name": "花房 · 月白｜把橙子收进黄色收纳盒",
+      "display_name": "把橙子收进黄色收纳盒",
       "instruction": "Put the orange inside the yellow bin.",
       "image": "images/062-native.jpg",
       "image_kind": "generated_render",
@@ -53733,7 +53733,7 @@
       "bm_id": "BM-742",
       "bm_seq": 742,
       "task_uid": "task-db1aace6d798f4c81744",
-      "catalog_revision": "035e6da9ab690307b4407652f26121bce6f98cdd8813018026f7940ee3467659",
+      "catalog_revision": "5cf2c363534b87d2dbec2653735c24ca92ecf7200e3f20c921bd435c0e4d80fe",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -53759,7 +53759,7 @@
       "suite_label": "花房",
       "index": 2,
       "name": "atlas_garden_2",
-      "display_name": "花房 · 海盐｜把梨放到绿色托盘中央",
+      "display_name": "把梨放到绿色托盘中央",
       "instruction": "Put the pear at the center of the green tray.",
       "image": "images/063-native.jpg",
       "image_kind": "generated_render",
@@ -53801,7 +53801,7 @@
       "bm_id": "BM-743",
       "bm_seq": 743,
       "task_uid": "task-109d0f69e35994c27415",
-      "catalog_revision": "8cba1405928104122634c77d5cb7b5c0387a127d7665eb7918339085095c38a5",
+      "catalog_revision": "04bd2555ceea631721727b144497a2968cf336b50d8b6628e689186ccc3b5214",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -53827,7 +53827,7 @@
       "suite_label": "花房",
       "index": 3,
       "name": "atlas_garden_3",
-      "display_name": "花房 · 胡桃｜把苹果和桃子收进蓝色收纳盒",
+      "display_name": "把苹果和桃子收进蓝色收纳盒",
       "instruction": "Put the apple and the peach inside the blue bin.",
       "image": "images/064-native.jpg",
       "image_kind": "generated_render",
@@ -53869,7 +53869,7 @@
       "bm_id": "BM-744",
       "bm_seq": 744,
       "task_uid": "task-5c9b61b924211cb1624e",
-      "catalog_revision": "5df221d8a9223a1393dfc4ac47e56614398eadf8610d66d44a0a9dd30ae47e5c",
+      "catalog_revision": "741df63fbf982c0639ad9f55f217a9a21e5ccaa50bf23e89fb6be61c10113b27",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -53895,7 +53895,7 @@
       "suite_label": "花房",
       "index": 4,
       "name": "atlas_garden_4",
-      "display_name": "花房 · 石青｜把海绵放到红色托盘中央",
+      "display_name": "把海绵放到红色托盘中央",
       "instruction": "Put the sponge at the center of the red tray.",
       "image": "images/065-native.jpg",
       "image_kind": "generated_render",
@@ -53937,7 +53937,7 @@
       "bm_id": "BM-745",
       "bm_seq": 745,
       "task_uid": "task-754713274c3cc5cb9613",
-      "catalog_revision": "1976b2b56cfc093b21d9dc78a9d5b470d87383a804683758ad1f5d4775ce7260",
+      "catalog_revision": "fbbd985c76dadcfcd51372f11a751c40f35b9c5f2c5b924d44f0830da56c4c57",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -53963,7 +53963,7 @@
       "suite_label": "花房",
       "index": 5,
       "name": "atlas_garden_5",
-      "display_name": "花房 · 鼠尾草｜把桃子收进黄色收纳盒",
+      "display_name": "把桃子收进黄色收纳盒",
       "instruction": "Put the peach inside the yellow bin.",
       "image": "images/066-native.jpg",
       "image_kind": "generated_render",
@@ -54005,7 +54005,7 @@
       "bm_id": "BM-746",
       "bm_seq": 746,
       "task_uid": "task-81a3f6d400affbb1cfdf",
-      "catalog_revision": "c8e87496e00b4d9350799300b2e15ee6ed5e3fd2432f35c5c8e691c0f9466baf",
+      "catalog_revision": "7d748cb6fd4e72826eea235b1e2717a20cc021cf4479a8e559086cb494a5d378",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -54031,7 +54031,7 @@
       "suite_label": "花房",
       "index": 6,
       "name": "atlas_garden_6",
-      "display_name": "花房 · 蜂蜜｜把李子放到绿色托盘中央",
+      "display_name": "把李子放到绿色托盘中央",
       "instruction": "Put the plum at the center of the green tray.",
       "image": "images/067-native.jpg",
       "image_kind": "generated_render",
@@ -54073,7 +54073,7 @@
       "bm_id": "BM-747",
       "bm_seq": 747,
       "task_uid": "task-caf04b7fe39ddb0b8717",
-      "catalog_revision": "aaca04e6b2119af07b62b84fe66e0ecd2dbd0d79f9f608afe03cb105da5c3ae3",
+      "catalog_revision": "e07e148cabc1b6f4d068ff3a5db9da7505a4b12280401f8033086c13f1a30b9c",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -54099,7 +54099,7 @@
       "suite_label": "花房",
       "index": 7,
       "name": "atlas_garden_7",
-      "display_name": "花房 · 莓果｜把小杯和草莓收进蓝色收纳盒",
+      "display_name": "把小杯和草莓收进蓝色收纳盒",
       "instruction": "Put the cups and the strawberry inside the blue bin.",
       "image": "images/068-native.jpg",
       "image_kind": "generated_render",
@@ -54141,7 +54141,7 @@
       "bm_id": "BM-748",
       "bm_seq": 748,
       "task_uid": "task-2cfcbd83a994a1363913",
-      "catalog_revision": "f509a7c4b280c0d7eea0943d7d65f5accc6c7984497385753a7d6065a00da7e3",
+      "catalog_revision": "d8343f5cb7b08d1238149b40cbcb18f8f51e5977d139a5fb1b9824e9cb5552fd",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -54167,7 +54167,7 @@
       "suite_label": "花房",
       "index": 8,
       "name": "atlas_garden_8",
-      "display_name": "花房 · 雾蓝｜把马克杯放到红色托盘中央",
+      "display_name": "把马克杯放到红色托盘中央",
       "instruction": "Put the mug at the center of the red tray.",
       "image": "images/069-native.jpg",
       "image_kind": "generated_render",
@@ -54209,7 +54209,7 @@
       "bm_id": "BM-749",
       "bm_seq": 749,
       "task_uid": "task-6ee063b1192a18943ef6",
-      "catalog_revision": "74c038558afd4793d470a79fd6757c6bd4c6cc271de9856c9e712ab1c78f6712",
+      "catalog_revision": "bc60dd41f609936f9973eb14bb8beb948b8b1d29a5b88dc4b4cf52e5bd09bdb0",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -54235,7 +54235,7 @@
       "suite_label": "花房",
       "index": 9,
       "name": "atlas_garden_9",
-      "display_name": "花房 · 橄榄｜把草莓收进黄色收纳盒",
+      "display_name": "把草莓收进黄色收纳盒",
       "instruction": "Put the strawberry inside the yellow bin.",
       "image": "images/070-native.jpg",
       "image_kind": "generated_render",
@@ -54277,7 +54277,7 @@
       "bm_id": "BM-750",
       "bm_seq": 750,
       "task_uid": "task-10472dd972c459b1fc1e",
-      "catalog_revision": "eca8fc2029d508beb63d8c150dd49185d15914620d8dc2ec2ccff99982bc662c",
+      "catalog_revision": "c6e9028c01d445faae121c7d6bf2266a676ae3b37e959479ff9e8c3675a38ae4",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -54303,7 +54303,7 @@
       "suite_label": "咖啡馆",
       "index": 0,
       "name": "atlas_cafe_0",
-      "display_name": "咖啡馆 · 胡桃｜把咖啡罐放到黄色托盘中央",
+      "display_name": "把咖啡罐放到黄色托盘中央",
       "instruction": "Put the master chef can at the center of the yellow tray.",
       "image": "images/071-native.jpg",
       "image_kind": "generated_render",
@@ -54346,7 +54346,7 @@
       "bm_id": "BM-751",
       "bm_seq": 751,
       "task_uid": "task-7ba18db45ff404994bda",
-      "catalog_revision": "ddb3ee4c0d28589cf195d366380864e244300342b998fa5da8dabc20307713d9",
+      "catalog_revision": "7f3130b83f0b4e935177f07c1b3af0091fa5c252f196b626f7083843272e86c3",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -54372,7 +54372,7 @@
       "suite_label": "咖啡馆",
       "index": 1,
       "name": "atlas_cafe_1",
-      "display_name": "咖啡馆 · 石青｜把勺子收进绿色收纳盒",
+      "display_name": "把勺子收进绿色收纳盒",
       "instruction": "Put the spoon inside the green bin.",
       "image": "images/072-native.jpg",
       "image_kind": "generated_render",
@@ -54414,7 +54414,7 @@
       "bm_id": "BM-752",
       "bm_seq": 752,
       "task_uid": "task-9419c70a118b14245ce3",
-      "catalog_revision": "26ea700523d246e517e6ff48d298359ada54f61ccfef0d9ce75766a20b594e2f",
+      "catalog_revision": "162b6b9084d860120fd84cfdf47f0d856d07bd1841dbd7ca2fa628c342a89e99",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -54440,7 +54440,7 @@
       "suite_label": "咖啡馆",
       "index": 2,
       "name": "atlas_cafe_2",
-      "display_name": "咖啡馆 · 鼠尾草｜把马克杯放到蓝色托盘中央",
+      "display_name": "把马克杯放到蓝色托盘中央",
       "instruction": "Put the mug at the center of the blue tray.",
       "image": "images/073-native.jpg",
       "image_kind": "generated_render",
@@ -54482,7 +54482,7 @@
       "bm_id": "BM-753",
       "bm_seq": 753,
       "task_uid": "task-77eaea8ca8ba018adf2f",
-      "catalog_revision": "84d12493ecbdd83e2ac289a89fa469d888cdbbfe5f5ee9346eb0318feb39c7fe",
+      "catalog_revision": "775e0039ade1d8342a010d5cd2c24fdd691a3f5a056b67ac1ad8ece2b1c55f25",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -54508,7 +54508,7 @@
       "suite_label": "咖啡馆",
       "index": 3,
       "name": "atlas_cafe_3",
-      "display_name": "咖啡馆 · 蜂蜜｜把布丁盒和苹果收进红色收纳盒",
+      "display_name": "把布丁盒和苹果收进红色收纳盒",
       "instruction": "Put the pudding box and the apple inside the red bin.",
       "image": "images/074-native.jpg",
       "image_kind": "generated_render",
@@ -54550,7 +54550,7 @@
       "bm_id": "BM-754",
       "bm_seq": 754,
       "task_uid": "task-aaf08e6834425f88e647",
-      "catalog_revision": "f85c487da0778914919cc9aaf0adc32868280ea8c1c9f76cff83864c6ca86cad",
+      "catalog_revision": "b691d8ef8dc44eea33b860547dad0adc6f4b812693663546c1e13aebaec97df2",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -54576,7 +54576,7 @@
       "suite_label": "咖啡馆",
       "index": 4,
       "name": "atlas_cafe_4",
-      "display_name": "咖啡馆 · 莓果｜把碗放到黄色托盘中央",
+      "display_name": "把碗放到黄色托盘中央",
       "instruction": "Put the bowl at the center of the yellow tray.",
       "image": "images/075-native.jpg",
       "image_kind": "generated_render",
@@ -54618,7 +54618,7 @@
       "bm_id": "BM-755",
       "bm_seq": 755,
       "task_uid": "task-442b00ffd25e844061ca",
-      "catalog_revision": "81095cf286a16461b0f1a8fd9b5c1a20fba13af4dab2e6bcfe99ad0ab3ee2b3f",
+      "catalog_revision": "ef30d0d5817c1a3df39253db889f7ff9995be15e77c208ff06d470645c0b9dae",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -54644,7 +54644,7 @@
       "suite_label": "咖啡馆",
       "index": 5,
       "name": "atlas_cafe_5",
-      "display_name": "咖啡馆 · 雾蓝｜把明胶盒收进绿色收纳盒",
+      "display_name": "把明胶盒收进绿色收纳盒",
       "instruction": "Put the gelatin box inside the green bin.",
       "image": "images/076-native.jpg",
       "image_kind": "generated_render",
@@ -54686,7 +54686,7 @@
       "bm_id": "BM-756",
       "bm_seq": 756,
       "task_uid": "task-84032618905c974f2a83",
-      "catalog_revision": "89cf3d3efca97a6d5e6f767ae9263a15ac63fbf456bbf0cb51b4a806de0befce",
+      "catalog_revision": "d48e5043a734a96b8e9ce72cf3685dbbb5a494df563ac384b6f46c2d50f92bec",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -54712,7 +54712,7 @@
       "suite_label": "咖啡馆",
       "index": 6,
       "name": "atlas_cafe_6",
-      "display_name": "咖啡馆 · 橄榄｜把糖盒放到蓝色托盘中央",
+      "display_name": "把糖盒放到蓝色托盘中央",
       "instruction": "Put the sugar box at the center of the blue tray.",
       "image": "images/077-native.jpg",
       "image_kind": "generated_render",
@@ -54754,7 +54754,7 @@
       "bm_id": "BM-757",
       "bm_seq": 757,
       "task_uid": "task-cf151d9a5bf7f2a49b6d",
-      "catalog_revision": "15bbc1caebac6370afebe90248efa1c94ee7b0f2db70e57ddcc38636bb0f644d",
+      "catalog_revision": "4036a6f497027d4b9d9c8c6d28696b8906de7f230ac2440371272ad40fb8982c",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -54780,7 +54780,7 @@
       "suite_label": "咖啡馆",
       "index": 7,
       "name": "atlas_cafe_7",
-      "display_name": "咖啡馆 · 陶土｜把饼干盒放到红色托盘中央",
+      "display_name": "把饼干盒放到红色托盘中央",
       "instruction": "Put the cracker box at the center of the red tray.",
       "image": "images/078-native.jpg",
       "image_kind": "generated_render",
@@ -54822,7 +54822,7 @@
       "bm_id": "BM-758",
       "bm_seq": 758,
       "task_uid": "task-30d2a4f124bafc609cb8",
-      "catalog_revision": "c760baee588423d819353b490c0a451c9292afdb785688ad229310861083d0ba",
+      "catalog_revision": "4eda74bcc5e361cfd06d40b3edba665d8624be28c7354a50e359a80041ff1f0a",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -54848,7 +54848,7 @@
       "suite_label": "咖啡馆",
       "index": 8,
       "name": "atlas_cafe_8",
-      "display_name": "咖啡馆 · 月白｜把苹果放到黄色托盘中央",
+      "display_name": "把苹果放到黄色托盘中央",
       "instruction": "Put the apple at the center of the yellow tray.",
       "image": "images/079-native.jpg",
       "image_kind": "generated_render",
@@ -54890,7 +54890,7 @@
       "bm_id": "BM-759",
       "bm_seq": 759,
       "task_uid": "task-3c239128457cdc80742b",
-      "catalog_revision": "f816abc458a04c45b6d3ce2a181c3cf9c4cb30989717ecf77eac28a6c24caf2a",
+      "catalog_revision": "cbf9db33d471adc7eb8a0c8307488c340ad5eb5377422f082d4a86c892886c54",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -54916,7 +54916,7 @@
       "suite_label": "咖啡馆",
       "index": 9,
       "name": "atlas_cafe_9",
-      "display_name": "咖啡馆 · 海盐｜把小杯收进绿色收纳盒",
+      "display_name": "把小杯收进绿色收纳盒",
       "instruction": "Put the cups inside the green bin.",
       "image": "images/080-native.jpg",
       "image_kind": "generated_render",
@@ -54958,7 +54958,7 @@
       "bm_id": "BM-760",
       "bm_seq": 760,
       "task_uid": "task-c7d0ab2ba22b28c5b673",
-      "catalog_revision": "39566af272adfd71a0e1fc8888d39c16ad6e56c29286949c2f2203de4ab58c12",
+      "catalog_revision": "0358ebe03fd527708ebca58c083c6f846933c0b07e301934f0541590b8aa2b9e",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -54984,7 +54984,7 @@
       "suite_label": "游戏室",
       "index": 0,
       "name": "atlas_playroom_0",
-      "display_name": "游戏室 · 蜂蜜｜把棒球放到绿色托盘中央",
+      "display_name": "把棒球放到绿色托盘中央",
       "instruction": "Put the baseball at the center of the green tray.",
       "image": "images/081-native.jpg",
       "image_kind": "generated_render",
@@ -55027,7 +55027,7 @@
       "bm_id": "BM-761",
       "bm_seq": 761,
       "task_uid": "task-1390ed0fe830b1ab989d",
-      "catalog_revision": "d846f49e5988955771048f1fd6fb1dcb16e103d50f60e44f071fcb6e119f5179",
+      "catalog_revision": "07686dfadeb6ec0ed149dfd62aead9f6ba0832db90eec25166af7807cfd724b2",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -55053,7 +55053,7 @@
       "suite_label": "游戏室",
       "index": 1,
       "name": "atlas_playroom_1",
-      "display_name": "游戏室 · 莓果｜把泡沫砖收进蓝色收纳盒",
+      "display_name": "把泡沫砖收进蓝色收纳盒",
       "instruction": "Put the foam brick inside the blue bin.",
       "image": "images/082-native.jpg",
       "image_kind": "generated_render",
@@ -55095,7 +55095,7 @@
       "bm_id": "BM-762",
       "bm_seq": 762,
       "task_uid": "task-51efc2772db9de231d30",
-      "catalog_revision": "f75c9f4444095e77ca947d99324881be1bdc7ec734b77ca0bf3e5eacf3cccbf3",
+      "catalog_revision": "c5fad69fcaefb3f2e9e9069de7c35b3c8f8d187f89445ad6593c2b2048358e04",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -55121,7 +55121,7 @@
       "suite_label": "游戏室",
       "index": 2,
       "name": "atlas_playroom_2",
-      "display_name": "游戏室 · 雾蓝｜把魔方放到红色托盘中央",
+      "display_name": "把魔方放到红色托盘中央",
       "instruction": "Put the rubiks cube at the center of the red tray.",
       "image": "images/083-native.jpg",
       "image_kind": "generated_render",
@@ -55163,7 +55163,7 @@
       "bm_id": "BM-763",
       "bm_seq": 763,
       "task_uid": "task-c332d783ce43e05baf7a",
-      "catalog_revision": "1d48d64f26144f17e323424809a0067abe6ba87d422099accb2f36e6d42db32d",
+      "catalog_revision": "8e26f525f61597a48ca87964ce33e93425b0d4327ca7c583d893c622d7de1b02",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -55189,7 +55189,7 @@
       "suite_label": "游戏室",
       "index": 3,
       "name": "atlas_playroom_3",
-      "display_name": "游戏室 · 橄榄｜把网球和积木收进黄色收纳盒",
+      "display_name": "把网球和积木收进黄色收纳盒",
       "instruction": "Put the tennis ball and the lego duplo inside the yellow bin.",
       "image": "images/084-native.jpg",
       "image_kind": "generated_render",
@@ -55231,7 +55231,7 @@
       "bm_id": "BM-764",
       "bm_seq": 764,
       "task_uid": "task-8fc35b10f21b77eada00",
-      "catalog_revision": "8f8fe41652b4fb9fb8b7e94e9310edefbbafaafe7b5e07ff0120e473bbfd0f46",
+      "catalog_revision": "9fa4711a284c640f68b5f5914e672517e00a7850613bc520fba2c2f1c624b069",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -55257,7 +55257,7 @@
       "suite_label": "游戏室",
       "index": 4,
       "name": "atlas_playroom_4",
-      "display_name": "游戏室 · 陶土｜把小足球放到绿色托盘中央",
+      "display_name": "把小足球放到绿色托盘中央",
       "instruction": "Put the mini soccer ball at the center of the green tray.",
       "image": "images/085-native.jpg",
       "image_kind": "generated_render",
@@ -55299,7 +55299,7 @@
       "bm_id": "BM-765",
       "bm_seq": 765,
       "task_uid": "task-be5be642941e5853acd0",
-      "catalog_revision": "11ab6660b6acf247d90710cab7605e4f96b963c19845fb23f7df83227c0efc06",
+      "catalog_revision": "38c46f9bf3ccbdee0744503272fd9d0962f161f04dc907343bb53dbe6331a3c4",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -55325,7 +55325,7 @@
       "suite_label": "游戏室",
       "index": 5,
       "name": "atlas_playroom_5",
-      "display_name": "游戏室 · 月白｜把小杯收进蓝色收纳盒",
+      "display_name": "把小杯收进蓝色收纳盒",
       "instruction": "Put the cups inside the blue bin.",
       "image": "images/086-native.jpg",
       "image_kind": "generated_render",
@@ -55367,7 +55367,7 @@
       "bm_id": "BM-766",
       "bm_seq": 766,
       "task_uid": "task-4e4c804261a032a0d32f",
-      "catalog_revision": "cd7f5b32ed500d7ba7e1df5436c98795a716cc92188da07f5858f0afcf82a07a",
+      "catalog_revision": "4f33e0129db9a332f3597537c445b7c87b836993212e1e390683cebad79bb743",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -55393,7 +55393,7 @@
       "suite_label": "游戏室",
       "index": 6,
       "name": "atlas_playroom_6",
-      "display_name": "游戏室 · 海盐｜把积木放到红色托盘中央",
+      "display_name": "把积木放到红色托盘中央",
       "instruction": "Put the lego duplo at the center of the red tray.",
       "image": "images/087-native.jpg",
       "image_kind": "generated_render",
@@ -55435,7 +55435,7 @@
       "bm_id": "BM-767",
       "bm_seq": 767,
       "task_uid": "task-fc4c5f1896816fc0e1db",
-      "catalog_revision": "5094c447faecfe701597bd6c74b8ac1ce0c4d3e9ffee092845e6907a51d0ed20",
+      "catalog_revision": "22d62129c76b62536e29752ddd439d8bce0ccfccd69f492012ef2ea1d48ca4cd",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -55461,7 +55461,7 @@
       "suite_label": "游戏室",
       "index": 7,
       "name": "atlas_playroom_7",
-      "display_name": "游戏室 · 胡桃｜把高尔夫球和网球收进黄色收纳盒",
+      "display_name": "把高尔夫球和网球收进黄色收纳盒",
       "instruction": "Put the golf ball and the tennis ball inside the yellow bin.",
       "image": "images/088-native.jpg",
       "image_kind": "generated_render",
@@ -55503,7 +55503,7 @@
       "bm_id": "BM-768",
       "bm_seq": 768,
       "task_uid": "task-c036747691a745793677",
-      "catalog_revision": "f681228c7a5fb95b8cba756a29123d0156b97de6e6d71c9d1416688a6a46006a",
+      "catalog_revision": "5b2bbdcabf427deb1737c5df15feaf41799d07c77c6dbccb727669b372e2ea7e",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -55529,7 +55529,7 @@
       "suite_label": "游戏室",
       "index": 8,
       "name": "atlas_playroom_8",
-      "display_name": "游戏室 · 石青｜把垒球放到绿色托盘中央",
+      "display_name": "把垒球放到绿色托盘中央",
       "instruction": "Put the softball at the center of the green tray.",
       "image": "images/089-native.jpg",
       "image_kind": "generated_render",
@@ -55571,7 +55571,7 @@
       "bm_id": "BM-769",
       "bm_seq": 769,
       "task_uid": "task-fcf45d7607f5175d1b98",
-      "catalog_revision": "f8c14e044751b41d1da0e8f2e3a1a67b0f7b55312b93159861f7625f1501f209",
+      "catalog_revision": "8056570259e2c47fee0525865737e0b6a8cb0be93ecddb68c1c8d8c9b13267a5",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -55597,7 +55597,7 @@
       "suite_label": "游戏室",
       "index": 9,
       "name": "atlas_playroom_9",
-      "display_name": "游戏室 · 鼠尾草｜把壁球收进蓝色收纳盒",
+      "display_name": "把壁球收进蓝色收纳盒",
       "instruction": "Put the racquetball inside the blue bin.",
       "image": "images/090-native.jpg",
       "image_kind": "generated_render",
@@ -55639,7 +55639,7 @@
       "bm_id": "BM-770",
       "bm_seq": 770,
       "task_uid": "task-70d7de940bcb70aaeee9",
-      "catalog_revision": "573284df458da854e589f5577b1bf4dd2a4d6dda4118be3d46cf567900853225",
+      "catalog_revision": "ff10c179712ef1736d569ebbfadf611da6f88621b59d0b2c536ebe19cb209297",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -55665,7 +55665,7 @@
       "suite_label": "工作间",
       "index": 0,
       "name": "atlas_workshop_0",
-      "display_name": "工作间 · 橄榄｜把中号夹放到蓝色托盘中央",
+      "display_name": "把中号夹放到蓝色托盘中央",
       "instruction": "Put the medium clamp at the center of the blue tray.",
       "image": "images/091-native.jpg",
       "image_kind": "generated_render",
@@ -55708,7 +55708,7 @@
       "bm_id": "BM-771",
       "bm_seq": 771,
       "task_uid": "task-948194f09c04909b8368",
-      "catalog_revision": "5bf3d087122b90f0f569a3892e4f11c3f33e1e83ea8bed08b6c8ce45002805f1",
+      "catalog_revision": "e8ff8771d53cd419836709404199f6eb57f27aba3acac528bafccb7b5ad5c978",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -55734,7 +55734,7 @@
       "suite_label": "工作间",
       "index": 1,
       "name": "atlas_workshop_1",
-      "display_name": "工作间 · 陶土｜把挂锁收进红色收纳盒",
+      "display_name": "把挂锁收进红色收纳盒",
       "instruction": "Put the padlock inside the red bin.",
       "image": "images/092-native.jpg",
       "image_kind": "generated_render",
@@ -55776,7 +55776,7 @@
       "bm_id": "BM-772",
       "bm_seq": 772,
       "task_uid": "task-b276bbf9c1f04fa48ae5",
-      "catalog_revision": "7d3a313fb180d2187060c5d7b19b4a6a7d02b10e679460f960173ac312db71cb",
+      "catalog_revision": "642c3f18cff1a0ce532215cddaffdfaddd3df2335e9208f731338f927e42cbfc",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -55802,7 +55802,7 @@
       "suite_label": "工作间",
       "index": 2,
       "name": "atlas_workshop_2",
-      "display_name": "工作间 · 月白｜把记号笔放到黄色托盘中央",
+      "display_name": "把记号笔放到黄色托盘中央",
       "instruction": "Put the large marker at the center of the yellow tray.",
       "image": "images/093-native.jpg",
       "image_kind": "generated_render",
@@ -55844,7 +55844,7 @@
       "bm_id": "BM-773",
       "bm_seq": 773,
       "task_uid": "task-106f93a39083979904e4",
-      "catalog_revision": "f5d014b61ab7970eae6f6a0ee6d32f1d0ad76d3fd164fcb6065f24a7f76fb31c",
+      "catalog_revision": "924078effb9f45628e1ea3b1758b1b4200a9cd41e13275cd1b41d86cba67f602",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -55870,7 +55870,7 @@
       "suite_label": "工作间",
       "index": 3,
       "name": "atlas_workshop_3",
-      "display_name": "工作间 · 海盐｜把一字螺丝刀和挂锁收进绿色收纳盒",
+      "display_name": "把一字螺丝刀和挂锁收进绿色收纳盒",
       "instruction": "Put the flat screwdriver and the padlock inside the green bin.",
       "image": "images/094-native.jpg",
       "image_kind": "generated_render",
@@ -55912,7 +55912,7 @@
       "bm_id": "BM-774",
       "bm_seq": 774,
       "task_uid": "task-88ebb0a9d90e421143cd",
-      "catalog_revision": "95ac35faa2cc3733f7eb4155d46aa6e33093e610d84b9f6237bc21de8f5b5d63",
+      "catalog_revision": "d5f1e708dc0b7fa4ba5b19bb09816c7fbd36d5f925d6b9759613544ddffd330c",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -55938,7 +55938,7 @@
       "suite_label": "工作间",
       "index": 4,
       "name": "atlas_workshop_4",
-      "display_name": "工作间 · 胡桃｜把海绵放到蓝色托盘中央",
+      "display_name": "把海绵放到蓝色托盘中央",
       "instruction": "Put the sponge at the center of the blue tray.",
       "image": "images/095-native.jpg",
       "image_kind": "generated_render",
@@ -55980,7 +55980,7 @@
       "bm_id": "BM-775",
       "bm_seq": 775,
       "task_uid": "task-140c92fd71c7487f9dc3",
-      "catalog_revision": "af37ecde61b608b2e8c2208574ec276e2c7da9b0170abe416869fcccdd7594af",
+      "catalog_revision": "ca0e49e326332949b32c2e24dab1f66f37e75efeebbcbbb64d4bcf11fb6b2a8b",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -56006,7 +56006,7 @@
       "suite_label": "工作间",
       "index": 5,
       "name": "atlas_workshop_5",
-      "display_name": "工作间 · 石青｜把活动扳手收进红色收纳盒",
+      "display_name": "把活动扳手收进红色收纳盒",
       "instruction": "Put the adjustable wrench inside the red bin.",
       "image": "images/096-native.jpg",
       "image_kind": "generated_render",
@@ -56048,7 +56048,7 @@
       "bm_id": "BM-776",
       "bm_seq": 776,
       "task_uid": "task-eabb7cb16a9f37b16e55",
-      "catalog_revision": "29ade7963ea919b907bda8eb13aee6b6d9edc32ca2af7c423193e4d4d829803b",
+      "catalog_revision": "a14e2a1f93a8c8ed8f88fc163097acfdeb46fcd0a6b453e76ca5a3fdd6f97146",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -56074,7 +56074,7 @@
       "suite_label": "工作间",
       "index": 6,
       "name": "atlas_workshop_6",
-      "display_name": "工作间 · 鼠尾草｜把十字螺丝刀放到黄色托盘中央",
+      "display_name": "把十字螺丝刀放到黄色托盘中央",
       "instruction": "Put the phillips screwdriver at the center of the yellow tray.",
       "image": "images/097-native.jpg",
       "image_kind": "generated_render",
@@ -56116,7 +56116,7 @@
       "bm_id": "BM-777",
       "bm_seq": 777,
       "task_uid": "task-adcb0f136afba6667d65",
-      "catalog_revision": "adbfa85d43018a9274786ebaada000d9229bf951c640a4cc36cf3f52030170a9",
+      "catalog_revision": "12697972eb19ca12c7b024f1a6311bf11be3a0faacc60a25daaa4580c8b7028b",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -56142,7 +56142,7 @@
       "suite_label": "工作间",
       "index": 7,
       "name": "atlas_workshop_7",
-      "display_name": "工作间 · 蜂蜜｜把大号夹和记号笔收进绿色收纳盒",
+      "display_name": "把大号夹和记号笔收进绿色收纳盒",
       "instruction": "Put the large clamp and the large marker inside the green bin.",
       "image": "images/098-native.jpg",
       "image_kind": "generated_render",
@@ -56184,7 +56184,7 @@
       "bm_id": "BM-778",
       "bm_seq": 778,
       "task_uid": "task-9b6027635fbc45d8bfe7",
-      "catalog_revision": "72f25967235cba31ab400adfc5c3c7454fc03be4faaec8af38a56115d450d771",
+      "catalog_revision": "5ac34ddbcbbc4d55e3fafb15acc99a45505fc37fd4845d4191e37d81c93a4997",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -56210,7 +56210,7 @@
       "suite_label": "工作间",
       "index": 8,
       "name": "atlas_workshop_8",
-      "display_name": "工作间 · 莓果｜把电钻放到蓝色托盘中央",
+      "display_name": "把电钻放到蓝色托盘中央",
       "instruction": "Put the power drill at the center of the blue tray.",
       "image": "images/099-native.jpg",
       "image_kind": "generated_render",
@@ -56252,7 +56252,7 @@
       "bm_id": "BM-779",
       "bm_seq": 779,
       "task_uid": "task-47eef06cf5d5963f529f",
-      "catalog_revision": "cd00d893e815c1c9d6d54377145f64a62719cee20379d47ed23b09599f61c13d",
+      "catalog_revision": "5235f8dcf6a7b6a698a2f7f198e8a7820473b242bc9530994b3a602ec5223398",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
@@ -56278,7 +56278,7 @@
       "suite_label": "工作间",
       "index": 9,
       "name": "atlas_workshop_9",
-      "display_name": "工作间 · 雾蓝｜把泡沫砖收进红色收纳盒",
+      "display_name": "把泡沫砖收进红色收纳盒",
       "instruction": "Put the foam brick inside the red bin.",
       "image": "images/100-native.jpg",
       "image_kind": "generated_render",
@@ -56320,7 +56320,7 @@
       "bm_id": "BM-780",
       "bm_seq": 780,
       "task_uid": "task-8e591959027f5e5d38af",
-      "catalog_revision": "fad70669e129521eb584a5af09213d81df8a1f14ac5bb8950af07b1d949c59df",
+      "catalog_revision": "05ebc1547e852e5d37e3437d115d23bb974c45e1d9d50ad0cfae014085272bee",
       "benchmark_label": "自生成 · SceneGen",
       "media": [
         {
