@@ -167,10 +167,15 @@ test("scenegen tasks retain goals and use one selected execution video", () => {
     assert.ok(task.instruction?.trim(), `${task.id}: instruction missing`);
     assert.ok(task.goal_raw, `${task.id}: goal_raw missing`);
     assert.ok(task.goal_summary, `${task.id}: goal_summary missing`);
-    assert.equal(task.media.length, 1);
-    assert.equal(task.media[0].kind, "result");
+    if (task.suite.startsWith("cap_")) {
+      assert.equal(task.media.length, 0);
+      assert.equal(task.validation.solvability_verified, false);
+    } else {
+      assert.equal(task.media.length, 1);
+      assert.equal(task.media[0].kind, "result");
+    }
     const group = groups.find((item) => item.benchmark === "scenegen");
-    assert.equal(group.label, "自生成 · SceneGen");
+    assert.equal(group.label, "EDDscene");
   }
 });
 
@@ -185,15 +190,16 @@ test("household SceneGen 200 is grouped into forty concrete scene types", () => 
   assert.equal(new Set(plan.tasks.map((task) => task.scene_type)).size, 40);
 });
 
-test("Atlas replaces retired scenes with ten rooms and paired native cameras", () => {
+test("EDDscene retains sixty scenes with stable BM evidence identities", () => {
   const atlas = allTasks.filter(t => t.benchmark === "scenegen" && t.atlas);
-  assert.equal(atlas.length, 100);
-  assert.equal(new Set(atlas.map(t => t.atlas.number)).size, 100);
-  assert.equal(new Set(atlas.map(t => t.suite)).size, 10);
-  assert.equal(atlas.filter(t => t.atlas.cycles).length, 10);
+  assert.equal(atlas.length, 60);
+  assert.deepEqual(atlas.map(t => t.atlas.number), Array.from({length: 60}, (_, i) => i + 1));
+  const migration = JSON.parse(readFileSync(new URL("../data/scenegen/curation.json", import.meta.url)));
+  assert.equal(migration.removed.length, 40);
+  assert.ok(atlas.every(t => !migration.removed.includes(t.id)));
   for (const t of atlas) {
-    assert.equal(atlas.filter(other => other.suite === t.suite).length, 10);
-    assert.equal(t.bm_seq, 680 + t.atlas.number);
+    const mapping = migration.kept.find(row => row.source_id === t.id);
+    assert.equal(t.bm_seq, 680 + mapping.previous_number);
     assert.equal(t.validation.passed, true);
     assert.equal(t.validation.synthetic_predicate_check, true);
     assert.equal(t.validation.solvability_verified, false);
@@ -231,13 +237,19 @@ test("runtime video URLs stay inside the staged data directory", () => {
   }
 });
 
-test("each of 438 recorded tasks shows the highest successful EX1 slot, otherwise slot five", () => {
+test("recorded tasks keep EX1 evidence and new capability tasks remain untested", () => {
   const records = readFileSync(localPath("data/ex1/episodes.csv"), "utf8").trim().split(/\r?\n/);
   const keys = records.shift().split(",");
   const rows = records.map(line => Object.fromEntries(line.split(",").map((v, i) => [keys[i], v])));
   const selected = new Set();
   for (const task of allTasks) {
     const runs = rows.filter(r => r.bm_id === task.bm_id).sort((a, b) => b.slot - a.slot);
+    if (task.suite.startsWith("cap_")) {
+      assert.equal(runs.length, 0);
+      assert.equal(task.media.length, 0);
+      assert.equal(task.bm_status, "untested");
+      continue;
+    }
     assert.equal(runs.length, 5);
     const last = runs.find(r => r.outcome === "success") || runs[0];
     assert.equal(task.media.length, 1);
@@ -249,5 +261,18 @@ test("each of 438 recorded tasks shows the highest successful EX1 slot, otherwis
     assert.deepEqual(groups.flatMap(g => g.tasks).find(t => t.bm_id === task.bm_id).media, task.media);
     selected.add(clip.src);
   }
-  assert.equal(selected.size, expectedTotal);
+  assert.equal(selected.size, allTasks.filter(t => !t.suite.startsWith("cap_")).length);
+});
+
+
+test("EDDscene capability catalog has seven validated forty-task modules under canonical BM IDs", () => {
+  const scenes=allTasks.filter(t=>t.benchmark==="scenegen");
+  assert.equal(scenes.length,340);
+  for(const category of ["motion","contact","mechanism","precision","perception","understanding","multistep"]){
+    const tasks=scenes.filter(t=>t.suite==="cap_"+category);
+    assert.equal(tasks.length,40);
+    assert.equal(new Set(tasks.map(t=>t.task_type)).size,8);
+    assert.ok(tasks.every(t=>t.validation.passed && !t.validation.solvability_verified));
+    assert.ok(tasks.every(t=>/^BM-\d+$/.test(t.bm_id) && !t.scene_id));
+  }
 });

@@ -97,6 +97,11 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
 
     out_dir = Path(args.out).resolve()
+    existing_catalog = out_dir / "tasks.json"
+    if existing_catalog.exists():
+        existing = json.loads(existing_catalog.read_text())
+        if existing.get("generated_by") == "scripts/curate_eddscene.py":
+            parser.error("EDDscene has been curated; the legacy 100-task exporter cannot overwrite it")
     images_dir = out_dir / "images"
     images_dir.mkdir(parents=True, exist_ok=True)
     root = Path(args.root).resolve()
@@ -163,7 +168,7 @@ def main(argv: list[str] | None = None) -> int:
 
     payload = {
         "benchmark": "scenegen",
-        "label": "自生成 · SceneGen",
+        "label": "EDDscene",
         "generated_by": "website/data/scripts/export_scenegen.py",
         "canonical_tasks": len(generated),
         "description": (

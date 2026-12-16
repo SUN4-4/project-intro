@@ -33,7 +33,7 @@ GROUPS = (
     ("robotwin", "RoboTwin"),
     ("robosuite", "robosuite"),
     ("robodojo", "RoboDojo"),
-    ("scenegen", "自生成 · SceneGen"),
+    ("scenegen", "EDDscene"),
     ("libero-plus", "LIBERO-Plus"),
     ("robocasa", "RoboCasa · Atomic"),
 )
@@ -133,10 +133,8 @@ def _same_identity(left: dict, right: dict, benchmark: str) -> bool:
 def _previous_catalog() -> dict:
     """Load the last catalog used for stable BM allocation and optional overlays."""
     path = SOURCE_ROOT / "data" / "bm" / "tasks.json"
-    if ARTIFACT_ROOT is not None:
-        artifact_state = ARTIFACT_ROOT / "data" / "bm" / "tasks.json"
-        if artifact_state.is_file():
-            path = artifact_state
+    if not path.is_file() and ARTIFACT_ROOT is not None:
+        path = ARTIFACT_ROOT / "data" / "bm" / "tasks.json"
     if not path.exists():
         return {"tasks": []}
     payload = json.loads(path.read_text(encoding="utf-8"))
@@ -672,6 +670,12 @@ def main() -> int:
     previous_catalog = _previous_catalog()
     previous_by_uid, previous_by_bm = _previous_indexes(previous_catalog)
     historical_by_bm = _historical_results(ARTIFACT_ROOT)
+    # Allocate BM IDs from source; join runtime fields separately by stable identity.
+    runtime_by_uid, runtime_by_bm = previous_by_uid, previous_by_bm
+    if ARTIFACT_ROOT is not None:
+        runtime_path = ARTIFACT_ROOT / "data" / "bm" / "tasks.json"
+        if runtime_path.is_file():
+            runtime_by_uid, runtime_by_bm = _previous_indexes(json.loads(runtime_path.read_text()))
     used_sequences: set[int] = set()
     previous_sequences = [
         int(match.group(1))
@@ -709,8 +713,8 @@ def main() -> int:
                     benchmark,
                     label,
                     bm_id,
-                    previous_by_uid,
-                    previous_by_bm,
+                    runtime_by_uid,
+                    runtime_by_bm,
                     historical_by_bm,
                 )
             )

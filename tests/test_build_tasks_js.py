@@ -1,4 +1,5 @@
 import importlib.util
+import json
 import tempfile
 import unittest
 from pathlib import Path
@@ -11,6 +12,20 @@ SPEC.loader.exec_module(build)
 
 
 class CatalogIdentityTest(unittest.TestCase):
+    def test_source_ids_take_precedence_over_stale_runtime_catalog(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            original_source, original_artifact = build.SOURCE_ROOT, build.ARTIFACT_ROOT
+            try:
+                build.SOURCE_ROOT, build.ARTIFACT_ROOT = root / "source", root / "artifact"
+                for folder, bm_id in [(build.SOURCE_ROOT, "BM-886"), (build.ARTIFACT_ROOT, "BM-781")]:
+                    path = folder / "data/bm/tasks.json"
+                    path.parent.mkdir(parents=True)
+                    path.write_text(json.dumps({"tasks": [{"id": "scenegen/cap_motion/0", "bm_id": bm_id}]}))
+                self.assertEqual(build._previous_catalog()["tasks"][0]["bm_id"], "BM-886")
+            finally:
+                build.SOURCE_ROOT, build.ARTIFACT_ROOT = original_source, original_artifact
+
     def test_uid_uses_benchmark_suite_and_source_id(self) -> None:
         task = {"id": "task/1", "suite": "suite", "instruction": "first"}
         self.assertEqual(

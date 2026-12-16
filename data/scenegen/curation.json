@@ -1,0 +1,286 @@
+{
+  "removed": [
+    "scenegen/atlas_library/7",
+    "scenegen/atlas_library/9",
+    "scenegen/atlas_music/2",
+    "scenegen/atlas_music/3",
+    "scenegen/atlas_music/5",
+    "scenegen/atlas_music/6",
+    "scenegen/atlas_music/7",
+    "scenegen/atlas_music/8",
+    "scenegen/atlas_music/9",
+    "scenegen/atlas_laundry/0",
+    "scenegen/atlas_laundry/2",
+    "scenegen/atlas_laundry/3",
+    "scenegen/atlas_laundry/4",
+    "scenegen/atlas_laundry/6",
+    "scenegen/atlas_laundry/7",
+    "scenegen/atlas_garden/3",
+    "scenegen/atlas_garden/4",
+    "scenegen/atlas_garden/7",
+    "scenegen/atlas_garden/9",
+    "scenegen/atlas_cafe/0",
+    "scenegen/atlas_cafe/1",
+    "scenegen/atlas_cafe/3",
+    "scenegen/atlas_cafe/5",
+    "scenegen/atlas_cafe/6",
+    "scenegen/atlas_playroom/0",
+    "scenegen/atlas_playroom/1",
+    "scenegen/atlas_playroom/3",
+    "scenegen/atlas_playroom/4",
+    "scenegen/atlas_playroom/6",
+    "scenegen/atlas_playroom/7",
+    "scenegen/atlas_playroom/8",
+    "scenegen/atlas_workshop/0",
+    "scenegen/atlas_workshop/2",
+    "scenegen/atlas_workshop/3",
+    "scenegen/atlas_workshop/4",
+    "scenegen/atlas_workshop/5",
+    "scenegen/atlas_workshop/6",
+    "scenegen/atlas_workshop/7",
+    "scenegen/atlas_workshop/8",
+    "scenegen/atlas_workshop/9"
+  ],
+  "kept": [
+    {
+      "source_id": "scenegen/atlas_kitchen/0",
+      "previous_number": 1
+    },
+    {
+      "source_id": "scenegen/atlas_kitchen/1",
+      "previous_number": 2
+    },
+    {
+      "source_id": "scenegen/atlas_kitchen/2",
+      "previous_number": 3
+    },
+    {
+      "source_id": "scenegen/atlas_kitchen/3",
+      "previous_number": 4
+    },
+    {
+      "source_id": "scenegen/atlas_kitchen/4",
+      "previous_number": 5
+    },
+    {
+      "source_id": "scenegen/atlas_kitchen/5",
+      "previous_number": 6
+    },
+    {
+      "source_id": "scenegen/atlas_kitchen/6",
+      "previous_number": 7
+    },
+    {
+      "source_id": "scenegen/atlas_kitchen/7",
+      "previous_number": 8
+    },
+    {
+      "source_id": "scenegen/atlas_kitchen/8",
+      "previous_number": 9
+    },
+    {
+      "source_id": "scenegen/atlas_kitchen/9",
+      "previous_number": 10
+    },
+    {
+      "source_id": "scenegen/atlas_lounge/0",
+      "previous_number": 11
+    },
+    {
+      "source_id": "scenegen/atlas_lounge/1",
+      "previous_number": 12
+    },
+    {
+      "source_id": "scenegen/atlas_lounge/2",
+      "previous_number": 13
+    },
+    {
+      "source_id": "scenegen/atlas_lounge/3",
+      "previous_number": 14
+    },
+    {
+      "source_id": "scenegen/atlas_lounge/4",
+      "previous_number": 15
+    },
+    {
+      "source_id": "scenegen/atlas_lounge/5",
+      "previous_number": 16
+    },
+    {
+      "source_id": "scenegen/atlas_lounge/6",
+      "previous_number": 17
+    },
+    {
+      "source_id": "scenegen/atlas_lounge/7",
+      "previous_number": 18
+    },
+    {
+      "source_id": "scenegen/atlas_lounge/8",
+      "previous_number": 19
+    },
+    {
+      "source_id": "scenegen/atlas_lounge/9",
+      "previous_number": 20
+    },
+    {
+      "source_id": "scenegen/atlas_bedroom/0",
+      "previous_number": 21
+    },
+    {
+      "source_id": "scenegen/atlas_bedroom/1",
+      "previous_number": 22
+    },
+    {
+      "source_id": "scenegen/atlas_bedroom/2",
+      "previous_number": 23
+    },
+    {
+      "source_id": "scenegen/atlas_bedroom/3",
+      "previous_number": 24
+    },
+    {
+      "source_id": "scenegen/atlas_bedroom/4",
+      "previous_number": 25
+    },
+    {
+      "source_id": "scenegen/atlas_bedroom/5",
+      "previous_number": 26
+    },
+    {
+      "source_id": "scenegen/atlas_bedroom/6",
+      "previous_number": 27
+    },
+    {
+      "source_id": "scenegen/atlas_bedroom/7",
+      "previous_number": 28
+    },
+    {
+      "source_id": "scenegen/atlas_bedroom/8",
+      "previous_number": 29
+    },
+    {
+      "source_id": "scenegen/atlas_bedroom/9",
+      "previous_number": 30
+    },
+    {
+      "source_id": "scenegen/atlas_library/0",
+      "previous_number": 31
+    },
+    {
+      "source_id": "scenegen/atlas_library/1",
+      "previous_number": 32
+    },
+    {
+      "source_id": "scenegen/atlas_library/2",
+      "previous_number": 33
+    },
+    {
+      "source_id": "scenegen/atlas_library/3",
+      "previous_number": 34
+    },
+    {
+      "source_id": "scenegen/atlas_library/4",
+      "previous_number": 35
+    },
+    {
+      "source_id": "scenegen/atlas_library/5",
+      "previous_number": 36
+    },
+    {
+      "source_id": "scenegen/atlas_library/6",
+      "previous_number": 37
+    },
+    {
+      "source_id": "scenegen/atlas_library/8",
+      "previous_number": 39
+    },
+    {
+      "source_id": "scenegen/atlas_music/0",
+      "previous_number": 41
+    },
+    {
+      "source_id": "scenegen/atlas_music/1",
+      "previous_number": 42
+    },
+    {
+      "source_id": "scenegen/atlas_music/4",
+      "previous_number": 45
+    },
+    {
+      "source_id": "scenegen/atlas_laundry/1",
+      "previous_number": 52
+    },
+    {
+      "source_id": "scenegen/atlas_laundry/5",
+      "previous_number": 56
+    },
+    {
+      "source_id": "scenegen/atlas_laundry/8",
+      "previous_number": 59
+    },
+    {
+      "source_id": "scenegen/atlas_laundry/9",
+      "previous_number": 60
+    },
+    {
+      "source_id": "scenegen/atlas_garden/0",
+      "previous_number": 61
+    },
+    {
+      "source_id": "scenegen/atlas_garden/1",
+      "previous_number": 62
+    },
+    {
+      "source_id": "scenegen/atlas_garden/2",
+      "previous_number": 63
+    },
+    {
+      "source_id": "scenegen/atlas_garden/5",
+      "previous_number": 66
+    },
+    {
+      "source_id": "scenegen/atlas_garden/6",
+      "previous_number": 67
+    },
+    {
+      "source_id": "scenegen/atlas_garden/8",
+      "previous_number": 69
+    },
+    {
+      "source_id": "scenegen/atlas_cafe/2",
+      "previous_number": 73
+    },
+    {
+      "source_id": "scenegen/atlas_cafe/4",
+      "previous_number": 75
+    },
+    {
+      "source_id": "scenegen/atlas_cafe/7",
+      "previous_number": 78
+    },
+    {
+      "source_id": "scenegen/atlas_cafe/8",
+      "previous_number": 79
+    },
+    {
+      "source_id": "scenegen/atlas_cafe/9",
+      "previous_number": 80
+    },
+    {
+      "source_id": "scenegen/atlas_playroom/2",
+      "previous_number": 83
+    },
+    {
+      "source_id": "scenegen/atlas_playroom/5",
+      "previous_number": 86
+    },
+    {
+      "source_id": "scenegen/atlas_playroom/9",
+      "previous_number": 90
+    },
+    {
+      "source_id": "scenegen/atlas_workshop/1",
+      "previous_number": 92
+    }
+  ]
+}
