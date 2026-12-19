@@ -1,31 +1,37 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="DECEP 机器人任务观测站：浏览跨七类 benchmark 的任务定义、第三视角场景、执行状态与轨迹证据。"
+      content="EDGF embodied data generation framework. Explore 530 scenes, six external benchmarks, execution videos and verified replays."
     />
     <meta name="theme-color" content="#f7f8f4" />
-    <title>DECEP — Distilling Embodied Capabilities through Environment-Side Practice</title>
+    <title>EDGF — Agent-Driven Embodied Data Generate Framework through Recursive Self-Improvement</title>
     <link rel="icon" href="assets/brand-mark.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="assets/styles.css?v=e743b4fa6047" />
+    <link rel="stylesheet" href="assets/styles.css?v=edgf-v2" />
     <script>document.documentElement.classList.add("js");</script>
-    <script src="assets/tasks.js?v=54da415b8732" defer></script>
-    <script src="assets/ex1.js?v=2dbd5388193c" defer></script>
-    <script src="assets/ex1-agent.js" defer></script>
-    <script src="assets/main.js?v=983e81e1adb1" defer></script>
+    <script src="assets/tasks.js?v=edgf-v2" defer></script>
+    <script src="assets/ex1.js?v=edgf-v2" defer></script>
+    <script src="assets/ex1-agent.js?v=380" defer></script>
+    
+  <link rel="stylesheet" href="assets/paper.css?v=3">
+    <script defer src="edgf/catalog.js?v=3"></script>
+    <script defer src="assets/strings.js"></script>
+    <script defer src="assets/lang.js"></script>
+    <script defer src="assets/main.js?v=3"></script>
+    <script defer src="edgf/app.js?v=3"></script>
   </head>
   <body class="observatory-shell">
-    <a class="skip-link" href="#main">跳到主要内容</a>
+    <a class="skip-link" href="#main">Skip to main content</a>
 
     <header class="site-header" data-header>
-      <a class="brand" href="#top" aria-label="DECEP 任务观测站首页">
+      <a class="brand" href="#top" aria-label="EDGF home">
         <span class="brand__signal" aria-hidden="true"><i></i><i></i><i></i></span>
         <span>
-          <strong class="brand__name">DECEP</strong>
-          <small>TASK OBSERVATORY</small>
+          <strong class="brand__name">EDGF</strong>
+          <small>EMBODIED DATA</small>
         </span>
       </a>
 
@@ -34,60 +40,93 @@
         type="button"
         aria-expanded="false"
         aria-controls="site-navigation"
-        aria-label="打开导航菜单"
+        aria-label="Open navigation"
         data-nav-toggle
       ><span></span><span></span></button>
 
-      <nav class="site-nav" id="site-navigation" aria-label="主导航" data-nav>
-        <a href="#benchmarks">任务与录像</a>
+      <nav class="site-nav" id="site-navigation" aria-label="Main navigation" data-nav>
+        <a href="#framework">Framework</a><a href="#benchmarks">Scenes & tasks</a><a href="#movies">Replays</a><a href="#audit">Experiments</a><a href="#download">Downloads</a>
       </nav>
 
-      <a class="header-cta" href="#benchmarks">
-        <span class="header-cta__status" aria-hidden="true"></span>
-        浏览任务 ↘
-      </a>
-    </header>
+      <button id="language" type="button" lang="zh-CN">中文</button></header>
 
     <main id="main">
-      <section class="hero hero--observatory" id="top" aria-labelledby="hero-title">
-        <div class="hero__content">
-          <p class="section-code">ROBOT LEARNING　/　01</p>
-          <h1 id="hero-title">DECEP</h1>
-          <p class="hero__lead">Distilling Embodied Capabilities through Environment-Side Practice</p>
-          <h2>机器人如何从尝试中学习？</h2>
-          <p class="hero__lead">从寻找物品到抓取、运送和放置，DECEP 将任务拆成一系列技能。执行失败时，系统会回看记录，定位出错的步骤，再改进相应的技能。</p>
-          <div class="hero__actions">
-            <a class="button button--primary" href="#benchmarks" data-jump="all">全部任务 ↘</a>
-            <a href="#ex1">实验一 · 1,017 / 2,190 ↘</a>
-            <a href="#benchmarks" data-jump="success">成功录像</a>
-            <a href="#benchmarks" data-jump="failure">失败录像</a>
+<div class="paper" id="top">
+<section class="mast">
+<div><small>EMBODIED DATA GENERATION　 /　 V1.0</small>
+<h1>EDGF</h1>
+<h2>Agent-Driven Embodied Data Generate Framework through Recursive Self-Improvement</h2>
+<p>From scene generation to verified replays, see how a robot’s attempts become reusable embodied data.</p>
+<div class="actions"><a href="#benchmarks">Browse scenes & tasks ↓</a><a href="edgf/paper.pdf">Paper draft ↗</a></div></div>
+<a class="tag" href="#scene=0365">0365 / Mountain orchard · Showcase render ↗</a></section>
+<div class="stripe"><div><strong data-stat="layouts"></strong>Scene layouts</div><div><strong data-stat="sites"></strong>Environments</div><div><strong data-stat="schemas"></strong>Task schemas</div><div><strong data-stat="replays"></strong>Verified trajectories</div></div>
+<section id="framework"><h2>How EDGF generates embodied data</h2><div class="steps"><div><b>01　Task and Scene Generator</b><p>Build a scene around a task and its success criteria. Check initial states, collisions and stability.</p></div><div><b>02　Autonomous Trajectory Exploration</b><p>Run controllers and record actions, states and outcomes.</p></div><div><b>03　Hierarchical Recursive Self-Improvement</b><p>Correct actions, retry tasks and update skills. Experiment 3 will test the combined effect.</p></div><div><b>04　Structured Embodied Data Assets</b><p>Store scenes, tasks and replay evidence. Track physical attempts and state queries separately.</p></div></div></section>
+</div>
+<section class="benchmarks" id="benchmarks" aria-labelledby="benchmarks-title">
+<div class="paper library-head"><small>DATA LIBRARY　 /　 01</small>
+<h2 id="benchmarks-title">Scenes & tasks</h2>
+<p>Explore <b data-catalog-total></b> entries across EDGF and <b data-catalog-groups></b> external benchmarks. Earlier generated tasks are archived separately.</p>
+<div class="switcher" role="group" aria-label="Dataset">
+<button type="button" data-pane="gallery" aria-pressed="true">EDGF scenes <span data-stat="layouts"></span></button>
+<button type="button" data-pane="native" aria-pressed="false">External benchmarks <span data-stat="native"></span></button>
+<button type="button" data-pane="archive" aria-pressed="false">Generated archive <span data-stat="archive"></span></button>
+</div></div>
+<div class="paper" id="scene-view"><section id="gallery"><header><h2>EDGF scenes</h2><button id="clear">Clear filters</button></header>
+<p class="hint">Filter by environment, capability or outcome. Select a scene to compare the showcase render with the simulator and robot views. Some foliage, distant scenery and reflections appear only in the showcase.</p>
+<div id="filters"><input type="search" id="search" placeholder="Search tasks, environments or IDs" aria-label="Search"><select id="setting" aria-label="Environment"><option value="">All environments</option></select><select id="family" aria-label="Capability"><option value="">All capabilities</option></select><select id="status" aria-label="Outcome"><option value="">All outcomes</option></select><span id="count"></span></div>
+<div id="cards" class="grid"></div><button id="more">Load more ↓</button></section>
+</div>
+<div id="task-view" hidden><aside class="run-summary" data-run-summary data-reveal aria-label="Task results">
+          <strong>Loading results</strong>
+          <p>Reading trial outcomes and iteration counts.</p>
+        </aside>
+
+        <p class="replay-note">Filter by benchmark or recording type. Open a task to see its instructions, outcomes and representative recording.</p>
+        <div class="task-toolbar" data-reveal>
+          <div class="recordings" role="group" aria-label="Filter by recording type">
+            <button class="task-filter" data-recording="all">All tasks</button>
+            <button class="task-filter" data-recording="success">Successful trials</button>
+            <button class="task-filter" data-recording="failure">Failed trials</button>
+            <button class="task-filter" data-recording="incomplete">Incomplete trials</button>
+          </div>
+          <div class="task-toolbar__controls">
+            <div class="task-filters" role="group" aria-label="Filter by benchmark">
+              <button class="task-filter is-active" type="button" data-benchmark-filter="all" aria-pressed="true">All benchmarks <span data-filter-count="all">0</span></button>
+              <button class="task-filter" type="button" data-benchmark-filter="libero" aria-pressed="false">LIBERO <span data-filter-count="libero">0</span></button>
+              <button class="task-filter" type="button" data-benchmark-filter="robotwin" aria-pressed="false">RoboTwin <span data-filter-count="robotwin">0</span></button>
+              <button class="task-filter" type="button" data-benchmark-filter="libero-plus" aria-pressed="false">LIBERO-Plus <span data-filter-count="libero-plus">0</span></button>
+              <button class="task-filter" type="button" data-benchmark-filter="robocasa" aria-pressed="false">RoboCasa <span data-filter-count="robocasa">0</span></button>
+              <button class="task-filter" type="button" data-benchmark-filter="robosuite" aria-pressed="false">robosuite <span data-filter-count="robosuite">0</span></button>
+              <button class="task-filter" type="button" data-benchmark-filter="robodojo" aria-pressed="false">RoboDojo <span data-filter-count="robodojo">0</span></button>
+
+            </div>
+            <div class="task-search">
+              <label class="visually-hidden" for="task-search-input">Search tasks</label>
+              <span aria-hidden="true">⌕</span>
+              <input id="task-search-input" type="search" placeholder="Search IDs, tasks or instructions" autocomplete="off" data-task-search />
+            </div>
           </div>
         </div>
-        <div class="demo-placeholder">
-          <span>真机演示视频筹备中</span>
-        </div>
-      </section>
 
-      <section class="benchmarks" aria-labelledby="benchmarks-title">
-        <div class="catalog-heading" id="benchmarks" data-reveal>
-          <div>
-            <p class="section-code">TASK LIBRARY　/　02</p>
-            <h2 id="benchmarks-title">任务与录像</h2>
-          </div>
-          <p>
-            <span data-catalog-groups>—</span> 类 benchmark，
-            <span data-catalog-total>—</span> 个任务。
-            <a href="edgf/">EDGF · 530 个具身场景 ↗</a>　<a href="native-rollouts.html#coverage">历史实验 · 188 项任务 ↗</a>　<a href="native-rollouts.html">机器人轨迹实验与回放 ↗</a>　<a href="data/scenegen/index.html">浏览 DECEPscene 场景图册</a>。打开场景卡片查看录像与执行记录。同一任务可以同时有成功和失败录像。
-          </p>
+        <div class="catalog-readout">
+          <p class="task-status" role="status" aria-live="polite" data-task-status>Loading tasks</p>
+          <span>Recordings show individual trials. Cards summarize each task.</span>
         </div>
-
-        <section class="ex1" id="ex1" aria-labelledby="ex1-title">
+        <div class="task-groups" data-task-groups></div>
+        <p class="task-empty" data-task-empty hidden>No tasks match these filters. Try a different keyword or benchmark.</p>
+      </div></section>
+<div class="paper"><section id="movies"><h2>Trajectory replays</h2><p>Six verified action sequences, replayed from their initial states. Frames are sampled at regular intervals for clips of about five seconds. Playback speed differs from simulation time.</p><div id="reels" class="grid"></div></section>
+<section class="stats" id="audit"><h2>Experiment 2 · Scene quality and execution</h2><p>All 530 scenes passed loading, three-second stability and task specification checks. Each scene received one attempt from a fixed initial state with up to 2,400 steps. We report physical actions, independent replays of successful actions and simulator-state queries separately.</p><table><thead><tr><th>Cohort</th><th>Actions solved</th><th>Replays passed</th><th>State queries</th></tr></thead><tbody id="metrics"></tbody></table><p>Retained scenes favor previously successful cases. <b>Use the new cohort to assess performance in new environments.</b> Queries read object properties directly and do not measure visual recognition. Layouts share architecture and terrain within a theme and are deduplicated by major collision geometry.</p><a href="edgf/figure3.pdf" class="fig"><img loading="lazy" src="edgf/figure3.png" alt="Figure 3. Distribution of scenes, tasks, objects and capabilities"></a></section>
+<section id="history"><small>HISTORICAL RESULTS / BASELINE AND EXTENSION</small>
+<h2>Experiment 1 · Trajectory generation across benchmarks</h2>
+<p>Each campaign used its own task list and controllers. Results follow the original evaluation protocols. <a href="native-rollouts.html">Early 188-task study ↗</a></p>
+<section class="ex1" id="ex1" aria-labelledby="ex1-title">
           <p class="section-code">EXPERIMENT 01　/　2026.12.16</p>
-          <h2 id="ex1-title">初始轨迹生成 · 固定控制器历史基线</h2>
-          <p>已评测 7 组，438 项任务，每项 5 次。修订控制器基线共成功 <strong>1,017 / 2,190 次（46.44%）</strong>，明确失败 979 次，未完成 194 次。</p>
-          <div class="ex1-table" tabindex="0" role="region" aria-label="各基准结果，可横向滚动">
+          <h2 id="ex1-title">Initial trajectories · Fixed-controller baseline</h2>
+          <p>The revised controllers ran five trials on each of 438 tasks in seven groups. They succeeded in <strong>1,017 / 2,190 trials (46.44%)</strong>, failed in 979 and left 194 incomplete.</p>
+          <div class="ex1-table" tabindex="0" role="region" aria-label="Benchmark results, scroll horizontally">
             <table>
-              <thead><tr><th>基准</th><th>成功 / 执行</th><th>成功率</th><th>解决任务比率</th><th>未完成</th></tr></thead>
+              <thead><tr><th>Benchmark</th><th>Wins / trials</th><th>Success rate</th><th>Tasks solved</th><th>Incomplete</th></tr></thead>
               <tbody>
               <tr><th scope="row">LIBERO</th><td>368/650</td><td><span style="--rate:56.62%">56.62%</span></td><td>86/130（66.15%）</td><td>4</td></tr>
               <tr><th scope="row">LIBERO-Plus</th><td>130/200</td><td><span style="--rate:65.00%">65.00%</span></td><td>27/40（67.50%）</td><td>0</td></tr>
@@ -95,74 +134,35 @@
               <tr><th scope="row">robosuite</th><td>43/55</td><td><span style="--rate:78.18%">78.18%</span></td><td>10/11（90.91%）</td><td>0</td></tr>
               <tr><th scope="row">RoboDojo</th><td>18/210</td><td><span style="--rate:8.57%">8.57%</span></td><td>5/42（11.90%）</td><td>183</td></tr>
               <tr><th scope="row">RoboCasa</th><td>49/325</td><td><span style="--rate:15.08%">15.08%</span></td><td>23/65（35.38%）</td><td>0</td></tr>
-              <tr><th scope="row">SceneGen</th><td>202/500</td><td><span style="--rate:40.40%">40.40%</span></td><td>43/100（43.00%）</td><td>0</td></tr>
-              <tr><th scope="row">全部</th><td>1017/2190</td><td><span style="--rate:46.44%">46.44%</span></td><td>244/438（55.71%）</td><td>194</td></tr>
+              <tr><th scope="row">Generated archive</th><td>202/500</td><td><span style="--rate:40.40%">40.40%</span></td><td>43/100（43.00%）</td><td>0</td></tr>
+              <tr><th scope="row">Overall</th><td>1017/2190</td><td><span style="--rate:46.44%">46.44%</span></td><td>244/438（55.71%）</td><td>194</td></tr>
               </tbody>
             </table>
           </div>
-          <p>解决任务比率指至少成功 1 次的任务数占已评测任务数的比例。未完成计入执行次数分母。</p>
-          <p>本轮使用原生专家和仿真状态控制器，未启用三重闭环。RoboDojo 有 3 项任务在控制修复后整组替换，其他记录沿用原结果。SceneGen 使用初始场景和四次微扰。这些数据不代表统一模型的独立评测成绩。</p>
-          <p><a href="data/ex1/summary.csv" download>基准汇总 CSV ↓</a>　<a href="data/ex1/episodes.csv" download>逐次结果 CSV ↓</a></p>
+          <p>A task counts as solved after at least one success. Incomplete trials count toward the total.</p>
+          <p>Native experts and simulator-state controllers ran without recursive improvement. Three RoboDojo tasks were rerun in full after controller fixes. The generated set used the initial scene and four perturbations. These results combine several controllers.</p>
+          <p><a href="data/ex1/summary.csv" download>Benchmark summary CSV ↓</a>　<a href="data/ex1/episodes.csv" download>Trial outcomes CSV ↓</a></p>
         </section>
 
         <section class="ex1" id="ex1-agent" aria-labelledby="ex1-agent-title">
           <p class="section-code">EXPERIMENT 01 / AGENT</p>
-          <h2 id="ex1-agent-title">新增 DECEPscene · Astra 原生控制程序</h2>
-          <p>沿用旧实验一工作方式：Astra/Agent 先编写、调试原生控制程序，冻结后每任务独立执行 5 次，共 280 项、1,400 次。执行期间不逐步调用模型，不启用三重闭环。</p>
-          <p>使用旧版 G1D mobile 原生驱动与仿真状态。报告类答案由 Astra 在开发阶段根据场景状态推断，不读取验收答案；这是状态控制器基线，不是纯视觉成绩。有可移动物体的任务沿用初态加四次 8 毫米平面微扰；无可移动物体的任务独立重置五次。</p>
-          <p>开发试跑、此前在线 Agent 两批试跑及本轮正式评测分别存档；不择优合并。成功由仿真终局判据确认，保留动作序列和逐次结果。</p>
-          <p data-ex1-agent-summary>正在读取 Agent 批次进度。</p>
-          <p><a href="data/ex1-agent/summary.json" download>Agent 汇总 JSON ↓</a>　<a href="data/ex1-agent/episodes.json" download>Agent 逐任务结果 JSON ↓</a></p>
+          <h2 id="ex1-agent-title">Astra native controllers · Historical extension</h2>
+          <p>Astra wrote and debugged the native controllers offline. We froze the programs and ran five independent trials on each of 280 tasks, for 1,400 trials. There were no per-step model calls or recursive improvement loops.</p>
+          <p>The controllers used the original G1D mobile driver and simulator state. During development, Astra inferred reports from scene state without reading acceptance answers. This baseline uses privileged state. Movable objects received four 8 mm planar perturbations in addition to the initial state. Other tasks used five independent resets.</p>
+          <p>Development trials, two earlier online agent runs and the formal evaluation are archived separately. The simulator checked final states. We retained action sequences and individual outcomes.</p>
+          <p data-ex1-agent-summary></p>
+          <p><a href="data/ex1-agent/summary.json" download>Astra summary JSON ↓</a>　<a href="data/ex1-agent/episodes.json" download>Astra task results JSON ↓</a></p>
         </section>
 
-        <aside class="run-summary" data-run-summary data-reveal aria-label="任务执行结果">
-          <strong>正在读取执行结果</strong>
-          <p>从 catalog 汇总谓词、失败、基础设施状态与迭代信息。</p>
-        </aside>
-
-        <p class="replay-note">七组共 438 项任务，每项一段录像。优先展示最近一次成功，五次均未成功时展示第 5 次。失败与未完成分开标注。录像按实验记录重建。LIBERO-Plus 每项在一个固定布局上重复五次。RoboCasa 仅含原子任务。</p>
-        <div class="task-toolbar" data-reveal>
-          <div class="recordings" role="group" aria-label="按录像类型筛选">
-            <button class="task-filter" data-recording="all">全部任务</button>
-            <button class="task-filter" data-recording="success">成功录像</button>
-            <button class="task-filter" data-recording="failure">失败录像</button>
-            <button class="task-filter" data-recording="incomplete">未完成录像</button>
-          </div>
-          <div class="task-toolbar__controls">
-            <div class="task-filters" role="group" aria-label="按 benchmark 筛选">
-              <button class="task-filter is-active" type="button" data-benchmark-filter="all" aria-pressed="true">全部 <span data-filter-count="all">0</span></button>
-              <button class="task-filter" type="button" data-benchmark-filter="libero" aria-pressed="false">LIBERO <span data-filter-count="libero">0</span></button>
-              <button class="task-filter" type="button" data-benchmark-filter="robotwin" aria-pressed="false">RoboTwin <span data-filter-count="robotwin">0</span></button>
-              <button class="task-filter" type="button" data-benchmark-filter="libero-plus" aria-pressed="false">LIBERO-Plus <span data-filter-count="libero-plus">0</span></button>
-              <button class="task-filter" type="button" data-benchmark-filter="robocasa" aria-pressed="false">RoboCasa <span data-filter-count="robocasa">0</span></button>
-              <button class="task-filter" type="button" data-benchmark-filter="robosuite" aria-pressed="false">robosuite <span data-filter-count="robosuite">0</span></button>
-              <button class="task-filter" type="button" data-benchmark-filter="robodojo" aria-pressed="false">RoboDojo <span data-filter-count="robodojo">0</span></button>
-              <button class="task-filter" type="button" data-benchmark-filter="scenegen" aria-pressed="false">DECEPscene <span data-filter-count="scenegen">0</span></button>
-            </div>
-            <div class="task-search">
-              <label class="visually-hidden" for="task-search-input">搜索任务</label>
-              <span aria-hidden="true">⌕</span>
-              <input id="task-search-input" type="search" placeholder="搜索编号、任务名或指令" autocomplete="off" data-task-search />
-            </div>
-          </div>
-        </div>
-
-        <div class="catalog-readout">
-          <p class="task-status" role="status" aria-live="polite" data-task-status>正在加载 BM 任务</p>
-          <span>录像按尝试分类 · 卡片状态显示任务结果</span>
-        </div>
-        <div class="task-groups" data-task-groups></div>
-        <p class="task-empty" data-task-empty hidden>没有匹配的任务。请调整关键词或 benchmark。</p>
-      </section>
-    </main>
-
+        </section><section class="rsi" id="rsi"><small>EXPERIMENT 03　 /　 PLANNED</small><h2>Do three feedback loops improve success rates?</h2><p>We plan to compare controllers with all three loops enabled or disabled, using matched tasks, initial conditions and budgets. Results are pending.</p></section><section id="download"><h2>Resources & downloads</h2><p>The environment pack contains 530 standalone static MuJoCo scenes with geometry, work surfaces, cameras and simplified materials. Third-party robot and object meshes are excluded. Trajectories include verified commands and final states. Re-execution requires the original task environment and robot.</p><div class="links"><a href="edgf/paper.pdf">Paper draft PDF ↗</a><a href="data/ex1/summary.csv">Experiment 1 baseline</a><a href="data/ex1-agent/summary.json">Astra results</a>
+<a href="edgf/environments.zip">Environment models ZIP</a><a href="edgf/tasks.json" download>Task manifest JSON</a><a href="edgf/trajectories.zip">Verified trajectories ZIP</a><a href="edgf/table2.csv">Table 2 · Scale comparison</a><a href="edgf/external.csv">Sources & definitions</a><a href="edgf/table3.csv">Table 3 · Validation</a><a href="edgf/cohorts.csv">Cohort results</a><a href="edgf/figure3.pdf">Figure 3 · Distributions</a><a href="edgf/visual-summary.csv">Image statistics</a><a href="edgf/within-room.csv">Within-theme variation</a><a href="edgf/credits.json">Asset credits</a></div><p>We measure extreme pixel brightness and luminance standard deviation in native simulator frames. Within each theme, we compare panoramic views using pairwise distances between 63-bit perceptual hashes. These metrics describe image properties only.</p><p>Environment assets from <a href="https://polyhaven.com/license">Poly Haven · CC0</a>. The draft awaits consolidation of Experiment 1. Experiment 3 is pending.</p></section></div></main><div class="paper"><dialog id="detail"><div class="line"><b id="name"></b><button id="close">Close ×</button></div><img id="photo" alt="Scene details"><div class="line" id="modes"></div><p id="instruction"></p><small id="label"></small></dialog></div>
     <dialog class="task-dialog" data-task-dialog aria-labelledby="task-dialog-title">
       <div class="task-dialog__panel" data-task-dialog-content></div>
     </dialog>
 
     <footer class="site-footer">
-      <div><strong>DECEP</strong><span>ROBOT TASK OBSERVATORY</span></div>
-      <p>© <span data-current-year>2026</span> / APACHE-2.0</p>
+      <div><strong>EDGF</strong><span>EMBODIED DATA</span></div>
+      <p>© <span data-current-year>2026</span> / EDGF</p>
       <a href="#top">RETURN TO TOP ↑</a>
     </footer>
   </body>

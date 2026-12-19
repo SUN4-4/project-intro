@@ -14,7 +14,7 @@ function closeNavigation() {
 
   nav.classList.remove("is-open");
   navToggle.setAttribute("aria-expanded", "false");
-  navToggle.setAttribute("aria-label", "打开导航菜单");
+  navToggle.setAttribute("aria-label", say("Open navigation","打开导航菜单"));
 }
 
 navToggle?.addEventListener("click", () => {
@@ -22,7 +22,7 @@ navToggle?.addEventListener("click", () => {
 
   nav?.classList.toggle("is-open", willOpen);
   navToggle.setAttribute("aria-expanded", String(willOpen));
-  navToggle.setAttribute("aria-label", willOpen ? "关闭导航菜单" : "打开导航菜单");
+  navToggle.setAttribute("aria-label", willOpen ? say("Close navigation","关闭导航菜单") : say("Open navigation","打开导航菜单"));
 });
 
 navLinks.forEach((link) => link.addEventListener("click", closeNavigation));
@@ -144,7 +144,7 @@ function discoveryWins(task) {
 }
 
 const IMAGE_KIND_LABELS = {
-  reset: "仿真重置画面",
+  reset: say("Reset frame","仿真重置画面"),
   source_image: "来源图像",
   scene_layout: "场景平面图",
   demo_thumbnail: "官方演示截图",
@@ -152,7 +152,7 @@ const IMAGE_KIND_LABELS = {
 };
 
 const IMAGE_KIND_ALT = {
-  reset: "仿真重置画面",
+  reset: say("Reset frame","仿真重置画面"),
   scene_layout: "场景平面图",
   demo_thumbnail: "官方演示截图",
   generated_render: "生成场景渲染图",
@@ -160,22 +160,43 @@ const IMAGE_KIND_ALT = {
 
 const taskCards = [];
 const taskGroupElements = [];
+let archiveMode = false;
+const archiveCount = benchmarkData.find(g=>g.benchmark==="scenegen").tasks.length;
+const nativeCount = benchmarkData.reduce((n,g)=>n+g.tasks.length,0)-archiveCount;
+const stats = {layouts:library.length, sites:new Set(library.map(r=>r.setting)).size,
+  schemas:62, replays:results.find(x=>x.cohort==="full"&&x.task==="action").replay_pass,
+  native:nativeCount, archive:archiveCount};
+for (const el of document.querySelectorAll("[data-stat]")) el.textContent=stats[el.dataset.stat];
+function switchPane(pane) {
+  if (!["native","archive"].includes(pane)) pane="gallery";
+  archiveMode=pane==="archive";
+  document.getElementById("scene-view").hidden=pane!=="gallery";
+  document.getElementById("task-view").hidden=pane==="gallery";
+  document.querySelector(".task-filters").hidden=archiveMode;
+  for (const btn of document.querySelectorAll("[data-pane]"))
+    btn.setAttribute("aria-pressed",String(btn.dataset.pane===pane));
+  recording="all";
+  taskSearchInput.value="";
+  benchmarkFilters[0].click();
+}
+document.querySelectorAll("[data-pane]").forEach(btn=>btn.onclick=()=>switchPane(btn.dataset.pane));
+document.querySelectorAll('a[href="#benchmarks"]').forEach(a=>a.addEventListener("click",()=>switchPane("gallery")));
 let activeBenchmark = "all";
 let lastDialogTrigger = null;
 
 function appendPanel(parent, task) {
   const agent = window.EX1_AGENT?.tasks?.[task.bm_id];
   if (agent) {
-    const label = ({success: "成功", failure: "失败", incomplete: "未完成", infra: "基础设施错误", implementation_error: "执行接口错误"})[agent.outcome] || "未完成";
-    appendText(parent, "p", "task-card__instruction ex1-task", "实验一 · Astra 原生程序 · " + label + " · 成功 " + (agent.success ?? 0) + "/" + (agent.attempts ?? 1));
+    const label = ({success: say("Success","成功"), failure: say("Failure","失败"), incomplete: say("Incomplete","未完成"), infra: "基础设施错误", implementation_error: "执行接口错误"})[agent.outcome] || say("Incomplete","未完成");
+    appendText(parent, "p", "task-card__instruction ex1-task", say("Exp. 1 · Astra · ","实验一 · Astra 原生程序 · ") + label + say(" · Wins "," · 成功 ") + (agent.success ?? 0) + "/" + (agent.attempts ?? 1));
   }
   const result = window.EX1?.[task.bm_id];
   if (!result) return;
   const [wins, , incomplete] = result;
-  const line = appendText(parent, "p", "task-card__instruction ex1-task", "实验一 · 固定控制器 · ");
-  appendText(line, "span", wins === 0 ? "ex1-task__zero" : "", "成功 " + wins + "/5");
+  const line = appendText(parent, "p", "task-card__instruction ex1-task", say("Exp. 1 · Fixed controller · ","实验一 · 固定控制器 · "));
+  appendText(line, "span", wins === 0 ? "ex1-task__zero" : "", say("Wins ","成功 ") + wins + "/5");
   line.append(
-    (incomplete ? " · 未完成 " + incomplete : ""));
+    (incomplete ? say(" · Incomplete "," · 未完成 ") + incomplete : ""));
 }
 
 function executionPresentation(task) {
@@ -183,8 +204,8 @@ function executionPresentation(task) {
   if (agent) {
     return {
       status: agent.outcome === "success" ? "success" : agent.outcome === "failure" ? "failure" : "incomplete",
-      label: agent.outcome === "success" ? "Agent 成功" : agent.outcome === "failure" ? "Agent 失败" : "Agent 未完成",
-      detail: "实验一 · Astra 编写并冻结原生程序 · 每任务五次执行，独立记录新增任务结果",
+      label: agent.outcome === "success" ? say("Agent succeeded","Agent 成功") : agent.outcome === "failure" ? say("Agent failed","Agent 失败") : say("Agent incomplete","Agent 未完成"),
+      detail: say("Experiment 1 · Five trials per task with frozen Astra controllers.","实验一 · Astra 编写并冻结原生程序 · 每任务五次执行，独立记录新增任务结果"),
     };
   }
   const result = window.EX1?.[task.bm_id];
@@ -192,8 +213,8 @@ function executionPresentation(task) {
     const [wins, , incomplete] = result;
     return {
       status: wins ? "success" : incomplete === 5 ? "incomplete" : "failure",
-      label: wins >= 4 ? "稳定完成" : wins ? "部分成功" : incomplete === 5 ? "未完成" : "未成功",
-      detail: "成功 " + wins + " 次 · 明确失败 " + (5 - wins - incomplete) + " 次 · 未完成 " + incomplete + " 次",
+      label: wins >= 4 ? say("Consistent success","稳定完成") : wins ? say("Partial success","部分成功") : incomplete === 5 ? say("Incomplete","未完成") : say("No successes","未成功"),
+      detail: say("Wins ","成功 ") + wins + say(" · Failures "," 次 · 明确失败 ") + (5 - wins - incomplete) + say(" · Incomplete "," 次 · 未完成 ") + incomplete + say(""," 次"),
     };
   }
   const wins = discoveryWins(task);
@@ -209,7 +230,7 @@ function executionPresentation(task) {
     : "untested";
   return {
     status,
-    label: task.bm_status_label || ({ success: "成功", failure: "失败", untested: "未测试" })[status],
+    label: task.bm_status_label || ({ success: say("Success","成功"), failure: say("Failure","失败"), untested: "未测试" })[status],
     detail: task.bm_status_detail || "任务尚未执行测试。",
   };
 }
@@ -239,7 +260,7 @@ function createTaskCard(task, dataDir) {
     task.id,
     task.name,
     task.display_name,
-    task.instruction,
+    task.original, task.instruction,
     task.suite,
     task.suite_label,
     task.catalog_group,
@@ -265,7 +286,7 @@ function createTaskCard(task, dataDir) {
 
   const overview = task.overview || {
     src: `${dataDir}/${task.image}`,
-    alt: `${task.name} ${IMAGE_KIND_ALT[task.image_kind] || "任务图像"}`,
+    alt: `${task.name} ${IMAGE_KIND_ALT[task.image_kind] || say("Task image","任务图像")}`,
     original_image_kind: task.image_kind,
   };
   if (overview.fallback && overview.original_image_kind) {
@@ -278,7 +299,7 @@ function createTaskCard(task, dataDir) {
 
   const image = document.createElement("img");
   image.src = overview.src;
-  image.alt = overview.alt || `${task.name} ${IMAGE_KIND_ALT[task.image_kind] || "任务图像"}`;
+  image.alt = task.display_name || `${task.name} ${IMAGE_KIND_ALT[task.image_kind] || say("Task image","任务图像")}`;
   image.loading = "lazy";
   image.decoding = "async";
   image.width = overview.width || 512;
@@ -286,9 +307,9 @@ function createTaskCard(task, dataDir) {
   media.append(image);
   const types = new Set((task.media || []).map(recordingType).filter(Boolean));
   card.dataset.recordings = [...types].join(" ");
-  const labels = { success: "成功", failure: "失败", incomplete: "未完成" };
+  const labels = { success: say("Success","成功"), failure: say("Failure","失败"), incomplete: say("Incomplete","未完成") };
   if (types.size) appendText(media, "span", "clip-label",
-    "▶ " + [...types].map(type => labels[type]).join(" / ") + "录像");
+    "▶ " + [...types].map(type => labels[type]).join(" / ") + say(" recording","录像"));
 
   const body = document.createElement("div");
   body.className = "task-card__body";
@@ -375,14 +396,14 @@ function createTaskCard(task, dataDir) {
   if (task.variants?.length) {
     const variants = document.createElement("p");
     variants.className = "task-card__meta task-card__variants";
-    variants.textContent = `同族变体：${task.variants.join(" / ")}`;
+    variants.textContent = say("Variants · ","同族变体　")+task.variants.join(" / ");
     body.append(variants);
   }
 
   const actions = document.createElement("div");
   actions.className = "task-card__actions";
   appendText(actions, "span", "task-card__media-count", task.media[0]?.label || "");
-  const detail = appendText(actions, "button", "task-card__detail", task.media.length ? "观看回放" : "查看详情");
+  const detail = appendText(actions, "button", "task-card__detail", task.media.length ? say("Watch replay","观看回放") : say("Details","查看详情"));
   detail.type = "button";
   detail.dataset.taskDetail = task.task_uid;
   detail.setAttribute("aria-haspopup", "dialog");
@@ -391,7 +412,7 @@ function createTaskCard(task, dataDir) {
   card.append(media, body);
   card.tabIndex = 0;
   card.setAttribute("role", "button");
-  card.setAttribute("aria-label", `查看 ${task.bm_id} ${task.display_name || task.name} 的任务详情`);
+  card.setAttribute("aria-label", `${task.bm_id} ${task.display_name || task.name}`);
   card.addEventListener("click", (event) => {
     if (event.target.closest("button, a")) return;
     openTaskDialog(task, card);
@@ -414,10 +435,10 @@ const tasksByUid = new Map(allCatalogTasks.map((task) => [task.task_uid, task]))
 function evidenceValue(task, axis) {
   if (axis === "执行结果") return executionPresentation(task).label;
   if (axis === "验证") {
-    return ({ pass: "回放通过", fail: "回放未通过", unknown: "待复核" })[task.media[0]?.replay] || "不适用";
+    return ({ pass: say("Replay verified","回放通过"), fail: say("Replay failed","回放未通过"), unknown: say("Pending review","待复核") })[task.media[0]?.replay] || say("N/A","不适用");
   }
-  if (axis === "产物") return task.media.length ? "执行录像" : "无录像";
-  return "未评估";
+  if (axis === "产物") return task.media.length ? say("Recording","执行录像") : say("No recording","无录像");
+  return say("Unevaluated","未评估");
 }
 
 function closeTaskDialog({ updateHash = true } = {}) {
@@ -440,7 +461,7 @@ function openTaskDialog(task, trigger = null, { updateHash = true } = {}) {
   appendText(heading, "span", "task-dialog__id", `${task.bm_id} · ${task.id}`);
   const title = appendText(heading, "h2", "", task.display_name || task.name.replaceAll("_", " "));
   title.id = "task-dialog-title";
-  const close = appendText(header, "button", "task-dialog__close", "关闭");
+  const close = appendText(header, "button", "task-dialog__close", say("Close","关闭"));
   close.type = "button";
   close.addEventListener("click", () => closeTaskDialog());
   header.prepend(heading);
@@ -450,7 +471,7 @@ function openTaskDialog(task, trigger = null, { updateHash = true } = {}) {
   const publicStatus = executionPresentation(task);
   const statusPanel = document.createElement("section");
   statusPanel.className = `task-dialog__status task-dialog__status--${publicStatus.status}`;
-  appendText(statusPanel, "span", "task-dialog__status-label", window.EX1?.[task.bm_id] ? "实验一 · 控制器基线" : "BM 任务状态");
+  appendText(statusPanel, "span", "task-dialog__status-label", window.EX1?.[task.bm_id] ? say("Experiment 1 · Controller baseline","实验一 · 控制器基线") : say("Task outcome","BM 任务状态"));
   appendText(statusPanel, "strong", "", publicStatus.label);
   appendText(statusPanel, "p", "", publicStatus.detail);
   taskDialogContent.append(statusPanel);
@@ -459,26 +480,27 @@ function openTaskDialog(task, trigger = null, { updateHash = true } = {}) {
   overview.className = "task-dialog__overview";
   const image = document.createElement("img");
   image.src = task.overview.src;
-  image.alt = task.overview.alt;
+  image.alt = task.display_name;
   image.width = task.overview.width || 512;
   image.height = task.overview.height || 512;
   const copy = document.createElement("div");
-  appendText(copy, "h3", "", "任务概况");
+  appendText(copy, "h3", "", say("Task overview","任务概况"));
+  if(task.original!==task.instruction) appendText(copy,"small","",say("Assisted translation · original in technical details","辅助翻译 · 原始指令见技术信息"));
   appendText(copy, "p", "", task.instruction || "暂无 instruction");
-  if (task.goal_summary) appendText(copy, "p", "task-dialog__muted", task.goal_summary);
+  if (zh && task.goal_summary && !task.original.includes("] ")) appendText(copy, "p", "task-dialog__muted", task.goal_summary);
   if (task.overview.fallback) {
-    appendText(copy, "p", "task-dialog__notice", `当前没有真实第三视角概览，展示原始 ${IMAGE_KIND_LABELS[task.overview.original_image_kind] || task.overview.original_image_kind}。`);
+    appendText(copy, "p", "task-dialog__notice", say("A third-person overview is unavailable. Showing the original simulator frame.","缺少第三视角概览，显示原始仿真画面。"));
   }
   overview.append(image, copy);
   taskDialogContent.append(overview);
 
   const evidence = document.createElement("section");
-  appendText(evidence, "h3", "", "四轴证据状态");
+  appendText(evidence, "h3", "", say("Evidence","四轴证据状态"));
   const evidenceList = document.createElement("dl");
   evidenceList.className = "task-dialog__evidence";
   ["执行结果", "验证", "产物", "训练可用性"].forEach((axis) => {
     const item = document.createElement("div");
-    appendText(item, "dt", "", axis);
+    appendText(item, "dt", "", zh?axis:({"执行结果":"Outcome","验证":"Validation","产物":"Artifacts","训练可用性":"Training readiness"})[axis]);
     appendText(item, "dd", "", evidenceValue(task, axis));
     evidenceList.append(item);
   });
@@ -497,7 +519,7 @@ function openTaskDialog(task, trigger = null, { updateHash = true } = {}) {
     link.rel = "noopener";
     mediaList.append(row);
   } else if (item) {
-    appendText(mediaSection, "h3", "", item.outcome === "success" ? "最近一次成功" : "五次均未成功 · 最后一次执行");
+    appendText(mediaSection, "h3", "", item.outcome === "success" ? say("Latest successful trial","最近一次成功") : say("Final trial · No wins in five attempts","五次均未成功 · 最后一次执行"));
     const row = document.createElement("div");
     const player = document.createElement("video");
     player.controls = true;
@@ -506,15 +528,15 @@ function openTaskDialog(task, trigger = null, { updateHash = true } = {}) {
     player.src = item.src;
     player.setAttribute("aria-label", item.label);
     player.addEventListener("error", () => {
-      appendText(row, "p", "", "无法播放此录像，请尝试在新窗口打开。");
+      appendText(row, "p", "", say("Playback failed. Open in a new tab.","无法播放此录像，请尝试在新窗口打开。"));
     }, { once: true });
     row.append(player);
-    const source = task.benchmark === "libero" ? "记录状态重建" : "模拟器动作重放";
-    appendText(row, "span", "", item.label + " · " + source);
+    const source = task.benchmark === "libero" ? say("State reconstruction","记录状态重建") : say("Simulator replay","模拟器动作重放");
+    appendText(row, "span", "", window.EX1_AGENT?.tasks?.[task.bm_id] ? item.label : item.label + " · " + source);
     if (item.pair_id === "BM-332-5") {
-      appendText(row, "p", "task-dialog__notice", "原记录在第 479 步失败，重放在第 467 步提前判定失败。");
+      appendText(row, "p", "task-dialog__notice", say("Failure at step 479 in the recording and step 467 in replay.","原记录在第 479 步失败，重放在第 467 步提前判定失败。"));
     }
-    const link = appendText(row, "a", "", "新窗口打开");
+    const link = appendText(row, "a", "", say("Open in new tab","新窗口打开"));
     link.href = item.src;
     link.target = "_blank";
     link.rel = "noopener";
@@ -526,8 +548,9 @@ function openTaskDialog(task, trigger = null, { updateHash = true } = {}) {
 
   const technical = document.createElement("details");
   technical.className = "task-dialog__technical";
-  appendText(technical, "summary", "", "技术信息");
+  appendText(technical, "summary", "", say("Technical details","技术信息"));
   appendText(technical, "pre", "", JSON.stringify({
+    original_instruction: task.original,
     task_uid: task.task_uid,
     catalog_revision: task.catalog_revision,
     benchmark: task.benchmark,
@@ -563,81 +586,13 @@ function openTaskFromHash() {
     return;
   }
   const uid = decodeURIComponent(location.hash.slice(6));
-  if (tasksByUid.has(uid)) openTaskDialog(tasksByUid.get(uid), null, { updateHash: false });
+  if (tasksByUid.has(uid)) {
+    const task=tasksByUid.get(uid);
+    switchPane(task.benchmark==="scenegen"?"archive":"native");
+    openTaskDialog(task, null, { updateHash: false });
+  }
 }
 window.addEventListener("hashchange", openTaskFromHash);
-
-function renderRunSummary() {
-  if (!runSummaryRoot) return;
-  if (window.EX1) {
-    runSummaryRoot.remove();
-    return;
-  }
-
-  const all = Array.isArray(window.BM_CATALOG?.tasks)
-    ? window.BM_CATALOG.tasks
-    : [];
-  if (!all.length) return;
-
-  const statusOf = (task) => executionPresentation(task).status;
-  const successes = all.filter((task) => statusOf(task) === "success");
-  const failures = all.filter((task) => statusOf(task) === "failure");
-  const untested = all.filter((task) => statusOf(task) === "untested");
-  const rounds = [...successes, ...failures]
-    .map((task) => task.exec_rounds)
-    .filter((value) => typeof value === "number");
-  const durations = [...successes, ...failures]
-    .map((task) => task.exec_duration_s)
-    .filter((value) => typeof value === "number");
-  const avgRounds = rounds.length
-    ? (rounds.reduce((sum, value) => sum + value, 0) / rounds.length).toFixed(1)
-    : "—";
-  const totalHours = durations.length
-    ? (durations.reduce((sum, value) => sum + value, 0) / 3600).toFixed(1)
-    : "—";
-
-  const rows = [
-    ["全部任务", `${all.length}`],
-    ["成功", `${successes.length}`],
-    ["失败", `${failures.length}`],
-    ["真值探索成功", String(all.filter(t => statusOf(t) === "discovery").length)],
-    ["未测试", `${untested.length}`],
-    [
-      "成功率（已测试）",
-      successes.length + failures.length
-        ? `${Math.round((successes.length / (successes.length + failures.length)) * 100)}%`
-        : "—",
-    ],
-    ["平均迭代轮数", avgRounds],
-    ["累计执行时长", `${totalHours} h`],
-  ];
-
-  runSummaryRoot.replaceChildren();
-  const title = document.createElement("strong");
-  title.textContent = "本轮真实执行结果";
-  runSummaryRoot.append(title);
-
-  const grid = document.createElement("dl");
-  grid.className = "run-summary__grid";
-  rows.forEach(([label, value]) => {
-    const item = document.createElement("div");
-    const dt = document.createElement("dt");
-    dt.textContent = label;
-    const dd = document.createElement("dd");
-    dd.textContent = value;
-    item.append(dt, dd);
-    grid.append(item);
-  });
-  runSummaryRoot.append(grid);
-
-  const note = document.createElement("p");
-  note.className = "run-summary__note";
-  note.textContent =
-    `范围：${benchmarkData.length} 个 benchmark、${all.length} 个 BM 任务。真值探索成功单独统计，不计入标准评测成功率。` +
-    "LIBERO 成功由环境谓词判定；RoboTwin 成功为 Agent 声明，详情中会明确说明。" +
-    "pending、blocked、infra 和 unknown 均归为“未测试”，因为任务没有取得明确的有效判定。";
-  runSummaryRoot.append(note);
-}
 
 function renderTaskGroups() {
   if (!taskGroupsRoot) return;
@@ -648,7 +603,18 @@ function renderTaskGroups() {
     group.tasks.forEach((task) => {
       const suite = task.catalog_group || task.suite || group.benchmark;
       if (!suites.has(suite)) suites.set(suite, []);
-      suites.get(suite).push({ ...task, benchmark: group.benchmark });
+      const original=task.instruction;
+      const rawName=task.display_name||task.name.replaceAll("_"," ");
+      const targetName=zh && task.bm_id==="BM-145" ? "移开扑克牌" : zh ? (/[一-龥]/.test(rawName)?rawName:taskCopy[rawName]) : (/[一-龥]/.test(rawName)?(siteCopy[rawName]||taskCopy[rawName]):rawName);
+      const media=(window.EX1_AGENT?.tasks?.[task.bm_id]?.media||task.media).map(item=>({
+        ...item,label: zh ? item.label : item.label.replace(/第 (\d+) 次/,"Trial $1").replace("实例","seed")
+          .replace("未完成","incomplete").replace("成功","success").replace("失败","failure")
+          .replace("Astra 原生程序 · 代表执行录像（关节状态重建）","Astra · joint state reconstruction")
+      }));
+      const shown={...task, original, media, benchmark:group.benchmark, display_name:(targetName||rawName).replace(/LIVING ROOM SCENE/g,zh?"客厅场景":"LIVING ROOM SCENE"),
+        instruction:zh && task.bm_id==="BM-145" ? "用机械臂拿起扑克牌，向远离桌面的方向移动。若牌在外侧，则继续向外移动。" : instructionText(original)};
+      tasksByUid.set(task.task_uid,shown);
+      suites.get(suite).push(shown);
     });
 
     suites.forEach((tasks, suite) => {
@@ -663,15 +629,16 @@ function renderTaskGroups() {
       const title = document.createElement("h3");
       title.className = "task-group__title";
       title.textContent =
-        tasks[0].catalog_group_label || tasks[0].suite_label || suite;
+        zh ? (tasks[0].catalog_group_label || tasks[0].suite_label || suite) :
+        (siteCopy[tasks[0].catalog_group_label?.replace(/类$/,"")]||suite.replaceAll("_"," "));
 
       const label = document.createElement("small");
-      label.textContent = `${group.label} · ${tasks[0].bm_id}–${tasks[tasks.length - 1].bm_id}`;
+      label.textContent = `${group.benchmark==="scenegen"?say("Generated archive","历史生成集"):group.label} · ${tasks[0].bm_id}–${tasks[tasks.length - 1].bm_id}`;
       title.append(label);
 
       const count = document.createElement("span");
       count.className = "task-group__count";
-      count.textContent = `${tasks.length} 个任务`;
+      count.textContent = `${tasks.length} ${say("tasks","个任务")}`;
 
       summary.append(title, count);
 
@@ -679,8 +646,8 @@ function renderTaskGroups() {
       grid.className = "task-grid";
 
       tasks.forEach((task) => {
-        const agentMedia = window.EX1_AGENT?.tasks?.[task.bm_id]?.media;
-        const card = createTaskCard(agentMedia ? {...task, media: agentMedia} : task, group.dataDir);
+        
+        const card = createTaskCard(task, group.dataDir);
         taskCards.push(card);
         grid.append(card);
       });
@@ -695,10 +662,10 @@ function renderTaskGroups() {
 function renderCatalogCounts() {
   const total = window.BM_CATALOG?.total || allCatalogTasks.length;
   document.querySelectorAll("[data-catalog-total]").forEach((node) => {
-    node.textContent = String(total);
+    node.textContent = String(nativeCount + library.length);
   });
   document.querySelectorAll("[data-catalog-groups]").forEach((node) => {
-    node.textContent = String(benchmarkData.length);
+    node.textContent = String(benchmarkData.length-1);
   });
   const overviewCount = allCatalogTasks.filter((task) => task.overview?.fallback === false).length;
   const fallbackCount = Math.max(0, allCatalogTasks.length - overviewCount);
@@ -711,7 +678,7 @@ function renderCatalogCounts() {
   const counts = Object.fromEntries(
     benchmarkData.map((group) => [group.benchmark, group.tasks.length]),
   );
-  counts.all = total;
+  counts.all = nativeCount;
   document.querySelectorAll("[data-filter-count]").forEach((node) => {
     node.textContent = String(counts[node.dataset.filterCount] || 0);
   });
@@ -728,7 +695,8 @@ function applyTaskFilters() {
 
   taskCards.forEach((card) => {
     const matchesBenchmark =
-      activeBenchmark === "all" || card.dataset.benchmark === activeBenchmark;
+      (card.dataset.benchmark === "scenegen") === archiveMode &&
+      (activeBenchmark === "all" || card.dataset.benchmark === activeBenchmark);
     const matchesQuery = !query || card.dataset.search.includes(query);
     const matchesRecording = recording === "all" || card.dataset.recordings.split(" ").includes(recording);
     const show = matchesBenchmark && matchesQuery && matchesRecording;
@@ -745,7 +713,7 @@ function applyTaskFilters() {
   });
 
   if (taskStatus) {
-    taskStatus.textContent = `显示 ${visible} / ${taskCards.length} 个 BM 任务`;
+    taskStatus.textContent = `${visible} / ${archiveMode?archiveCount:nativeCount} ${say("tasks","个任务")}`;
   }
 
   if (taskEmpty) {
@@ -780,9 +748,9 @@ taskSearchInput?.addEventListener("input", applyTaskFilters);
 
 
 renderCatalogCounts();
-renderRunSummary();
+runSummaryRoot?.remove();
 renderTaskGroups();
-applyTaskFilters();
+switchPane(langURL.searchParams.get("pane"));
 openTaskFromHash();
 
 function renderEx1AgentSummary(summary) {
@@ -790,12 +758,8 @@ function renderEx1AgentSummary(summary) {
   if (!node || !summary) return;
   const rate = summary.completed ? (100 * summary.success / summary.completed).toFixed(2) + '%' : '—';
   const episodes = summary.episode_counts;
-  const episodeText = episodes ? `执行次数 ${summary.completed_episodes}/${summary.planned_episodes}，成功 ${episodes.success} 次，失败 ${episodes.failure} 次，未完成 ${episodes.incomplete} 次。` : '';
-  node.textContent = episodeText + `模型：${summary.model}。已结束 ${summary.completed}/${summary.planned}，成功 ${summary.success}，明确失败 ${summary.failure}，未完成 ${summary.incomplete}，基础设施错误 ${summary.infra}，执行接口错误 ${summary.implementation_error}。解决任务比率（成功 / 已结束）${rate}；待运行 ${summary.pending}。`;
+  node.textContent = say(
+    `${episodes.success} / ${summary.completed_episodes.toLocaleString("en")} successful trials · ${episodes.failure} failed · ${episodes.incomplete} incomplete. Solved ${summary.success}/${summary.completed} tasks (${rate}).`,
+    `共执行 ${summary.completed_episodes} 次，成功 ${episodes.success} 次，失败 ${episodes.failure} 次，未完成 ${episodes.incomplete} 次。解决任务 ${summary.success}/${summary.completed}（${rate}）。`);
 }
 renderEx1AgentSummary(window.EX1_AGENT?.summary);
-if (location.protocol !== 'file:') {
-  setInterval(() => fetch('data/ex1-agent/summary.json', {cache: 'no-store'})
-    .then(response => response.ok ? response.json() : null)
-    .then(renderEx1AgentSummary).catch(() => {}), 30000);
-}

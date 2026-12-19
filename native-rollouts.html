@@ -1,33 +1,33 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>机器人轨迹实验 · DECEP</title>
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><script defer src="assets/strings.js"></script><script defer src="assets/lang.js"></script><title>Robot trajectories · EDGF</title>
 <style>
 *{box-sizing:border-box}body{background:#f4f5ef;color:#102b29;margin:0 auto;padding:28px 5% 70px;max-width:1320px;font:16px/1.7 system-ui}a{color:#11695d}header{display:flex;justify-content:space-between;border-bottom:1px solid #b9c7be;padding-bottom:16px}h1{font-size:clamp(36px,5vw,62px);line-height:1.15;letter-spacing:-.04em}p{max-width:78ch}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}article{background:white;overflow:hidden;border-radius:15px}article div{padding:12px 18px 18px}strong{float:right;color:#026859}small{display:block;color:#48645e}video{width:100%;display:block;background:#102322;aspect-ratio:4/3}main{display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:center;margin:42px 0}main video{border-radius:16px}em{font:700 34px system-ui;color:#086b59}h2{margin:42px 0 4px}@media(max-width:760px){main{display:block}header{font-size:13px}}</style>
-<header><a href="index.html">← DECEP 项目首页</a><span>SKILL DISCOVERY　/　2026.12.15</span></header>
-<p><a href="index.html#ex1">最新实验一 · 七组 438 项任务，1,017/2,190 次成功（46.44%） ↗</a></p>
-<p>以下为历史批次与回放示例，单独统计。</p>
+<header><a href="index.html">← EDGF home</a><span>SKILL DISCOVERY　/　2026.12.15</span><button id="language" type="button" lang="zh-CN">中文</button></header>
+<p><a href="index.html#ex1">Experiment 1 archive · 438 tasks in seven groups, 1,017/2,190 successes (46.44%) ↗</a></p>
+<p>These earlier campaigns and replays are reported separately.</p>
 <div id="coverage">
-<h2>三基准首轮 · 每项 5 次</h2>
-<p>188 个任务，共 940 次。LIBERO 374/650，RoboTwin 216/250，RoboDojo 5/40。RoboDojo 仅覆盖 8/42 项，有 29 次未完成。RoboTwin 使用原生专家，另两组使用读取仿真状态的手写控制器。标准评测另计。</p>
-<img style="width:100%;height:auto" src="data/coverage/coverage.png" alt="LIBERO 成功率 57.5%，RoboTwin 86.4%，RoboDojo 12.5%">
-<p>首轮 585 条成功轨迹通过复放。另有 135 次改版和配对尝试，共计 1,075 次，672 次成功，658 条通过复放。复放不增加尝试数。</p>
-<p><a href="data/coverage/coverage-tasks.csv">逐任务表</a>　<a href="data/coverage/coverage-episodes.csv">逐次结果及复放</a>　<a href="data/coverage/coverage-unstable.csv">初始化排除记录</a>　<a href="data/coverage/coverage-remaining.csv">本轮未跑任务</a></p>
-<details><summary>查看 LIBERO 手工修改后的同初态对照</summary>
-<p>对开发阶段至少成功 4 次且成功轨迹均通过复放的 6 个修复任务，冻结控制器并在新初态上配对。白瓷杯仅调整抓取位置也能成功。该子集不能用于推算全库成功率或自主闭环增益。</p>
-<img style="width:100%;height:auto" src="data/coverage/coverage-pairs.png" alt="炉灶 0/20 提升至 20/20，白瓷杯 0/10 提升至 10/10">
+<h2>First run across three benchmarks · Five trials per task</h2>
+<p>188 tasks and 940 trials. LIBERO achieved 374/650, RoboTwin 216/250 and RoboDojo 5/40. RoboDojo covered only 8/42 tasks, with 29 incomplete trials. RoboTwin used native experts. The others used hand-written state controllers. The standard evaluation is separate.</p>
+<img style="width:100%;height:auto" src="data/coverage/coverage.png" alt="LIBERO 57.5%, RoboTwin 86.4%, RoboDojo 12.5%">
+<p>585 successful trajectories passed replay in the first run. Including 135 revisions and paired trials, 672 of 1,075 trials succeeded and 658 passed replay. Replays do not count as new attempts.</p>
+<p><a href="data/coverage/coverage-tasks.csv">Task results</a>　<a href="data/coverage/coverage-episodes.csv">Trial results & replays</a>　<a href="data/coverage/coverage-unstable.csv">Initialization exclusions</a>　<a href="data/coverage/coverage-remaining.csv">Tasks omitted</a></p>
+<details><summary>View paired LIBERO results after manual fixes</summary>
+<p>Six repaired tasks achieved at least four development successes and replayed all successful trajectories. We froze the controllers and paired trials on new initial states. Adjusting the grasp alone also worked for the white mug. This subset cannot estimate overall performance or feedback gains.</p>
+<img style="width:100%;height:auto" src="data/coverage/coverage-pairs.png" alt="Stove 0/20 to 20/20, white mug 0/10 to 10/10">
 </details></div>
-<main><div><h1>机器人轨迹实验</h1><em>86 / 110</em>　新种子成功率 78.2%<p>固定控制策略后，Panda 在 robosuite 的 11 个任务上各测试 10 个新种子。双臂搬运成功 8 次，悬挂工具成功 2 次。</p><p>控制器读取仿真状态，向机器人发送动作，由原环境判定成功。该实验用于技能探索，单独统计，未合入标准评测。</p></div>
-<video controls playsinline preload="metadata" aria-label="11 项成功片段合集" src="data/videos/native15/highlights.mp4"></video></main>
+<main><div><h1>Robot trajectories</h1><em>86 / 110</em>　78.2% success on fresh seeds<p>With frozen policies, Panda ran ten new seeds on each of 11 robosuite tasks. Two-arm transport succeeded eight times and tool hanging twice.</p><p>Controllers read simulator state and issue robot actions. Each environment determines success. We report this skill discovery study separately.</p></div>
+<video controls playsinline preload="metadata" aria-label="Highlights from 11 tasks" src="data/videos/native15/highlights.mp4"></video></main>
 <h2>robosuite　/　Panda</h2>
-<p>每张卡片给出最终策略在种子 15–24 上的成功次数。视频展示首版策略在种子 0 上的成功回放，约两倍速。最终策略在全部 25 个种子上共成功 223/275 次，含调试数据。223 条成功轨迹均从重置状态重放通过。</p>
-<section><article><video controls preload="none" playsinline src="data/videos/native15/Lift.mp4"></video><div><b>提起方块</b><strong>10 / 10</strong><small>Lift</small></div></article>
-<article><video controls preload="none" playsinline src="data/videos/native15/Stack.mp4"></video><div><b>堆叠方块</b><strong>9 / 10</strong><small>Stack</small></div></article>
-<article><video controls preload="none" playsinline src="data/videos/native15/Door.mp4"></video><div><b>打开柜门</b><strong>8 / 10</strong><small>Door</small></div></article>
-<article><video controls preload="none" playsinline src="data/videos/native15/PickPlace.mp4"></video><div><b>分类放置</b><strong>8 / 10</strong><small>PickPlace</small></div></article>
-<article><video controls preload="none" playsinline src="data/videos/native15/Wipe.mp4"></video><div><b>擦拭桌面</b><strong>10 / 10</strong><small>Wipe</small></div></article>
-<article><video controls preload="none" playsinline src="data/videos/native15/NutAssembly.mp4"></video><div><b>装配螺母</b><strong>4 / 10</strong><small>NutAssembly</small></div></article>
-<article><video controls preload="none" playsinline src="data/videos/native15/ToolHang.mp4"></video><div><b>悬挂工具</b><strong>2 / 10</strong><small>ToolHang</small></div></article>
-<article><video controls preload="none" playsinline src="data/videos/native15/TwoArmLift.mp4"></video><div><b>双臂抬举</b><strong>10 / 10</strong><small>TwoArmLift</small></div></article>
-<article><video controls preload="none" playsinline src="data/videos/native15/TwoArmHandover.mp4"></video><div><b>双臂交接</b><strong>9 / 10</strong><small>TwoArmHandover</small></div></article>
-<article><video controls preload="none" playsinline src="data/videos/native15/TwoArmTransport.mp4"></video><div><b>跨箱搬运</b><strong>8 / 10</strong><small>TwoArmTransport</small></div></article>
-<article><video controls preload="none" playsinline src="data/videos/native15/TwoArmPegInHole.mp4"></video><div><b>双臂插销</b><strong>8 / 10</strong><small>TwoArmPegInHole</small></div></article>
-</section><h2>RoboDojo　/　ARX X5</h2><p>早期探索的 39 个有动作记录的任务中，叠积木（stack_blocks）和按数字按键（press_by_number）通过了原生终局判定。这里统计的是至少成功一次的任务数。部分策略依赖已知布局与指令，跨布局表现仍待验证。</p><a href="index.html#benchmarks">返回任务与录像 ↗</a>
+<p>Cards show final policy wins on seeds 15–24. Videos show the first policy replaying seed 0 at about twice the original speed. Across 25 seeds including development, the final policies achieved 223/275 successes. All 223 passed replay from reset.</p>
+<section><article><video controls preload="none" playsinline src="data/videos/native15/Lift.mp4"></video><div><b>Lift a block</b><strong>10 / 10</strong><small>Lift</small></div></article>
+<article><video controls preload="none" playsinline src="data/videos/native15/Stack.mp4"></video><div><b>Stack blocks</b><strong>9 / 10</strong><small>Stack</small></div></article>
+<article><video controls preload="none" playsinline src="data/videos/native15/Door.mp4"></video><div><b>Open the door</b><strong>8 / 10</strong><small>Door</small></div></article>
+<article><video controls preload="none" playsinline src="data/videos/native15/PickPlace.mp4"></video><div><b>Sort objects</b><strong>8 / 10</strong><small>PickPlace</small></div></article>
+<article><video controls preload="none" playsinline src="data/videos/native15/Wipe.mp4"></video><div><b>Wipe the table</b><strong>10 / 10</strong><small>Wipe</small></div></article>
+<article><video controls preload="none" playsinline src="data/videos/native15/NutAssembly.mp4"></video><div><b>Assemble nuts</b><strong>4 / 10</strong><small>NutAssembly</small></div></article>
+<article><video controls preload="none" playsinline src="data/videos/native15/ToolHang.mp4"></video><div><b>Hang a tool</b><strong>2 / 10</strong><small>ToolHang</small></div></article>
+<article><video controls preload="none" playsinline src="data/videos/native15/TwoArmLift.mp4"></video><div><b>Two-arm lift</b><strong>10 / 10</strong><small>TwoArmLift</small></div></article>
+<article><video controls preload="none" playsinline src="data/videos/native15/TwoArmHandover.mp4"></video><div><b>Two-arm handoff</b><strong>9 / 10</strong><small>TwoArmHandover</small></div></article>
+<article><video controls preload="none" playsinline src="data/videos/native15/TwoArmTransport.mp4"></video><div><b>Transfer between bins</b><strong>8 / 10</strong><small>TwoArmTransport</small></div></article>
+<article><video controls preload="none" playsinline src="data/videos/native15/TwoArmPegInHole.mp4"></video><div><b>Two-arm peg insertion</b><strong>8 / 10</strong><small>TwoArmPegInHole</small></div></article>
+</section><h2>RoboDojo　/　ARX X5</h2><p>Of 39 tasks with action logs, stacking blocks and pressing numbered buttons passed native final checks at least once. Some policies rely on known layouts and instructions. Generalization to new layouts remains untested.</p><a href="index.html#benchmarks">Return to tasks & recordings ↗</a>
 <script>document.addEventListener('play',e=>document.querySelectorAll('video').forEach(v=>{if(v!==e.target)v.pause()}),true)</script></html>
