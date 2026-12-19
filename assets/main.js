@@ -335,7 +335,8 @@ function createTaskCard(task, dataDir) {
   instruction.className = "task-card__instruction";
   instruction.textContent = task.instruction;
 
-  body.append(ids, name, instruction);
+  body.append(ids, name);
+  if (name.textContent !== instruction.textContent) body.append(instruction);
   appendPanel(body, task);
 
   const presentation = executionPresentation(task);
@@ -465,6 +466,7 @@ function openTaskDialog(task, trigger = null, { updateHash = true } = {}) {
   close.type = "button";
   close.addEventListener("click", () => closeTaskDialog());
   header.prepend(heading);
+  close.before(languageControl());
   taskDialogContent.append(header);
   appendPanel(taskDialogContent, task);
 
@@ -605,13 +607,16 @@ function renderTaskGroups() {
       if (!suites.has(suite)) suites.set(suite, []);
       const original=task.instruction;
       const rawName=task.display_name||task.name.replaceAll("_"," ");
-      const targetName=zh && task.bm_id==="BM-145" ? "移开扑克牌" : zh ? (/[一-龥]/.test(rawName)?rawName:taskCopy[rawName]) : (/[一-龥]/.test(rawName)?(siteCopy[rawName]||taskCopy[rawName]):rawName);
+      const generated = group.benchmark === "scenegen";
+      const targetName = zh
+        ? (generated ? rawName : (taskCopy[original] || taskCopy[rawName] || rawName))
+        : (/[一-龥]/.test(rawName) ? (siteCopy[rawName] || taskCopy[rawName]) : rawName);
       const media=(window.EX1_AGENT?.tasks?.[task.bm_id]?.media||task.media).map(item=>({
         ...item,label: zh ? item.label : item.label.replace(/第 (\d+) 次/,"Trial $1").replace("实例","seed")
           .replace("未完成","incomplete").replace("成功","success").replace("失败","failure")
           .replace("Astra 原生程序 · 代表执行录像（关节状态重建）","Astra · joint state reconstruction")
       }));
-      const shown={...task, original, media, benchmark:group.benchmark, display_name:(targetName||rawName).replace(/LIVING ROOM SCENE/g,zh?"客厅场景":"LIVING ROOM SCENE"),
+      const shown={...task, original, media, benchmark:group.benchmark, display_name:zh && task.bm_id==="BM-145" ? "移开扑克牌" : targetName || rawName,
         instruction:zh && task.bm_id==="BM-145" ? "用机械臂拿起扑克牌，向远离桌面的方向移动。若牌在外侧，则继续向外移动。" : instructionText(original)};
       tasksByUid.set(task.task_uid,shown);
       suites.get(suite).push(shown);

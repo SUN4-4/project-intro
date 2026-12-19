@@ -1200,3 +1200,13 @@ Object.assign(siteCopy,{
  "先按按钮解锁再打开柜门":"Press the unlock button, then open the cabinet",
  "先递送托盘再将机构复位":"Deliver the tray, then reset the mechanism"
 });
+Object.assign(siteCopy,{
+ "任务组":"Suite","任务数":"Tasks","通过复验":"Verified replays","任务":"Task",
+ "初始控制器":"Initial controller","仅调整抓取偏移":"Grasp offset only",
+ "转腕或改变接近路径":"Turning wrist or changing approach","不适用":"N/A",
+ "目标 07 · 开炉灶":"Goal 07 · Stove on","90 / 20 · 开炉灶":"90 / 20 · Stove on",
+ "90 / 39 · 关炉灶":"90 / 39 · Stove off","90 / 44 · 开炉灶":"90 / 44 · Stove on",
+ "90 / 67 · 白瓷杯放到左盘":"90 / 67 · White mug on left plate",
+ "90 / 72 · 白瓷杯放到盘中":"90 / 72 · White mug on plate",
+ "每行比较相同的五个初态（20–24），所有成功尝试均通过复验。":"Each row compares the same five initial states (20–24). All successful trials passed replay."
+});

@@ -50,3 +50,17 @@ for (const link of document.querySelectorAll('a[href^="native-rollouts.html"],a[
   url.searchParams.set("lang",say("en","zh"));
   link.href=url.href;
 }
+if (zh) {
+  for (const link of document.querySelectorAll('a[href="edgf/figure3.pdf"]')) link.href="edgf/figure3-zh.pdf";
+  const chart=document.querySelector('.fig img');
+  if(chart) chart.src="edgf/figure3-zh.png";
+}
+
+function languageControl() {
+  const button = languageButton.cloneNode(true);
+  button.removeAttribute("id");
+  button.className = "locale-toggle";
+  button.onclick = languageButton.onclick;
+  return button;
+}
+document.getElementById("close")?.before(languageControl());

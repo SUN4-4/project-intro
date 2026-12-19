@@ -1,7 +1,7 @@
 {
   "benchmark": "scenegen",
   "canonical_tasks": 340,
-  "label": "DECEPscene",
+  "label": "EDGF Archive",
   "generated_by": "decep scene-gen capabilities",
   "tasks": [
     {
