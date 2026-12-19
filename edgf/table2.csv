@@ -1,0 +1,13 @@
+Metric,BEHAVIOR-1K,RoboCasa,LIBERO,RoboTwin 2.0,EDGF
+Tasks or activities,1000,100,130,50,62
+Scene types,8,1,,,30
+Scenes or packs,50,120,,,530
+Geometric layouts,,10,,,530
+Object categories,1949,150+,,147,23
+Object models,9318,2500+,,731,50
+Objects per task,3--47,,,,0--5
+Physical state changes,2--11,,,,
+Rigid contact,Yes,Yes,Yes,Yes,Yes
+Joint manipulation,Yes,Yes,Yes,,Yes
+Soft bodies or fluids,Yes,,,,No
+Ordered goals,,,,,Yes

@@ -1,0 +1,10 @@
+source,unit,reported,context,ref
+BEHAVIOR,activities,100,Household simulation,https://arxiv.org/abs/2108.03332
+BEHAVIOR-1K,activities,1000,50 scenes and 373 rooms in Table 1,https://arxiv.org/html/2403.09227v1
+RoboCasa,tasks,100,120 kitchen scenes with styles in original release,https://arxiv.org/html/2406.02523v1
+LIBERO,tasks,130,Four suites including LIBERO-100,https://github.com/Lifelong-Robot-Learning/LIBERO
+RLBench,tasks,100,Original paper release,https://arxiv.org/abs/1909.12271
+ManiSkill2,task families,20,2000+ object models and rigid and soft bodies,https://arxiv.org/abs/2302.04659
+GenSim,tasks,100+,LLM simulation program expansion,https://arxiv.org/abs/2310.01361
+RoboGen,generative pipeline,,Propose generate learn loop with planning RL and optimization,https://arxiv.org/abs/2311.01455
+RoboTwin 2.0,tasks,50,731 instances in 147 categories,https://arxiv.org/html/2506.18088v1
