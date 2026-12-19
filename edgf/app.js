@@ -1,6 +1,6 @@
 (()=>{
 const $=id=>document.getElementById(id);
-const scenes=library.map(r=>({...r,environment:zh?r.environment:siteCopy[r.environment],family:zh?r.family:siteCopy[r.family],
+const scenes=library.map(r=>({...r,batch:Number(r.id)>=840?"extension":"original",environment:zh?r.environment:siteCopy[r.environment],family:zh?r.family:siteCopy[r.family],
  status:zh?r.status:siteCopy[r.status], instruction:instructionText(r.instruction),
  steps:r.steps.map(k=>zh?({position:"位置",joint:"关节",pose:"位姿",report:"报告",view_change:"视角调整"})[k]:k.replaceAll("_"," "))}));
 const keys=['setting','family','status'];
@@ -15,7 +15,7 @@ for(const key of keys){
  for(const val of new Set(order.map(r=>r[key])))$(key).add(new Option(key==='setting'?groups.get(val)[0].environment:val,val));
  $(key).onchange=()=>render(true);
 }
-let limit=18;
+keys.push('batch'); $('batch').onchange=()=>render(true); let limit=18;
 function details(r){
  if(!r)return;
  history.replaceState(null,"","#scene="+r.id);
@@ -52,11 +52,12 @@ for (const r of scenes.filter(r=>r.clip)){
  el.innerHTML='<video controls playsinline preload="none" poster="edgf/images/'+r.id+'-task.webp" src="edgf/clips/'+r.id+'.mp4"></video><div>#'+r.id+'　'+r.environment+'　·　'+r.family+'</div>';
  $('reels').append(el)
 }
-for(const [id,label] of [['new',say('New · 500','新增 500')],['retained',say('Retained · 30','精选 30')],['full',say('All · 530','全部 530')]]){
+for(const [id,label] of [['new',say('Initial · 500','原生成 500')],['retained',say('Retained · 30','精选 30')],['full',say('Original · 530','原批次 530')]]){
  const [a,q]=results.filter(x=>x.cohort===id);
  $('metrics').insertAdjacentHTML('beforeend','<tr><td>'+label+'</td><td>'+a.solve_pass+'/'+a.N+' ('+a.solve_pct+'%)</td><td>'+a.replay_pass+'/'+a.replay_n+'</td><td>'+q.solve_pass+'/'+q.N+'</td></tr>')
 }
 
+$('metrics').insertAdjacentHTML('beforeend','<tr><td>'+say('Extension · 500','扩展批次 · 500')+'</td><td>127/500 (25.40%)</td><td>127/127</td><td>—</td></tr>');
 function route(){
  if(location.hash.startsWith("#scene=")) {
   switchPane("gallery");

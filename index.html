@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="EDGF embodied data generation framework. Explore 530 scenes, six external benchmarks, execution videos and verified replays."
+      content="EDGF embodied data generation framework. Explore 1,030 scenes, six external benchmarks, execution videos and verified replays."
     />
     <meta name="theme-color" content="#f7f8f4" />
     <title>EDGF — Agent-Driven Embodied Data Generate Framework through Recursive Self-Improvement</title>
@@ -17,11 +17,11 @@
     <script src="assets/ex1-agent.js?v=387d88fd0c01" defer></script>
     
   <link rel="stylesheet" href="assets/paper.css?v=a0cd2ba38c73">
-    <script defer src="edgf/catalog.js?v=3"></script>
-    <script defer src="assets/strings.js?v=102819a58fdc"></script>
+    <script defer src="edgf/catalog.js?v=7a014ab6748d"></script>
+    <script defer src="assets/strings.js?v=ded87670bdfe"></script>
     <script defer src="assets/lang.js?v=aa940dc32f4c"></script>
-    <script defer src="assets/main.js?v=e33c8856e462"></script>
-    <script defer src="edgf/app.js?v=3"></script>
+    <script defer src="assets/main.js?v=953f761b8862"></script>
+    <script defer src="edgf/app.js?v=2b6c996ae389"></script>
   </head>
   <body class="observatory-shell">
     <a class="skip-link" href="#main">Skip to main content</a>
@@ -59,7 +59,7 @@
 <p>From scene generation to verified replays, see how a robot’s attempts become reusable embodied data.</p>
 <div class="actions"><a href="#benchmarks">Browse scenes & tasks ↓</a><a href="edgf/paper.pdf">Paper draft ↗</a></div></div>
 <a class="tag" href="#scene=0365">0365 / Mountain orchard · Showcase render ↗</a></section>
-<div class="stripe"><div><strong data-stat="layouts"></strong>Scene layouts</div><div><strong data-stat="sites"></strong>Environments</div><div><strong data-stat="schemas"></strong>Task schemas</div><div><strong data-stat="replays"></strong>Verified trajectories</div></div>
+<div class="stripe"><div><strong data-stat="layouts"></strong>Scene layouts</div><div><strong data-stat="sites"></strong>Environments</div><div><strong data-stat="schemas"></strong>Task schemas</div><div><strong data-stat="replays"></strong>Replayed actions</div></div>
 <section id="framework"><h2>How EDGF generates embodied data</h2><div class="steps"><div><b>01　Task and Scene Generator</b><p>Build a scene around a task and its success criteria. Check initial states, collisions and stability.</p></div><div><b>02　Autonomous Trajectory Exploration</b><p>Run controllers and record actions, states and outcomes.</p></div><div><b>03　Hierarchical Recursive Self-Improvement</b><p>Correct actions, retry tasks and update skills. Experiment 3 will test the combined effect.</p></div><div><b>04　Structured Embodied Data Assets</b><p>Store scenes, tasks and replay evidence. Track physical attempts and state queries separately.</p></div></div></section>
 </div>
 <section class="benchmarks" id="benchmarks" aria-labelledby="benchmarks-title">
@@ -71,7 +71,7 @@
 <button type="button" data-pane="native" aria-pressed="false">External benchmarks <span data-stat="native"></span></button>
 <button type="button" data-pane="archive" aria-pressed="false">Generated archive <span data-stat="archive"></span></button>
 </div></div>
-<div class="paper" id="scene-view"><section id="gallery"><header><h2>EDGF scenes</h2><button id="clear">Clear filters</button></header>
+<div class="paper" id="scene-view"><section id="gallery"><header><h2>EDGF scenes</h2><select id="batch" aria-label="Scene batch"><option value="">All batches</option><option value="extension">Extension · 500</option><option value="original">Original · 530</option></select><button id="clear">Clear filters</button></header>
 <p class="hint">Filter by environment, capability or outcome. Select a scene to compare the showcase render with the simulator and robot views. Some foliage, distant scenery and reflections appear only in the showcase.</p>
 <div id="filters"><input type="search" id="search" placeholder="Search tasks, environments or IDs" aria-label="Search"><select id="setting" aria-label="Environment"><option value="">All environments</option></select><select id="family" aria-label="Capability"><option value="">All capabilities</option></select><select id="status" aria-label="Outcome"><option value="">All outcomes</option></select><span id="count"></span></div>
 <div id="cards" class="grid"></div><button id="more">Load more ↓</button></section>
@@ -116,7 +116,7 @@
         <p class="task-empty" data-task-empty hidden>No tasks match these filters. Try a different keyword or benchmark.</p>
       </div></section>
 <div class="paper"><section id="movies"><h2>Trajectory replays</h2><p>Six verified action sequences, replayed from their initial states. Frames are sampled at regular intervals for clips of about five seconds. Playback speed differs from simulation time.</p><div id="reels" class="grid"></div></section>
-<section class="stats" id="audit"><h2>Experiment 2 · Scene quality and execution</h2><p>All 530 scenes passed loading, three-second stability and task specification checks. Each scene received one attempt from a fixed initial state with up to 2,400 steps. We report physical actions, independent replays of successful actions and simulator-state queries separately.</p><table><thead><tr><th>Cohort</th><th>Actions solved</th><th>Replays passed</th><th>State queries</th></tr></thead><tbody id="metrics"></tbody></table><p>Retained scenes favor previously successful cases. <b>Use the new cohort to assess performance in new environments.</b> Queries read object properties directly and do not measure visual recognition. Layouts share architecture and terrain within a theme and are deduplicated by major collision geometry.</p><a href="edgf/figure3.pdf" class="fig"><img loading="lazy" src="edgf/figure3.png" alt="Figure 3. Distribution of scenes, tasks, objects and capabilities"></a></section>
+<section class="stats" id="audit"><h2>Experiment 2 · Scene quality and execution</h2><p>All 1,030 layouts passed loading, three-second stability and task checks. The extension adds 129 two-stage and 371 three-stage tasks. A separate reference controller solved 127 of 500 in one attempt each. All 127 replayed from reset. The remaining 373 cases are unresolved.</p><table><thead><tr><th>Cohort</th><th>Actions solved</th><th>Replays passed</th><th>State queries</th></tr></thead><tbody id="metrics"></tbody></table><p>Retained scenes favor previously successful cases. <b>The two controllers and task distributions differ. Compare results within each batch.</b> Queries read object properties directly and do not measure visual recognition. Layouts share architecture and terrain within a theme and are deduplicated by major collision geometry.</p><a href="edgf/figure3.pdf" class="fig"><img loading="lazy" src="edgf/figure3.png" alt="Figure 3. Distribution of scenes, tasks, objects and capabilities"></a></section>
 <section id="history"><small>HISTORICAL RESULTS / BASELINE AND EXTENSION</small>
 <h2>Experiment 1 · Trajectory generation across benchmarks</h2>
 <p>Each campaign used its own task list and controllers. Results follow the original evaluation protocols. <a href="native-rollouts.html">Early 188-task study ↗</a></p>
@@ -154,8 +154,8 @@
           <p><a href="data/ex1-agent/summary.json" download>Astra summary JSON ↓</a>　<a href="data/ex1-agent/episodes.json" download>Astra task results JSON ↓</a></p>
         </section>
 
-        </section><section class="rsi" id="rsi"><small>EXPERIMENT 03　 /　 PLANNED</small><h2>Do three feedback loops improve success rates?</h2><p>We plan to compare controllers with all three loops enabled or disabled, using matched tasks, initial conditions and budgets. Results are pending.</p></section><section id="download"><h2>Resources & downloads</h2><p>The environment pack contains 530 standalone static MuJoCo scenes with geometry, work surfaces, cameras and simplified materials. Third-party robot and object meshes are excluded. Trajectories include verified commands and final states. Re-execution requires the original task environment and robot.</p><div class="links"><a href="edgf/paper.pdf">Paper draft PDF ↗</a><a href="data/ex1/summary.csv">Experiment 1 baseline</a><a href="data/ex1-agent/summary.json">Astra results</a>
-<a href="edgf/environments.zip">Environment models ZIP</a><a href="edgf/tasks.json" download>Task manifest JSON</a><a href="edgf/trajectories.zip">Verified trajectories ZIP</a><a href="edgf/table2.csv">Table 2 · Scale comparison</a><a href="edgf/external.csv">Sources & definitions</a><a href="edgf/table3.csv">Table 3 · Validation</a><a href="edgf/cohorts.csv">Cohort results</a><a href="edgf/figure3.pdf">Figure 3 · Distributions</a><a href="edgf/visual-summary.csv">Image statistics</a><a href="edgf/within-room.csv">Within-theme variation</a><a href="edgf/credits.json">Asset credits</a></div><p>We measure extreme pixel brightness and luminance standard deviation in native simulator frames. Within each theme, we compare panoramic views using pairwise distances between 63-bit perceptual hashes. These metrics describe image properties only.</p><p>Environment assets from <a href="https://polyhaven.com/license">Poly Haven · CC0</a>. The draft awaits consolidation of Experiment 1. Experiment 3 is pending.</p></section></div></main><div class="paper"><dialog id="detail"><div class="line"><b id="name"></b><button id="close">Close ×</button></div><img id="photo" alt="Scene details"><div class="line" id="modes"></div><p id="instruction"></p><small id="label"></small></dialog></div>
+        </section><section class="rsi" id="rsi"><small>EXPERIMENT 03　 /　 INITIAL STUDY</small><h2>Do three feedback loops improve success rates?</h2><p>In the original eight-task study, first-attempt success rose from 4/32 to 11/32 after 100 practice episodes per task with RSI. The fixed control stayed at 4/32. This single run reused the same 32 layouts at every checkpoint.</p></section><section id="download"><h2>Resources & downloads</h2><p>The static pack includes 1,030 simplified MuJoCo environments with cameras and work surfaces. It excludes third-party robot and object meshes. The trajectory archive covers the original 44 verified traces. Re-execution requires the original task environment and robot.</p><div class="links"><a href="edgf/paper.pdf">Paper draft PDF ↗</a><a href="data/ex1/summary.csv">Experiment 1 baseline</a><a href="data/ex1-agent/summary.json">Astra results</a>
+<a href="edgf/environments.zip">Environment models ZIP</a><a href="edgf/tasks.json" download>Task manifest JSON</a><a href="edgf/trajectories.zip">Verified trajectories ZIP</a><a href="edgf/table2.csv">Table 2 · Scale comparison</a><a href="edgf/external.csv">Sources & definitions</a><a href="edgf/table3.csv">Table 3 · Validation</a><a href="edgf/reference.csv">Extension results</a><a href="edgf/cohorts.csv">Cohort results</a><a href="edgf/figure3.pdf">Figure 3 · Distributions</a><a href="edgf/visual-summary.csv">Image statistics</a><a href="edgf/within-room.csv">Within-theme variation</a><a href="edgf/credits.json">Asset credits</a></div><p>We measure extreme pixel brightness and luminance standard deviation in native simulator frames. Within each theme, we compare panoramic views using pairwise distances between 63-bit perceptual hashes. These metrics describe image properties only.</p><p>Environment assets from <a href="https://polyhaven.com/license">Poly Haven · CC0</a>. Image statistics cover the original 530 scenes.</p></section></div></main><div class="paper"><dialog id="detail"><div class="line"><b id="name"></b><button id="close">Close ×</button></div><img id="photo" alt="Scene details"><div class="line" id="modes"></div><p id="instruction"></p><small id="label"></small></dialog></div>
     <dialog class="task-dialog" data-task-dialog aria-labelledby="task-dialog-title">
       <div class="task-dialog__panel" data-task-dialog-content></div>
     </dialog>

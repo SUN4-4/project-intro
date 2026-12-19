@@ -164,7 +164,7 @@ let archiveMode = false;
 const archiveCount = benchmarkData.find(g=>g.benchmark==="scenegen").tasks.length;
 const nativeCount = benchmarkData.reduce((n,g)=>n+g.tasks.length,0)-archiveCount;
 const stats = {layouts:library.length, sites:new Set(library.map(r=>r.setting)).size,
-  schemas:62, replays:results.find(x=>x.cohort==="full"&&x.task==="action").replay_pass,
+  schemas:126, replays:library.filter(r=>["回放通过","参考回放通过"].includes(r.status)).length,
   native:nativeCount, archive:archiveCount};
 for (const el of document.querySelectorAll("[data-stat]")) el.textContent=stats[el.dataset.stat];
 function switchPane(pane) {
