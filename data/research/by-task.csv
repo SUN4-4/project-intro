@@ -1,0 +1,65 @@
+task,instances,verified,verified_ids
+bridge_flask,7,0,
+bridge_instrument_case,13,0,
+bridge_power_pack,7,7,846 926 1006 1086 1166 1246 1326
+bridge_reel,7,0,
+bridge_sample_vial,6,0,
+bridge_sealed_tin,7,7,882 962 1042 1088 1122 1202 1282
+bridge_stamp,7,4,1015 1095 1255 1335
+bridge_stepped_shaft,6,0,
+button_enable_drawer,6,6,860 940 1020 1100 1180 1260
+button_enable_knob,12,0,
+button_enable_switch,8,0,
+clear_crossbeam,7,6,857 1017 1097 1177 1257 1337
+deliver_flask_engage_button,8,0,
+deliver_instrument_case_reset_knob,8,0,
+deliver_power_pack_engage_knob,7,0,
+deliver_reel_engage_switch,7,0,
+deliver_sample_vial_engage_door,6,0,
+deliver_sealed_tin_reset_door,6,2,1156 1236
+deliver_stamp_engage_drawer,12,12,869 881 949 961 1029 1041 1109 1121 1189 1201 1269 1281
+deliver_stepped_shaft_reset_drawer,6,0,
+descend_between_fins,8,7,868 982 1062 1142 1188 1222 1302
+dock_through_gate,6,0,
+door_reset_knob_confirm,9,0,
+door_reset_switch_confirm,8,1,950
+drawer_reset_button_confirm,6,0,
+drawer_reset_knob_confirm,14,0,
+drawer_reset_switch_confirm,9,3,852 1252 1298
+engage_button_dispatch_flask,8,0,
+engage_door_dispatch_sample_vial,7,0,
+engage_drawer_dispatch_stamp,7,5,995 1075 1155 1235 1315
+engage_knob_dispatch_power_pack,7,0,
+engage_switch_dispatch_reel,8,0,
+extract_round_insert_via_alignment,9,0,
+extract_slot_insert_via_alignment,8,0,
+feed_across_divider,8,0,
+inspect_both_flanks,7,7,840 920 1000 1080 1160 1240 1320
+inspect_top_and_side,8,8,848 884 964 1044 1124 1168 1204 1284
+knob_enable_door,6,0,
+knob_enable_drawer,8,0,
+knob_reset_button_confirm,6,0,
+knob_reset_switch_confirm,6,0,
+push_past_stop,14,4,841 1229 1241 1321
+push_u_turn,6,1,1143
+reset_door_dispatch_sealed_tin,6,3,862 942 1262
+reset_drawer_dispatch_stepped_shaft,7,0,
+reset_knob_dispatch_instrument_case,12,0,
+return_along_channel,9,8,850 898 1010 1090 1170 1218 1250 1330
+route_to_backstop,6,6,885 965 1045 1125 1205 1285
+scan_inside_corner,6,0,
+seat_cap_fit_via_alignment,7,0,
+seat_dock_tool_via_alignment,12,0,
+seat_keyed_insert_via_alignment,6,0,
+seat_peg_pair_via_alignment,9,0,
+seat_round_insert_via_alignment,8,0,
+seat_slot_insert_via_alignment,6,0,
+slalom_disc,6,0,
+slide_diagonal_shuttle,8,6,876 956 1116 1196 1238 1276
+survey_stepped_rack,13,11,878 899 991 1059 1071 1139 1151 1198 1219 1231 1311
+switch_enable_door,8,0,
+switch_enable_drawer,8,1,1286
+switch_enable_knob,7,0,
+switch_reset_button_confirm,6,0,
+trace_outer_bend,8,7,858 893 1053 1133 1178 1213 1293
+withdraw_between_posts,6,5,875 955 1115 1195 1275

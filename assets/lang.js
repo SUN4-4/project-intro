@@ -11,8 +11,9 @@ if (zh) {
   const walk = document.createTreeWalker(document, NodeFilter.SHOW_TEXT);
   while (walk.nextNode()) {
     const node = walk.currentNode;
-    const key = node.data.trim();
-    if (reverseCopy.has(key)) node.data = node.data.replace(key, reverseCopy.get(key));
+    const raw = node.data.trim();
+    const key = raw.replace(/[ \t\n\r]+/g, " ");
+    if (reverseCopy.has(key)) node.data = node.data.replace(raw, reverseCopy.get(key));
   }
   for (const el of document.querySelectorAll("[alt],[aria-label],[placeholder],meta[content]")) {
     for (const attr of ["alt","aria-label","placeholder","content"]) {
@@ -27,6 +28,7 @@ languageButton.onclick = () => {
   const target = say("zh","en");
   try { localStorage.setItem("edgf-language",target); } catch {}
   const next = new URL(location.href);
+  sessionStorage.setItem("edgf-view", JSON.stringify({scroll:scrollY,filters:["batch","setting","family","status","stages"].map(k=>document.getElementById(k)?.selectedIndex),search:document.getElementById("search")?.value,study:document.querySelector("[data-study][aria-pressed=true]")?.dataset.study,round:document.getElementById("round")?.value,slide:document.getElementById("which")?.value,pane:document.querySelector("[data-pane][aria-pressed=true]")?.dataset.pane}));
   next.searchParams.set("lang",target);
   const pane = document.querySelector("[data-pane][aria-pressed=true]")?.dataset.pane;
   if (pane && !/^#(scene|task)=/.test(next.hash)) next.searchParams.set("pane",pane);
